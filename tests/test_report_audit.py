@@ -122,6 +122,36 @@ class TestAbsoluteValueGuard(unittest.TestCase):
             "超过 1e15 的负值未被过滤（abs() 守卫失效）")
 
 
+class TestFencedExamples(unittest.TestCase):
+    def test_fenced_examples_are_excluded_with_line_numbers_preserved(self):
+        for opening, inner, closing in (
+            ('```markdown', 'example', '```'),
+            ('````markdown', '```', '````'),
+            ('~~~markdown', '```', '~~~'),
+        ):
+            with self.subTest(opening=opening):
+                md = '\n'.join((
+                    opening,
+                    '| Metric | Value |',
+                    '|---|---|',
+                    '| Example market cap | 999% |',
+                    inner,
+                    'Example revenue: 321%',
+                    closing,
+                    '',
+                    '| Metric | Value |',
+                    '|---|---|',
+                    '| Actual margin | 12% |',
+                    '',
+                    'Actual revenue: 123%',
+                ))
+                points = R.extract_data_points(md)
+                self.assertEqual(
+                    [(point['reported_value'], point['line_number']) for point in points],
+                    [(12.0, 11), (123.0, 13)],
+                )
+
+
 class TestGbkStdoutSurvival(unittest.TestCase):
     """BUG-2：Windows GBK 控制台下含 € 的报告必须能正常 extract 而不崩溃。"""
 
