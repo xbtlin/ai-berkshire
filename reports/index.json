@@ -1,6 +1,6 @@
 {
-  "count": 2515,
-  "published": 2304,
+  "count": 2516,
+  "published": 2305,
   "drafts": 211,
   "reports": [
     {
@@ -19,6 +19,17 @@
       "path": "reports/英伟达/英伟达-费雪15条原则深度分析-20261203.md",
       "bucket": "公司",
       "group": "英伟达",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "谷歌（Alphabet，GOOGL / GOOG）费雪寻找普通股15条原则深度分析",
+      "path": "reports/Google/谷歌-费雪15条原则深度分析-20261203.md",
+      "bucket": "公司",
+      "group": "Google",
       "series": "",
       "type": "研究",
       "date": "2026-12-03",
