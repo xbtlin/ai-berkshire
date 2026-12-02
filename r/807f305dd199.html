@@ -73,18 +73,16 @@ if(now>=start&&now<end)n.hidden=false;else n.remove()})();
 <p>The cutoff is a search boundary, not a claim of complete coverage through that date. Several July–August 2026 studies are recent preprints. Their results are treated as author reports rather than independently established facts. We preserve benchmark subsets, evaluator access, and budget qualifications when discussing numerical results. Heterogeneous scores are not pooled into a single ranking or used to estimate an overall effect size. Classifications below are this survey's interpretations of the described mechanisms, not claims that the original authors adopt our terminology.</p>
 <h1 id="what-counts-as-recursive-self-improvement">What counts as recursive self-improvement?</h1>
 <h2 id="a-system-boundary-and-two-coupled-loops">A system boundary and two coupled loops</h2>
-<p>Let an AI system at generation $t$ be represented by</p>
-<p>$$
-S_t=(\theta_t,h_t,m_t,d_t,u_t,v_t),
-$$</p>
-<p>where $\theta_t$ denotes model parameters, $h_t$ the operational scaffold, $m_t$ persistent memory and skills, $d_t$ retained training resources, $u_t$ the improvement procedure, and $v_t$ the internal evaluation or selection procedure. A resource allocation $b_t$ and a record of experience $e_t$ condition the next update:</p>
-<p>$$
-S_{t+1}=\operatorname{Commit}!\left(S_t,u_t(S_t,e_t;b_t),v_t\right).
-$$</p>
+<p>Let an AI system at generation t be represented by</p>
+<div class="math">S<sub>t</sub>=(θ<sub>t</sub>,h<sub>t</sub>,m<sub>t</sub>,d<sub>t</sub>,u<sub>t</sub>,v<sub>t</sub>),</div>
+
+<p>where θ<sub>t</sub> denotes model parameters, h<sub>t</sub> the operational scaffold, m<sub>t</sub> persistent memory and skills, d<sub>t</sub> retained training resources, u<sub>t</sub> the improvement procedure, and v<sub>t</sub> the internal evaluation or selection procedure. A resource allocation b<sub>t</sub> and a record of experience e<sub>t</sub> condition the next update:</p>
+<div class="math">S<sub>t+1</sub>=Commit(S<sub>t</sub>,u<sub>t</sub>(S<sub>t</sub>,e<sub>t</sub>;b<sub>t</sub>),v<sub>t</sub>).</div>
+
 <p>This notation is a bookkeeping device, not a claim that the components are independent. The same model can implement both task behavior and the improver; memory can contain executable tools; and a trainer may be represented partly in code and partly in generated instructions. Earlier system-level surveys already motivate coupled representations of this kind [@surveyren2026; @surveyliu2026].</p>
 <p>The <strong>operational loop</strong> executes tasks and produces outcomes. The <strong>developmental loop</strong> converts evidence from those outcomes into candidate changes, evaluates them, and commits selected changes. Recursion concerns an inherited change that affects the developmental loop itself. Figure \ref{fig:loops} illustrates why a path from outcomes to updates is necessary but insufficient: one must also establish what was inherited and how it affected later improvement.</p>
 <p>\input{figure-loop.tex}</p>
-<p>An audit evaluator, denoted $V^*$, is deliberately outside the modifiable state in the evaluation protocol proposed later. This is an experimental boundary, not a metaphysical claim that a real system has an immutable external judge. Internal evaluators may evolve, but their progress must be assessed against evidence that the candidate cannot freely redefine.</p>
+<p>An audit evaluator, denoted V^&#42;, is deliberately outside the modifiable state in the evaluation protocol proposed later. This is an experimental boundary, not a metaphysical claim that a real system has an immutable external judge. Internal evaluators may evolve, but their progress must be assessed against evidence that the candidate cannot freely redefine.</p>
 <h2 id="three-distinctions-and-a-stronger-hypothesis">Three distinctions and a stronger hypothesis</h2>
 <p><strong>Transient refinement</strong> changes an answer, plan, or working context during an episode without preserving the change for later episodes. <strong>Persistent self-improvement</strong> commits a model, memory, tool, prompt, or code update induced by the system's experience. <strong>Recursive improvement</strong> further changes the inherited mechanism used to generate or select subsequent improvements. These categories characterize mechanisms; they are not an ordinal safety or intelligence scale.</p>
 <p>An additional claim, <strong>sustained recursive acceleration</strong>, concerns the dynamics of a sequence of improvements. It requires evidence that the capacity to produce useful changes increases over repeated generations under an explicit treatment of resources and task difficulty. It does not follow from self-reference alone. A self-editing program can plateau, oscillate, become more expensive, or destroy capabilities that matter outside its selection benchmark.</p>
@@ -153,16 +151,14 @@ AI Scientist &amp; Research artifacts &amp; Experiments and review &amp; Researc
 <p>SWE-bench measures repository-level issue resolution; MLE-bench measures machine-learning engineering; RE-Bench examines research-engineering performance with comparisons to human experts [@swebench2023; @mlebench2024; @rebench2024]. They can serve as useful operational outcomes, yet a single score on any of them is not an intrinsic measure of recursive improvement. A benchmark that tests the products of research may never test the next researcher's ability to improve them further.</p>
 <p>PAST-Bench addresses experience retention, RSIBench-Data addresses training-data decisions, PostTrainBench addresses autonomous post-training, and AI4AI-Bench emphasizes algorithmic changes [@pastbench2026; @rsidata2026; @posttrain2026; @ai4ai2026]. Together they motivate a modular evaluation suite rather than one universal RSI number. The relevant modules are persistence, productive proposal, valid selection, inheritance, and multi-generation transfer.</p>
 <h2 id="a-matched-operator-comparison">A matched-operator comparison</h2>
-<p>To evaluate an improver, let $A$ be a starting target system, $U$ an improvement operator, $b$ a development budget, and $V^<em>$ an isolated audit evaluator. Define a proposed measure of </em><em>improvement yield</em>*:</p>
-<p>$$
-Y(U,A;b)=\mathbb{E}\left[V^<em>(\operatorname{Run}(U,A;b))-V^</em>(A)\right].
-$$</p>
-<p>The expectation is over task draws and relevant randomness. Audit inference budgets and environment versions are fixed separately. An updated operator $U_t$ can then be compared with a baseline operator $U_0$ on the same distribution of starting systems:</p>
-<p>$$
-\Delta_{\mathrm{op}}(b)=\mathbb{E}<em>{A\sim\mathcal{A}</em>{\mathrm{audit}}}
-\left[Y(U_t,A;b)-Y(U_0,A;b)\right].
-$$</p>
-<p>A positive estimate supports an operator advantage in the specified setting. It does not establish universal superiority. Matching $A$ matters because a newer operator may otherwise be evaluated only on a more capable target, or on a target with different remaining headroom. Likewise, the operator's development cost must be charged when comparing complete methods: conditional reuse of an already learned operator and end-to-end discovery of that operator answer different economic questions.</p>
+<p>To evaluate an improver, let A be a starting target system, U an improvement operator, b a development budget, and V^&#42; an isolated audit evaluator. Define a proposed measure of <strong>improvement yield</strong>:</p>
+<div class="math">Y(U,A;b)=E[V^&#42;(Run(U,A;b))-V^&#42;(A)].</div>
+
+<p>The expectation is over task draws and relevant randomness. Audit inference budgets and environment versions are fixed separately. An updated operator U<sub>t</sub> can then be compared with a baseline operator U<sub>0</sub> on the same distribution of starting systems:</p>
+<div class="math">Δ<sub>op</sub>(b)=E<sub>A\simA<sub>audit</sub></sub>
+[Y(U<sub>t</sub>,A;b)-Y(U<sub>0</sub>,A;b)].</div>
+
+<p>A positive estimate supports an operator advantage in the specified setting. It does not establish universal superiority. Matching A matters because a newer operator may otherwise be evaluated only on a more capable target, or on a target with different remaining headroom. Likewise, the operator's development cost must be charged when comparing complete methods: conditional reuse of an already learned operator and end-to-end discovery of that operator answer different economic questions.</p>
 <p>The comparison is a synthesis of existing concerns about metaproductivity, controlled persistence, and adaptive data analysis [@hgm2025; @pastbench2026; @adaptive2015]. It is not a new theorem, and we have not demonstrated that this particular measure predicts long-run general progress.</p>
 <h2 id="factorial-controls-and-coupled-systems">Factorial controls and coupled systems</h2>
 <p>When the target and improver can be separated, a two-by-two experiment helps distinguish their contributions:</p>
@@ -170,18 +166,18 @@ $$</p>
 <thead>
 <tr>
 <th style="text-align: left;">Starting target</th>
-<th style="text-align: left;">Original operator $U_0$</th>
-<th style="text-align: left;">Updated operator $U_t$</th>
+<th style="text-align: left;">Original operator U<sub>0</sub></th>
+<th style="text-align: left;">Updated operator U<sub>t</sub></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">Original target $A_0$</td>
+<td style="text-align: left;">Original target A<sub>0</sub></td>
 <td style="text-align: left;">Baseline development run</td>
 <td style="text-align: left;">Operator effect from the original target</td>
 </tr>
 <tr>
-<td style="text-align: left;">Updated target $A_t$</td>
+<td style="text-align: left;">Updated target A<sub>t</sub></td>
 <td style="text-align: left;">Target-state effect under fixed improvement</td>
 <td style="text-align: left;">Joint effect and possible interaction</td>
 </tr>
@@ -201,11 +197,10 @@ $$</p>
 <h2 id="costs-persistence-and-acceleration">Costs, persistence, and acceleration</h2>
 <p>Resource accounting should include proposal-model inference, candidate execution, evaluator calls, model updates, rejected runs, storage or retrieval overhead where material, and human interventions. Wall time, API expenditure, GPU-hours, and inference tokens are different quantities. A method can improve wall time through parallelism while increasing total compute. A paper should report the relevant vector of costs instead of treating one convenient scalar as a universal budget.</p>
 <p>Persistence is measured by evaluating a committed system in fresh sessions without replaying privileged development traces. Capability retention requires additional tests on previous tasks and constraints. These tests prevent a narrow optimization from being described as cumulative progress when it simply trades one capability for another. If a system changes its goals, comparisons under a stable external objective should be retained; a self-chosen easier objective does not constitute improvement on the original objective.</p>
-<p>To study acceleration, let $C_t$ be cumulative development cost and $P_t$ an externally measured performance value on a stable or explicitly calibrated task distribution. A simple descriptive increment is</p>
-<p>$$
- g_t=\frac{P_{t+1}-P_t}{C_{t+1}-C_t}.
-$$</p>
-<p>An increase in $g_t$ over a few observations is not proof of persistent acceleration. The pattern may reflect noise, headroom, changed task difficulty, or a favorable branch. A stronger claim requires replicated generations, an appropriate fixed-improver counterfactual, explicit treatment of changing resources, and transfer beyond the selected benchmark. Saturating scores also make this ratio hard to interpret. We therefore recommend reporting cost–performance frontiers and operator-yield curves together with raw trajectories, without extrapolating a finite experiment into an intelligence-explosion forecast.</p>
+<p>To study acceleration, let C<sub>t</sub> be cumulative development cost and P<sub>t</sub> an externally measured performance value on a stable or explicitly calibrated task distribution. A simple descriptive increment is</p>
+<div class="math">g<sub>t</sub>=\fracP<sub>t+1</sub>-P<sub>t</sub>C<sub>t+1</sub>-C<sub>t</sub>.</div>
+
+<p>An increase in g<sub>t</sub> over a few observations is not proof of persistent acceleration. The pattern may reflect noise, headroom, changed task difficulty, or a favorable branch. A stronger claim requires replicated generations, an appropriate fixed-improver counterfactual, explicit treatment of changing resources, and transfer beyond the selected benchmark. Saturating scores also make this ratio hard to interpret. We therefore recommend reporting cost–performance frontiers and operator-yield curves together with raw trajectories, without extrapolating a finite experiment into an intelligence-explosion forecast.</p>
 <h1 id="failure-modes-and-safety-boundaries">Failure modes and safety boundaries</h1>
 <h2 id="feedback-quality-and-evaluator-co-adaptation">Feedback quality and evaluator co-adaptation</h2>
 <p>No improvement loop can be interpreted independently of its feedback. LLM judges exhibit biases and limitations documented in benchmark evaluation, while optimizing a proxy reward can reduce performance under a separate reference measure [@judge2023; @rewardoveropt2022]. If a proposer and its evaluator share blind spots, repeated agreement can increase apparent confidence without supplying independent evidence of correctness.</p>
@@ -348,4 +343,4 @@ $$</p>
 <li><a href="#self-modification-and-control-integrity">Self-modification and control integrity</a></li>
 </ul>
 </div>
-</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-02 17:00 UTC</footer></body></html>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-02 17:12 UTC</footer></body></html>
