@@ -1,8 +1,19 @@
 {
-  "count": 2510,
-  "published": 2299,
+  "count": 2511,
+  "published": 2300,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Claude Code、Codex 与 Gemini 之间，怎样把工作上下文带走？",
+      "path": "reports/AI产业研究/跨AI产品的上下文迁移研究-20261202.md",
+      "bucket": "专题",
+      "group": "AI产业研究",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "国常会资本市场表态与居民财富中的股票占比：国际对比与中国未来",
       "path": "reports/居民财富中的股票占比-国常会与中国展望-20261127.md",
