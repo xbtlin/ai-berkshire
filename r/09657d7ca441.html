@@ -1,0 +1,1723 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>苹果（AAPL）费雪寻找普通股15条原则深度研究 · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/09657d7ca441.html" data-title="苹果（AAPL）费雪寻找普通股15条原则深度研究"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><aside class="memorial" id="buffett-memorial" aria-label="悼念沃伦·巴菲特" hidden><strong>悼念沃伦·巴菲特</strong><p>感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。</p><span>AI Berkshire 因你的理念而受益，谨致哀思与谢意。 · 悼念周：2026年12月2日至12月8日</span></aside><script>
+(function(){var n=document.getElementById('buffett-memorial');if(!n)return;
+var now=Date.now(),start=Date.parse('2026-12-02T00:00:00+08:00'),end=Date.parse('2026-12-09T00:00:00+08:00');
+if(now>=start&&now<end)n.hidden=false;else n.remove()})();
+</script><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/苹果/index.html">苹果</a></div><div class="layout"><div><h1>苹果（AAPL）费雪寻找普通股15条原则深度研究</h1><div class="meta"><a href="../companies/苹果/index.html">苹果</a> ｜ 2026-12-03 · 研究 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E8%8B%B9%E6%9E%9C/%E8%8B%B9%E6%9E%9C-%E8%B4%B9%E9%9B%AA15%E6%9D%A1%E5%8E%9F%E5%88%99%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90-20261203.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">〇、前置声明：信息丰富度评级、偏见自查与开篇跨国资本强度剪刀差</a><ul>
+<li><a href="#01-ai">0.1 信息丰富度评级与 AI 研究局限性</a></li>
+<li><a href="#02-2026-ai">0.2 开篇钩子：2026 年全球科技巨头 AI 算力豪赌中的“唯一逆行者”及其表外密码</a></li>
+</ul>
+</li>
+<li><a href="#15">一、全景总览：费雪 15 条原则评分卡与中美四大龙头横评</a><ul>
+<li><a href="#11">1.1 中美四大核心资产的费雪标尺横向对标</a></li>
+</ul>
+</li>
+<li><a href="#14">二、增长引擎、创新意志、研发效率与分发组织（原则 1–4）</a><ul>
+<li><a href="#1">原则 1：这家公司的产品或服务有没有充分的市场潜力，至少几年内营业额能否大幅成长？</a></li>
+<li><a href="#2">原则 2：为了进一步提高总体销售水平，发现新的产品增长点，管理层是不是决心继续开发新产品或新工艺？</a></li>
+<li><a href="#3">原则 3：和公司的规模相比，这家公司的研究发展努力，有多大的效果？</a></li>
+<li><a href="#4">原则 4：这家公司有没有高人一等的销售组织？</a></li>
+</ul>
+</li>
+<li><a href="#561011">三、利润率厚度、成本工程、会计穿透与不可复制壁垒（原则 5–6、10–11）</a><ul>
+<li><a href="#5">原则 5：这家公司的利润率有多高？（是否具备有价值的利润率？）</a></li>
+<li><a href="#6">原则 6：这家公司做了什么事以保持或增加利润率？</a></li>
+<li><a href="#10">原则 10：这家公司成本分析和会计记录做得如何？</a></li>
+<li><a href="#11_1">原则 11：是不是在所处领域有独到之处？和同业竞争者相比，它什么方面比较突出？</a></li>
+</ul>
+</li>
+<li><a href="#7912">四、人与组织：劳资效能、薪酬阶梯、权力交接与长远视野（原则 7–9、12）</a><ul>
+<li><a href="#7">原则 7：该公司的劳资和人事关系是不是很好？</a></li>
+<li><a href="#8">原则 8：这家公司的高级主管关系好不好？</a></li>
+<li><a href="#9">原则 9：这家公司管理阶层的深度够吗？</a></li>
+<li><a href="#12">原则 12：这家公司有没有短期或者长期的盈余展望？</a></li>
+</ul>
+</li>
+<li><a href="#1315">五、股本注销丰碑、披露对称性与受托人诚信审计（原则 13–15）</a><ul>
+<li><a href="#13">原则 13：在可预见的将来，这家公司是否会大量发行股票，获取足够的资金，且公司现有股东会不会因此利益受损？</a></li>
+<li><a href="#14_1">原则 14：管理层是否在信息披露上有所隐瞒，报喜不报忧，有问题时三缄其口？</a></li>
+<li><a href="#15_1">原则 15：这家公司的管理层的诚信正直态度是否毋庸置疑？</a></li>
+</ul>
+</li>
+<li><a href="#35119">六、费雪终章：买进时机、伯克希尔减持解码与 351.19 美元完整估值闭环</a><ul>
+<li><a href="#61-75">6.1 费雪“买进/卖出准则”、伯克希尔减持 75% 解码与历史估值镜像</a></li>
+<li><a href="#62-owner-fcf">6.2 真实股东可分配自由现金流（Owner FCF）精确还原桥接</a></li>
+<li><a href="#63-dcf-dcf-3">6.3 反向 DCF、三情景 DCF 与 3 年期倍数法完整估值闭环</a></li>
+<li><a href="#64-scuttlebutt-6">6.4 补齐费雪“闲聊法（Scuttlebutt）”的草根调研清单与 6 大量化红绿灯</a></li>
+</ul>
+</li>
+<li><a href="#_3">附录：程序化数据验算记录、信息缺口声明与分层信源</a><ul>
+<li><a href="#afinancial_rigorpy-decimal">附录 A：financial_rigor.py 与 Decimal 精确验算记录</a></li>
+<li><a href="#b">附录 B：明确声明的信息缺口（严禁推测填充）</a></li>
+<li><a href="#c">附录 C：主要参考信源（按证据等级分层）</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</details><article><blockquote>
+<p><strong>数据截止日期</strong>：2026-12-03（财务报表截至 2026 财年年报 Form 10-K，资产负债表日 2026-09-26，2026-11-03 正式呈交 SEC；公司治理与资本运作纳入 2026-01-08 DEF 14A 委托书、2026-02-24 股东周年大会 8-K、2026-04-20 及 2026-09-01 CEO 交接 8-K/A，以及 2026-11-09 最新 75 亿美元发债 8-K）</p>
+<p><strong>行情与估值基准（双源零误差核验）</strong>：采用最新完整美股交易日 <strong>2026-12-01 收盘价 351.19 美元</strong>（腾讯财经 <code>usAAPL</code> 与新浪财经 <code>gb_aapl</code> 双源一致，52 周区间 242.35–360.83 美元；12-02 美股盘中围绕 351.7 美元窄幅交投），FY2026 10-K 封面最新已发行普通股本 <strong>145.3218 亿股</strong>（14,532,182,000 股，截至 2026-10-23，与双源行情终端完全一致），总市值 <strong>5.1036 万亿美元</strong>（51,035.57 亿美元），位居全球上市企业市值榜首。</p>
+<p><strong>四套 FY2026 完整财年盈利与现金流估值快照</strong>：
+- <strong>GAAP 稀释每股收益口径</strong>：FY2026 净利润 <strong>1,321.75 亿美元</strong>、稀释 EPS <strong>8.98 美元</strong>（已全额扣除 137.89 亿美元股份酬金 SBC） → <strong>PE 39.11 倍</strong>（盈利收益率 <strong>2.56%</strong>，低于同期 10 年期美债无风险利率）
+- <strong>公司表观自由现金流（GAAP FCF）口径</strong>：经营活动现金流 1,450.97 亿美元减资本开支 90.41 亿美元 = <strong>1,360.56 亿美元</strong> → <strong>P/FCF 37.51 倍（表观 FCF 收益率 2.67%）</strong>
+- <strong>扣回股份酬金真实股东可分配现金流（Owner FCF）口径</strong>：还原经营现金流加回的 137.89 亿美元非现金 SBC 成本后，真实股东现金 <strong>1,222.67 亿美元</strong> → <strong>P/Owner FCF 41.74 倍（真实股东现金收益率 2.40%）</strong>
+- <strong>剔除净现金企业价值（EV/EBIT）口径</strong>：扣除账面净现金 <strong>568.24 亿美元</strong>（广义现金及有价证券 1,369.35 亿减账面有息债务 801.11 亿）后企业价值 <strong>5.0467 万亿美元</strong>，对应 FY2026 营业利润 1,580.63 亿美元 → <strong>EV/EBIT 31.93 倍</strong></p>
+<p><strong>核心结论</strong>：用菲利普·费雪《怎样选择成长股》的 15 把标尺逐条穿透，苹果斩获 <strong>62 / 75 分</strong>（4 项 ★★★★★、9 项 ★★★★、2 项 ★★★，零红灯否决项），商业质地超越本仓库同期评估的贵州茅台（58 分）、腾讯控股（56 分）与阿里巴巴（48 分）。然而，<strong>“全球第一等的商业机器”在 351.19 美元（39.11 倍 PE）下却对应着极其严苛的回报赔率</strong>：反向 DCF 精算表明，现价隐含要求苹果在 1,222.67 亿美元历史峰值股东现金基数上，未来十年连续实现 <strong>11.95%–14.63%</strong> 的年化复合增长（对应 8%–9% 折现率）——这不仅要求其增速较过去五年实际营收复合增速（5.53%）翻倍以上，还无视了 5.1 万亿美元体量下净缩股率已从早年 4.4% 衰减至 <strong>1.63%</strong> 的分母铁律，以及 Google 默认搜索付费与全球反垄断拆解“苹果税”的制度逆风。当前苹果是典型的<strong>“经营满分、定价透支”</strong>，最值得警惕的历史镜像并非 2007 年被颠覆的诺基亚，而是 1998 年的可口可乐与 2000 年的微软。</p>
+</blockquote>
+<p><em>本报告用于价值投资方法论学习与深度投研记录，不构成任何针对个人的投资建议。全文严格区分“A 级 SEC 法定原件事实”、“二手媒体/第三方机构估算”与“模型推导假设”，所有核心判断均同步呈现正反两面证据。</em></p>
+<hr />
+<h2 id="_1">〇、前置声明：信息丰富度评级、偏见自查与开篇跨国资本强度剪刀差</h2>
+<h3 id="01-ai">0.1 信息丰富度评级与 AI 研究局限性</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>评估维度</th>
+<th>本报告定级与应对机制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>信息丰富度</strong></td>
+<td><strong>A 级（信息极度充裕）</strong>：全球逾 45 家顶级投行常年跟踪、完整的 SEC Form 10-K/10-Q/DEF 14A/8-K 结构化 XBRL 数据、每季高频供应链与市占率交叉追踪。</td>
+</tr>
+<tr>
+<td><strong>A 级标的的核心陷阱</strong></td>
+<td>公开共识几乎已 100% 计入 5.1 万亿美元市值，复述“生态粘性强、自研芯片领先、巴菲特重仓过”毫无边际价值。真正的研究增量来自两处：<strong>穿透最新 FY2026 10-K 附注新规下的隐藏科目异动</strong>（首次拆分的分部销售费率、暴增 392% 的零部件存货、暴增 84% 的许可无形资产），以及<strong>定量拆解现价隐含的不可能增长门槛</strong>。</td>
+</tr>
+<tr>
+<td><strong>田野调查缺口（费雪闲聊法边界）</strong></td>
+<td>本报告基于 SEC 一手法定原件与权威行业数据库完成，<strong>未开展线下草根访谈（Scuttlebutt）</strong>——即未实地走访果链代工厂排产主管、iPhone Duo 折叠屏转轴/面板良率工程师、新 Siri AI 真实高频用户及欧美绕开 App Store 外链支付的开发者。第六部分专门列出补齐田野调查的核查清单。</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="02-2026-ai">0.2 开篇钩子：2026 年全球科技巨头 AI 算力豪赌中的“唯一逆行者”及其表外密码</h3>
+<p>2026 年，全球科技股最大的叙事冲突聚焦于生成式 AI 资本开支（CapEx）对自由现金流的吞噬。将刚刚披露完 FY2026 年报的苹果，放进本仓库已核验的全球头部科技平台 2026 年同步横截面中，会看到一组极具戏剧性的跨国剪刀差：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>全球科技巨头（2026 最新可比期间）</th>
+<th style="text-align: right;">期间营业收入</th>
+<th style="text-align: right;">收入同比</th>
+<th style="text-align: right;">综合毛利率</th>
+<th style="text-align: right;">常态化营业利润率</th>
+<th style="text-align: right;"><strong>期间 CapEx / 收入</strong></th>
+<th>期间自由现金流（FCF）状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Meta Platforms</strong>（2026Q3）</td>
+<td style="text-align: right;">646.0 亿美元</td>
+<td style="text-align: right;">+26%</td>
+<td style="text-align: right;">79.3%</td>
+<td style="text-align: right;">35.4%*</td>
+<td style="text-align: right;"><strong>~54.0%</strong></td>
+<td>正向但被算力基建大幅压缩</td>
+</tr>
+<tr>
+<td><strong>Alphabet</strong>（2026Q3）</td>
+<td style="text-align: right;">1,275.8 亿美元</td>
+<td style="text-align: right;">+25%</td>
+<td style="text-align: right;">59.7%</td>
+<td style="text-align: right;">31.8%</td>
+<td style="text-align: right;"><strong>~40.2%</strong></td>
+<td><strong>因 AI 基建单季转负</strong></td>
+</tr>
+<tr>
+<td><strong>腾讯控股</strong>（2026Q3）</td>
+<td style="text-align: right;">2,073.4 亿元</td>
+<td style="text-align: right;">+7.5%</td>
+<td style="text-align: right;">55.9%</td>
+<td style="text-align: right;">32.8%（Non-IFRS）</td>
+<td style="text-align: right;"><strong>39.3%</strong>（现金 31.4%）</td>
+<td><strong>单季转负（-691 亿元）</strong></td>
+</tr>
+<tr>
+<td><strong>Microsoft</strong>（FY26Q3）</td>
+<td style="text-align: right;">828.9 亿美元</td>
+<td style="text-align: right;">+18%</td>
+<td style="text-align: right;">67.6%</td>
+<td style="text-align: right;">46.3%</td>
+<td style="text-align: right;"><strong>~38.5%</strong></td>
+<td>正向承压</td>
+</tr>
+<tr>
+<td><strong>Apple Inc.</strong>（FY2026 全年）</td>
+<td style="text-align: right;"><strong>4,788.34 亿美元</strong></td>
+<td style="text-align: right;"><strong>+15.06%</strong></td>
+<td style="text-align: right;"><strong>48.79%</strong></td>
+<td style="text-align: right;"><strong>33.01%</strong>（GAAP）</td>
+<td style="text-align: right;"><strong>1.89%</strong>（Q4 仅 <strong>1.96%</strong>）</td>
+<td><strong>创历史峰值 +1,360.56 亿美元（+37.8%）</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>来源：苹果 FY2026 Form 10-K（截至 2026-09-26）及各公司 2026 年对应季度财报/10-Q 原件；Meta 常态化营业利润率已剔除单季法律计提；苹果 FY26Q4 单季营收 1,144.77 亿美元（+11.72%）、CapEx 22.42 亿美元（占收入 1.96%）、单季 FCF 258.59 亿美元。</em></p>
+<p>这组数据解释了为何机构资金在 2026 年下半年将苹果推上 <strong>5.10 万亿美元市值（39.11 倍 PE）</strong> 的“避风港溢价”：当同行把 38%–54% 的收入砸向折旧期仅 3–5 年的英伟达 GPU 集群时，苹果仅用 <strong>90.41 亿美元（占收入 1.89%，甚至比 FY2025 的 127.15 亿美元还下降了 28.89%）</strong> 的表内固定资产开支，就实现了 +15.06% 的营收加速与 1,360.56 亿美元的巨额自由现金流。</p>
+<p><strong>但穿透 SEC 10-K 附注原件，会发现“苹果没花 AI 与硬件基建钱”只是一半真相——苹果真正构建的是一套把重资产风险留在外部资产负债表上的“契约化转嫁机器”：</strong>
+1. <strong>算力与 AI 开支直接走损益表费用化</strong>：FY2026 苹果研发费用单年暴增 <strong>+32.46%（净增 +112.15 亿美元，达 457.65 亿美元）</strong>，10-K MD&amp;A（p.27）明确归因于“更高的基础设施相关成本，包括对人工智能的投资”。苹果选择租用外部算力（含谷歌云基础设施）与自研推理芯片而非自建超大规模公有云机房；
+2. <strong>供应商产线折旧走“可变租赁”表外化</strong>：10-K 附注 9（p.46）披露，除每年 21 亿美元固定经营租赁外，苹果基于底层资产产出采购支付的<strong>可变租赁费用（Variable Lease Payments）高达 177 亿美元</strong>（FY24 <code>138亿</code> → FY25 <code>161亿</code> → FY26 <strong><code>177亿美元</code></strong>），实质由台积电、三星显示与代工伙伴承担固定资产购置，苹果按提货量付费；
+3. <strong>技术与内容授权走“长期许可无形资产”</strong>：10-K 附注 6（p.42）揭示，苹果账面<strong>许可无形资产（Licensed Intangible Assets）原值由 FY2025 末的 160.61 亿美元单年激增 +84.19%（+135.21 亿美元）至 295.82 亿美元</strong>，这笔非 PP&amp;E 添置不计入传统 CapEx，却将 FY2027–FY2029 的年度预计无形资产摊销推高至 <strong>66.17 亿、60.44 亿、55.17 亿美元</strong>。</p>
+<p>看懂了这套“表内极轻、契约极深”的商业精密结构，才能进入费雪 15 条原则的客观拆解。</p>
+<hr />
+<h2 id="15">一、全景总览：费雪 15 条原则评分卡与中美四大龙头横评</h2>
+<p>按本仓库统一星级规范（1–5 颗整星 <code>★</code> 制，不含半星，满分 75 分），苹果逐项检验总览如下：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: right;">编号</th>
+<th>费雪 15 条原则核心追问</th>
+<th style="text-align: center;">评分</th>
+<th>正面硬核事实（SEC 10-K / DEF 14A 原件为主）</th>
+<th>反面审视与待证伪风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;"><strong>1</strong></td>
+<td>产品/服务是否有充足市场潜力，支撑未来数年营收大幅成长？</td>
+<td style="text-align: center;">★★★</td>
+<td>FY26 营收破纪录达 <strong>4,788.34 亿美元</strong>（+15.06%）；折叠屏 iPhone Duo（$1,999 起）拉升均价；25 亿活跃设备支撑服务年收 <strong>1,233.01 亿美元</strong>（+12.96%）</td>
+<td>全球手机出货长期见顶，苹果已占高端市场 65% 与行业半数收入；<strong>FY21–FY26 五年营收 CAGR 仅 5.53%</strong>（FY21–FY25 仅 3.28%），FY26 高增含换机积压一次性释放</td>
+</tr>
+<tr>
+<td style="text-align: right;"><strong>2</strong></td>
+<td>管理层是否有决心在旧曲线饱和前持续开发新产品与新工艺？</td>
+<td style="text-align: center;">★★★★</td>
+<td>九年研发 CAGR 达 <strong>16.50%</strong>（FY26 达 457.65 亿美元）；完成 M1–M5 芯片迁移、A20 Pro 首发 2nm、C1/C2 自研基带替代高通；服务十年扩张逾 5 倍</td>
+<td>近十年缺 iPhone 级独立新大单品：造车烧百亿后关停，Vision Pro 两年仅约 50 万台，iPhone Air 砍单；新 Siri 跳票两年至 2026-09 才测试上线且底层借力 Gemini</td>
+</tr>
+<tr>
+<td style="text-align: right;"><strong>3</strong></td>
+<td>相对于公司规模，研发投入的实际产出效率有多高？</td>
+<td style="text-align: center;">★★★★</td>
+<td>功能型组织让同一芯片与 OS 架构复用于全产品线，杜绝“研产销脱节”；九年累计研发 2,485.5 亿美元撬动年毛利净增 <strong>+1,454.2 亿美元</strong>（FY26 单位研发新增毛利 <strong>0.84</strong>）</td>
+<td>研发占收入比由 FY17 的 <strong>5.05%</strong> 翻倍至 FY26 的 <strong>9.56%</strong>，边际转化斜率较移动互联网扩张期放缓；造车、头显与早期自研大模型形成显著沉没损耗</td>
+</tr>
+<tr>
+<td style="text-align: right;"><strong>4</strong></td>
+<td>公司是否拥有高人一等的销售与分销组织？</td>
+<td style="text-align: center;">★★★★★</td>
+<td><strong>10-K 附注 14 首度揭秘</strong>：全集团销售与营销费率仅 <strong>4.41%</strong>（大中华区低至 <strong>3.27%</strong>），驱动全球约 540 家高坪效 Apple Store、25 亿设备零获客服务管道与 <strong>87%</strong> 用户复购率</td>
+<td>政企（B2B）重型直销能力相对薄弱，高度依赖渠道伙伴；高单价新形态硬件（如 $3,499 的 Vision Pro）在直营店重度演示模式下仍未能打开大众市场</td>
+</tr>
+<tr>
+<td style="text-align: right;"><strong>5</strong></td>
+<td>公司是否具备有价值的（高且有厚度的）利润率？</td>
+<td style="text-align: center;">★★★★★</td>
+<td>以约 20% 手机出货份额拿走全行业约 <strong>85% 营业利润</strong>；综合毛利率九年跃升 <strong>+10.32 pct</strong> 至 <strong>48.79%</strong>（产品 39.3% / 服务 <strong>76.2%</strong>），实扣 SBC 后 GAAP 净利率 <strong>27.60%</strong></td>
+<td>FY26 毛利率含美国最高法院推翻 IEEPA 关税带来的<strong>一次性退税顺风</strong>（Q3 约 2 pct、Q4 约 1 pct）；10-K 预警存储芯片涨价加剧；服务利润高度集中于两大受监管收费点</td>
+</tr>
+<tr>
+<td style="text-align: right;"><strong>6</strong></td>
+<td>公司采取了什么实质举措来保持或提高利润率？</td>
+<td style="text-align: center;">★★★★</td>
+<td>服务占比升至 25.75%（贡献 <strong>40.21%</strong> 毛利）；自研芯片与基带收回 Intel/高通毛利；总部 G&amp;A 严控在 <strong>1.80%</strong>；FY26 末提前锁货囤积 <strong>104.47 亿美元</strong>零部件对冲内存涨价</td>
+<td>欧盟 DMA 新费率（2026-10 生效）、日本新法、美国 Epic 案外链禁令及美国诉谷歌反垄断案（禁排他协议且司法部正上诉禁付款）正从制度层面逐步压降高毛利过路费</td>
+</tr>
+<tr>
+<td style="text-align: right;"><strong>7</strong></td>
+<td>劳资与人事关系是否良好？</td>
+<td style="text-align: center;">★★★★</td>
+<td>16.7 万全职员工人均创收 <strong>286.7 万美元</strong>、人均创利 <strong>79.1 万美元</strong>；硅谷大裁员潮中唯一未全员大裁员巨头；全球员工中位数总薪酬达 <strong>139,483 美元</strong>，RSU 普惠覆盖广</td>
+<td>马里兰首家工会门店关闭引发 IAM 工会向 NLRB 指控不公平劳动实践及国会自动质询；严守内部薪酬平衡拒绝匹配 2 亿美元高薪，致基础模型负责人庞若鸣等核心团队流向 Meta</td>
+</tr>
+<tr>
+<td style="text-align: right;"><strong>8</strong></td>
+<td>高级主管团队内部关系是否融洽协作？</td>
+<td style="text-align: center;">★★★★</td>
+<td><strong>费雪薪酬阶梯测试典范</strong>：DEF 14A 显示时任 CEO 库克总薪 7,429 万美元仅为同级 SVP（统一 <strong>2,703–2,705 万美元</strong>）的 <strong>2.75 倍</strong>，SVP 平级零差等高度匹配功能型协同文化</td>
+<td>2025–2026 两年内 CEO、CFO、COO、AI 主管、设计主管、总法律顾问六大核心席位密集换血；Siri 延期暴露出原 AI 部门与软件工程团队早期的路线摩擦</td>
+</tr>
+<tr>
+<td style="text-align: right;"><strong>9</strong></td>
+<td>管理阶层的深度与梯队接班准备是否足够？</td>
+<td style="text-align: center;">★★★★</td>
+<td><strong>圆满完成全球第一市值企业交棒</strong>：新 CEO John Ternus（苹果 25 年）、COO Sabih Khan（30 年）、CFO Kevan Parekh（11 年）、首席硬件官 Srouji 全系内部培养，过渡零震荡</td>
+<td>新权力中枢清一色为“硬件工程 + 供应链 + 财务”背景，AI 副总裁（前谷歌）与总法律顾问（前 Meta）均靠外部空降补课；Ternus 75% 相对 TSR 薪酬结构偏渐进稳健</td>
+</tr>
+<tr>
+<td style="text-align: right;"><strong>10</strong></td>
+<td>成本分析能力与会计记录控制质量如何？</td>
+<td style="text-align: center;">★★★★</td>
+<td><strong>0 商誉</strong>、457.65 亿研发 <strong>100% 费用化</strong>、GAAP 净利实扣 SBC 不编造 Non-GAAP 幻觉；398.96 亿供应商非贸易应收款精准穿透代工物料成本；附注 14 首拆地区成本与销售费</td>
+<td>表外及附注暗藏契约重资产（许可无形资产原值年增 <strong>+84.19%</strong> 至 295.82 亿、可变租赁 177 亿/年、不可撤销采购义务 1,170 亿）；服务分部从不拆分 Google TAC 与商店抽成明细</td>
+</tr>
+<tr>
+<td style="text-align: right;"><strong>11</strong></td>
+<td>在所处行业是否有竞争对手难以复制的独到之处？</td>
+<td style="text-align: center;">★★★★★</td>
+<td><strong>全球唯一“自研芯片 + 封闭 OS + 工业硬件 + 支付应用生态”四位一体闭环</strong>：87% 换机留存率、锁定台积电近半首发 2nm 产能、端侧隐私架构构筑超级分发收费站</td>
+<td>各国反垄断法正强行拆解系统排他接口（欧盟强制侧载与开放 NFC，美国司法部起诉跨设备生态锁定）；远期面临“无需打开手机 App 的原生 AI Agent 硬件”旁路入口风险</td>
+</tr>
+<tr>
+<td style="text-align: right;"><strong>12</strong></td>
+<td>是否具备平衡短期牺牲与长期盈余的战略眼光？</td>
+<td style="text-align: center;">★★★★</td>
+<td>芯片与基带坚持十年长周期投入终获自主；AI 军备狂热期克制千亿级低效数据中心盲投，保住千亿现金流；果断关停十年无望的造车项目止损</td>
+<td>生成式 AI 早期战略预判偏慢导致被动追赶与租借模型；在 300–350 美元（近 40 倍 PE）历史估值极值区仍每年机械耗资近 900 亿美元回购，长期再投资效率下降</td>
+</tr>
+<tr>
+<td style="text-align: right;"><strong>13</strong></td>
+<td>可预见的将来是否会发股融资稀释现有股东？</td>
+<td style="text-align: center;">★★★★★</td>
+<td><strong>证券史最大缩股丰碑</strong>：绝无股权融资可能；九年稀释股本由 210.07 亿股净缩 <strong>-29.93%</strong> 至 147.20 亿股（最新封面 145.32 亿股）；账面净现金 <strong>568.24 亿美元</strong>，信用评级顶尖</td>
+<td>5.1 万亿美元高市值触发<strong>分母数学钝化</strong>：FY26 耗资 863.9 亿美元（均价约 291 美元）扣员工发股后全年净缩股率已由早年 4.4% 跌至 <strong>-1.63%</strong>（351 美元现价下仅约 <strong>-1.30%</strong>）</td>
+</tr>
+<tr>
+<td style="text-align: right;"><strong>14</strong></td>
+<td>管理层是否在顺境高调、逆境隐瞒报喜不报忧？</td>
+<td style="text-align: center;">★★★</td>
+<td>10-K 正面揭示关税退税顺风与存储涨价毛利逆风；2025 年公开承认新 Siri 未达质量标准延期，会计报表干净无粉饰</td>
+<td><strong>费雪原著“蛤蜊效应”典型</strong>：2018 年底 iPhone 销量见顶后永久停止披露硬件出货台数；长期不给正式量化营收指引；对 Vision Pro 销量、TAC 金额及 AI 外包条款严密封锁</td>
+</tr>
+<tr>
+<td style="text-align: right;"><strong>15</strong></td>
+<td>管理层的诚信正直与受托责任是否毋庸置疑？</td>
+<td style="text-align: center;">★★★★</td>
+<td>一股一票无特权股；十余年将超万亿美元现金流如数回馈普通股股东，零关联输送、零盲目跨界并购；新 CEO 股权激励 75% 挂钩标普 500 相对 TSR，薪酬议案获 91.4% 赞成</td>
+<td><strong>纯受薪管家低持股结构</strong>：12 名董监高合计持股仅 <strong>0.062%</strong>（新 CEO 持股约 2,090 万美元，不足一年目标薪酬一半）；美国 Epic 案曾遭法官裁定民事藐视法庭；独董 Levinson 任职 26 年遭 9.02% 反对票</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="11">1.1 中美四大核心资产的费雪标尺横向对标</h3>
+<p>将苹果与本仓库同期采用完全相同 15 条准则评估的三家中国顶级企业并列对照，费雪框架勾勒出一幅极具穿透力的商业光谱：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>公司</th>
+<th style="text-align: center;">费雪总分</th>
+<th style="text-align: center;">5 星项数量</th>
+<th>核心长板（为什么是好生意）</th>
+<th>核心短板（风险在哪里）</th>
+<th>当前估值锚（2026-12 初）</th>
+<th>定价矛盾定性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>苹果（AAPL）</strong></td>
+<td style="text-align: center;"><strong>62 / 75</strong></td>
+<td style="text-align: center;"><strong>4 项</strong><br>（4/5/11/13）</td>
+<td>软硬芯服闭环 + 4.41% 销售费率 + 契约轻资产千亿 FCF + 内部丝滑交班</td>
+<td>近 5,000 亿美元营收天花板 + 反垄断削藩 + AI 模型借船 + 销量黑箱</td>
+<td><strong>PE 39.1x / P/OwnerFCF 41.7x</strong></td>
+<td><strong>极致好公司，但定价透支（隐含十年 12%–15% 增速）</strong></td>
+</tr>
+<tr>
+<td><strong>贵州茅台（600519）</strong></td>
+<td style="text-align: center;"><strong>58 / 75</strong></td>
+<td style="text-align: center;"><strong>3 项</strong><br>（5/11/13）</td>
+<td>赤水河产区与五年陈酿垄断 + 90% 毛利/50% 净利 + 25 年零增发 79% 分红</td>
+<td>去金融化与代际变迁压制增速（+1.96%）+ 六年五换帅的体制轮换</td>
+<td><strong>PE 22.6x / 股息率 3.5%–3.6%</strong></td>
+<td><strong>终极现金皇冠，估值合理略偏等待动销拐点</strong></td>
+</tr>
+<tr>
+<td><strong>腾讯控股（0700）</strong></td>
+<td style="text-align: center;"><strong>56 / 75</strong></td>
+<td style="text-align: center;"><strong>0 项</strong><br>（11 个 4 星）</td>
+<td>微信四层关系链锁定 + 14 款长青游戏 + 视频号/AI 办公增量 + 同股同权诚信</td>
+<td>单季 39% CapEx 重投算力致 FCF 转负 + 马化腾单点集权缺公开接班计划</td>
+<td><strong>Non-IFRS PE 10.0x / IFRS 11.3x</strong></td>
+<td><strong>重资本爬坡阵痛期，股价对新增 AI 投入零溢价</strong></td>
+</tr>
+<tr>
+<td><strong>阿里巴巴（BABA）</strong></td>
+<td style="text-align: center;"><strong>48 / 75</strong></td>
+<td style="text-align: center;"><strong>0 项</strong></td>
+<td>淘天现金牛底座 + 阿里云全栈自研领跑国内公有云</td>
+<td>电商份额承压 + 重资本投入与 2026-08 大额配股摊薄股东</td>
+<td>低估值修复区间</td>
+<td><strong>基本面与资本纪律重塑验证期</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>横评洞见</strong>：苹果之所以拿下最高的 <strong>62 分</strong>，在于它兼具了茅台式的<strong>“轻表内资本消耗 + 100% 现金回馈纪律”</strong>与腾讯式的<strong>“25 亿终端数字分发网络 + 持续研发迭代能力”</strong>，同时又用长达 25 年培养的内部高管梯队解决了腾讯尚未解决的接班人难题。但投资回报是由“商业质量”与“买入价格”共同决定的——<strong>以近 40 倍市盈率买入 62 分的苹果，其未来十年的潜在年化回报，未必跑得赢以 10–11 倍市盈率买入 56 分的腾讯</strong>。下文逐条展开实证。</p>
+<hr />
+<h2 id="14">二、增长引擎、创新意志、研发效率与分发组织（原则 1–4）</h2>
+<h3 id="1">原则 1：这家公司的产品或服务有没有充分的市场潜力，至少几年内营业额能否大幅成长？</h3>
+<p><strong>评分：★★★（3/5）</strong></p>
+<h4 id="11-fy2017fy2026">1.1 十年完整财务台阶（FY2017–FY2026，拆股统一对齐口径）</h4>
+<blockquote>
+<p><strong>口径严谨性说明</strong>：苹果财年结账日为每年 9 月最后一个周六（FY2024–FY2026 均为标准 52 周财年）。苹果曾于 2020 年 8 月实施 1 拆 4 拆股，下表已将 FY2017–FY2019 的稀释每股收益与稀释加权平均股数统一追溯调整至拆股后同口径，全部原始绝对值取自苹果历年 SEC Form 10-K 原件。</p>
+</blockquote>
+<p><strong>表 1：苹果十年核心经营与现金流序列（FY2017–FY2026，单位：亿美元，EPS 为美元，股数为亿股）</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>财年</th>
+<th style="text-align: right;">营业收入</th>
+<th style="text-align: right;">收入同比</th>
+<th style="text-align: right;">综合毛利率</th>
+<th style="text-align: right;">营业利润率</th>
+<th style="text-align: right;">GAAP 净利润</th>
+<th style="text-align: right;">稀释 EPS</th>
+<th style="text-align: right;">稀释加权股本</th>
+<th style="text-align: right;">报告 FCF</th>
+<th style="text-align: right;">扣 SBC 后 Owner FCF</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FY2017</td>
+<td style="text-align: right;">2,292.34</td>
+<td style="text-align: right;">+6.30%</td>
+<td style="text-align: right;">38.47%</td>
+<td style="text-align: right;">26.76%</td>
+<td style="text-align: right;">483.51</td>
+<td style="text-align: right;">2.30</td>
+<td style="text-align: right;">210.07</td>
+<td style="text-align: right;">517.74</td>
+<td style="text-align: right;">469.34</td>
+</tr>
+<tr>
+<td>FY2018</td>
+<td style="text-align: right;">2,655.95</td>
+<td style="text-align: right;">+15.86%</td>
+<td style="text-align: right;">38.34%</td>
+<td style="text-align: right;">26.69%</td>
+<td style="text-align: right;">595.31</td>
+<td style="text-align: right;">2.98</td>
+<td style="text-align: right;">200.00</td>
+<td style="text-align: right;">641.21</td>
+<td style="text-align: right;">587.81</td>
+</tr>
+<tr>
+<td>FY2019</td>
+<td style="text-align: right;">2,601.74</td>
+<td style="text-align: right;">-2.04%</td>
+<td style="text-align: right;">37.82%</td>
+<td style="text-align: right;">24.57%</td>
+<td style="text-align: right;">552.56</td>
+<td style="text-align: right;">2.97</td>
+<td style="text-align: right;">185.96</td>
+<td style="text-align: right;">588.96</td>
+<td style="text-align: right;">528.28</td>
+</tr>
+<tr>
+<td>FY2020</td>
+<td style="text-align: right;">2,745.15</td>
+<td style="text-align: right;">+5.51%</td>
+<td style="text-align: right;">38.23%</td>
+<td style="text-align: right;">24.15%</td>
+<td style="text-align: right;">574.11</td>
+<td style="text-align: right;">3.28</td>
+<td style="text-align: right;">175.28</td>
+<td style="text-align: right;">733.65</td>
+<td style="text-align: right;">665.36</td>
+</tr>
+<tr>
+<td>FY2021</td>
+<td style="text-align: right;">3,658.17</td>
+<td style="text-align: right;">+33.26%</td>
+<td style="text-align: right;">41.78%</td>
+<td style="text-align: right;">29.78%</td>
+<td style="text-align: right;">946.80</td>
+<td style="text-align: right;">5.61</td>
+<td style="text-align: right;">168.65</td>
+<td style="text-align: right;">929.53</td>
+<td style="text-align: right;">850.47</td>
+</tr>
+<tr>
+<td>FY2022</td>
+<td style="text-align: right;">3,943.28</td>
+<td style="text-align: right;">+7.79%</td>
+<td style="text-align: right;">43.31%</td>
+<td style="text-align: right;">30.29%</td>
+<td style="text-align: right;">998.03</td>
+<td style="text-align: right;">6.11</td>
+<td style="text-align: right;">163.26</td>
+<td style="text-align: right;">1,114.43</td>
+<td style="text-align: right;">1,024.05</td>
+</tr>
+<tr>
+<td>FY2023</td>
+<td style="text-align: right;">3,832.85</td>
+<td style="text-align: right;">-2.80%</td>
+<td style="text-align: right;">44.13%</td>
+<td style="text-align: right;">29.82%</td>
+<td style="text-align: right;">969.95</td>
+<td style="text-align: right;">6.13</td>
+<td style="text-align: right;">158.13</td>
+<td style="text-align: right;">995.84</td>
+<td style="text-align: right;">887.51</td>
+</tr>
+<tr>
+<td>FY2024</td>
+<td style="text-align: right;">3,910.35</td>
+<td style="text-align: right;">+2.02%</td>
+<td style="text-align: right;">46.21%</td>
+<td style="text-align: right;">31.51%</td>
+<td style="text-align: right;">937.36*</td>
+<td style="text-align: right;">6.08</td>
+<td style="text-align: right;">154.08</td>
+<td style="text-align: right;">1,088.07</td>
+<td style="text-align: right;">971.19</td>
+</tr>
+<tr>
+<td>FY2025</td>
+<td style="text-align: right;">4,161.61</td>
+<td style="text-align: right;">+6.43%</td>
+<td style="text-align: right;">46.91%</td>
+<td style="text-align: right;">31.97%</td>
+<td style="text-align: right;">1,120.10</td>
+<td style="text-align: right;">7.46</td>
+<td style="text-align: right;">150.05</td>
+<td style="text-align: right;">987.67*</td>
+<td style="text-align: right;">859.04</td>
+</tr>
+<tr>
+<td><strong>FY2026</strong></td>
+<td style="text-align: right;"><strong>4,788.34</strong></td>
+<td style="text-align: right;"><strong>+15.06%</strong></td>
+<td style="text-align: right;"><strong>48.79%</strong></td>
+<td style="text-align: right;"><strong>33.01%</strong></td>
+<td style="text-align: right;"><strong>1,321.75</strong></td>
+<td style="text-align: right;"><strong>8.98</strong></td>
+<td style="text-align: right;"><strong>147.20</strong></td>
+<td style="text-align: right;"><strong>1,360.56</strong></td>
+<td style="text-align: right;"><strong>1,222.67</strong></td>
+</tr>
+<tr>
+<td><strong>九年 CAGR (17–26)</strong></td>
+<td style="text-align: right;"><strong>+8.53%</strong></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><strong>+10.32 pct</strong></td>
+<td style="text-align: right;"><strong>+6.25 pct</strong></td>
+<td style="text-align: right;"><strong>+11.82%</strong></td>
+<td style="text-align: right;"><strong>+16.34%</strong></td>
+<td style="text-align: right;"><strong>-3.87%</strong></td>
+<td style="text-align: right;"><strong>+11.33%</strong></td>
+<td style="text-align: right;"><strong>+11.22%</strong></td>
+</tr>
+<tr>
+<td><strong>五年 CAGR (21–26)</strong></td>
+<td style="text-align: right;"><strong>+5.53%</strong></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><strong>+7.01 pct</strong></td>
+<td style="text-align: right;"><strong>+3.23 pct</strong></td>
+<td style="text-align: right;"><strong>+6.90%</strong></td>
+<td style="text-align: right;"><strong>+9.87%</strong></td>
+<td style="text-align: right;"><strong>-2.68%</strong></td>
+<td style="text-align: right;"><strong>+7.92%</strong></td>
+<td style="text-align: right;"><strong>+7.53%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>来源：苹果 FY2017–FY2026 SEC Form 10-K 原件，Decimal 精确复算。注：FY2024 净利润含欧盟国家援助裁决一次性补税计提（当期有效税率升至 24.1%）；FY2025 经营现金流与 FCF 偏低系当年实际现金缴纳该笔欧盟历史税款所致。</em></p>
+<h4 id="12-fy2026">1.2 FY2026 创纪录增长的分部解剖（正面证据）</h4>
+<p>根据 FY2026 10-K 附注 2（p.38）与附注 14（p.52），苹果在突破 4,000 亿美元规模后于 FY2026 实现了 <strong>+626.73 亿美元（+15.06%）</strong> 的惊人单年增量：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>产品分部</th>
+<th style="text-align: right;">FY2024 收入</th>
+<th style="text-align: right;">FY2025 收入</th>
+<th style="text-align: right;"><strong>FY2026 收入</strong></th>
+<th style="text-align: right;">FY26 同比</th>
+<th style="text-align: right;">FY26 占比</th>
+<th>增长驱动拆解</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>iPhone</strong></td>
+<td style="text-align: right;">2,011.83 亿</td>
+<td style="text-align: right;">2,095.86 亿</td>
+<td style="text-align: right;"><strong>2,540.98 亿</strong></td>
+<td style="text-align: right;"><strong>+21.24%</strong></td>
+<td style="text-align: right;"><strong>53.07%</strong></td>
+<td>四年换机积压释放 + 存储涨价洗牌抢份额 + Q4 首发 iPhone 18 及折叠屏 iPhone Duo（$1,999 起）</td>
+</tr>
+<tr>
+<td><strong>Services（服务）</strong></td>
+<td style="text-align: right;">961.69 亿</td>
+<td style="text-align: right;">1,091.58 亿</td>
+<td style="text-align: right;"><strong>1,233.01 亿</strong></td>
+<td style="text-align: right;"><strong>+12.96%</strong></td>
+<td style="text-align: right;"><strong>25.75%</strong></td>
+<td>活跃设备底座破 25 亿台，平台付费订阅突破 <strong>15 亿份</strong>（较 2025 年初增约 5 亿份），连续创历史新高</td>
+</tr>
+<tr>
+<td><strong>Mac</strong></td>
+<td style="text-align: right;">299.84 亿</td>
+<td style="text-align: right;">337.08 亿</td>
+<td style="text-align: right;"><strong>379.29 亿</strong></td>
+<td style="text-align: right;"><strong>+12.52%</strong></td>
+<td style="text-align: right;"><strong>7.92%</strong></td>
+<td>M4/M5 端侧大算力芯片带动开发者与企业换机（FY26Q4 单季暴增约 24%），新用户转化率高</td>
+</tr>
+<tr>
+<td><strong>可穿戴、家居与配件</strong></td>
+<td style="text-align: right;">370.05 亿</td>
+<td style="text-align: right;">356.86 亿</td>
+<td style="text-align: right;"><strong>355.77 亿</strong></td>
+<td style="text-align: right;"><strong>-0.31%</strong></td>
+<td style="text-align: right;"><strong>7.43%</strong></td>
+<td>Apple Watch/AirPods 存量饱和，Vision Pro 体量微小，新一代智能家居硬件尚在导入初期</td>
+</tr>
+<tr>
+<td><strong>iPad</strong></td>
+<td style="text-align: right;">266.94 亿</td>
+<td style="text-align: right;">280.23 亿</td>
+<td style="text-align: right;"><strong>279.29 亿</strong></td>
+<td style="text-align: right;"><strong>-0.34%</strong></td>
+<td style="text-align: right;"><strong>5.83%</strong></td>
+<td>平板换机周期长（5–6 年），呈现典型大小年交替特征</td>
+</tr>
+<tr>
+<td><strong>合计</strong></td>
+<td style="text-align: right;"><strong>3,910.35 亿</strong></td>
+<td style="text-align: right;"><strong>4,161.61 亿</strong></td>
+<td style="text-align: right;"><strong>4,788.34 亿</strong></td>
+<td style="text-align: right;"><strong>+15.06%</strong></td>
+<td style="text-align: right;"><strong>100.00%</strong></td>
+<td><strong>大中华区由三年连跌强势反转 +27.96% 至 823.78 亿美元</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>高端硬件均价（ASP）天花板被再次掀开</strong>：2026 年 9 月发布的首次折叠形态 <strong>iPhone Duo</strong>（起售价 1,999 美元，顶配 2TB 达 3,199 美元）上市即供不应求；IDC 预计 2027 年折叠屏 iPhone 出货有望超 1,700 万台、均价超 2,550 美元，仅此单一子品类即有望贡献超 400 亿美元增量级收入（二手机构预测）。</li>
+<li><strong>服务生态具备类年金复利韧性</strong>：1,233.01 亿美元服务收入已独立超越财富世界 500 强绝大多数单体企业，且依托印度（FY26 收入创历史新高）、东南亚与拉美新兴中产扩容，活跃设备装机量仍在稳步爬升。</li>
+</ol>
+<h4 id="13-1-3">1.3 但另一方面（反面审视：为何在费雪第 1 条严格只给 3 星？）</h4>
+<p>把时间轴拉回十年全局，必须刺破“苹果重回 15%+ 常态高成长股”的周期幻觉：
+1. <strong>五年真实跨周期增速仅为 5.53%，脉冲式大年不可线性外推</strong>：如表 1 所示，苹果历史上每次出现 +15% 以上营收跳升（FY2018 iPhone X 提价 +15.86%、FY2021 5G 换机潮 +33.26%），紧接着的 2–3 年均不可避免地落入负增长或低个位数平台期（FY2019 <code>-2.04%</code>；FY2022–FY2025 四年收入累计仅从 3,658.17 亿增至 4,161.61 亿，<strong>四年 CAGR 低至 3.28%</strong>）。FY2026 的 +15.06% 本质是三大阶段性因素共振：① 约 3 亿台服役超 4 年的老旧 iPhone 集中换机；② 2026 年全球 DRAM/NAND 暴涨导致安卓中低端厂商大幅砍单提价（IDC 统计 2026Q3 全球手机总出货同比萎缩约 20%，苹果凭借锁价长单逆势收割份额，带动大中华区暴涨 +27.96%）；③ 折叠屏首发备货。随着高基数确立，卖方一致预期已将 FY2027 营收增速下修至 10% 左右乃至中高个位数。
+2. <strong>行业物理总量与市占率双双逼近极限</strong>：全球智能手机年出货量长期停滞在 10–12 亿台区间；Counterpoint 数据显示，苹果在批发价 600 美元以上全球高端手机市场已占据 <strong>65% 份额</strong>（三星 19%，二者合计 84%），并以约 20% 的出货量拿走全行业约 <strong>49% 的销售额</strong>。在近 <strong>5,000 亿美元</strong> 的巨型营收分母上，要求苹果在未来五到十年继续保持双位数“大幅成长”，违背产业规模引力定律。</p>
+<hr />
+<h3 id="2">原则 2：为了进一步提高总体销售水平，发现新的产品增长点，管理层是不是决心继续开发新产品或新工艺？</h3>
+<p><strong>评分：★★★★（4/5）</strong></p>
+<h4 id="21">2.1 底层芯片工艺与生态延伸的长期决心（正面证据）</h4>
+<p>费雪强调，卓越管理层绝不在单一爆款上吃老本，而是围绕核心技术树不断生长新枝干：
+1. <strong>研发强度持续加码，九年复合增速几乎是收入增速的两倍</strong>：苹果研发开支从 FY2017 的 115.81 亿美元一路单边扩张至 FY2026 的 <strong>457.65 亿美元</strong>（九年 CAGR <strong>+16.50%</strong>，甚至在 FY2019、FY2023 营收下滑年份仍逆势增长 +13.9%、+14.0%）。
+2. <strong>完成消费电子史上最成功的芯片垂直替代工程</strong>：2020 年起主导 Mac 全系脱离英特尔迁移至自研 M1–M5 芯片，彻底重塑笔记本能效比并推动 Mac 收入较 FY2019（257.4 亿）增长 <strong>47.4%</strong>；2026 年秋季 <strong>A20 Pro 全球首发台积电 2 纳米制程</strong>；更关键的是历经六年攻坚，自研蜂窝基带芯片于 2025 年 2 月落地 <strong>C1</strong>、2026 年 9 月升级至支持毫米波的 <strong>C2</strong>，正式从高通手中夺回最难啃的射频基带高地。
+3. <strong>硬件底座向高粘性服务与配件矩阵裂变</strong>：过去十年，苹果以 iPhone 为圆心孵化出 AirPods 与 Apple Watch（可穿戴分部年收稳定在 356 亿美元，相当于一家耐克体量），并将 Apple Pay、iCloud、AppleCare、Apple Music、App Store 培育成 <strong>1,233 亿美元</strong>的第二增长支柱。</p>
+<h4 id="22">2.2 但另一方面（反面审视：近十年“全新大品类”命中率显著下滑）</h4>
+<p>对照乔布斯时代连续开创 iPod（2001）、iPhone（2007）、iPad（2010）颠覆式新品类的辉煌纪录，苹果近十年的横向新品探索屡遭挫折：
+1. <strong>十年百亿美元造车梦碎（Project Titan）</strong>：自 2014 年立项研发自动驾驶电动汽车，历经多次路线摇摆与负责人更迭，在累计投入约百亿美元研发经费后于 2024 年初彻底终止。
+2. <strong>空间计算头显 Vision Pro 陷入极客小众泥潭</strong>：起售价 3,499 美元（2026 年 6 月因存储涨价进一步上调 200 美元）的 Vision Pro 上市两年累计出货仅约 <strong>50 万台</strong>（2025 年出货不足 10 万台，二手供应链数据），平价版 Vision Air 已推迟至最早 2028 年，智能眼镜亦推迟至 2027 年底。
+3. <strong>超薄机型试错受挫与生成式 AI 起步滞后</strong>：2025 年推出的轻薄款 iPhone Air 市场反响冷淡，供应链大幅削减产能逾 80%；而在席卷全球的大语言模型浪潮中，苹果于 WWDC 2024 高调承诺的新一代个人化 Siri 因底层架构缺陷被迫跳票整整两年，直至 <strong>2026 年 9 月才以测试版上线，且核心大模型能力不得不借用竞争对手谷歌的定制版 Gemini 模型</strong>（每年支付约 10 亿美元级合作费，且截至 2026 年底在欧盟与中国内地尚未完整落地）。</p>
+<hr />
+<h3 id="3">原则 3：和公司的规模相比，这家公司的研究发展努力，有多大的效果？</h3>
+<p><strong>评分：★★★★（4/5）</strong></p>
+<h4 id="31">3.1 费雪原著准绳：“功能型共享架构”如何破解大企业研发低效魔咒</h4>
+<p>费雪在第三条指出，衡量研发绝不能只看砸了多少钱，而要看<strong>实验室成果转化为高毛利商业产品的效率</strong>，以及研究、工程与市场团队是否紧密咬合。</p>
+<p>苹果在组织设计上拥有全球科技业罕见的省钱秘诀——<strong>全公司不按事业部（BU）重复设研发院，而是采用高度集中的功能型组织（Functional Organization）</strong>：Johny Srouji 领导的芯片团队设计出一代神经引擎与 CPU/GPU 微架构，同时装进 iPhone（A 系列）、Mac/iPad（M 系列）、Watch（S 系列）、Vision Pro（R 系列）乃至苹果私有云计算服务器芯片中；Craig Federighi 领导的软件团队在同一套 Darwin 内核上同步演进 iOS、macOS 与 iPadOS。这种<strong>“一次底层研发、全产品线分摊复用”</strong>的机制，使苹果长期用远低于微软、Alphabet、Meta（研发费率普遍 13%–25%）的研发占比，维持了顶级的硬件体验。</p>
+<h4 id="32-fy2017fy2026">3.2 十年研发转化效率定量复算（FY2017–FY2026）</h4>
+<p><strong>表 2：苹果研发投入强度与当期新增毛利配比序列（单位：亿美元）</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>财年</th>
+<th style="text-align: right;">营业收入</th>
+<th style="text-align: right;">研发费用（R&amp;D）</th>
+<th style="text-align: right;">研发占收入比</th>
+<th style="text-align: right;">当年毛利总额</th>
+<th style="text-align: right;">同比新增毛利（ΔGP）</th>
+<th style="text-align: right;"><strong>每 1 美元研发对应当期新增毛利</strong></th>
+<th>核心研发转化事件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FY2017</td>
+<td style="text-align: right;">2,292.34</td>
+<td style="text-align: right;">115.81</td>
+<td style="text-align: right;"><strong>5.05%</strong></td>
+<td style="text-align: right;">881.86</td>
+<td style="text-align: right;">+39.23</td>
+<td style="text-align: right;"><strong>0.34</strong></td>
+<td>Face ID 与全面屏蓄力期</td>
+</tr>
+<tr>
+<td>FY2018</td>
+<td style="text-align: right;">2,655.95</td>
+<td style="text-align: right;">142.36</td>
+<td style="text-align: right;">5.36%</td>
+<td style="text-align: right;">1,018.39</td>
+<td style="text-align: right;">+136.53</td>
+<td style="text-align: right;"><strong>0.96</strong></td>
+<td>iPhone X 突破千美元价格带</td>
+</tr>
+<tr>
+<td>FY2019</td>
+<td style="text-align: right;">2,601.74</td>
+<td style="text-align: right;">162.17</td>
+<td style="text-align: right;">6.23%</td>
+<td style="text-align: right;">983.92</td>
+<td style="text-align: right;">-34.47</td>
+<td style="text-align: right;"><strong>-0.21</strong></td>
+<td>换机低谷与服务矩阵搭建</td>
+</tr>
+<tr>
+<td>FY2020</td>
+<td style="text-align: right;">2,745.15</td>
+<td style="text-align: right;">187.52</td>
+<td style="text-align: right;">6.83%</td>
+<td style="text-align: right;">1,049.56</td>
+<td style="text-align: right;">+65.64</td>
+<td style="text-align: right;"><strong>0.35</strong></td>
+<td>5G 基带集成与 M1 发布前夜</td>
+</tr>
+<tr>
+<td>FY2021</td>
+<td style="text-align: right;">3,658.17</td>
+<td style="text-align: right;">219.14</td>
+<td style="text-align: right;">5.99%</td>
+<td style="text-align: right;">1,528.36</td>
+<td style="text-align: right;">+478.80</td>
+<td style="text-align: right;"><strong>2.18</strong></td>
+<td>5G 换机潮 + M1 芯片全面爆发</td>
+</tr>
+<tr>
+<td>FY2022</td>
+<td style="text-align: right;">3,943.28</td>
+<td style="text-align: right;">262.51</td>
+<td style="text-align: right;">6.66%</td>
+<td style="text-align: right;">1,707.82</td>
+<td style="text-align: right;">+179.46</td>
+<td style="text-align: right;"><strong>0.68</strong></td>
+<td>Pro 系列灵动岛提价增厚</td>
+</tr>
+<tr>
+<td>FY2023</td>
+<td style="text-align: right;">3,832.85</td>
+<td style="text-align: right;">299.15</td>
+<td style="text-align: right;">7.80%</td>
+<td style="text-align: right;">1,691.48</td>
+<td style="text-align: right;">-16.34</td>
+<td style="text-align: right;"><strong>-0.05</strong></td>
+<td>造车/头显重投入、手机微降</td>
+</tr>
+<tr>
+<td>FY2024</td>
+<td style="text-align: right;">3,910.35</td>
+<td style="text-align: right;">313.70</td>
+<td style="text-align: right;">8.02%</td>
+<td style="text-align: right;">1,806.83</td>
+<td style="text-align: right;">+115.35</td>
+<td style="text-align: right;"><strong>0.37</strong></td>
+<td>服务毛利扩张对冲硬件平淡</td>
+</tr>
+<tr>
+<td>FY2025</td>
+<td style="text-align: right;">4,161.61</td>
+<td style="text-align: right;">345.50</td>
+<td style="text-align: right;">8.30%</td>
+<td style="text-align: right;">1,952.01</td>
+<td style="text-align: right;">+145.18</td>
+<td style="text-align: right;"><strong>0.42</strong></td>
+<td>C1 自研基带落地、AI 补课启动</td>
+</tr>
+<tr>
+<td><strong>FY2026</strong></td>
+<td style="text-align: right;"><strong>4,788.34</strong></td>
+<td style="text-align: right;"><strong>457.65</strong></td>
+<td style="text-align: right;"><strong>9.56%</strong></td>
+<td style="text-align: right;"><strong>2,336.02</strong></td>
+<td style="text-align: right;"><strong>+384.01</strong></td>
+<td style="text-align: right;"><strong>0.84</strong></td>
+<td><strong>2nm 芯片 + 折叠屏 + AI 算力急增</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>来源：苹果 FY2016–FY2026 Form 10-K 原件（FY2016 毛利为 842.63 亿美元），Decimal 精确复算。九年（FY18–FY26）累计投入研发 2,369.70 亿美元，期间年度毛利净增 +1,454.16 亿美元。</em></p>
+<h4 id="33-5">3.3 但另一方面（反面审视：为何不能给 5 星？）</h4>
+<ol>
+<li><strong>研发费率九年翻倍，维持存量帝国的工程成本越来越重</strong>：苹果研发占收入比重已从 FY2017 的 <strong>5.05%</strong> 单边攀升至 FY2026 的 <strong>9.56%</strong>（FY26Q4 单季更突破 <strong>10.25%</strong>）。FY2026 单年激增的 112.15 亿美元研发开支中，相当比例属于为追赶生成式 AI 而紧急支付的算力基础设施租赁与模型训练成本，其直接创造增量收入的能力尚未得到独立验证（2026 年的手机大卖主要源于物理换机周期与折叠屏新外观，而非新 Siri 拉动）。</li>
+<li><strong>AI 基础研究曾出现严峻的“投入高、留人难、产出慢”失衡</strong>：尽管每年投入数百亿美元研发，苹果内部基础模型团队在 2024–2025 年仍落后于 OpenAI、Anthropic 与 Google，并在 2025 年下半年遭遇核心算法领袖集体被 Meta 挖角的重创，证明其传统封闭式硬件研发管理文化在开源快迭代的 AI 算法领域存在明显水土不服。</li>
+</ol>
+<hr />
+<h3 id="4">原则 4：这家公司有没有高人一等的销售组织？</h3>
+<p><strong>评分：★★★★★（5/5）</strong></p>
+<h4 id="41-10-k-14441">4.1 首次穿透 10-K 附注 14：4.41% 销售费率创造的商业奇迹（正面证据）</h4>
+<p>过去多年，外界只能看到苹果利润表上合并披露的“销售、一般及行政开支（SG&amp;A）”。而在 <strong>FY2026 Form 10-K 附注 14（p.51–52，执行 FASB ASU 2023-07 分部重大费用披露新规）</strong> 中，苹果<strong>历史上首次将全球五大地区的“销售与市场推广费用（Selling and Marketing）”与总部“一般及行政费用（G&amp;A）”彻底拆开披露</strong>！</p>
+<p><strong>表 3：苹果 FY2024–FY2026 销售与营销费用及五大地区分部效率穿透（单位：亿美元）</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>地理分部 / 集团科目</th>
+<th style="text-align: right;">FY2024 收入</th>
+<th style="text-align: right;">FY2025 收入</th>
+<th style="text-align: right;"><strong>FY2026 收入</strong></th>
+<th style="text-align: right;"><strong>FY2026 分部毛利率</strong></th>
+<th style="text-align: right;"><strong>FY2026 销售与营销费</strong></th>
+<th style="text-align: right;"><strong>FY2026 销售费用率</strong></th>
+<th style="text-align: right;"><strong>FY2026 分部营业利润率</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>美洲（Americas）</strong></td>
+<td style="text-align: right;">1,670.45</td>
+<td style="text-align: right;">1,783.53</td>
+<td style="text-align: right;"><strong>1,980.83</strong></td>
+<td style="text-align: right;">48.85%</td>
+<td style="text-align: right;">107.54</td>
+<td style="text-align: right;"><strong>5.43%</strong></td>
+<td style="text-align: right;">43.42%</td>
+</tr>
+<tr>
+<td><strong>欧洲（Europe，含印中东非）</strong></td>
+<td style="text-align: right;">1,013.28</td>
+<td style="text-align: right;">1,110.32</td>
+<td style="text-align: right;"><strong>1,276.04</strong></td>
+<td style="text-align: right;">49.54%</td>
+<td style="text-align: right;">51.19</td>
+<td style="text-align: right;"><strong>4.01%</strong></td>
+<td style="text-align: right;">45.53%</td>
+</tr>
+<tr>
+<td><strong>大中华区（Greater China）</strong></td>
+<td style="text-align: right;">669.52</td>
+<td style="text-align: right;">643.77</td>
+<td style="text-align: right;"><strong>823.78</strong></td>
+<td style="text-align: right;">46.15%</td>
+<td style="text-align: right;">26.90</td>
+<td style="text-align: right;"><strong>3.27%</strong></td>
+<td style="text-align: right;">42.88%</td>
+</tr>
+<tr>
+<td><strong>亚太其他（Rest of APAC）</strong></td>
+<td style="text-align: right;">306.58</td>
+<td style="text-align: right;">336.96</td>
+<td style="text-align: right;"><strong>398.61</strong></td>
+<td style="text-align: right;">49.93%</td>
+<td style="text-align: right;">15.16</td>
+<td style="text-align: right;"><strong>3.80%</strong></td>
+<td style="text-align: right;">46.13%</td>
+</tr>
+<tr>
+<td><strong>日本（Japan）</strong></td>
+<td style="text-align: right;">250.52</td>
+<td style="text-align: right;">287.03</td>
+<td style="text-align: right;"><strong>309.08</strong></td>
+<td style="text-align: right;"><strong>50.81%</strong></td>
+<td style="text-align: right;">10.55</td>
+<td style="text-align: right;"><strong>3.41%</strong></td>
+<td style="text-align: right;"><strong>47.40%</strong></td>
+</tr>
+<tr>
+<td><strong>五大分部合计 / 销售总计</strong></td>
+<td style="text-align: right;"><strong>3,910.35</strong></td>
+<td style="text-align: right;"><strong>4,161.61</strong></td>
+<td style="text-align: right;"><strong>4,788.34</strong></td>
+<td style="text-align: right;"><strong>48.79%</strong></td>
+<td style="text-align: right;"><strong>211.34</strong></td>
+<td style="text-align: right;"><strong>4.41%</strong></td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>减：集团集中研发（R&amp;D）</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">(457.65)</td>
+<td style="text-align: right;">(9.56%)</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>减：集团总部行政（G&amp;A）</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">(86.40)</td>
+<td style="text-align: right;"><strong>(1.80%)</strong></td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td><strong>集团合并营业利润</strong></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><strong>1,580.63</strong></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;"><strong>33.01%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>来源：苹果 FY2026 Form 10-K 附注 14（p.52）精确复算。对照：FY2024、FY2025 全集团销售与营销费用分别为 186.39 亿美元（占收入 4.77%）、195.24 亿美元（占收入 4.69%），FY2026 进一步压降至 </em><em>4.41%</em><em>！</em></p>
+<p>在费雪第 4 条标尺下，苹果的分销与获客体系是当之无愧的全球 5 星满分教科书：
+1. <strong>以 4.41% 的极低销售费率碾压全球消费电子同行</strong>：横向对比三星电子（营销及销售费率常年约 9%–11%）、小米集团（约 7%）、联想及主流欧美消费品巨头（10%–20%），苹果每卖出 100 美元产品与服务仅花费 4.41 美元销售营销费（在大中华区甚至仅花 <strong>3.27 美元</strong>，低于贵州茅台的 3.69% 和腾讯的 5.86%）。
+2. <strong>直营殿堂与生态预装构成的“零摩擦双层漏斗”</strong>：
+   - <strong>线下体验与品牌图腾</strong>：遍布全球 27 个国家约 <strong>540 家直营 Apple Store</strong> 占据全球核心商圈地标，单店坪效长期位居世界零售业榜首；配合 Apple.com 官网直营与全球电信运营商联合合约补贴，直接触达最高净值客群（10-K 披露无任何单一客户占总收入达 10%，渠道高度分散健康）。
+   - <strong>系统级零获客成本服务交叉销售</strong>：每一台激活的 iPhone 出厂即原生绑定 Apple ID、iCloud、Apple Pay 与 App Store。把付费订阅从 10 亿份推升至 <strong>15 亿份</strong>，苹果无需在外部公域购买哪怕一分钱流量广告。CIRP 调查显示 2026Q1 美国新购 iPhone 买家中老用户复购留存率高达 <strong>87%</strong>（较上年同期 84% 继续提升），高复购直接省去了百亿美元级的重复拉新开支。</p>
+<h4 id="42">4.2 但另一方面（满分之下的两处客观边界）</h4>
+<ol>
+<li><strong>B2B 大型政企直销并非苹果基因所长</strong>：在需要定制化私有部署、驻场运维与复杂招投标的政企商用市场，Mac 与 iPad 长期依赖 IBM、埃森哲、运营商及授权经销商协同分销，缺乏微软那种深入全球世界 500 强 CIO 办公室的直销铁军。</li>
+<li><strong>重度依赖线下门店预约演示的新品类存在扩圈瓶颈</strong>：Vision Pro 要求店内 30 分钟一对一试戴配镜的销售流程，证明当硬件形态尚未达到大众直觉易用临界点时，即便是 Apple Store 也无法凭空创造大众需求。</li>
+</ol>
+<hr />
+<h2 id="561011">三、利润率厚度、成本工程、会计穿透与不可复制壁垒（原则 5–6、10–11）</h2>
+<h3 id="5">原则 5：这家公司的利润率有多高？（是否具备有价值的利润率？）</h3>
+<p><strong>评分：★★★★★（5/5）</strong></p>
+<h4 id="51">5.1 硬件行业“二八定律”的终极收割者（正面证据）</h4>
+<p>消费电子硬件历来以同质化价格战、薄利多销著称，而苹果硬生生把手机卖出了奢侈品与软件平台的混合利润率：
+1. <strong>十年毛利率跨越式抬升 +10.32 个百分点</strong>：从 FY2017 的 <strong>38.47%</strong> 到 FY2026 的 <strong>48.79%</strong>（FY26Q3 单季一度突破 <strong>50.1%</strong>），苹果在近五千亿美元体量上实现了连续六年的毛利率结构跃迁；FY2026 营业利润率达 <strong>33.01%</strong>（营业利润 <strong>1,580.63 亿美元</strong>），实扣 137.89 亿美元 SBC 及 17.0% 所得税后，<strong>GAAP 净利率高达 27.60%（净利润 1,321.75 亿美元）</strong>，账面 ROE 高达 <strong>116.42%</strong>。
+2. <strong>“39.3% 硬件毛利 + 76.2% 服务毛利”的双轮剪刀差</strong>：</p>
+<p><strong>表 4：苹果产品与服务分部毛利结构演变（FY2024–FY2026，单位：亿美元）</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>盈利拆解维度</th>
+<th style="text-align: right;">FY2024</th>
+<th style="text-align: right;">FY2025</th>
+<th style="text-align: right;"><strong>FY2026</strong></th>
+<th>三年趋势洞察</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>产品（Products）毛利额</strong></td>
+<td style="text-align: right;">1,096.33</td>
+<td style="text-align: right;">1,128.87</td>
+<td style="text-align: right;"><strong>1,396.59</strong></td>
+<td>FY26 单年毛利暴增 +23.72%</td>
+</tr>
+<tr>
+<td>——产品毛利率</td>
+<td style="text-align: right;">37.2%</td>
+<td style="text-align: right;">36.8%</td>
+<td style="text-align: right;"><strong>39.3%</strong></td>
+<td>高端折叠屏/Pro 组合 + 自研芯片 + 关税退税</td>
+</tr>
+<tr>
+<td><strong>服务（Services）毛利额</strong></td>
+<td style="text-align: right;">710.50</td>
+<td style="text-align: right;">823.14</td>
+<td style="text-align: right;"><strong>939.43</strong></td>
+<td>接近千亿美元纯毛利池</td>
+</tr>
+<tr>
+<td>——服务毛利率</td>
+<td style="text-align: right;">73.9%</td>
+<td style="text-align: right;">75.4%</td>
+<td style="text-align: right;"><strong>76.2%</strong></td>
+<td>持续攀升，边际成本极低</td>
+</tr>
+<tr>
+<td><strong>集团总毛利额</strong></td>
+<td style="text-align: right;"><strong>1,806.83</strong></td>
+<td style="text-align: right;"><strong>1,952.01</strong></td>
+<td style="text-align: right;"><strong>2,336.02</strong></td>
+<td><strong>服务以 25.75% 收入贡献了 40.21% 的总毛利</strong></td>
+</tr>
+<tr>
+<td><strong>集团综合毛利率</strong></td>
+<td style="text-align: right;"><strong>46.21%</strong></td>
+<td style="text-align: right;"><strong>46.91%</strong></td>
+<td style="text-align: right;"><strong>48.79%</strong></td>
+<td>较十年前拓宽逾 10 个百分点</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>来源：苹果 FY2026 Form 10-K 利润表（p.32）与 MD&amp;A（p.26）。</em></p>
+<h4 id="52">5.2 但另一方面（反面审视：剥离一次性关税退税顺风与收费集中度）</h4>
+<ol>
+<li><strong>FY2026 峰值毛利率内含一次性关税退税增厚</strong>：2026 年 2 月 20 日美国最高法院裁定依据《国际紧急经济权力法》（IEEPA）征收的对等关税违宪，苹果依规申请海关退税并冲减当期销售成本（FY26Q3 增厚综合毛利率约 2 个百分点，FY26Q4 增厚约 1 个百分点、贡献单季 EPS 约 0.05 美元）。剔除该一次性退税后，FY2026 常态化综合毛利率约为 <strong>47.5%–48.0%</strong>。</li>
+<li><strong>10-K 罕见直白预警未来毛利率下行波动压力</strong>：管理层在 10-K（p.26 &amp; p.50）明确写道：“公司正在经历由先进半导体、内存和存储行业供需失衡驱动的供应约束与成本上升，且预计内存和存储组件的这一趋势将进一步加剧……总体而言，毛利率将面临波动和下行压力。”</li>
+<li><strong>76.2% 服务超高毛利高度依赖两大受围剿的“纯利抽成池”</strong>：据司法文件与投行估算（非公司官方披露），Google 为换取 Safari 默认搜索引擎地位每年向苹果支付约 <strong>200 亿美元</strong>流量获取费（TAC），几乎 100% 转化为税前利润（税后约占苹果净利润的 <strong>12%–13%</strong>）；叠加 App Store 15%–30% 的数字商品抽成，这两块“零边际成本过路费”贡献了服务分部绝大部分超额利润，也正处于全球反垄断炮火的最中心。</li>
+</ol>
+<hr />
+<h3 id="6">原则 6：这家公司做了什么事以保持或增加利润率？</h3>
+<p><strong>评分：★★★★（4/5）</strong></p>
+<h4 id="61">6.1 四大护利工程持续对冲通胀与硬件内卷（正面证据）</h4>
+<ol>
+<li><strong>芯片全栈自研“吃掉上游供应商毛利”</strong>：先是用 M 系列芯片取代英特尔处理器（每年节省数十亿美元外部采购溢价），继而在 2025–2026 年用自研 <strong>C1 / C2 基带芯片</strong>逐步替代高通基带（高通 CEO 已于 2026 年 7 月公开承认其在苹果新机中的调制解调器份额将远低于此前 20% 的预期），把原本付给芯片巨头的过路费留在了苹果体内。</li>
+<li><strong>产品金字塔精细化分层提价</strong>：通过标准版、Pro、Pro Max 乃至 1,999–3,199 美元折叠屏 <strong>iPhone Duo</strong> 的严密刀法（存储阶梯加价毛利率极高），将 iPhone 全球平均售价（ASP）稳步推升至约 950 美元以上；面对 2026 年存储芯片涨价，亦果断将 Vision Pro 提价 200 美元转嫁部分成本。</li>
+<li><strong>动用百亿美元现金提前战略锁货（附注 7 铁证）</strong>：穿透 FY2026 10-K 附注 7（p.42），苹果账面<strong>零部件存货（Components）由 FY2025 末的 21.24 亿美元暴增 +391.85% 至 104.47 亿美元</strong>（而产成品仅由 35.94 亿微增至 40.94 亿美元）！在全行业遭遇存储芯片荒的初期，苹果直接动用逾 83 亿美元现金增量提前买断上游产能，既锁死了低成本货源，又挤压了中小手机厂商的生存空间。</li>
+<li><strong>后台行政开支极度精简 + 产地多元化避税避险</strong>：10-K 附注 14 显示，管理近五千亿美元帝国的<strong>集团总部一般及行政开支（G&amp;A）全年仅为 86.40 亿美元，占总营收比重低至惊人的 1.80%</strong>（较 FY25 的 1.94% 继续下降）；同时将印度 iPhone 产能占比提升至全球约 <strong>25%</strong>，在 2025–2026 年贸易关税波动中有效保护了美国本土供应毛利。</li>
+</ol>
+<h4 id="62">6.2 但另一方面（扣分核心：制度性“收税权”正在被全球司法逐块削薄）</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>监管辖区与案件</th>
+<th>2025–2026 最新法定进展</th>
+<th>对苹果长期利润率的实质侵蚀方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>欧盟《数字市场法》（DMA）</strong></td>
+<td>2025-04 欧盟开出 5 亿欧元罚单；<strong>2026-10-01 起苹果被迫在欧盟实施新分层费率</strong>（替代商店核心技术费与外链出站综合费率降至 5%–20% 区间）</td>
+<td>欧洲分部（占总收入 26.6%）高毛利 App Store 抽成率实质性下台阶</td>
+</tr>
+<tr>
+<td><strong>美国 Epic Games 诉讼案</strong></td>
+<td>2025-04 联邦法官裁定苹果违反禁令并禁止对外链购买收取任何佣金；第九巡回上诉法院 2025-12 维持违规认定但发回重审禁佣范围；<strong>美国最高法院于 2026-06 正式受理（案号 25-1311）</strong>，期间外链禁令持续有效</td>
+<td>摩根士丹利测算美国区外链分流风险敞口约为 EPS 的 2%–5%</td>
+</tr>
+<tr>
+<td><strong>美国司法部诉 Google 搜索案</strong></td>
+<td>2025-09 一审救济判决允许 Google 继续向苹果付费，但<strong>永久禁止排他性默认协议、合约改为一年一签</strong>；美国司法部已就“未禁止向苹果付款”提起上诉，且 2026 年加州联邦法院新增针对双方的消费者集体诉讼</td>
+<td>每年约 200 亿美元零成本利润面临“上诉推翻断流”或“非排他议价下调”的双重悬剑</td>
+</tr>
+<tr>
+<td><strong>美国司法部诉苹果垄断案</strong></td>
+<td>2025-06 法院驳回苹果撤案动议，2026 年底正处激烈证据开示（Discovery）与第三方传票博弈阶段，预计 2027 年开庭（媒体传出早期接触传闻但未定案）</td>
+<td>直指超级应用、云游戏、跨平台消息、第三方智能手表与数字钱包 NFC 限制</td>
+</tr>
+<tr>
+<td><strong>日本与英国新规</strong></td>
+<td>日本《智能手机软件竞争促进法》于 2025-12 生效开放第三方商店与支付；英国 CMA 于 2025-10 认定苹果具“战略市场地位”</td>
+<td>高毛利的日本市场（分部毛利率 50.81%）抽成壁垒开始松动</td>
+</tr>
+</tbody>
+</table></div>
+<p>此外，向外部购买 AI 模型服务（如 Google Gemini 定制合作）以及附注 6 揭示的无形资产年摊销额上升（FY26 49 亿美元 → FY27 预计 <strong>66.17 亿美元</strong>），也将在未来三年对营业利润率形成刚性牵制。</p>
+<hr />
+<h3 id="10">原则 10：这家公司成本分析和会计记录做得如何？</h3>
+<p><strong>评分：★★★★（4/5）</strong></p>
+<h4 id="101">10.1 审计级洁癖与供应链穿透控制（正面证据）</h4>
+<ol>
+<li><strong>三张表干净度位居美股科技巨头之首</strong>：
+   - <strong>零商誉（$0 Goodwill）</strong>：苹果坚持只做小型技术团队收购（Acqui-hire）与底层芯片补强，从不搞动辄数百亿美元的高溢价并购，资产负债表上没有一分钱商誉减值地雷。
+   - <strong>研发 100% 当期费用化（457.65 亿美元）</strong>：尽管 FASB 于 2025 年 9 月发布了放宽内部使用软件资本化的新准则（ASU 2025-06，10-K p.28 提及），苹果在 FY2026 依然保持极度保守的会计处理，未靠研发资本化虚增利润。
+   - <strong>坚守 GAAP 利润底线，绝不兜售“剔除 SBC 的 Non-GAAP 调整后 EPS”</strong>：不同于硅谷多数软件与互联网公司引导分析师用加回 SBC 的 Non-GAAP 利润估值，苹果所有财报新闻稿与管理层考核一律以<strong>全额扣除 137.89 亿美元 SBC 后的严格 GAAP 净利润</strong>为准绳。</li>
+<li><strong>独步全球的“供应商非贸易应收款（Vendor Non-Trade Receivables）”成本穿透机制</strong>：
+   翻开苹果资产负债表（10-K p.34 &amp; p.41），有一项高达 <strong>398.96 亿美元</strong>（FY25 为 331.80 亿美元，前两大代工厂分别占 45% 与 27%）的特殊资产科目——<code>Vendor non-trade receivables</code>。其背后的商业控制术令人叹为观止：<strong>苹果不让富士康、立讯等组装厂自己去买高价核心芯片和屏幕再加价卖给苹果，而是由苹果亲自出面与上游芯片/面板原厂谈判锁价买断物料，再把物料平价或控价转卖给代工厂组装，且不在转卖时虚增营业收入，仅在最终成品售出时冲减销售成本</strong>！这套会计与供应链闭环，让苹果对每一台 iPhone 精确到小数点后两位的 BOM 物料成本拥有 100% 的透明掌控权，彻底杜绝了代工厂在物料采购上吃回扣或虚报损耗的空间。</li>
+<li><strong>负净营运资金（Negative Working Capital）造血机器</strong>：截至 2026-09-26，苹果应付账款高达 <strong>822.52 亿美元</strong>（较上年净增 123.92 亿美元），其他流动负债 661.24 亿美元、递延收入 96.36 亿美元——扣除现金及有价证券后的经营性流动资产（1,171.35 亿美元）显著小于无息经营性流动负债（1,580.12 亿美元），相当于上下游供应商与预付费客户常年无息借给苹果逾 <strong>408 亿美元</strong>营运资金运转生意。</li>
+</ol>
+<h4 id="102">10.2 但另一方面（反面审视：投资者必须穿透的三处表外承诺与披露黑箱）</h4>
+<p><strong>表 5：苹果 FY2026 资产负债表内外的契约债务与重资产承诺全景穿透（截至 2026-09-26）</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>承诺 / 负债层级</th>
+<th>10-K 披露位置</th>
+<th style="text-align: right;">FY2026 末金额（亿美元）</th>
+<th style="text-align: right;">12 个月内到期额</th>
+<th>会计与现金流穿透解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 账面有息债务（商业票据 + 定期债）</td>
+<td>资产负债表 &amp; 附注 10</td>
+<td style="text-align: right;"><strong>801.11</strong>（本金 807）</td>
+<td style="text-align: right;">119.03</td>
+<td>2026-11-09 另新发 <strong>75.0 亿美元</strong>票据滚动置换（票息 4.65%–5.35%）</td>
+</tr>
+<tr>
+<td>2. 账面租赁负债（经营 + 融资租赁）</td>
+<td>附注 9（藏于其他负债）</td>
+<td style="text-align: right;"><strong>143.68</strong>（未折现 171.3）</td>
+<td style="text-align: right;">27.05（未折现）</td>
+<td>另含已签未起租固定承诺 6.44 亿美元；<strong>每年另有 177 亿美元可变租赁费不进负债表</strong></td>
+</tr>
+<tr>
+<td>3. 许可无形资产对应长期应付款</td>
+<td>附注 6 &amp; 其他负债</td>
+<td style="text-align: right;">原值 <strong>295.82</strong>（净值 209.4）</td>
+<td style="text-align: right;">预计 FY27 摊销 <strong>66.17</strong></td>
+<td>FY26 许可无形资产原值单年暴增 <strong>+135.21 亿美元（+84.19%）</strong>，绕开 PP&amp;E CapEx</td>
+</tr>
+<tr>
+<td>4. 表外制造采购义务（代工/物料）</td>
+<td>MD&amp;A（p.28）</td>
+<td style="text-align: right;"><strong>897.00</strong></td>
+<td style="text-align: right;"><strong>827.00</strong></td>
+<td>锁定未来一年旺季排产，一旦终端需求骤冷将转化为库存或违约赔偿压力</td>
+</tr>
+<tr>
+<td>5. 表外其他不可撤销采购义务</td>
+<td>MD&amp;A &amp; 附注 13</td>
+<td style="text-align: right;"><strong>273.00</strong>（超 1 年期 248.4）</td>
+<td style="text-align: right;">99.00</td>
+<td>涵盖定制供应商协议、知识产权/内容授权、分发权与资本资产采购</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>来源：苹果 FY2026 Form 10-K 第 28、34、42、46–48、50 页逐项勾稽整理。</em></p>
+<ol>
+<li><strong>不能被“90.41 亿美元表内 CapEx”蒙蔽而低估刚性固定承诺</strong>：如表 5 所示，苹果通过 295.82 亿美元许可无形资产、每年 177 亿美元可变租赁及 1,170 亿美元表外不可撤销采购合同（<code>897 + 273</code>），实质锁死了极高规模的供应链与技术内容刚性支出。</li>
+<li><strong>服务分部内部利润黑箱与硬件量价黑箱</strong>：苹果在附注中仅披露服务总收入（1,233.01 亿美元）与总销售成本（293.58 亿美元），<strong>从未拆分披露 Google 搜索分成、App Store 佣金、iCloud 云存储、Apple TV+ 流媒体（长期亏损补贴项）与 Apple Pay 各自的独立营收与盈亏</strong>，令外部投资者在评估反垄断败诉冲击时只能依赖第三方估算。</li>
+</ol>
+<hr />
+<h3 id="11_1">原则 11：是不是在所处领域有独到之处？和同业竞争者相比，它什么方面比较突出？</h3>
+<p><strong>评分：★★★★★（5/5）</strong></p>
+<h4 id="111-1000">11.1 第一性原理检验：“如果给竞争对手 1,000 亿美元现金，能否复制苹果？”</h4>
+<p>在消费电子与互联网交汇处，三星有顶级硬件制造与屏幕/存储芯片但没有独立移动操作系统（受制于谷歌 Android 与高通芯片）；谷歌与微软有操作系统与云端大模型但缺乏高端消费硬件统治力；华为具备软硬芯全栈能力但受地缘供应链限制难以覆盖欧美高端市场。<strong>苹果是全球唯一在商业规模上完全打通“自研芯片 + 封闭操作系统 + 工业设计硬件 + 全球应用与支付生态”四位一体闭环的企业</strong>：
+1. <strong>跨设备协同构筑的“棘轮式”转换成本</strong>：单个用户从 iPhone 换到安卓旗舰或许只需适应一周，但对于同时佩戴 Apple Watch、使用 AirPods 无缝切换 Mac、全家共享 2TB iCloud 相册、依赖 AirDrop 传文件并在欧美社交圈处于“iMessage 蓝泡泡”网络中的核心用户而言，离开苹果意味着<strong>整套个人与家庭数字生活资产的集体作废</strong>。这解释了为何在安卓硬件参数早已追平甚至超越的今天，iPhone 老用户复购留存率仍高达 <strong>87%</strong>，且每年仍能从安卓阵营净吸纳 11%–15% 的转投买家。
+2. <strong>供应链上的“买方垄断（Monopsony）特权”</strong>：作为全球最大的高端芯片采购方，苹果一举包揽了台积电首发 2 纳米制程近半数产能，以及三星显示早期折叠屏超薄面板的独家优质供应。每当半导体行业进入产能紧缺涨价周期（如 2026 年存储与先进封装危机），上游原厂总是优先保供苹果，把缺货与涨价痛苦倾泻给二三线竞争对手。
+3. <strong>“端侧隐私架构”在 AI 时代的卡位</strong>：苹果通过端侧神经引擎与自研芯片构建的 Private Cloud Compute（承诺用户数据不落盘、连苹果自身亦无权解密访问），使其在金融、医疗与高净值人群隐私敏感场景中拥有高于纯广告驱动平台（Google、Meta）的信任资产——只要基础大模型走向同质化商品竞争，掌握 <strong>25 亿台高净值终端入口与个人上下文权限</strong> 的苹果，依然是所有模型厂商不得不交保护费的超级收费站。</p>
+<h4 id="112">11.2 但另一方面（反面审视：什么力量能动摇这座堡垒？）</h4>
+<p>芒格曾说：“倒过来想，总是倒过来想——什么能杀死这门生意？”能威胁苹果护城河的绝不是另一部拍照更好的智能手机，而是两股外部力量：
+1. <strong>监管强制“拆墙互通”</strong>：欧盟已通过立法迫使苹果开放第三方应用商店、开放 NFC 芯片给竞争对手钱包并兼容第三方穿戴设备；美国司法部的反垄断诉讼核心诉求同样是拆解“跨设备排他锁定”。虽然用户习惯改变缓慢，但制度性藩篱正在从外围被一砖一瓦撬松。
+2. <strong>下一代原生 AI 硬件或超级代理（Agent）绕过操作系统层</strong>：如果未来 5–10 年，用户日常点餐、打车、购物与信息处理不再需要“解锁手机 → 点开 App → 触发应用内支付”，而是通过全天候随身的轻量化 AI 眼镜/耳机直接调用云端 Agent 完成闭环，那么建立在“触屏 App 分发抽成”与“浏览器默认搜索框”之上的千亿高毛利服务模式将被迫重构。</p>
+<hr />
+<h2 id="7912">四、人与组织：劳资效能、薪酬阶梯、权力交接与长远视野（原则 7–9、12）</h2>
+<h3 id="7">原则 7：该公司的劳资和人事关系是不是很好？</h3>
+<p><strong>评分：★★★★（4/5）</strong></p>
+<h4 id="71">7.1 冠绝全球科技制造业的人均效能与反周期稳岗纪律（正面证据）</h4>
+<ol>
+<li><strong>极致克制的编制扩张与恐怖人效</strong>：根据历年 10-K 披露，苹果全球全职等效员工（FTE）由 FY2021 末的 15.4 万人温和增至 FY2024 末 16.4 万人、FY2025 末 16.6 万人、<strong>FY2026 末约 16.7 万人</strong>（单年员工仅增 <strong>+0.60%</strong>，同期营收大增 +15.06%！）。以此折算，<strong>苹果 FY2026 人均创造营业收入高达 286.73 万美元（约合人民币 2,070 万元），人均创造 GAAP 净利润高达 79.15 万美元（约合人民币 570 万元）</strong>——要知道这 16.7 万员工中还包含了全球约 540 家直营零售店的数万名一线店员！</li>
+<li><strong>硅谷裁员寒冬中的“零全公司大裁员”孤岛</strong>：2022–2025 年间，Meta、Amazon、Alphabet、Microsoft 等硅谷巨头在疫情过度扩招后相继裁员数万人，严重冲击员工安全感；而苹果因疫情期严控招人节奏，成为唯一未发动全集团大比例裁员的超大型科技公司，极大维护了工程师文化凝聚力。</li>
+<li><strong>丰厚的中位数薪酬与普惠股权绑定</strong>：据 2026 DEF 14A（p.62）法定披露，包含全球零售店一线员工在内，苹果 <strong>2025 财年全球中位数员工年度总薪酬高达 139,483 美元</strong>；同时《2022 员工股票计划》将限制性股票单位（RSU）广泛授予研发与零售骨干，FY2026 全年归属的员工 RSU 归属日公允总价值高达 <strong>193 亿美元</strong>（10-K 附注 12），造就了深厚的长期留存金手铐。</li>
+</ol>
+<h4 id="72-ai">7.2 但另一方面（反面审视：零售店工会摩擦与顶尖 AI 天才流失）</h4>
+<ol>
+<li><strong>美国直营零售店工会化博弈升级</strong>：近年美国部分 Apple Store 掀起工会化浪潮；2025–2026 年，苹果宣布关闭马里兰州 Towson Town Center 门店（全美首家成立 IAM 工会并达成集体谈判协议的苹果门店），引发工会向美国国家劳资关系委员会（NLRB）提起不公平劳动实践（ULP）指控，质疑公司在转岗安置上区别对待工会员工，并招致美国国会劳工党团公开联名质询（公司回应称系正常商业租约与门店调整）。</li>
+<li><strong>刚性内部薪酬等级在 AI 抢人大战中失灵</strong>：苹果长期奉行严密的功能型职级薪酬体系，不愿为个别明星科学家打破内部平衡。2025 年 7 月至 12 月，面对 Meta 开出的超 <strong>2 亿美元</strong> 多年期天价薪酬包，苹果选择放弃匹配，导致<strong>基础模型团队总负责人庞若鸣（Ruoming Pang）及多名核心骨干（Mark Lee、Tom Gunter、Bowen Zhang）、AI 搜索项目负责人 Ke Yang（上任仅约一个月）以及人机界面设计掌门人 Alan Dye 相继流向 Meta</strong>（彭博社连续跟踪报道）。核心人才失血直接迫使苹果在 2025 年底重组 AI 领导层并转向外部模型合作。</li>
+</ol>
+<hr />
+<h3 id="8">原则 8：这家公司的高级主管关系好不好？</h3>
+<p><strong>评分：★★★★（4/5）</strong></p>
+<h4 id="81-sec-def-14a">8.1 费雪原著独门检验法：“高管薪酬阶梯测试”（SEC DEF 14A 法定原件复算）</h4>
+<p>费雪在《怎样选择成长股》第八条提出过一条经典的定量试金石：<strong>翻开委托书的高管薪酬表，观察 CEO 与二、三号及核心副手之间的薪酬级差——如果一号人物独揽天价薪酬而副手相去甚远，往往预示着个人独断；如果核心高管层薪酬整齐深厚、彼此差距微小，则印证着高度平等的团队协作文化。</strong></p>
+<p>提取苹果 <strong>2026 年委托书（DEF 14A，p.55，2026-01-08 呈交 SEC）</strong> 法定高管薪酬汇总表及 <strong>2026-09-01 Form 8-K/A</strong> 交接新规，结果如下：</p>
+<p><strong>表 6：苹果核心高管薪酬阶梯与结构拆解（FY2025 法定实际值 &amp; FY2027 新班子目标值）</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>高管姓名与职务</th>
+<th style="text-align: right;">基本年薪（美元）</th>
+<th style="text-align: right;">股票奖励公允值（美元）</th>
+<th style="text-align: right;">非股权现金激励（美元）</th>
+<th style="text-align: right;">其他补偿（美元）</th>
+<th style="text-align: right;"><strong>FY2025 总薪酬（美元）</strong></th>
+<th><strong>占 CEO 倍数 / 费雪阶梯诊断</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tim Cook</strong>（时任 CEO）</td>
+<td style="text-align: right;">3,000,000</td>
+<td style="text-align: right;">57,535,293</td>
+<td style="text-align: right;">12,000,000</td>
+<td style="text-align: right;">1,759,518*</td>
+<td style="text-align: right;"><strong>74,294,811</strong></td>
+<td><strong>1.00x 基准</strong>（员工中位数 $139,483 的 <strong>533 倍</strong>）</td>
+</tr>
+<tr>
+<td><strong>Deirdre O'Brien</strong>（SVP，零售与人力）</td>
+<td style="text-align: right;">1,000,000</td>
+<td style="text-align: right;">22,009,766</td>
+<td style="text-align: right;">4,000,000</td>
+<td style="text-align: right;">37,867</td>
+<td style="text-align: right;"><strong>27,047,633</strong></td>
+<td><strong>0.364x（CEO 为其 2.75 倍）</strong></td>
+</tr>
+<tr>
+<td><strong>Kate Adams</strong>（时任 SVP，总法律顾问）</td>
+<td style="text-align: right;">1,000,000</td>
+<td style="text-align: right;">22,009,766</td>
+<td style="text-align: right;">4,000,000</td>
+<td style="text-align: right;">22,482</td>
+<td style="text-align: right;"><strong>27,032,248</strong></td>
+<td><strong>0.364x（与同级 SVP 分毫不差！）</strong></td>
+</tr>
+<tr>
+<td><strong>Sabih Khan</strong>（SVP，新任 COO）</td>
+<td style="text-align: right;">1,000,000</td>
+<td style="text-align: right;">22,009,766</td>
+<td style="text-align: right;">4,000,000</td>
+<td style="text-align: right;">21,905</td>
+<td style="text-align: right;"><strong>27,031,671</strong></td>
+<td><strong>0.364x（与同级 SVP 分毫不差！）</strong></td>
+</tr>
+<tr>
+<td><strong>Kevan Parekh</strong>（SVP，新任 CFO，首年折算）</td>
+<td style="text-align: right;">891,519</td>
+<td style="text-align: right;">18,433,135</td>
+<td style="text-align: right;">3,120,317</td>
+<td style="text-align: right;">22,338</td>
+<td style="text-align: right;"><strong>22,467,309</strong></td>
+<td>0.302x（2025-01 履新过渡期折算）</td>
+</tr>
+<tr>
+<td><strong>Luca Maestri</strong>（前任 CFO，转岗期）</td>
+<td style="text-align: right;">819,231</td>
+<td style="text-align: right;">13,003,031</td>
+<td style="text-align: right;">1,638,462</td>
+<td style="text-align: right;">22,204</td>
+<td style="text-align: right;"><strong>15,482,928</strong></td>
+<td>0.208x（FY2024 在任时亦为 <strong>27,179,257</strong>）</td>
+</tr>
+<tr>
+<td><em>【FY2027 交接后新设目标结构】</em></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>John Ternus</strong>（新任 CEO，2026-09-01 起）</td>
+<td style="text-align: right;"><strong>3,000,000</strong></td>
+<td style="text-align: right;">目标 <strong>55,000,000</strong></td>
+<td style="text-align: right;">按营收/营业利润考核</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">目标约 <strong>6,400 万+</strong></td>
+<td><strong>75% 股权挂钩标普 500 相对 TSR</strong></td>
+</tr>
+<tr>
+<td><strong>Tim Cook</strong>（转任董事会执行主席）</td>
+<td style="text-align: right;"><strong>2,000,000</strong></td>
+<td style="text-align: right;">目标 <strong>45,000,000</strong></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">目标 <strong>4,700 万+</strong></td>
+<td>50% 股权挂钩相对 TSR，继续辅佐全球政商关系</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>来源：苹果 2026 DEF 14A（p.55, 62）及 2026-09-01 Form 8-K/A 原件。注：Cook 其他补偿主要为董事会强制要求的安保与公务/私人专机费用。</em></p>
+<p><strong>薪酬阶梯揭示的深层组织密码</strong>：
+1. <strong>“一碗水端平到个位数美元”的极致同侪平等</strong>：请看表 6 中三位满年任职的高级副总裁（O'Brien、Adams、Khan）——<strong>基本年薪一分不差全部是 100 万美元，年度目标 RSU 授予额一分不差全部是 2,000 万美元（会计公允值统一为 22,009,766 美元），超额完成营收与营业利润目标后的封顶现金奖金一分不差全部是 400 万美元</strong>！为什么苹果要让管零售人力的、管法务的和管全球供应链的 SVP 拿完全相同的每一分钱？因为苹果没有独立的“iPhone 事业部总经理”或“Mac 事业部总经理”，全公司只有一张合并损益表（One P&amp;L），任何一款产品的成功都必须靠芯片、硬件、软件、运营、零售高管无私协同——<strong>消灭高管之间的部门独立奖金池与薪酬厚薄之分，正是苹果消灭“山头主义与部门墙”的制度根基</strong>。
+2. <strong>CEO 与副手级差温和（2.75 倍）</strong>：时任 CEO 库克的总薪酬仅为同级 SVP 的 <strong>2.75 倍</strong>，远低于标普 500 巨头常见的 4–8 倍级差，完全通过费雪第 8 条的协作检验。</p>
+<h4 id="82">8.2 但另一方面（反面审视：二十年未有之高管大换血与新旧磨合）</h4>
+<ol>
+<li><strong>两年内六大核心权力席位同步更替</strong>：从 2025 年 1 月至 2026 年 9 月，苹果经历了自乔布斯逝世以来最大规模的顶层换届——CFO（Maestri → Parekh）、COO（Jeff Williams 退休 → Sabih Khan）、AI 主管（John Giannandrea 退休 → 前谷歌 Gemini 工程副总裁 Amar Subramanya）、总法律顾问（Kate Adams → 前 Meta 首席法务官 Jennifer Newstead）、工业与人机界面设计主管、直至 <strong>CEO（Tim Cook → John Ternus）</strong>。尽管交接按计划推进，但新空降的外部高管（Subramanya、Newstead）与苹果内部三十年老臣班底之间的文化磨合与权责边界仍需时间检验。</li>
+</ol>
+<hr />
+<h3 id="9">原则 9：这家公司管理阶层的深度够吗？</h3>
+<p><strong>评分：★★★★（4/5）</strong></p>
+<h4 id="91">9.1 全球最大市值企业的教科书级内生接班（正面证据）</h4>
+<p>如果说本仓库在分析腾讯时指出了“马化腾集主席/CEO/唯一执董于一身且无公开接班计划”的 3 星治理软肋，那么苹果在 2026 年则向全球商业界展示了<strong>什么叫提前十年布局的制度化管理梯队</strong>：
+1. <strong>核心业务一号位平均司龄超过 20 年</strong>：
+   - 新任 CEO <strong>John Ternus</strong>（50 岁）：宾夕法尼亚大学机械工程出身，<strong>2001 年加入苹果产品设计团队（司龄 25 年）</strong>，从一线工程师一步步历任 iPad、Mac、AirPods 硬件工程副总裁，亲手主导了 Mac 向 Apple Silicon 的历史性迁移，2021 年升任硬件工程 SVP，2026 年初接管工业设计，2026-04-20 官宣、2026-09-01 正式接棒 CEO 并进入董事会（官宣次日股价即完全收复 -2.52% 的微幅波动并在此后创出历史新高）。
+   - 新任 COO <strong>Sabih Khan</strong>（司龄 <strong>30 年</strong>，1995 年入职）、新任 CFO <strong>Kevan Parekh</strong>（司龄逾 <strong>11 年</strong>）、新晋首席硬件官 <strong>Johny Srouji</strong>（2008 年入职构建苹果芯片帝国，司龄 <strong>18 年</strong>）、软件工程统帅 <strong>Craig Federighi</strong>、互联网服务统帅 <strong>Eddy Cue</strong>（1989 年入职，司龄 <strong>37 年</strong>）、全球营销统帅 <strong>Greg Joswiak</strong>（1986 年入职，司龄 <strong>40 年</strong>）。
+2. <strong>“执行主席 + 新 CEO”双轨护航</strong>：库克卸任 CEO 后转任董事会执行主席（原主席 Art Levinson 改任首席独立董事），继续发挥其在华盛顿、布鲁塞尔与北京之间无可替代的全球地缘政商斡旋能力，让工程师出身的 Ternus 得以专注产品与技术路线。</p>
+<h4 id="92">9.2 但另一方面（反面审视：能力基因偏科与渐进主义惯性）</h4>
+<ol>
+<li><strong>“硬件与供应链巨人、原生 AI 外援补课”的梯队结构偏科</strong>：审视苹果内生培养出的接班梯队（Ternus 机械与硬件工程、Khan 供应链运营、Srouji 硅芯片、Parekh 财务），苹果内部极其擅长培养世界顶级的硬件工程师与供应链大师，却<strong>未能在内部培养出能够打赢大模型战争的原生 AI 领军者</strong>——以至于在 Giannandrea 退休后，不得不打破“绝少外部空降高管”的传统，从谷歌挖来 Amar Subramanya 救火，并租用谷歌 Gemini 模型。</li>
+<li><strong>高管个人持股比例极低，制度激励偏向稳健守成</strong>：后文原则 15 将详述，Ternus 个人存量持股仅约 2,090 万美元，而每年新授目标股权高达 5,500 万美元（75% 挂钩标普 500 相对 TSR）。这种职业经理人激励结构决定了新任 CEO 最理性的策略是“保毛利、稳换机、渐进改良”，而非冒着短期利润下滑风险去发动颠覆自身 App Store 商业模式的激进革命。</li>
+</ol>
+<hr />
+<h3 id="12">原则 12：这家公司有没有短期或者长期的盈余展望？</h3>
+<p><strong>评分：★★★★（4/5）</strong></p>
+<h4 id="121">12.1 十年磨一剑的工程耐心与现金流定力（正面证据）</h4>
+<ol>
+<li><strong>在底层技术主权上绝不算短期小账</strong>：2008 年乔布斯收购 PA Semi 时外界不解手机厂为何自己做 CPU；2019 年库克斥资 10 亿美元接盘英特尔亏损累累的手机基带团队时，市场嘲笑其面对高通专利墙徒劳无功——苹果默默承受了整整六至七年的纯研发投入期，终于在 2025–2026 年拿出了商用的 C1/C2 基带与首发 2nm 的 A20 Pro，为未来十年的毛利率自主权打下地基。</li>
+<li><strong>在 2024–2026 年 AI 资本狂热中展现出极强的财务理性</strong>：当华尔街一度施压苹果为何不像同行那样每年狂买五百亿美元英伟达 GPU 时，苹果没有为了迎合短期市场叙事去烧钱建通用公有云，而是聚焦端侧算力与按需租用外部算力，使股东免于承受千亿美元短折旧周期重资产的回报不确定性；同样，当意识到自动驾驶汽车长期缺乏合理盈利前景时，果断砍掉十年沉没成本而不搞面子工程。</li>
+</ol>
+<h4 id="122">12.2 但另一方面（反面审视）</h4>
+<ol>
+<li><strong>在生成式 AI 范式切换初期曾犯下“画饼抢跑”的短视失误</strong>：2024 年 6 月 WWDC 大会上，为平息资本市场对苹果 AI 落后的质疑，管理层罕见地在底层架构尚未跑通的情况下提前演示并承诺了跨应用操控的“新 Siri”，结果导致长达两年的跳票、虚假宣传集体诉讼与品牌信誉折损。</li>
+<li><strong>估值极高位下的机械式巨额回购值得商榷</strong>：巴菲特在伯克希尔股东信中反复强调：“回购只有在股价低于内在价值时才增厚留存股东利益；在过高价格回购则是把留存股东的财富转移给卖出者。”苹果在 2025–2026 年股价处于 250–350+ 美元（33–40 倍 PE，十年估值最贵分位）区间时，依然每年机械耗资 <strong>860–910 亿美元</strong> 回购股票（2026 年 4 月再批 1,000 亿美元新额度），在资本配置的估值择时纪律上明显侧重于维持短期 EPS 增速平滑，而非长期内在价值最大化。</li>
+</ol>
+<hr />
+<h2 id="1315">五、股本注销丰碑、披露对称性与受托人诚信审计（原则 13–15）</h2>
+<h3 id="13">原则 13：在可预见的将来，这家公司是否会大量发行股票，获取足够的资金，且公司现有股东会不会因此利益受损？</h3>
+<p><strong>评分：★★★★★（5/5）</strong></p>
+<h4 id="131">13.1 人类证券史上最壮观的注销式缩股工程（正面证据）</h4>
+<p>在“是否会发股稀释现有股东”这一条上，苹果不仅是零增发融资的满分答卷，更是过去十四年全球资本市场最大的“股本粉碎机”：
+- 自 2012 年启动资本返还计划至 FY2026 末，苹果累计通过公开市场与加速股份回购（ASR）耗资已突破 <strong>9,000 亿美元</strong>，将拆股调整后的总股本从约 <strong>265 亿股</strong> 一路注销至 <strong>145.32 亿股</strong>（累计消灭了逾 <strong>45% 的股份</strong>！）。
+- <strong>近三年法定普通股本精确对账（10-K 附注 11 &amp; 股东权益表，p.35, 49）</strong>：</p>
+<p><strong>表 7：苹果 FY2024–FY2026 普通股本增减与回购缩股精确对账表</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>财年</th>
+<th style="text-align: right;">期初已发行股本（千股）</th>
+<th style="text-align: right;">员工股权激励净发股*（千股）</th>
+<th style="text-align: right;">回购并注销股数（千股）</th>
+<th style="text-align: right;">期末已发行股本（千股）</th>
+<th style="text-align: right;"><strong>全年净缩股率</strong></th>
+<th style="text-align: right;">现金流表回购支出</th>
+<th style="text-align: right;"><strong>折算回购均价</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>FY2024</strong></td>
+<td style="text-align: right;">15,550,061</td>
+<td style="text-align: right;">+66,097</td>
+<td style="text-align: right;">-499,372</td>
+<td style="text-align: right;"><strong>15,116,786</strong></td>
+<td style="text-align: right;"><strong>-2.79%</strong></td>
+<td style="text-align: right;">949.49 亿美元</td>
+<td style="text-align: right;">~190.1 美元</td>
+</tr>
+<tr>
+<td><strong>FY2025</strong></td>
+<td style="text-align: right;">15,116,786</td>
+<td style="text-align: right;">+58,146</td>
+<td style="text-align: right;">-401,672</td>
+<td style="text-align: right;"><strong>14,773,260</strong></td>
+<td style="text-align: right;"><strong>-2.27%</strong></td>
+<td style="text-align: right;">907.11 亿美元</td>
+<td style="text-align: right;">~225.8 美元</td>
+</tr>
+<tr>
+<td><strong>FY2026</strong></td>
+<td style="text-align: right;">14,773,260</td>
+<td style="text-align: right;">+55,698</td>
+<td style="text-align: right;">-296,699</td>
+<td style="text-align: right;"><strong>14,532,259</strong></td>
+<td style="text-align: right;"><strong>-1.63%</strong></td>
+<td style="text-align: right;">863.90 亿美元</td>
+<td style="text-align: right;"><strong>~291.2 美元</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>来源：苹果 FY2026 Form 10-K 附注 11（p.49）及现金流量表（p.36）。注：① 员工净发股已扣除苹果用现金代扣员工个税并直接注销的股份（FY26 代扣税款现金流出达 </em><em>67.93 亿美元</em><em>）；② 截至 2026-10-23（10-K 封面日）已发行股本进一步微降至 </em><em>14,532,182 千股</em><em>；③ 截至 FY2026 末存量未归属 RSU 余额为 </em><em>1.4241 亿股</em><em>（仅占已发行股本的 </em><em>0.98%</em><em>，潜在稀释极低）。</em></p>
+<ul>
+<li><strong>固若金汤的资产负债表与顶级发债能力</strong>：截至 2026-09-26，苹果拥有现金及有价证券 <strong>1,369.35 亿美元</strong>，扣除账面有息债务 <strong>801.11 亿美元</strong>后坐拥 <strong>568.24 亿美元净现金</strong>（较 FY25 末的 337.63 亿美元净现金大幅回升 +230.61 亿美元，即使再扣除 143.68 亿美元租赁负债，扩展净现金仍达 <strong>424.56 亿美元</strong>）。2026 年 11 月 9 日，苹果刚刚以 4.650%–5.350% 的低息顺利发行 <strong>75.0 亿美元</strong>各期限票据（Form 8-K）。在任何可预见情景下，苹果都绝无可能通过增发股票稀释股东。</li>
+</ul>
+<h4 id="132">13.2 但另一方面（满分之下的关键数学警示：分母缩股引擎已衰减逾六成！）</h4>
+<p>审视表 7 最后三列，投资者必须看清一个冷酷的算术事实：
+- FY2017–FY2026 九年间，苹果净利润年复合增速为 <strong>11.82%</strong>，而稀释 EPS 年复合增速之所以能达到靓丽的 <strong>16.34%</strong>，其中每年 <strong>+4.52 个百分点</strong>完全来自股本缩减（年化 <code>-3.87%</code>）！
+- 然而，随着市值膨胀至 <strong>5.10 万亿美元（351.19 美元/股）</strong>，同样每年投入 <strong>860–900 亿美元</strong> 巨资回购，FY2026 买回的股数已从两年前的近 5.0 亿股锐减至 <strong>2.97 亿股</strong>，扣除员工 RSU 归属净发股后，<strong>全年净缩股率已从早年的 4.4% 一路滑坡至 FY24 的 -2.79% → FY25 的 -2.27% → FY26 的 -1.63%</strong>！
+- 若按当前 <strong>351.19 美元</strong> 股价静态测算，864 亿美元仅能回购约 <strong>2.46 亿股</strong>，扣除约 0.56 亿股员工归属发股（外加 68 亿美元现金代扣税流出）后，<strong>未来的年化净缩股率将进一步萎缩至 ~1.30%/年</strong>。过去十年支撑苹果 EPS 显著跑赢净利润的“回购分母魔术”，在 5 万亿美元体量面前已被高股价自然封印。</p>
+<hr />
+<h3 id="14_1">原则 14：管理层是否在信息披露上有所隐瞒，报喜不报忧，有问题时三缄其口？</h3>
+<p><strong>评分：★★★（3/5）</strong></p>
+<h4 id="141">14.1 法定财务报告严谨克制（正面证据）</h4>
+<p>在 SEC 法定报表层面，苹果管理层保持了极高的专业度：从不用花哨的调整后指标掩盖费用；在 FY2026 财报中主动剥离说明了关税退税对毛利率和 EPS（Q4 +$0.05）的一次性贡献，并在 10-K 中正面提示存储芯片涨价对毛利率的下行冲击；在 2025 年春季确认新 Siri 无法按时高质交付时，罕见发表声明承认延期并改组工程汇报线。</p>
+<h4 id="142-3">14.2 但另一方面（扣分至 3 星的核心依据：教科书级的费雪“蛤蜊效应”）</h4>
+<p>费雪在第 14 条专门批评一种现象：<em>“当业务顺风顺水时管理层对某项指标侃侃而谈，一旦该指标遭遇麻烦或停滞，就立刻像蛤蜊一样闭口不谈（clam up）。”</em> 回顾苹果的信息披露史，恰恰存在三处高度典型的“蛤蜊化”操作：
+1. <strong>硬件销量见顶即永久关闭台数披露</strong>：2007–2018 年 iPhone 高速增长期，苹果每季财报最醒目的位置都列示 iPhone、iPad、Mac 的精确出货台数；2018 年 11 月（FY19Q1 假日季销量下滑前夕），管理层突然宣布“单位销量不再反映业务实力”，自此<strong>永久停止披露所有硬件产品的季度与年度销量及平均售价（ASP）</strong>。
+2. <strong>长期取消正式的量化业绩指引区间</strong>：自 2020 年疫情爆发取消季度量化营收与毛利率区间指引（Guidance）后，即便全球供应链早已恢复常态逾四年，苹果至今仍未恢复早年那种透明的书面量化区间指引，仅在电话会上由 CFO 口头给出模糊的定性或大致百分比描述。
+3. <strong>对失利产品与核心监管敞口高度沉默</strong>：对于耗资百亿美元关停的造车项目、出货远低预期的 Vision Pro、iPhone Air 砍单，以及占净利润逾一成的 Google 搜索分成具体金额与新 Siri 调用 Gemini 的商业条款，官方在财报与公开场合均采取极严格的公关封锁，外部投资者几乎完全依赖供应链泄密与法庭反垄断证词拼凑真相。</p>
+<hr />
+<h3 id="15_1">原则 15：这家公司的管理层的诚信正直态度是否毋庸置疑？</h3>
+<p><strong>评分：★★★★（4/5）</strong></p>
+<h4 id="151-1">15.1 受托人资本回报记录与“1 美元留存收益测试”（正面证据）</h4>
+<ol>
+<li><strong>同股同权、零掏空、超万亿美元真金白银回馈普通股股东</strong>：苹果全部普通股均为一股一票（无双层投票权架构），无控股家族关联交易。过去十年（FY2017–FY2026），苹果累计创造 GAAP 净利润 <strong>8,499.48 亿美元</strong>、累计创造表观自由现金流 <strong>8,957.66 亿美元</strong>，同期通过股票回购（<strong>7,698.67 亿美元</strong>）与现金分红（<strong>1,453.90 亿美元</strong>，连续 14 年每年上调每股股息）合计向全体股东直接返还现金高达 <strong>9,152.57 亿美元</strong>——相当于把赚到的每一分自由现金流外加温和债务杠杆红利，100% 无损交还到了股东手中！同期市值由 FY2017 末的约 0.80 万亿美元增长至 <strong>5.10 万亿美元</strong>，完美通过巴菲特“1 美元测试”。</li>
+<li><strong>高管股权激励与股东相对回报硬挂钩</strong>：新任 CEO Ternus 的年度股权激励中高达 <strong>75%</strong> 为挂钩苹果相对标普 500 成分股股东总回报（Relative TSR）的绩效 RSU（需达到标普 500 第 85 分位方可获最高倍数归属，若排名垫底则归零）；2026 年 2 月 24 日股东周年大会上，高管薪酬咨询投票获 <strong>91.40%</strong>（83.04 亿股赞成 vs 7.82 亿股反对）压倒性通过。</li>
+</ol>
+<h4 id="152">15.2 但另一方面（严格受托治理审计下的三项扣分点）</h4>
+<ol>
+<li><strong>纯职业经理人“极低底仓持股（Low Skin in the Game）”结构</strong>：据 2026 DEF 14A（p.81，截至 2026-01-02）与 SEC Form 4 原件，<strong>苹果全体 12 名现任董事及高管合计实益持股仅为 907.98 万股，占 145.32 亿总股本的比例低至 0.062%</strong>！其中持股最多的是任职 26 年的前主席 Art Levinson（412.67 万股），Tim Cook 持有约 323.8–328.0 万股（约 11.4 亿美元），COO Sabih Khan 持有约 107.4–115.2 万股，而<strong>新任掌门人 CEO John Ternus 最新持股仅约 5.96 万股（市值约 2,093 万美元，甚至不到其一年目标薪酬的三分之一，且 2026 年 10 月归属后常规卖出了约 846 万美元）</strong>，新任 CFO Kevan Parekh 持股更是仅有约 0.88–1.34 万股。与腾讯马化腾持股 8.85%（约 2,777 亿港元）零减持零领期权相比，苹果管理层本质上是<strong>高度职业化但几乎不承担存量资产下行痛感的受薪精英</strong>。</li>
+<li><strong>捍卫“苹果税”过程中的司法诚信争议</strong>：在 Epic Games 诉苹果案执行阶段，美国联邦地区法官于 2025 年 4 月罕见作出严厉裁决，认定苹果故意设计繁琐警告弹窗并对外链交易征收 27% 佣金的行为系蓄意规避法庭禁令（民事藐视法庭），甚至将一名苹果财务副总裁关于费率决策过程的证词争议移交联邦检察官审查（第九巡回法院后虽发回重审全面禁佣范围，但维持了对苹果违规行为的核心批评）。这种在商业既得利益面前试探司法底线的做法，给公司受托声誉蒙上了一层阴影。</li>
+<li><strong>资深独立董事超长服役引发机构异议</strong>：首席独立董事 Art Levinson 自 2000 年进入苹果董事会已连任长达 <strong>26 年</strong>，Andrea Jung 自 2008 年任职亦达 <strong>18 年</strong>。在 2026 年 2 月股东周年大会上（Form 8-K），Levinson 连任议案遭遇高达 <strong>8.223 亿股反对票（占赞成与反对有效票的 9.02%）</strong>，显著高于其他年轻董事不足 0.5%–1.3% 的反对率。</li>
+</ol>
+<hr />
+<h2 id="35119">六、费雪终章：买进时机、伯克希尔减持解码与 351.19 美元完整估值闭环</h2>
+<h3 id="61-75">6.1 费雪“买进/卖出准则”、伯克希尔减持 75% 解码与历史估值镜像</h3>
+<p>在《怎样选择成长股》第四章与第七章中，费雪给出了两个穿越半个世纪的深刻洞见：
+1. <strong>费雪论“何时不买卓越公司”</strong>：费雪明确警告，即便是一家完全符合 15 条原则的一流成长股，如果华尔街机构已形成高度狂热共识、将其市盈率推升至透支未来多年增长的极值水平，此时买入也将在未来数年承受惨重的估值回归平庸回报。
+2. <strong>解码巴菲特 / 伯克希尔减持 75% 苹果仓位的底层算术</strong>：
+   - 2016–2018 年巴菲特建仓苹果时，苹果扣除账面巨额净现金后的核心业务市盈率仅为 <strong>10–14 倍</strong>，自由现金流收益率高达 <strong>7%–9%</strong>，且每年还能以低价注销 4%–5% 的总股本；
+   - 而在 2024 年初至 2025 年底，伯克希尔将苹果持仓从约 9.05 亿股果断砍掉约 <strong>75%</strong> 至约 2.28 亿股（跌出苹果 2026 DEF 14A 的 5% 大股东名册）。巴菲特高度赞誉库克的经营成就，但身体力行地兑现了估值纪律：<strong>当苹果从“12 倍 PE + 年化 4.5% 缩股的超级印钞机”变成“39 倍 PE + 2.40% 真实股东现金收益率 + 1.3% 缩股的类超长期低息债券”时，安全边际已彻底逆转</strong>。
+3. <strong>最值得警惕的两大美股历史镜像</strong>：
+   - <strong>1998 年的可口可乐（KO）</strong>：全球无可争议的头号品牌护城河，费雪质地接近满分，但因市场给予 <strong>45–50 倍 PE</strong> 的“确定性避风港溢价”，尽管此后十余年可口可乐每股收益持续稳步增长，其股价却经历了整整 <strong>12 年不涨</strong> 的漫长消化期。
+   - <strong>2000–2013 年的微软（MSFT）</strong>：Windows 与 Office 垄断利润坚不可摧，但遭遇美国司法部反垄断缠斗、错失移动互联网首发入口，叠加市盈率从 50–60 倍压缩至 10–12 倍，导致“业绩翻倍、股价横盘十三年”。今日身处 <strong>39.11 倍 PE + 司法部/欧盟反垄断围剿 + AI 入口代际切换</strong> 三重交汇点的苹果，与这两段历史具有极高的结构同构性。</p>
+<h3 id="62-owner-fcf">6.2 真实股东可分配自由现金流（Owner FCF）精确还原桥接</h3>
+<p>在进入折现模型前，必须修正华尔街最常见的现金流高估偏差——<strong>把加回了百亿级股份酬金（SBC）的表观 FCF 当作可全额分给老股东的自由现金</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>FY2026 现金流还原步骤（截至 2026-09-26）</th>
+<th style="text-align: right;">金额（亿美元）</th>
+<th style="text-align: right;">占总市值（51,035.57 亿）收益率</th>
+<th>审计口径说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 经营活动产生的现金流量净额（OCF）</td>
+<td style="text-align: right;"><strong>1,450.97</strong></td>
+<td style="text-align: right;">2.84%</td>
+<td>含一次性关税退税现金流入，且加回了非现金 SBC</td>
+</tr>
+<tr>
+<td>2. 减：购建物业、厂房及设备（PP&amp;E CapEx）</td>
+<td style="text-align: right;">(90.41)</td>
+<td style="text-align: right;">—</td>
+<td>表内资本开支仅占收入 1.89%（未含非现金无形资产添置）</td>
+</tr>
+<tr>
+<td><strong>= 公司表观自由现金流（GAAP FCF）</strong></td>
+<td style="text-align: right;"><strong>1,360.56</strong></td>
+<td style="text-align: right;"><strong>2.67%（37.51x）</strong></td>
+<td>常见财经终端直接引用的口径</td>
+</tr>
+<tr>
+<td>3. 减：利润表股份酬金费用（Pre-tax SBC）</td>
+<td style="text-align: right;"><strong>(137.89)</strong></td>
+<td style="text-align: right;">—</td>
+<td>维持核心研发与高管团队不流失的真实经济成本（另注：FY26 归属 RSU 市场公允值达 193 亿，其中现金代扣税直接流出 67.93 亿）</td>
+</tr>
+<tr>
+<td><strong>= 真实股东可分配自由现金流（Owner FCF）</strong></td>
+<td style="text-align: right;"><strong>1,222.67</strong></td>
+<td style="text-align: right;"><strong>2.40%（41.74x）</strong></td>
+<td><strong>本报告 DCF 与反向估值核心锚点（与 GAAP 净利 1,321.75 亿高度匹配）</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><em>注：若进一步剔除 FY2026 一次性关税退税顺风及换机大年脉冲（约 60–80 亿美元税后影响），苹果跨周期常态化起始 Owner FCF 中枢约为 </em><em>1,140–1,160 亿美元</em><em>。以下为保持最大客观宽容度，仍直接采用未下调的 FY2026 峰值 </em><em>1,222.67 亿美元</em><em> 作为折现起点，检验现价是否即便在峰值起点上依然透支。</em></p>
+<h3 id="63-dcf-dcf-3">6.3 反向 DCF、三情景 DCF 与 3 年期倍数法完整估值闭环</h3>
+<h4 id="dcf-35119">一、反向 DCF 定价底牌：351.19 美元究竟要求苹果未来十年跑多快？</h4>
+<p>以 <strong>51,035.57 亿美元</strong> 总市值为目标值，设定十年显式增长期后进入 <strong>g = 3.0%</strong> 永续增长（与全球名义 GDP 长期增速上限对齐；不重复加计已产生利息收益的 568 亿美元账面净现金），二分法精确反推现价隐含的<strong>未来十年年化复合增速（10Y CAGR）</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>起始现金流口径</th>
+<th style="text-align: right;">股权必要回报率 <strong>r = 8.0%</strong></th>
+<th style="text-align: right;">股权必要回报率 <strong>r = 9.0%</strong></th>
+<th style="text-align: right;">股权必要回报率 <strong>r = 10.0%</strong></th>
+<th>历史实际基准对照（FY2021–FY2026 五年 CAGR）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>真实股东现金 Owner FCF（1,222.67 亿美元）</strong></td>
+<td style="text-align: right;"><strong>11.95% / 年</strong></td>
+<td style="text-align: right;"><strong>14.63% / 年</strong></td>
+<td style="text-align: right;"><strong>17.07% / 年</strong></td>
+<td>实际五年营收 CAGR <strong>5.53%</strong>、净利润 <strong>6.90%</strong>、Owner FCF <strong>7.53%</strong></td>
+</tr>
+<tr>
+<td>表观 GAAP FCF（1,360.56 亿美元，宽松口径）</td>
+<td style="text-align: right;">10.58% / 年</td>
+<td style="text-align: right;">13.23% / 年</td>
+<td style="text-align: right;">15.62% / 年</td>
+<td>实际五年表观 FCF CAGR <strong>7.92%</strong>（FY21–FY25 四年仅 <strong>1.53%</strong>）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>反向估值一针见血的定量结论</strong>：
+要在当前 <strong>351.19 美元</strong> 买入苹果并获得哪怕 <strong>9.0%</strong> 的正常股权年化回报，苹果必须在已经高达 4,788 亿美元营收、1,223 亿美元真实股东现金的巅峰基数上，<strong>连续十年每年复合增长 14.63%</strong>（十年后年度 Owner FCF 需高达 <strong>4,788 亿美元</strong>，相当于今天整个苹果公司的全部营业收入变成纯现金利润！）——在智能手机渗透率饱和与监管收紧的物理世界里，这一隐含假设极难成立。</p>
+<h4 id="owner-fcf">二、Owner FCF 十年期三情景折现与敏感性矩阵（每股价值，美元）</h4>
+<p>基于 145.3218 亿股最新股本与 <strong>1,222.67 亿美元</strong> 起始 Owner FCF：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>情景设定</th>
+<th style="text-align: right;">未来 10 年 Owner FCF 年增速</th>
+<th style="text-align: right;">股权折现率 r</th>
+<th style="text-align: right;">永续增速 g</th>
+<th style="text-align: right;">折现股权总价值</th>
+<th style="text-align: right;"><strong>模型每股内在价值</strong></th>
+<th style="text-align: right;"><strong>较现价 351.19 美元偏离</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>悲观情景</strong>（换机回落 + Google TAC/商店受损）</td>
+<td style="text-align: right;"><strong>3.5%</strong></td>
+<td style="text-align: right;">10.0%</td>
+<td style="text-align: right;">2.5%</td>
+<td style="text-align: right;">17,968.3 亿美元</td>
+<td style="text-align: right;"><strong>123.64 美元</strong></td>
+<td style="text-align: right;"><strong>-64.79%</strong></td>
+</tr>
+<tr>
+<td><strong>基准情景</strong>（常态温和复利，匹配过去五年实绩）</td>
+<td style="text-align: right;"><strong>7.0%</strong></td>
+<td style="text-align: right;">9.0%</td>
+<td style="text-align: right;">3.0%</td>
+<td style="text-align: right;">28,499.2 亿美元</td>
+<td style="text-align: right;"><strong>196.11 美元</strong></td>
+<td style="text-align: right;"><strong>-44.16%</strong></td>
+</tr>
+<tr>
+<td><strong>乐观情景</strong>（折叠屏 + AI 超级周期连续十年高增）</td>
+<td style="text-align: right;"><strong>11.0%</strong></td>
+<td style="text-align: right;">8.5%</td>
+<td style="text-align: right;">3.5%</td>
+<td style="text-align: right;">45,672.6 亿美元</td>
+<td style="text-align: right;"><strong>314.29 美元</strong></td>
+<td style="text-align: right;"><strong>-10.51%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>固定基准增长路径（未来十年 Owner FCF 年增 7.0%）下的 r × g 敏感性矩阵（美元/股）：</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>股权折现率 r \ 永续增速 g</th>
+<th style="text-align: right;">g = 2.0%</th>
+<th style="text-align: right;">g = 3.0%</th>
+<th style="text-align: right;">g = 4.0%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>r = 8.0%</strong></td>
+<td style="text-align: right;">210.29 美元</td>
+<td style="text-align: right;"><strong>237.89 美元</strong></td>
+<td style="text-align: right;">279.29 美元</td>
+</tr>
+<tr>
+<td><strong>r = 9.0%</strong></td>
+<td style="text-align: right;">177.97 美元</td>
+<td style="text-align: right;"><strong>196.11 美元</strong></td>
+<td style="text-align: right;">221.51 美元</td>
+</tr>
+<tr>
+<td><strong>r = 10.0%</strong></td>
+<td style="text-align: right;">153.85 美元</td>
+<td style="text-align: right;">166.39 美元</td>
+<td style="text-align: right;">183.10 美元</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="3-eps-toolsfinancial_rigorpy">三、3 年期 EPS × 目标市盈率三情景检验（<code>tools/financial_rigor.py</code> 精确验算）</h4>
+<p>为交叉验证 DCF 结论，以 FY2026 稀释 EPS <strong>8.98 美元</strong> 为基数推演未来 3 年（至 FY2029）股价赔率分布：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>情景</th>
+<th style="text-align: right;">未来 3 年 EPS 年增速</th>
+<th style="text-align: right;">3 年后目标 EPS</th>
+<th style="text-align: right;">3 年后目标市盈率</th>
+<th style="text-align: right;"><strong>3 年后目标股价</strong></th>
+<th style="text-align: right;"><strong>相对现价总涨跌幅</strong></th>
+<th>对应假设逻辑</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>乐观（Bull）</strong></td>
+<td style="text-align: right;"><strong>12.0%</strong></td>
+<td style="text-align: right;">12.62 美元</td>
+<td style="text-align: right;"><strong>32 倍</strong></td>
+<td style="text-align: right;"><strong>403.7 美元</strong></td>
+<td style="text-align: right;"><strong>+15.0%</strong>（年化 ~4.8%）</td>
+<td>AI 与折叠屏维持高增长，估值仅温和回落至 32x</td>
+</tr>
+<tr>
+<td><strong>中性（Base）</strong></td>
+<td style="text-align: right;"><strong>8.0%</strong></td>
+<td style="text-align: right;">11.31 美元</td>
+<td style="text-align: right;"><strong>27 倍</strong></td>
+<td style="text-align: right;"><strong>305.4 美元</strong></td>
+<td style="text-align: right;"><strong>-13.0%</strong></td>
+<td>收入增 6%–6.5% + 净缩股 ~1.5%，估值回归十年中位数（~27x）</td>
+</tr>
+<tr>
+<td><strong>悲观（Bear）</strong></td>
+<td style="text-align: right;"><strong>3.0%</strong></td>
+<td style="text-align: right;">9.81 美元</td>
+<td style="text-align: right;"><strong>19 倍</strong></td>
+<td style="text-align: right;"><strong>186.4 美元</strong></td>
+<td style="text-align: right;"><strong>-46.9%</strong></td>
+<td>换机透支 + Google TAC 上诉败诉或存储压毛利，估值回落至 19x</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>估值闭环与实操价格带结论</strong>：
+无论是 10 年期严苛 DCF 还是 3 年期相对倍数法，均指向同一客观结论——<strong>在 351.19 美元（39.11 倍 PE）位置，苹果呈现出显著的“向上空间逼仄（乐观三年仅 +15%）、向下估值回归敞口巨大（中性 -13%、基准 DCF -44%）”的负向不对称赔率</strong>：
+- <strong>300 美元以上（PE &gt; 33.4x，Owner FCF 收益率 &lt; 2.8%）</strong>：<strong>观望/不追高区</strong>。空仓者坚决不建仓；超低成本长期老股东若考虑高昂资本利得税摩擦可底仓持有，但不宜再将苹果作为组合超配进攻仓位。
+- <strong>240–280 美元区间（对应 FY27E PE 约 24–27 倍，接近十年估值中枢与 r=8% 合理价值上沿）</strong>：<strong>合理定价观察区</strong>。消除了当前避风港泡沫溢价，可获取与公司内生增速匹配的约 8%/年稳健回报。
+- <strong>195–225 美元以下（Owner FCF 收益率回升至 3.8%–4.3%+，PE 回落至 20–23 倍）</strong>：<strong>具备安全边际的费雪击球建仓区</strong>。唯有当周期回落或反垄断恐慌砸出这一黄金坑时，“62 分顶级好公司”才会重新与“好价格”合体。</p>
+<hr />
+<h3 id="64-scuttlebutt-6">6.4 补齐费雪“闲聊法（Scuttlebutt）”的草根调研清单与 6 大量化红绿灯</h3>
+<h4 id="_2">一、供实盘决策前执行的“闲聊法”一手核查单</h4>
+<ol>
+<li><strong>访谈果链折叠屏与存储供应链工程师（三星显示/精密铰链厂/存储模组商）</strong>：核实 iPhone Duo 折叠屏在首销脉冲后的真实返修率、折痕口碑与 2027 年排产订单斜率，以及 104.47 亿美元战略锁货库存消耗完后 FY27H2 的真实存储拿货涨价幅度。</li>
+<li><strong>访谈欧美及日本头部手游/订阅 App 开发者</strong>：核实欧盟 2026-10-01 DMA 新费率与日本新规生效后，实际将用户引导至外链支付或第三方商店的真实转化比例（区分“口头抱怨苹果税”与“用户真实迁移摩擦”）。</li>
+<li><strong>追踪普通消费者对新 Siri（Gemini 底座）的留存使用频次</strong>：核实 2026 年 9 月测试上线的新 Siri 究竟沦为偶尔尝鲜的玩具，还是真正接管了跨 App 操作高频入口？中国内地版 Apple Intelligence 合规合作方落地后的真实体验差异如何？</li>
+<li><strong>访谈苹果内部芯片与 AI 基础设施工程师</strong>：核实 Amar Subramanya 接手 AI 团队并引入外部高薪机制后，核心大模型人才流向 Meta/OpenAI 的失血趋势是否已经止住？</li>
+</ol>
+<h4 id="48-6">二、未来 4–8 个季度逐季复核的 6 项硬核红绿灯</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>监测维度</th>
+<th>对应费雪原则</th>
+<th>🟢 逻辑强化信号（支持上调盈利预期）</th>
+<th>🔴 逻辑证伪红线（触发基本面降级或卖出）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. 高基数下的换机持续性</strong></td>
+<td>原则 1、2</td>
+<td>FY2027 在 FY26 +21% 高基数上 iPhone 收入仍维持 <strong>+6%–8% 以上</strong>正增长，折叠屏 Duo 顺利放量拉升 ASP</td>
+<td>积压需求透支后 iPhone 连续两季同比转负，且大中华区重回负增长通道</td>
+</tr>
+<tr>
+<td><strong>2. 剔退税后的真实产品毛利率</strong></td>
+<td>原则 5、6</td>
+<td>消化存储芯片涨价与关税退税基数退坡后，产品毛利率稳守 <strong>38.0%+</strong>、综合毛利率稳守 <strong>47.5%+</strong></td>
+<td>存储涨价失控或降价促销导致产品毛利率跌破 <strong>36.0%</strong>，综合毛利率向 45% 以下滑落</td>
+</tr>
+<tr>
+<td><strong>3. Google TAC 与商店反垄断终裁</strong></td>
+<td>原则 6、11</td>
+<td>哥伦比亚特区巡回法院驳回司法部禁止付款上诉，最高法院在 Epic 案（25-1311）给出温和裁决，服务收入维持 <strong>+12%+</strong></td>
+<td>上诉法院判决禁止 Google 向苹果支付默认搜索分成（直接冲击约 12%–13% 净利润），或服务增速跌破 <strong>8%</strong></td>
+</tr>
+<tr>
+<td><strong>4. 研发与许可无形资产转化率</strong></td>
+<td>原则 3、10</td>
+<td>458 亿美元级研发与新增许可无形资产驱动可量化的 AI 订阅/分发新增量，R&amp;D 占收入比在 9.5% 附近见顶企稳</td>
+<td>R&amp;D 费率突破 <strong>11%+</strong> 且无形资产摊销突破 70 亿美元，而新 Siri 使用率低迷、AI 沦为纯防御性成本黑洞</td>
+</tr>
+<tr>
+<td><strong>5. 资本配置与回购择时纪律</strong></td>
+<td>原则 12、13</td>
+<td>股价回调至合理区间时加大 ASR 回购力度提高缩股效率，保持净现金与健康信用利差</td>
+<td>在 40 倍 PE 极值区举借高息新债激进回购，或动用数百亿美元现金高溢价盲目并购亏损 AI 初创公司制造巨额商誉</td>
+</tr>
+<tr>
+<td><strong>6. John Ternus 新班子稳定性</strong></td>
+<td>原则 8、9</td>
+<td>Craig Federighi、Johny Srouji、Eddy Cue 等核心老将稳定留任配合 Ternus，新品发布重回零跳票节奏</td>
+<td>后库克时代出现核心 SVP（如芯片 Srouji 或软件 Federighi）突发离职，或重磅新品再次出现数年跳票</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="_3">附录：程序化数据验算记录、信息缺口声明与分层信源</h2>
+<h3 id="afinancial_rigorpy-decimal">附录 A：<code>financial_rigor.py</code> 与 Decimal 精确验算记录</h3>
+<ol>
+<li><strong>市值零误差校验</strong>（<code>tools/financial_rigor.py verify-market-cap</code>）：
+   - 输入：<code>price = 351.19 USD</code>，<code>shares = 14,532,182,000</code>，<code>reported = 5,103,556,996,580 USD</code>
+   - 输出：精确计算市值 <code>5.1036 万亿美元</code>（<code>51,035.57 亿美元</code>），与双源行情系统报告值<strong>偏差 0.00% ✅</strong>。</li>
+<li><strong>估值指标精确校验</strong>（<code>tools/financial_rigor.py verify-valuation</code>）：
+   - <code>PE (FY2026 Diluted EPS $8.98)</code>：<code>351.19 ÷ 8.98 = 39.11 倍</code>（盈利收益率 <code>2.56%</code>）✅；
+   - <code>PB (FY2026 BVPS $7.7134)</code>：<code>351.19 ÷ 7.7134 = 45.53 倍</code>，账面 <code>ROE = 116.42%</code> ✅；
+   - <code>P/FCF</code>：<code>51,035.57 ÷ 1,360.56 = 37.51 倍</code>（<code>2.67%</code>）；<code>P/Owner FCF</code>：<code>51,035.57 ÷ 1,222.67 = 41.74 倍</code>（<code>2.40%</code>）✅。</li>
+<li><strong>多源交叉验证</strong>（<code>tools/financial_rigor.py cross-validate</code>）：
+   - <code>2026-12-01 收盘价</code>：腾讯财经 <code>351.19 USD</code> vs 新浪财经 <code>351.19 USD</code> → <strong>偏差 0.00% ✅</strong>；
+   - <code>FY2026 营业总收入</code>：SEC 10-K XBRL 原件 <code>478,834 百万美元</code> vs TradingView 10-K 转录 <code>478,834 百万美元</code> → <strong>偏差 0.00% ✅</strong>；
+   - <code>已发行普通股本</code>：FY2026 10-K 封面 <code>14,532,182,000 股</code> vs 腾讯财经 <code>14,532,182,000 股</code> → <strong>偏差 0.00% ✅</strong>。</li>
+<li><strong>3 年期三情景估值校验</strong>（<code>tools/financial_rigor.py three-scenario</code>）：
+   - 乐观（12% / 32x）：<code>403.7 美元（+15.0%）</code>；中性（8% / 27x）：<code>305.4 美元（-13.0%）</code>；悲观（3% / 19x）：<code>186.4 美元（-46.9%）</code> ✅。</li>
+</ol>
+<h3 id="b">附录 B：明确声明的信息缺口（严禁推测填充）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: right;">序号</th>
+<th>缺失事项</th>
+<th>当前客观状态与处理原则</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td>硬件各产品线实际出货台数与官方 ASP</td>
+<td>苹果自 FY2019 起永久停止披露，文中市场份额与均价均明确标注引自 IDC / Counterpoint 二手估算</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td>Google 默认搜索付费（TAC）及 App Store 独立营收/利润</td>
+<td>10-K 从未单列，每年约 200 亿美元 TAC 系反垄断庭审报道与投行共识估算，已明确区分于法定披露数字</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td>FY2026 关税退税的全年精确美元总额</td>
+<td>10-K MD&amp;A 定性确认为毛利率提升主因之一，Q3/Q4 财报会提供单季约 1–2 pct 及 $0.05 EPS 量级参考，未披露全年合并精确税前退税额</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td>附注 6 新增 135.21 亿美元许可无形资产的逐笔合同对手方</td>
+<td>10-K 附注 6 仅披露分类总额（295.82 亿原值）与未来五年摊销时间表，未点名具体系芯片 IP、频谱、影视内容抑或外部 AI 授权协议</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td>2026 财年（FY2026）高管实际结算薪酬表</td>
+<td>按 SEC 规则将于 2027 年 1 月刊发的 2027 DEF 14A 中披露；本报告采用最新已刊发的 2026 DEF 14A（FY25 实际值）结合 2026-09-01 8-K/A 法定目标条款</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="c">附录 C：主要参考信源（按证据等级分层）</h3>
+<p><strong>【A 级 SEC 一手法定文件与实时行情源】</strong>
+1. Apple Inc. <strong>FY2026 Form 10-K Annual Report</strong>（截至 2026-09-26 财年，2026-11-03 呈交 SEC，Accession No. <code>0000320193-26-000026</code>，重点核查封面股本、p.26–28 MD&amp;A、p.32–36 四张主表、p.38 附注 2 收入拆分、p.41–43 附注 4–7 金融工具/PP&amp;E/无形资产/存货、p.46–52 附注 9–14 租赁/债务/股本/SBC/或有事项/分部费用）
+2. Apple Inc. SEC EDGAR XBRL Company Facts 全量历史数据库（<code>CIK 0000320193</code>，核验 FY2016–FY2026 十年连续序列）
+3. Apple Inc. <strong>2026 Definitive Proxy Statement (Schedule 14A / DEF 14A)</strong>（2026-01-08 呈交 SEC，Accession No. <code>0001308179-26-000008</code>，核查 p.55 高管薪酬表、p.62 CEO 薪酬比、p.81 实益持股表）
+4. Apple Inc. <strong>Form 8-K 系列重大事件公告</strong>：
+   - <code>2026-02-24 Form 8-K</code>（2026 年度股东大会各项议案精确计票结果）
+   - <code>2026-04-20 Form 8-K</code> 及 <code>2026-09-01 Form 8-K/A</code>（Tim Cook 转任执行主席、John Ternus 接任 CEO 及 FY2027 薪酬激励条款）
+   - <code>2026-11-02 Form 8-K</code>（FY2026 Q4 业绩新闻稿）与 <code>2026-11-09 Form 8-K</code>（75.0 亿美元多期限票据发行完成公告）
+5. 双源美股行情核验（2026-12-01 收盘及 12-02 盘中）：腾讯财经（<code>qt.gtimg.cn/q=usAAPL</code>）、新浪财经（<code>hq.sinajs.cn/list=gb_aapl</code>）</p>
+<p><strong>【B 级权威司法记录、行业追踪与方法论文献】</strong>
+6. 监管与司法档案：欧盟委员会《数字市场法》（DMA）执法公报、美国最高法院案号 <code>25-1311</code>（Epic 案受理记录）、美国哥伦比亚特区联邦地区法院 Google 搜索反垄断救济裁决书
+7. 第三方行业与人事追踪：IDC 全球智能手机季度追踪、Counterpoint Research 高端市场报告、CIRP 用户忠诚度调查、彭博社（Bloomberg）关于苹果 AI 团队变动报道（文中均已标明二手边界）
+8. 菲利普·费雪（Philip A. Fisher），《怎样选择成长股》（<em>Common Stocks and Uncommon Profits</em>，1958），寻找优良普通股的 15 条原则
+9. 本仓库前期研究底稿与跨公司费雪系列参照：<a href="../r/3c3081e97b99.html">苹果投资研究报告（2026-10-19）</a>、<a href="../r/e12a2e74426a.html">腾讯控股费雪15条原则深度研究</a>、<a href="../r/8110e6afc619.html">贵州茅台费雪15条原则深度分析</a></p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E8%8B%B9%E6%9E%9C%EF%BC%88AAPL%EF%BC%89%E8%B4%B9%E9%9B%AA%E5%AF%BB%E6%89%BE%E6%99%AE%E9%80%9A%E8%82%A115%E6%9D%A1%E5%8E%9F%E5%88%99%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6&amp;ticker=%E8%8B%B9%E6%9E%9C&amp;source=reports%2F%E8%8B%B9%E6%9E%9C%2F%E8%8B%B9%E6%9E%9C-%E8%B4%B9%E9%9B%AA15%E6%9D%A1%E5%8E%9F%E5%88%99%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90-20261203.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2F09657d7ca441.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/3c3081e97b99.html">苹果（AAPL）投资研究报告</a><div class="meta">2026-10-19 · 研究</div></li><li><a href="../r/3854c0441f72.html">苹果（AAPL）独立投资研究：苹果仍是高质量消费科技生意，但当前价格要求远高于成熟硬件与服务组合的基准增长</a><div class="meta">2026-10-19 · 研究</div></li><li><a href="../r/8153127dfc87.html">苹果（AAPL）独立投资研究报告</a><div class="meta">2026-10-19 · 研究</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">〇、前置声明：信息丰富度评级、偏见自查与开篇跨国资本强度剪刀差</a><ul>
+<li><a href="#01-ai">0.1 信息丰富度评级与 AI 研究局限性</a></li>
+<li><a href="#02-2026-ai">0.2 开篇钩子：2026 年全球科技巨头 AI 算力豪赌中的“唯一逆行者”及其表外密码</a></li>
+</ul>
+</li>
+<li><a href="#15">一、全景总览：费雪 15 条原则评分卡与中美四大龙头横评</a><ul>
+<li><a href="#11">1.1 中美四大核心资产的费雪标尺横向对标</a></li>
+</ul>
+</li>
+<li><a href="#14">二、增长引擎、创新意志、研发效率与分发组织（原则 1–4）</a><ul>
+<li><a href="#1">原则 1：这家公司的产品或服务有没有充分的市场潜力，至少几年内营业额能否大幅成长？</a></li>
+<li><a href="#2">原则 2：为了进一步提高总体销售水平，发现新的产品增长点，管理层是不是决心继续开发新产品或新工艺？</a></li>
+<li><a href="#3">原则 3：和公司的规模相比，这家公司的研究发展努力，有多大的效果？</a></li>
+<li><a href="#4">原则 4：这家公司有没有高人一等的销售组织？</a></li>
+</ul>
+</li>
+<li><a href="#561011">三、利润率厚度、成本工程、会计穿透与不可复制壁垒（原则 5–6、10–11）</a><ul>
+<li><a href="#5">原则 5：这家公司的利润率有多高？（是否具备有价值的利润率？）</a></li>
+<li><a href="#6">原则 6：这家公司做了什么事以保持或增加利润率？</a></li>
+<li><a href="#10">原则 10：这家公司成本分析和会计记录做得如何？</a></li>
+<li><a href="#11_1">原则 11：是不是在所处领域有独到之处？和同业竞争者相比，它什么方面比较突出？</a></li>
+</ul>
+</li>
+<li><a href="#7912">四、人与组织：劳资效能、薪酬阶梯、权力交接与长远视野（原则 7–9、12）</a><ul>
+<li><a href="#7">原则 7：该公司的劳资和人事关系是不是很好？</a></li>
+<li><a href="#8">原则 8：这家公司的高级主管关系好不好？</a></li>
+<li><a href="#9">原则 9：这家公司管理阶层的深度够吗？</a></li>
+<li><a href="#12">原则 12：这家公司有没有短期或者长期的盈余展望？</a></li>
+</ul>
+</li>
+<li><a href="#1315">五、股本注销丰碑、披露对称性与受托人诚信审计（原则 13–15）</a><ul>
+<li><a href="#13">原则 13：在可预见的将来，这家公司是否会大量发行股票，获取足够的资金，且公司现有股东会不会因此利益受损？</a></li>
+<li><a href="#14_1">原则 14：管理层是否在信息披露上有所隐瞒，报喜不报忧，有问题时三缄其口？</a></li>
+<li><a href="#15_1">原则 15：这家公司的管理层的诚信正直态度是否毋庸置疑？</a></li>
+</ul>
+</li>
+<li><a href="#35119">六、费雪终章：买进时机、伯克希尔减持解码与 351.19 美元完整估值闭环</a><ul>
+<li><a href="#61-75">6.1 费雪“买进/卖出准则”、伯克希尔减持 75% 解码与历史估值镜像</a></li>
+<li><a href="#62-owner-fcf">6.2 真实股东可分配自由现金流（Owner FCF）精确还原桥接</a></li>
+<li><a href="#63-dcf-dcf-3">6.3 反向 DCF、三情景 DCF 与 3 年期倍数法完整估值闭环</a></li>
+<li><a href="#64-scuttlebutt-6">6.4 补齐费雪“闲聊法（Scuttlebutt）”的草根调研清单与 6 大量化红绿灯</a></li>
+</ul>
+</li>
+<li><a href="#_3">附录：程序化数据验算记录、信息缺口声明与分层信源</a><ul>
+<li><a href="#afinancial_rigorpy-decimal">附录 A：financial_rigor.py 与 Decimal 精确验算记录</a></li>
+<li><a href="#b">附录 B：明确声明的信息缺口（严禁推测填充）</a></li>
+<li><a href="#c">附录 C：主要参考信源（按证据等级分层）</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-02 18:03 UTC</footer></body></html>
