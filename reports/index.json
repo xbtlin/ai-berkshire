@@ -1,8 +1,19 @@
 {
-  "count": 2512,
-  "published": 2301,
+  "count": 2513,
+  "published": 2302,
   "drafts": 211,
   "reports": [
+    {
+      "title": "阿里巴巴（09988.HK / BABA）费雪寻找普通股15条原则深度分析",
+      "path": "reports/阿里巴巴/阿里巴巴-费雪15条原则深度分析-20261202.md",
+      "bucket": "公司",
+      "group": "阿里巴巴",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
     {
       "title": "腾讯控股（0700.HK）费雪寻找普通股15条原则深度分析",
       "path": "reports/腾讯/腾讯-费雪15条原则深度分析-20261202.md",
