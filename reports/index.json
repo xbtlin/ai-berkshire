@@ -1,6 +1,6 @@
 {
-  "count": 2516,
-  "published": 2305,
+  "count": 2517,
+  "published": 2306,
   "drafts": 211,
   "reports": [
     {
@@ -19,6 +19,17 @@
       "path": "reports/英伟达/英伟达-费雪15条原则深度分析-20261203.md",
       "bucket": "公司",
       "group": "英伟达",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "拼多多（PDD.US）费雪寻找普通股15条原则深度研究",
+      "path": "reports/拼多多/拼多多-费雪15条原则深度分析-20261203.md",
+      "bucket": "公司",
+      "group": "拼多多",
       "series": "",
       "type": "研究",
       "date": "2026-12-03",
