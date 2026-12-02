@@ -111,11 +111,13 @@ if(now>=start&&now<end)n.hidden=false;else n.remove()})();
 <p>这一节稍微深入技术细节。如果你想跳过公式，直接看每个公式后面的"大白话翻译"即可，不影响理解后文。</p>
 <p>OPD 用来衡量"教师和学生差距"的指标叫 KL 散度。但 KL 散度有两个方向，选哪个方向影响巨大。</p>
 <p><strong>正向 KL 散度</strong>（传统蒸馏使用）：</p>
-<p>$$D_{KL}(P_{teacher} | P_{student}) = \sum_x P_{teacher}(x) \cdot \log \frac{P_{teacher}(x)}{P_{student}(x)}$$</p>
+<div class="math">D<sub>KL</sub>(P<sub>teacher</sub> \| P<sub>student</sub>) = ∑<sub>x</sub> P<sub>teacher</sub>(x) · \log \fracP<sub>teacher</sub>(x)P<sub>student</sub>(x)</div>
+
 <p>大白话：老师出的所有考点，你都必须复习到。教师认为可能出现的每个词，学生一个都不能漏掉。</p>
 <p>效果：学生的输出会比较分散、保守——什么都沾一点但什么都不精。术语叫"模式覆盖"。</p>
 <p><strong>逆向 KL 散度</strong>（OPD 使用）：</p>
-<p>$$D_{KL}(P_{student} | P_{teacher}) = \sum_x P_{student}(x) \cdot \log \frac{P_{student}(x)}{P_{teacher}(x)}$$</p>
+<div class="math">D<sub>KL</sub>(P<sub>student</sub> \| P<sub>teacher</sub>) = ∑<sub>x</sub> P<sub>student</sub>(x) · \log \fracP<sub>student</sub>(x)P<sub>teacher</sub>(x)</div>
+
 <p>大白话：你复习的每一个考点必须是对的，但可以不覆盖所有考点。学生选中的每个方向，必须确保教师也认可。</p>
 <p>效果：学生会集中力量学好一种最优策略，而不是分散地覆盖所有可能。术语叫"模式寻找"。</p>
 <p><img alt="正向 KL vs 逆向 KL 的质量-多样性权衡" src="../files/assets/opd/fig2-kl-tradeoff.png" /></p>
@@ -234,4 +236,4 @@ if(now>=start&&now<end)n.hidden=false;else n.remove()})();
 <li><a href="#_6">结语</a></li>
 </ul>
 </div>
-</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-02 17:00 UTC</footer></body></html>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-02 17:13 UTC</footer></body></html>
