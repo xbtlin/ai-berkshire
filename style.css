@@ -50,6 +50,7 @@ th,td{border-bottom:1px solid var(--line);padding:.45rem .7rem;vertical-align:to
 th{background:var(--th);font-weight:600;white-space:nowrap}
 tbody tr:nth-child(even){background:color-mix(in srgb,var(--th) 45%,transparent)}
 blockquote{border-left:3px solid var(--accent);margin:1.2rem 0;padding:.2rem 1rem;color:var(--muted);background:var(--card)}
+.math{overflow-x:auto;margin:1rem 0;padding:.6rem .9rem;background:var(--code);border-radius:8px;font-size:.95rem;text-align:center}
 pre{overflow-x:auto;background:var(--code);border-radius:8px;padding:.8rem;font-size:.82rem;line-height:1.5}
 code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em;background:var(--code);padding:.1em .3em;border-radius:4px}
 pre code{background:none;padding:0}
