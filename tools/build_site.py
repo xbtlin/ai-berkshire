@@ -374,6 +374,10 @@ border:1px solid var(--line);border-radius:var(--radius)}.wx img{width:92px;heig
 .progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:11}
 footer{max-width:72rem;margin:3rem auto 0;padding:1.2rem 1rem 2rem;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted)}
 footer a{color:var(--muted);text-decoration:underline}
+.memorial{max-width:72rem;margin:1rem auto 0;padding:1rem 1.2rem;border-top:1px solid var(--line);
+border-bottom:1px solid var(--line);background:var(--card);text-align:center}
+.memorial strong{font-size:1.15rem;letter-spacing:.12em}.memorial p{max-width:46rem;margin:.35rem auto}
+.memorial span{font-size:.82rem;color:var(--muted)}
 input.q{font:inherit;font-size:1.05rem;width:100%;padding:.7rem 1rem;border:1px solid var(--line);border-radius:var(--radius);
 background:var(--card);color:var(--fg);outline:none}input.q:focus{border-color:var(--accent)}
 @media (max-width:640px){html{font-size:16px}h1{font-size:1.45rem}.bar{gap:.5rem;padding:0 .6rem}.brand{display:none}
@@ -483,6 +487,22 @@ NAV = [("index.html", "首页"), ("companies/index.html", "公司"), ("topics/in
        ("search.html", "搜索"), ("about.html", "关于")]
 
 
+# 悼念周：2026-12-02 00:00 至 2026-12-09 00:00（北京时间，结束时刻不含在内）。
+MEMORIAL_HTML = (
+    '<aside class="memorial" id="buffett-memorial" aria-label="悼念沃伦·巴菲特" hidden>'
+    '<strong>悼念沃伦·巴菲特</strong>'
+    '<p>感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。</p>'
+    '<span>AI Berkshire 因你的理念而受益，谨致哀思与谢意。 · 悼念周：2026年12月2日至12月8日</span>'
+    '</aside>'
+)
+
+MEMORIAL_JS = """
+(function(){var n=document.getElementById('buffett-memorial');if(!n)return;
+var now=Date.now(),start=Date.parse('2026-12-02T00:00:00+08:00'),end=Date.parse('2026-12-09T00:00:00+08:00');
+if(now>=start&&now<end)n.hidden=false;else n.remove()})();
+"""
+
+
 def analytics_tag():
     """统计脚本：本机打开任意页面网址加 #notrack 后不再加载任何统计脚本，#track 恢复。"""
     if not (GOATCOUNTER or BAIDU_TONGJI):
@@ -517,10 +537,10 @@ def shell(title, body, depth, crumb="", section="", main_class="", progress=Fals
         '<meta name="theme-color" content="#fbfbf9">'
         '<title>%s · %s</title><link rel="stylesheet" href="%sstyle.css">'
         '<link rel="alternate" type="application/rss+xml" title="%s" href="%sfeed.xml">'
-        '<script>%s</script>' + analytics_tag() + '</head><body data-root="%s" data-page="%s" data-title="%s">%s%s<main class="%s">%s%s</main>'
+        '<script>%s</script>' + analytics_tag() + '</head><body data-root="%s" data-page="%s" data-title="%s">%s%s%s<script>%s</script><main class="%s">%s%s</main>'
         '<footer>%s ｜ <a href="%sabout.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="%s">GitHub 仓库</a> ｜ <a href="%sfeed.xml">RSS 订阅</a> ｜ 生成于 %s</footer></body></html>'
     ) % (html.escape(title), SITE_NAME, rel, SITE_NAME, rel, PREF_JS + READ_JS, rel, page, html.escape(title, quote=True),
-         '<div class="progress"></div>' if progress else "", head, main_class, crumb_html, body,
+         '<div class="progress"></div>' if progress else "", head, MEMORIAL_HTML, MEMORIAL_JS, main_class, crumb_html, body,
          SITE_NAME, rel, REPO_URL, rel, datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
 
 

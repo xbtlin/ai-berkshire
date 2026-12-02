@@ -4,6 +4,16 @@
 
 # AI Berkshire - AI 时代的价值投资研究框架
 
+<!-- BUFFETT-MEMORIAL:START 展示期：2026-12-02 至 2026-12-08；12 月 9 日删除本段 -->
+> **悼念沃伦·巴菲特**
+>
+> 感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。
+>
+> AI Berkshire 因你的理念而受益，谨致哀思与谢意。
+>
+> <sub>悼念周：2026年12月2日至12月8日</sub>
+<!-- BUFFETT-MEMORIAL:END -->
+
 > "Price is what you pay, value is what you get." — Warren Buffett
 >
 > 用 AI 重新定义投资研究的深度与效率。
