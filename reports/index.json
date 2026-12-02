@@ -1,6 +1,6 @@
 {
-  "count": 2514,
-  "published": 2303,
+  "count": 2515,
+  "published": 2304,
   "drafts": 211,
   "reports": [
     {
@@ -8,6 +8,17 @@
       "path": "reports/茅台/贵州茅台-费雪15条原则深度分析-20261203.md",
       "bucket": "公司",
       "group": "茅台",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "英伟达（NVDA）费雪寻找普通股15条原则深度分析",
+      "path": "reports/英伟达/英伟达-费雪15条原则深度分析-20261203.md",
+      "bucket": "公司",
+      "group": "英伟达",
       "series": "",
       "type": "研究",
       "date": "2026-12-03",
