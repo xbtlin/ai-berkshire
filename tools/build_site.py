@@ -174,10 +174,12 @@ def collect():
         date = "%s-%s-%s" % dm.groups() if dm else git_date(p)
         items.append({"title": m.group(1).strip() if m else name, "path": p, "bucket": "实盘记录",
                       "group": "实盘记录", "series": "", "type": "实盘", "date": date})
+    ts_map = git_added_ts()
     for it in items:
         it["id"] = page_id(it["path"])
         it["url"] = "r/%s.html" % it["id"]
-    items.sort(key=lambda x: (x["date"] or "0000"), reverse=True)
+        it["_ts"] = ts_map.get(it["path"], 99999999999)
+    items.sort(key=lambda x: (x["date"] or "0000", x["_ts"], x["path"]), reverse=True)
     return items
 
 
@@ -284,6 +286,23 @@ def git_date(path):
         return out
     except subprocess.CalledProcessError:
         return ""
+
+
+def git_added_ts():
+    """一次遍历拿到每个文件首次入库的提交时间戳，使同日报告严格按入库时间倒排。"""
+    first_ts = {}
+    try:
+        raw = sh(["git", "-c", "core.quotePath=false", "log", "--pretty=format:__T__%ct", "--name-only"])
+    except subprocess.CalledProcessError:
+        return first_ts
+    cur = 0
+    for line in raw.splitlines():
+        if line.startswith("__T__"):
+            s = line[5:].strip()
+            cur = int(s) if s.isdigit() else 0
+        elif line.strip():
+            first_ts[line] = cur
+    return first_ts
 
 
 # ---------- HTML 外壳 ----------
@@ -769,7 +788,7 @@ def build(out_dir):
             companies[hit].append(it)
             it["_also"] = hit
     for c in companies:
-        companies[c].sort(key=lambda x: x["date"] or "", reverse=True)
+        companies[c].sort(key=lambda x: (x["date"] or "", x.get("_ts", 0), x["path"]), reverse=True)
 
     # 专题显示名：优先用目录 README 的标题
     tname = {}
@@ -924,7 +943,7 @@ def build(out_dir):
         write(out_dir, "types/%s.html" % slug(t), shell(t, body, 1, '<a href="../index.html">首页</a> › <a href="index.html">类型</a>'))
 
     # 公众号发表
-    wrows = sorted((r for rows in wechat.values() for r in rows), key=lambda r: r["date"], reverse=True)
+    wrows = sorted((r for rows in wechat.values() for r in rows), key=lambda r: (r["date"], r.get("_ts", 0)), reverse=True)
     ready = [r for r in wrows if r.get("status") == "待发布"]
     published = [r for r in wrows if r.get("status") != "待发布"]
     body = "<h1>公众号文章</h1><div class=\"meta\">已发表 %d 篇，待发布定稿 %d 篇</div>" % (len(published), len(ready))

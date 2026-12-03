@@ -63,23 +63,27 @@ def git_report_paths():
 
 
 def git_dates():
-    """一次遍历拿到每个文件的最近提交日期。"""
-    out = {}
+    """一次遍历拿到每个文件的最近提交日期与首次入库时间戳。"""
+    out, first_ts = {}, {}
     try:
         raw = subprocess.check_output(
             ["git", "-c", "core.quotePath=false", "log",
-             "--pretty=format:__D__%ad", "--date=short", "--name-only"],
+             "--pretty=format:__D__%ad|%ct", "--date=short", "--name-only"],
             cwd=ROOT, stderr=subprocess.DEVNULL,
         ).decode("utf-8", "replace")
     except Exception:
-        return out
-    cur = None
+        return out, first_ts
+    cur_d, cur_ts = None, 0
     for line in raw.splitlines():
         if line.startswith("__D__"):
-            cur = line[5:].strip()
-        elif line.strip() and cur and line not in out:
-            out[line] = cur
-    return out
+            parts = line[5:].strip().split("|", 1)
+            cur_d = parts[0]
+            cur_ts = int(parts[1]) if len(parts) > 1 and parts[1].isdigit() else 0
+        elif line.strip() and cur_d:
+            if line not in out:
+                out[line] = cur_d
+            first_ts[line] = cur_ts
+    return out, first_ts
 
 
 def parse_front_matter(lines):
@@ -167,7 +171,8 @@ def bucket_of(top, cfg):
     return "公司", top
 
 
-def collect(cfg, gitmap):
+def collect(cfg, git_info):
+    gitmap, first_ts = git_info
     items = []
     unknown_dirs = set()
     tracked = git_report_paths()
@@ -221,7 +226,7 @@ def collect(cfg, gitmap):
                 ("date_source", dsrc),
                 ("ticker", cfg["tickers"].get(group, "")),
             ]))
-    items.sort(key=lambda x: (x["date"], x["path"]), reverse=True)
+    items.sort(key=lambda x: (x["date"], first_ts.get(x["path"], 99999999999), x["path"]), reverse=True)
     return items, sorted(unknown_dirs), sorted(excluded)
 
 
@@ -248,7 +253,8 @@ def published(items):
     return [i for i in items if i["type"] != "底稿"]
 
 
-def render(items, cfg):
+def render(items, cfg, first_ts=None):
+    first_ts = first_ts or {}
     items = published(items)
     by_bucket = defaultdict(lambda: defaultdict(list))
     for it in items:
@@ -306,7 +312,7 @@ def render(items, cfg):
             L.append("")
         order = sorted(groups.items(), key=lambda kv: (-len(kv[1]), kv[0]))
         for name, lst in order:
-            lst = sorted(lst, key=lambda x: (x["date"], x["title"]), reverse=True)
+            lst = sorted(lst, key=lambda x: (x["date"], first_ts.get(x["path"], 99999999999), x["title"]), reverse=True)
             last = lst[0]["date"] or "—"
             L.append("<details>")
             L.append("<summary><b>%s</b> · %d 份 · 最近 %s</summary>" % (
@@ -433,7 +439,8 @@ def main():
     check = "--check" in sys.argv
     cfg = load_config()
     try:
-        items, unknown, excluded = collect(cfg, git_dates())
+        git_info = git_dates()
+        items, unknown, excluded = collect(cfg, git_info)
     except RuntimeError as exc:
         print(str(exc), file=sys.stderr)
         return 1
@@ -444,7 +451,7 @@ def main():
         {"count": len(items), "published": len(published(items)),
          "drafts": len(items) - len(published(items)), "reports": items},
         ensure_ascii=False, indent=2) + "\n"
-    readme = render(items, cfg)
+    readme = render(items, cfg, git_info[1])
     root_old, root_new = update_root_readme(items)
 
     if check:
