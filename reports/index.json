@@ -1,8 +1,19 @@
 {
-  "count": 2524,
-  "published": 2313,
+  "count": 2525,
+  "published": 2314,
   "drafts": 211,
   "reports": [
+    {
+      "title": "MiniMax M4 之后：投资论文更新与内在价值重估",
+      "path": "reports/MINIMAX/MiniMax-M4投资论文更新与内在价值重估-20261204.md",
+      "bucket": "公司",
+      "group": "MiniMax",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-04",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "M4 的 27 个开源第一，和它不是第一的六个基准",
       "path": "reports/AI产业研究/公众号-MiniMax-M4技术报告解读-20261204.md",
