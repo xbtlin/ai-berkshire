@@ -1,8 +1,19 @@
 {
-  "count": 2521,
-  "published": 2310,
+  "count": 2522,
+  "published": 2311,
   "drafts": 211,
   "reports": [
+    {
+      "title": "智谱（Z.AI，02513.HK）投资研究报告",
+      "path": "reports/智谱/智谱-research-20261203.md",
+      "bucket": "公司",
+      "group": "智谱",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "MiniMax（稀宇科技，00100.HK）费雪寻找普通股15条原则深度分析",
       "path": "reports/MINIMAX/MiniMax-费雪15条原则深度分析-20261203.md",
