@@ -1,8 +1,19 @@
 {
-  "count": 2523,
-  "published": 2312,
+  "count": 2524,
+  "published": 2313,
   "drafts": 211,
   "reports": [
+    {
+      "title": "M4 的 27 个开源第一，和它不是第一的六个基准",
+      "path": "reports/AI产业研究/公众号-MiniMax-M4技术报告解读-20261204.md",
+      "bucket": "专题",
+      "group": "AI产业研究",
+      "series": "",
+      "type": "公众号",
+      "date": "2026-12-04",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "看懂 MiniMax M4：2.74 万亿参数、跑在国产芯片上的开源旗舰",
       "path": "reports/大模型技术/MiniMax-M4技术报告深度解读-20261204.md",
