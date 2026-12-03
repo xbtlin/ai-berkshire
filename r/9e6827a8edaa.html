@@ -1,0 +1,752 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>MiniMax M4 之后：投资论文更新与内在价值重估 · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/9e6827a8edaa.html" data-title="MiniMax M4 之后：投资论文更新与内在价值重估"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><aside class="memorial" id="buffett-memorial" aria-label="悼念沃伦·巴菲特" hidden><strong>悼念沃伦·巴菲特</strong><p>感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。</p><span>AI Berkshire 因你的理念而受益，谨致哀思与谢意。 · 悼念周：2026年12月2日至12月8日</span></aside><script>
+(function(){var n=document.getElementById('buffett-memorial');if(!n)return;
+var now=Date.now(),start=Date.parse('2026-12-02T00:00:00+08:00'),end=Date.parse('2026-12-09T00:00:00+08:00');
+if(now>=start&&now<end)n.hidden=false;else n.remove()})();
+</script><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/MiniMax/index.html">MiniMax</a></div><div class="layout"><div><h1>MiniMax M4 之后：投资论文更新与内在价值重估</h1><div class="meta"><a href="../companies/MiniMax/index.html">MiniMax</a> ｜ 2026-12-04 · 研究 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/MINIMAX/MiniMax-M4%E6%8A%95%E8%B5%84%E8%AE%BA%E6%96%87%E6%9B%B4%E6%96%B0%E4%B8%8E%E5%86%85%E5%9C%A8%E4%BB%B7%E5%80%BC%E9%87%8D%E4%BC%B0-20261204.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#m4-m3">一、M4 与 M3 的对照</a></li>
+<li><a href="#m4">二、M4 改变了什么</a><ul>
+<li><a href="#1-kimi-k31-pro">1. 模型档次：从"掉出第一梯队"回到"与 Kimi K3.1 Pro 并列"</a></li>
+<li><a href="#2">2. 旗舰档第一次涨价</a></li>
+<li><a href="#3">3. 推理落到国产芯片：这是最耐用的一条</a></li>
+<li><a href="#4-api">4. 权重没放：API 独占窗口只有"数周"</a></li>
+</ul>
+</li>
+<li><a href="#m4_1">三、M4 没改变的</a></li>
+<li><a href="#_1">四、内在价值重估</a><ul>
+<li><a href="#_2">口径</a></li>
+<li><a href="#_3">输入（一手件）</a></li>
+<li><a href="#_4">四个情景</a></li>
+<li><a href="#_5">敏感性</a></li>
+<li><a href="#_6">概率加权</a></li>
+<li><a href="#_7">结论</a></li>
+<li><a href="#_8">这套算法的三个弱点</a></li>
+</ul>
+</li>
+<li><a href="#_9">五、检验点</a></li>
+<li><a href="#_10">六、反面论据</a></li>
+<li><a href="#_11">七、来源</a></li>
+</ul>
+</div>
+</details><article><p>M4 于 2026-12-03 23:15（北京时间）发布，78 页技术报告同步公开。12-03 港股收盘 132.60 港元、涨 19.14%，成交 3,808 万股、47.85 亿港元，总市值 467.39 亿港元——但那 19% 买的是发布前 X 平台上内测用户（测试代号 M78）晒的 3D 演示，官方规格、基准与定价在 12-04 开盘前才完整可见。本文只处理两件事：M4 改了哪些变量、没改哪些；内在价值落在哪里。</p>
+<p>技术面（架构、MSA2、MFlashKV、28 个领域专家 RL 与 MOPD 蒸馏、官方基准逐项口径）见同日的《MiniMax-M4 技术报告深度解读》，本文不重复。</p>
+<h2 id="m4-m3">一、M4 与 M3 的对照</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>M3（2026-06-01）</th>
+<th>M4（2026-12-03）</th>
+<th>变化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>总参数 / 激活参数</td>
+<td>428B / 23B</td>
+<td>2.74T / 66B</td>
+<td>6.4× / 2.9×</td>
+</tr>
+<tr>
+<td>上下文</td>
+<td>1M</td>
+<td>1M</td>
+<td>—</td>
+</tr>
+<tr>
+<td>注意力</td>
+<td>MSA 块稀疏</td>
+<td>MSA2，68 层全部使用</td>
+<td>迭代</td>
+</tr>
+<tr>
+<td>每 token KV 缓存</td>
+<td>基准</td>
+<td>降 4×</td>
+<td>—</td>
+</tr>
+<tr>
+<td>prefill / decode 吞吐</td>
+<td>基准</td>
+<td>4.48× / 8×</td>
+<td>官方自测</td>
+</tr>
+<tr>
+<td>KV 存储介质</td>
+<td>HBM</td>
+<td>MFlashKV：历史 KV 放 SSD，热块与索引留 HBM</td>
+<td>新增</td>
+</tr>
+<tr>
+<td>推理芯片</td>
+<td>未披露</td>
+<td>华为昇腾 950DT + 阿里真武 M890 超节点</td>
+<td>首次披露</td>
+</tr>
+<tr>
+<td>训练芯片</td>
+<td>未披露</td>
+<td>未披露（只说"多芯片混部、撞到多个芯片的功耗墙"）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>权重</td>
+<td>发布 10 天内开源</td>
+<td>发布日无权重、无许可证，"安全评估后数周内"</td>
+<td>延后</td>
+</tr>
+<tr>
+<td>定价（美元/百万 token）</td>
+<td>$0.30 / $1.20（永久五折后），缓存读 $0.06</td>
+<td>$0.80 / $3.10，缓存读 $0.05</td>
+<td>2.7× / 2.6×</td>
+</tr>
+<tr>
+<td>Artificial Analysis 智能指数</td>
+<td>19</td>
+<td>未收录</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Vals Index（独立）</td>
+<td>—</td>
+<td>61.65%，15/45</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="m4">二、M4 改变了什么</h2>
+<h3 id="1-kimi-k31-pro">1. 模型档次：从"掉出第一梯队"回到"与 Kimi K3.1 Pro 并列"</h3>
+<p>M3 时期最硬的一条反面证据是掉队：AA 智能指数 19 分，低于同规模开源模型中位数 23 分，发布 12 天被 GLM 5.2 反超。M4 的官方口径是 30 个基准里 27 个拿到开源第一。独立侧目前只有 Vals.ai 一家同时跑了 M4 和 Kimi K3.1 Pro：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>基准（Vals.ai 独立，2026-12-04）</th>
+<th>M4</th>
+<th>Kimi K3.1 Pro</th>
+<th>读法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vals Index v2.2</td>
+<td>61.65% ±1.28（15/45）</td>
+<td>60.88% ±1.33（16/45）</td>
+<td>差 0.77 分，落在双方误差内</td>
+</tr>
+<tr>
+<td>Terminal-Bench 4.0</td>
+<td>44.95% ±4.91（19/72）</td>
+<td>63.64% ±4.97（4/72）</td>
+<td>落后 18.7 分</td>
+</tr>
+<tr>
+<td>Terminal-Bench-Science</td>
+<td>40.00%（10/49）</td>
+<td>34.29%（13/49）</td>
+<td>区间重叠</td>
+</tr>
+<tr>
+<td>Vibe Code Bench v1.1.1</td>
+<td>76.43%（10/53）</td>
+<td>71.46%（20/53）</td>
+<td>M4 领先</td>
+</tr>
+<tr>
+<td>Finance Agent v2.1</td>
+<td>66.67%（10/48）</td>
+<td>61.49%（26/48）</td>
+<td>M4 领先</td>
+</tr>
+<tr>
+<td>Tax Agent Bench</td>
+<td>44.51%（9/93）</td>
+<td>24.87%（50/93）</td>
+<td>M4 大幅领先</td>
+</tr>
+<tr>
+<td>Legal Research Bench</td>
+<td>42.79%（32/102）</td>
+<td>—</td>
+<td>M4 弱项</td>
+</tr>
+<tr>
+<td>HLAB-Vals-1.1</td>
+<td>12.08%（24/46）</td>
+<td>—</td>
+<td>M4 弱项</td>
+</tr>
+</tbody>
+</table></div>
+<p>官方口径与独立口径的差距集中在终端类 agent：官方表里 Terminal Bench 4.1 是 56.6 对 68.2（落后 11.6 分，且 M4 的 56.6 是自测、Kimi 的 68.2 是 AA 用 mini-swe-agent 跑的），Vals 用同一 harness 测 4.0 版，落后扩大到 18.7 分。</p>
+<p>另外三处口径问题不能忽略：</p>
+<ul>
+<li><strong>Artificial Analysis 至今没有 M4 的任何分数。</strong> 技术报告附录 B 写明 FrontierCode-AA 2.0 的 33.0 是"由 Artificial Analysis 用 Stirrup 评测"，但 AA 的公开评测页与厂商筛选器里都查不到 M4。</li>
+<li><strong>Code Arena 的 M4 分数来自 AutoEval，对手分数来自人类投票。</strong> 报告附录 B 自己写明这一点，1725 分与"开源第一"不是同一口径。</li>
+<li><strong>Agent Arena 1194 分是开源第一、全场第七</strong>（Claude Fable 5.2 为 1433）。"开源第一"这个限定在传播中被系统性淡化了。</li>
+</ul>
+<p>结论：M3 时期"掉队"的判断被推翻，"客户因模型档次流失到 Kimi、DeepSeek、GLM"的概率下降；但"开源第一"在独立口径下只能说到"综合并列、终端类明显落后"。与闭源前沿的差距没有变：FrontierCode-AA 2.0 为 33.0 对 44.4–48.8，SWE-Marathon v1.2 为 44.0 对 58.3–73.3，ProgramBench 40.0 对 63.5–65.0。报告自己的 Limitations 一节写的是"相对闭源前沿模型的能力差距仍然存在"。</p>
+<h3 id="2">2. 旗舰档第一次涨价</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>国际（美元/百万 token）</th>
+<th>国内（元/百万 token）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MiniMax-M4</td>
+<td>$0.80 / $3.10 / 缓存读 $0.05</td>
+<td>¥5.00 / ¥20.00 / ¥0.30</td>
+</tr>
+<tr>
+<td>M3 标准（≤512K，永久五折后）</td>
+<td>$0.30 / $1.20 / $0.06</td>
+<td>¥2.10 / ¥8.40 / ¥0.42</td>
+</tr>
+<tr>
+<td>M3.1-Flash</td>
+<td>$0.15 / $0.60 / $0.015</td>
+<td>¥1.00 / ¥4.00 / ¥0.10</td>
+</tr>
+</tbody>
+</table></div>
+<p>这是 2026 年 6 月以来第一次向上调价。6 月的序列是：6/1 Token Plan 从 29 元涨到 49 元，社区反弹，股价当日跌 15.7%；6/15 API 永久五折，摩根大通目标价从 400 砍到 300。到 12-04 为止，M4 没有出现组织性反弹，官方给的对冲是：缓存读价 $0.05 比 M3 折后的 $0.06 还便宜、1M 上下文不分档（超过 512K 的场景 M4 只比 M3 贵 1.19 倍）、MiniMax Code 闲时 2 倍 token、新档位取消 5 小时用量上限。</p>
+<p>但"低单价"不等于"低任务成本"：</p>
+<ul>
+<li>M4 的推理力度分 low / medium / high / xhigh / max 五档，默认最高且不可关闭；主评测表的成绩全部是 max 档。官方自己给的换算是 max 档比 low 档多用 1.5–5.7 倍 token。</li>
+<li>内测用户的实测是 49 元档的 5 小时额度几分钟用完、119 元档跑不完一个像样的活，实际可用起点约 469 元/月。</li>
+<li>转售渠道的实测称同样 10 个编码任务，M4 在 low 档通过数与 M3 持平、单任务成本低 25%，在默认 max 档贵 3.1 倍。</li>
+</ul>
+<p>量还在便宜档。OpenRouter 2026-12-04 周榜上 MiniMax 只有 M3.1-Flash 排第 7（4.9T tokens/周），榜首 DeepSeek V4.1-Flash 是 110.1T；M4 已上架（MiniMax 是唯一 provider）但还没进用量榜。</p>
+<p>含义：涨价把旗舰档从"亏损引流品"挪回正常定价，方向对；但只要量留在 Flash 档，混合毛利率的改善就有限。真正的检验是未来 60–90 天是否再出现一次降价。</p>
+<h3 id="3">3. 推理落到国产芯片：这是最耐用的一条</h3>
+<p>2026-11-16 BIS 发布、11-19 刊登生效的临时最终规则《Addressing Remote Access to Advanced Semiconductors》新增 EAR §744.24：向全球任一数据中心出口受控物项，若"知道"该中心向总部或最终母公司位于中国或港澳的企业提供或拟提供超过 1,200 万累计 TPP 的算力，须事先许可。几个要点：</p>
+<ul>
+<li>1,200 万 TPP 约等于 95 台八卡 H100/H200 服务器或 42 台八卡 HGX B200。</li>
+<li>客户判定看公司总部，不看物理位置；装机存量也受管；生成式 AI 系统明确排除在推荐系统豁免之外。</li>
+<li>HBM（3A090.c）被排除在这条规则之外。</li>
+<li>印尼、马来西亚、新加坡、泰国、巴西新增许可要求。</li>
+<li>存量安排须在生效后 90 天内（2027-02-17）取得许可；评论期至 2027-01-18。</li>
+</ul>
+<p>MiniMax 的暴露面：2026H1 有 60.8% 的收入来自中国内地以外；The Information 2026-11-25 报道其通过云计算远程使用数千颗英伟达 Blackwell 芯片；招股书披露的供应商 K 是"一家在新加坡的科技公司，提供云计算服务"，2025 年前九个月交易额 1,140 万美元——新加坡正是新规新增的五国之一。摩根大通 11-18 的判断是"直接受压、预期跑输"，维持中性，理由就是海外收入与海外算力的组合。</p>
+<p>M4 是对这条规则的第一份产品级回应：</p>
+<ul>
+<li>推理部署在昇腾 950DT 与真武 M890 超节点上，技术报告 §3.3.1 的标题就是"Kernel and Deployment Optimization on Domestic Supernodes"。</li>
+<li>MFlashKV 把完整历史 KV 缓存放到本地或远程 SSD，HBM 只留压缩索引、pinned sink/local blocks 与已缓存历史；8 位 KV 块布局与单个 4 KiB SSD 页对齐。</li>
+<li>官方口径是 950DT 上 1,589 tps/chip @100 tps/user，"匹配 GB300 上更小的对手模型"。这个对比的英伟达侧基线来自 SemiAnalysis InferenceX，950DT 侧完全自报；且 100 tps/user 这个点上没有可对照的第三方 GB300 实测（InferenceX 公开的 GB300 NVL72 在 DeepSeek-V4-Pro 上最高只到 73.43 tok/s/user）。</li>
+</ul>
+<p>第三方对 950DT 的实测只有一份可核的：DeepSeek 官方 GitHub 的 DeepInfer 部署问答（2026-12-01），在 DeepSeek-V4.1-Flash 生产流量（平均输入约 9.8 万 tokens、缓存命中 97.2%）下，950DT 的 prefill 吞吐是英伟达 SM100 的 33%、decode 是 42%，P50 首字时延 277ms 对 205ms，单流输出 138 对 239 tokens/s，闲时每加速器小时收入 17.6 美元对 47.5 美元。这是"闲时收入"口径，不是成本或利润率。</p>
+<p>供给侧约束比纸面规格要紧：</p>
+<ul>
+<li>Epoch AI 估 2026 年 950DT 出货约 32 万颗，华为全年算力产出约 88 万 H100 等效，不到英伟达的 4%。</li>
+<li>财联社 12-03：950DT 训练超节点仍在测试，规模供货预计 2026 年底至 2027 年初。</li>
+<li>截至 12-04，没有任何已证实的"模型在 950DT 上完成预训练"的公开案例；唯一公开的昇腾训练案例是 DeepSeek V4-Pro 在 1,000 颗 910C 上做全参数后训练。</li>
+<li>路透 9-10 报道 950DT 报价升到 25 万元/卡以上，部分订单交付排到 2027 年下半年。</li>
+<li>真武 M890 的算力、显存带宽、功耗、制程四项官方从未披露，第三方实测为零。</li>
+</ul>
+<p>含义：M4 把"拿不到芯片"从尾部风险改写成成本与产能问题，这条改变最耐用。但它没有解决训练侧对海外算力的依赖——训练芯片官方未披露，管理层公开表态只提"适配"与"承接用户请求"（推理侧）。</p>
+<h3 id="4-api">4. 权重没放：API 独占窗口只有"数周"</h3>
+<p>GitHub 仓库 MiniMax-AI/MiniMax-M4 在发布日只有 README、docs、figures 三个条目，没有 LICENSE、没有权重，README 关于权重只有一句"We will release the weights soon"。官方博客把时间表绑在"内部与第三方安全评估之后"，只说"数周内"，没有日期，也没有第三方评估机构名称。追踪站 BenchLM 在权重落地前把 M4 标为 Proprietary。</p>
+<p>这不是第一次：M2.1 的模型卡曾删除开源表述，M2.7 被 gnu.support 指为"欺骗性开源宣称"。另一条相关事实是 2026-10-23 的自愿性公告——公司已就若干近期及即将发布模型的开源发布及境外授权，按商务部、科技部 2026 年第 48 号公告完成技术出口登记。</p>
+<p>含义：数周后权重落地，第三方可以自建或低价转售，旗舰档相对 M3 的价差会被压缩；若一直不开源，则失去闫俊杰自己说的"开源是第二名以后的生存方式"这条路线。两种结果都不利于"靠 M4 的定价权改善毛利率"。</p>
+<h2 id="m4_1">三、M4 没改变的</h2>
+<p><strong>花钱计划。</strong> 2026 年 7 月配售（3,560 万股 @268 港元）与可转债合计净额 158.77 亿港元，其中 80% 即 127.016 亿港元（16.207 亿美元）须在 2027-12-31 前用于 AI 基础设施与模型研发。2026-08-26 通函的原文是"这意味着于该期间每月平均新增研发相关开支约 9,260 万美元"。对照 2026H1：经营现金净流出 3.181 亿美元、购置物业厂房及设备 1.876 亿美元、研发开支 2.969 亿美元（收入的 2.55 倍）。IPO 募资里"强化模型研发的 AI 基础设施"一项 26.467 亿港元，到 6 月 30 日已动用 20.454 亿港元。</p>
+<p><strong>2027-07-14 的可转债。</strong> 本金 65 亿港元、零息、到期日"约 2027-07-14"、到期按本金额 102.75% 赎回即须付 66.7875 亿港元；转股价 335 港元，发行人清盘赎回权要求连续 20 个交易日不低于 402 港元。12-03 收盘 132.60 港元，两个门槛分别需要上涨 153% 和 203%。按 2026 年 6 月 30 日资产负债表加 7 月两笔融资净额，备考净现金约 24 亿美元（流动金融资产 13.30 亿 + 配售净额 12.14 亿 + 可转债净额 8.27 亿 − 银行借款 1.34 亿 − 可转债赎回额 8.59 亿）；再扣 2026 下半年约 5 亿美元的消耗，2027 年 7 月兑付后剩约 10 亿美元，而 2027 年的计划开支按通函口径远高于 2026 年的实际水平。</p>
+<p><strong>与闭源前沿的差距。</strong> 见上文第一节。</p>
+<p><strong>消费级业务。</strong> AI 原生产品 2026H1 收入 4,264 万美元、占 36.6%，同比增速 100.9%，而开放平台及企业 AI 服务是 703.1%。分部毛利率在上市后不再单独披露。</p>
+<p><strong>蒸馏指控与片厂诉讼。</strong> Anthropic 2026-02 指控 MiniMax 用约 2.4 万个虚假账户蒸馏 Claude 超过 1,300 万次交互，MiniMax 至今没有公开回应；迪士尼等片厂 2025-09 在加州中区联邦法院的诉讼 12 月无新进展。</p>
+<p><strong>卖方目标价的方向。</strong> 11 月以来的下修潮与 M4 无关：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>日期</th>
+<th>机构</th>
+<th>评级</th>
+<th>目标价（港元）</th>
+<th>调整</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10-22</td>
+<td>汇丰</td>
+<td>持有</td>
+<td>330 → 183</td>
+<td>−44.5%</td>
+</tr>
+<tr>
+<td>11-04</td>
+<td>摩根大通</td>
+<td>中性</td>
+<td>300 → 200</td>
+<td>−33.3%</td>
+</tr>
+<tr>
+<td>11-10</td>
+<td>摩根士丹利</td>
+<td>增持</td>
+<td>900 → 300</td>
+<td>−66.7%，上调 WACC + 计入更高参数模型的研发开支</td>
+</tr>
+<tr>
+<td>11-24</td>
+<td>德意志银行</td>
+<td>持有（首予）</td>
+<td>121</td>
+<td>2026/27/28 净亏损预测 −9.06 / −13.02 / −11.86 亿美元</td>
+</tr>
+<tr>
+<td>11-26</td>
+<td>高盛</td>
+<td>买入</td>
+<td>760</td>
+<td>自 2026-09-02 未动</td>
+</tr>
+<tr>
+<td>11-27</td>
+<td>花旗</td>
+<td>买入/高风险</td>
+<td>576 → 171</td>
+<td>−70.3%</td>
+</tr>
+<tr>
+<td>11-27</td>
+<td>法巴</td>
+<td>跑赢大市 → 中性</td>
+<td>350 → 130</td>
+<td>−62.9%</td>
+</tr>
+<tr>
+<td>12-02</td>
+<td>大华继显</td>
+<td>买入 → 持有</td>
+<td>284 → 115</td>
+<td>−59.5%</td>
+</tr>
+<tr>
+<td>12-02</td>
+<td>晨星</td>
+<td>卖出（首予）</td>
+<td>31</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p>28 位分析师的目标价区间是 31 到 1,300 港元，中位数 332.48、均值 443.83。高盛的 760 自 9-02 起没动过，而同期股价从 336.80 跌到 87.40。</p>
+<h2 id="_1">四、内在价值重估</h2>
+<h3 id="_2">口径</h3>
+<p>两阶段：2027–2030 逐年给收入、毛利率、现金 opex 与资本开支，现金低于 4 亿美元即按情景价增发补足到 7 亿美元；2030 年按 EV/Sales 退出，折现 4 年，折现率 15%。所有参数在下面逐项列出，改参数即可重算。</p>
+<h3 id="_3">输入（一手件）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>数值</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>已发行股份</td>
+<td>352,480,183 股（A 类 271,377,649 + B 类 81,102,534）</td>
+<td>2026-12-03 证券变动月报表</td>
+</tr>
+<tr>
+<td>收盘价 / 市值</td>
+<td>132.60 港元 / 467.39 亿港元（60.1 亿美元）</td>
+<td>2026-12-03</td>
+</tr>
+<tr>
+<td>备考净现金</td>
+<td>约 24 亿美元</td>
+<td>2026 中期报告 + 2026-07 两笔融资</td>
+</tr>
+<tr>
+<td>企业价值</td>
+<td>约 36 亿美元</td>
+<td>市值 − 净现金</td>
+</tr>
+<tr>
+<td>2026H1 收入 / 毛利率</td>
+<td>1.166 亿美元 / 17.9%</td>
+<td>2026 中期报告</td>
+</tr>
+<tr>
+<td>2026H1 经营现金净流出 / 资本开支</td>
+<td>3.181 亿 / 1.876 亿美元</td>
+<td>2026 中期报告</td>
+</tr>
+<tr>
+<td>2026E 收入 / 毛利率（一致预期）</td>
+<td>4.648 亿美元 / 26.03%</td>
+<td>S&amp;P Global Market Intelligence，28 位分析师，截至 2026-11-27</td>
+</tr>
+<tr>
+<td>2027E / 2028E 收入（一致预期）</td>
+<td>13.7 亿 / 29.0 亿美元</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>2026E / 2027E / 2028E 净亏损（一致预期）</td>
+<td>−7.82 亿 / −9.19 亿 / −9.10 亿美元</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>可转债赎回额</td>
+<td>66.7875 亿港元（8.59 亿美元），到期日"约 2027-07-14"</td>
+<td>2026-07-10 条款公告</td>
+</tr>
+</tbody>
+</table></div>
+<p>现价对应 EV/2026E 收入 7.8 倍、EV/2027E 收入 2.6 倍。</p>
+<p>一致预期的 2026 年收入 4.648 亿美元隐含下半年收入约 3.48 亿美元，是上半年的 3 倍；隐含下半年毛利率约 28%，而上半年实际是 17.9%。这两个数是整套估值的地基。</p>
+<h3 id="_4">四个情景</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>A+ 一致预期兑现</th>
+<th>A 站稳但推迟两年</th>
+<th>B 平庸</th>
+<th>C 失速</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2027 收入（亿美元）</td>
+<td>13.7</td>
+<td>9.0</td>
+<td>6.5</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td>2028 收入</td>
+<td>29.0</td>
+<td>14.0</td>
+<td>9.0</td>
+<td>6.0</td>
+</tr>
+<tr>
+<td>2029 收入</td>
+<td>43.0</td>
+<td>19.0</td>
+<td>11.5</td>
+<td>7.0</td>
+</tr>
+<tr>
+<td>2030 收入</td>
+<td>58.0</td>
+<td>25.0</td>
+<td>14.0</td>
+<td>8.0</td>
+</tr>
+<tr>
+<td>2030 毛利率</td>
+<td>35%</td>
+<td>32%</td>
+<td>24%</td>
+<td>18%</td>
+</tr>
+<tr>
+<td>2030 现金 opex（亿美元）</td>
+<td>17.5</td>
+<td>11.0</td>
+<td>10.0</td>
+<td>7.5</td>
+</tr>
+<tr>
+<td>2030 经营利润</td>
+<td>+2.8</td>
+<td>−3.0</td>
+<td>−6.6</td>
+<td>−6.1</td>
+</tr>
+<tr>
+<td>2027–2030 累计股权融资</td>
+<td>22.6 亿美元</td>
+<td>34.2 亿美元</td>
+<td>37.7 亿美元</td>
+<td>28.7 亿美元</td>
+</tr>
+<tr>
+<td>2030 股数（亿股）</td>
+<td>4.85（+38%）</td>
+<td>6.04（+71%）</td>
+<td>7.19（+104%）</td>
+<td>7.99（+127%）</td>
+</tr>
+<tr>
+<td>增发价假设（港元）</td>
+<td>132.60</td>
+<td>106</td>
+<td>80</td>
+<td>50</td>
+</tr>
+<tr>
+<td>2030 退出 EV/Sales</td>
+<td>4 / 6 / 8 倍</td>
+<td>3 / 5 / 8 倍</td>
+<td>2 / 3 / 5 倍</td>
+<td>1 / 2 / 3 倍</td>
+</tr>
+<tr>
+<td><strong>每股价值（港元）</strong></td>
+<td><strong>219 / 326 / 432</strong></td>
+<td><strong>60 / 97 / 153</strong></td>
+<td><strong>22 / 30 / 48</strong></td>
+<td><strong>8 / 13 / 17</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>A+ 的收入路径就是一致预期本身（2027 年 13.7 亿、2028 年 29 亿，之后按 +50%/+45% 外推）。A 是把一致预期的 2028 年数字推迟两年。B 是 M3 时期"旗舰掉队、量留在 Flash 档"的轨迹延续。C 是价格战重演、消费级继续下滑。</p>
+<h3 id="_5">敏感性</h3>
+<p>折现率（中枢退出倍数）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>12%</th>
+<th>15%</th>
+<th>18%</th>
+<th>22%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A+</td>
+<td>362</td>
+<td>326</td>
+<td>294</td>
+<td>257</td>
+</tr>
+<tr>
+<td>A</td>
+<td>108</td>
+<td>97</td>
+<td>88</td>
+<td>77</td>
+</tr>
+<tr>
+<td>B</td>
+<td>34</td>
+<td>30</td>
+<td>27</td>
+<td>24</td>
+</tr>
+<tr>
+<td>C</td>
+<td>14</td>
+<td>13</td>
+<td>12</td>
+<td>10</td>
+</tr>
+</tbody>
+</table></div>
+<p>现金 opex：A+ 每年多烧 4 亿美元（贴近德银的亏损预测）降到 274 港元，多烧 6 亿美元降到 253 港元。</p>
+<p>退出倍数的口径风险最大。A+ 在 2030 年经营利润只有 2.8 亿美元，6 倍市销率等于 124 倍经营利润；若改按 25 倍经营利润退出，同一情景的每股价值从 326 港元掉到 71 港元。A、B、C 三个情景在 2030 年仍然亏损，只能用市销率定价，这是整套算法最弱的一环。</p>
+<h3 id="_6">概率加权</h3>
+<p>权重是判断，不是测算：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>权重（A+ / A / B / C）</th>
+<th>加权每股价值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5% / 25% / 40% / 30%（更保守）</td>
+<td>57 港元</td>
+</tr>
+<tr>
+<td>10% / 30% / 35% / 25%（M4 之前）</td>
+<td>76 港元</td>
+</tr>
+<tr>
+<td>15% / 35% / 30% / 20%（M4 之后）</td>
+<td>95 港元</td>
+</tr>
+<tr>
+<td>29% / 29% / 25% / 17%（现价隐含）</td>
+<td>132 港元</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="_7">结论</h3>
+<p>M4 把中枢从约 76 港元抬到约 95 港元（+25%），同期股价从 11-20 的 102.40 涨到 132.60（+29%），从 11-25 盘中低点 86.80 涨了 52.8%。价值与价格同步抬升，股票没有因为 M4 变便宜。</p>
+<p>现价 132.60 隐含的是：一致预期路径按时兑现的概率约 29%，且 2030 年按 6 倍市销率定价。换一种说法，在 A 情景的稀释路径上，现价需要 2030 年收入达到 34.6 亿美元（5 倍退出）或 21.6 亿美元（8 倍退出）。</p>
+<p>整个差距归结为一个可证伪的数：ARR 8 亿美元是不是真的。2026 年 6 月 30 日的合同负债只有 1,829 万美元，是公司口径 ARR 的 1/44；ARR 用"单周收入×52 周"口径，与常规的月均×12 冲突。ARR 若为真，2026 下半年收入 3.48 亿美元与 2027 年 13.7 亿美元都合理；ARR 若只是单周峰值，2027 年的 13.7 亿就是空中楼阁，B 与 C 情景的 13–30 港元才是价值。</p>
+<h3 id="_8">这套算法的三个弱点</h3>
+<ul>
+<li>2027–2030 的现金 opex 路径是假设。公司没有给过 opex 指引，只有通函里"每月平均新增研发相关开支约 9,260 万美元"这一句。</li>
+<li>增发价与增发规模是机械假设（现金低于 4 亿美元就补到 7 亿美元）。实际可能用可转债、科创板 IPO（已签辅导协议、已完成第二期辅导，尚未受理递表）或银团借款，稀释幅度会不同。</li>
+<li>退出倍数没有锚。2026 年 10 月智谱的市销率约 156 倍，按这个锚所有情景都便宜；按成熟 SaaS 的 4–6 倍，A+ 之外的三个情景都贵。</li>
+</ul>
+<h2 id="_9">五、检验点</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>检验什么</th>
+<th>触发什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-12 内</td>
+<td>Artificial Analysis 是否收录 M4、智能指数是否高于 GLM-5.3 的 32</td>
+<td>低于 32 则"重回第一梯队"证伪</td>
+</tr>
+<tr>
+<td>2026-12 内</td>
+<td>权重与许可证是否落地、许可证类型</td>
+<td>落地则旗舰档价差开始压缩</td>
+</tr>
+<tr>
+<td>2026-12 至 2027-01</td>
+<td>M4 是否降价、M Plan 档位是否调整</td>
+<td>60–90 天内降价则毛利率改善逻辑证伪</td>
+</tr>
+<tr>
+<td>2027-01-10</td>
+<td>BIS 关联方规则暂停到期（已从 2025-11 多次延长）</td>
+<td>恢复生效则算力采购再收紧</td>
+</tr>
+<tr>
+<td>2027-01-18 / 2027-02-17</td>
+<td>BIS 新规评论期截止 / 存量安排取证截止</td>
+<td>取证失败则海外算力通道关闭</td>
+</tr>
+<tr>
+<td>2027-01-08</td>
+<td>创始人及关联方 79,102,534 股禁售期到期（2026-03-13 公告"Updated lock-up expiry dates"）</td>
+<td>减持压力</td>
+</tr>
+<tr>
+<td>2027-03</td>
+<td>2026 年报：下半年收入是否达 3.48 亿美元、毛利率是否达 28%、合同负债是否同步增长</td>
+<td>直接判定 ARR 真伪</td>
+</tr>
+<tr>
+<td>2027-07-14 前后</td>
+<td>66.7875 亿港元可转债兑付方式</td>
+<td>现金兑付、折价转股或再发新债</td>
+</tr>
+<tr>
+<td>2027-12-31</td>
+<td>127.016 亿港元是否按计划投出</td>
+<td>提前花完则 2027 年内必须再融资</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_10">六、反面论据</h2>
+<ul>
+<li>官方自测 30 项里 27 项开源第一，Vals Index 独立测也是开源第一（领先 Kimi 0.77 分）。如果 AA 收录后给出高分，A 与 A+ 的权重应上调，加权价值向 130 港元以上移动。</li>
+<li>ARR 8 亿美元若在 2026 年报中被收入验证（下半年 3.48 亿美元），A+ 就不再是 15% 的概率，132.60 港元反而便宜。</li>
+<li>国产芯片可能把推理毛利率推到 40% 以上。德银 12-03 估智谱与 MiniMax 当前推理毛利率约 30%，并认为两者是昇腾开源代码的潜在受益者；其对 DeepSeek 在 950DT 上的估算约 80%（明确标为上行基准）。目前没有任何第三方给出 MiniMax 单位 token 成本的量化估算。</li>
+<li>现金不是 24 亿美元的"闲置资金"，而是已经指定用途的 127 亿港元算力与研发预算。花掉它换来的如果是 2028 年 29 亿美元收入，这笔钱是资产而不是消耗。</li>
+<li>一致预期 2028 年收入 29 亿美元、2027 年 13.7 亿美元是 28 位分析师的集体判断，我用"推迟两年"作为中性情景，本身可能过于保守。</li>
+</ul>
+<h2 id="_11">七、来源</h2>
+<p><strong>一手件（公司）</strong>
+- MiniMax 2026 中期报告：https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0930/2026093002173.pdf
+- 2026-08-26 通函（阿里云年度上限、募资用途）：https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082601955.pdf
+- 2026-10-23 自愿性公告（技术出口登记）：https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102301675.pdf
+- 2026-12-03 股份发行人的证券变动月报表（股本）：https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301068.pdf
+- 2026-07-10 可转债条款公告（本金、102.75% 赎回、到期日）：https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0710/2026071000027.pdf
+- 2026-07-16 可转债发行完成公告：https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0716/2026071601147.pdf
+- 2026-03-13 公告（禁售期到期日更新为 2027-01-08）：https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0313/2026031301613.pdf
+- M4 官方博客：https://www.minimax.io/blog/m4
+- M4 技术报告（78 页）：https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf
+- 官方定价页：https://platform.minimax.io/docs/pricing/overview
+- M Plan 档位说明：https://platform.minimax.io/docs/m-plan/intro</p>
+<p><strong>独立评测</strong>
+- Vals.ai — MiniMax-M4：https://www.vals.ai/models/minimax_MiniMax-M4
+- Vals.ai — Kimi K3.1 Pro：https://www.vals.ai/models/kimi_kimi-k3.1-pro
+- Artificial Analysis — MiniMax 模型页：https://artificialanalysis.ai/models/creators/minimax
+- Arena WebDev 榜：https://arena.ai/leaderboard/code/webdev
+- OpenRouter 用量榜：https://openrouter.ai/rankings
+- BenchLM — MiniMax M4：https://benchlm.ai/models/minimax-m4</p>
+<p><strong>监管与算力</strong>
+- BIS 新闻稿（2026-11-16）：https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology
+- 联邦公报（2026-11-19 生效）：https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors
+- Kirkland 解读（1,200 万 TPP 换算）：https://www.kirkland.com/publications/kirkland-alert/2026/11/bis-closes-the-remote-access-gap
+- DeepSeek DeepInfer 部署问答（950DT vs SM100 实测）：https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md
+- 华为《昇腾 950 NPU 架构白皮书》：https://public-download.obs.cn-east-2.myhuaweicloud.com/ascend/%E6%98%87%E8%85%BE950%20NPU%E6%9E%B6%E6%9E%84%E7%99%BD%E7%9A%AE%E4%B9%A6.pdf
+- Epoch AI — Huawei 路线图：https://epoch.ai/publications/huaweis-roadmap-to-2031
+- SemiAnalysis — The Huawei-DeepSeek Symbiosis：https://newsletter.semianalysis.com/p/huawei-deepseek</p>
+<p><strong>媒体与卖方（转述，已标注口径）</strong>
+- 摩根大通 11-18（BIS 新规影响）：https://hk.finance.yahoo.com/news/%E5%A4%A7%E8%A1%8C-%E6%91%A9%E9%80%9A-%E7%BE%8E%E5%9C%8B%E9%9B%A2%E5%B2%B8%E7%AE%97%E5%8A%9B%E6%96%B0%E8%A6%8F%E9%97%9C%E9%96%89%E4%B8%AD%E5%9C%8B%E6%B5%B7%E5%A4%96%E9%80%9A%E9%81%93-%E6%B5%B7%E5%A4%96%E6%8E%A8%E7%90%86%E9%A6%96%E7%95%B6%E5%85%B6%E8%A1%9D-062322268.html
+- 摩根士丹利 11-10（900 → 300）：https://www.aastocks.com/tc/stocks/analysis/stock-aafn-con/00100/AAFN/NOW.1553846/research-report
+- The Information 11-25（国产芯片与远程 Blackwell）经观察者网转述：https://www.guancha.cn/CaiJing/2026_11_26_910063.shtml
+- 财联社 12-03（950DT 训练超节点仍在测试）：https://www.cls.cn/detail/2551431
+- 什么值得买（内测用户对 M4 定价的实测）：https://post.smzdm.com/p/a4q6v3ew/
+- The Defiant（权重未放）：https://thedefiant.io/frontier/ai/minimax-launches-m4-via-api-with-weights-to-follow
+- 卖方目标价与一致预期：AAStocks 研报列表、S&amp;P Global Market Intelligence（28 位分析师，数据截至 2026-11-27）；未逐条取得研报原文，仅有财经媒体转述
+- 卖方目标价表中的摩根大通、德银、花旗、法巴、大华继显、晨星、高盛条目均为 AAStocks 与 etnet 的大行报告列表转述，未取得研报原文</p>
+<p><sub>本报告由 Claude Code 撰写（所用模型标识 MiniMax-M4）；估值模型参数全部列在第四节，可用同一组输入复算。</sub></p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20MiniMax%20M4%20%E4%B9%8B%E5%90%8E%EF%BC%9A%E6%8A%95%E8%B5%84%E8%AE%BA%E6%96%87%E6%9B%B4%E6%96%B0%E4%B8%8E%E5%86%85%E5%9C%A8%E4%BB%B7%E5%80%BC%E9%87%8D%E4%BC%B0&amp;ticker=MiniMax&amp;source=reports%2FMINIMAX%2FMiniMax-M4%E6%8A%95%E8%B5%84%E8%AE%BA%E6%96%87%E6%9B%B4%E6%96%B0%E4%B8%8E%E5%86%85%E5%9C%A8%E4%BB%B7%E5%80%BC%E9%87%8D%E4%BC%B0-20261204.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2F9e6827a8edaa.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/71623d2a2386.html">MiniMax（稀宇科技，00100.HK）费雪寻找普通股15条原则深度分析</a><div class="meta">2026-12-03 · 研究</div></li><li><a href="../r/35d402089b95.html">MiniMax 投资研究｜87.40 港元买到的，是多大的盈利机会？</a><div class="meta">2026-11-25 · 研究</div></li><li><a href="../r/e2beef2741b9.html">MiniMax 十年后最差情景：资本链、单位经济、应用层三条链同时走坏</a><div class="meta">2026-11-21 · 研究</div></li><li><a href="../r/a9e9ed1a1e87.html">MiniMax 投资研究：102.40 港元买入，十年后需要赚多少钱？</a><div class="meta">2026-11-20 · 研究</div></li><li><a href="../r/f532fdfd9e16.html">闫俊杰最新播客访谈：中文摘要与官方原文导读</a><div class="meta">2026-11-17 · 研究</div></li><li><a href="../r/1d2e6d91d271.html">MINIMAX（9922.HK）投研团队研究</a><div class="meta">2026-11-17 · 导读</div></li><li><a href="../r/d765129c0075.html">MiniMax（00100.HK）研究报告</a><div class="meta">2026-11-16 · 研究</div></li><li><a href="../r/50b2aa0894f0.html">MiniMax 研究附件</a><div class="meta">2026-10-20 · 导读</div></li><li><a href="../r/b14641d083f7.html">MiniMax 投资研究报告：模型效率能否长成每股收益</a><div class="meta">2026-10-20 · 研究</div></li><li><a href="../r/8a072c27bb1d.html">收入增 283%、毛利率 17.9%：MiniMax 卖的是便宜的智能</a><div class="meta">2026-10-18 · 公众号</div></li><li><a href="../r/4587c8c773a2.html">MiniMax 创始人访谈研究与结论复核</a><div class="meta">2026-10-18 · 研究</div></li><li><a href="../r/cf9c268d3d6d.html">MiniMax 深度研究：创始人、技术路线、赛道与十年推演</a><div class="meta">2026-10-17 · 深度系列</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#m4-m3">一、M4 与 M3 的对照</a></li>
+<li><a href="#m4">二、M4 改变了什么</a><ul>
+<li><a href="#1-kimi-k31-pro">1. 模型档次：从"掉出第一梯队"回到"与 Kimi K3.1 Pro 并列"</a></li>
+<li><a href="#2">2. 旗舰档第一次涨价</a></li>
+<li><a href="#3">3. 推理落到国产芯片：这是最耐用的一条</a></li>
+<li><a href="#4-api">4. 权重没放：API 独占窗口只有"数周"</a></li>
+</ul>
+</li>
+<li><a href="#m4_1">三、M4 没改变的</a></li>
+<li><a href="#_1">四、内在价值重估</a><ul>
+<li><a href="#_2">口径</a></li>
+<li><a href="#_3">输入（一手件）</a></li>
+<li><a href="#_4">四个情景</a></li>
+<li><a href="#_5">敏感性</a></li>
+<li><a href="#_6">概率加权</a></li>
+<li><a href="#_7">结论</a></li>
+<li><a href="#_8">这套算法的三个弱点</a></li>
+</ul>
+</li>
+<li><a href="#_9">五、检验点</a></li>
+<li><a href="#_10">六、反面论据</a></li>
+<li><a href="#_11">七、来源</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-03 18:48 UTC</footer></body></html>
