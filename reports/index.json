@@ -1,6 +1,6 @@
 {
-  "count": 2520,
-  "published": 2309,
+  "count": 2521,
+  "published": 2310,
   "drafts": 211,
   "reports": [
     {
@@ -63,6 +63,17 @@
       "path": "reports/快手/快手-费雪15条原则深度分析-20261203.md",
       "bucket": "公司",
       "group": "快手",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "MiniMax（稀宇科技，00100.HK）费雪寻找普通股15条原则深度分析",
+      "path": "reports/MINIMAX/MiniMax-费雪15条原则深度分析-20261203.md",
+      "bucket": "公司",
+      "group": "MiniMax",
       "series": "",
       "type": "研究",
       "date": "2026-12-03",
