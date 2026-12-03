@@ -1,8 +1,19 @@
 {
-  "count": 2522,
-  "published": 2311,
+  "count": 2523,
+  "published": 2312,
   "drafts": 211,
   "reports": [
+    {
+      "title": "看懂 MiniMax M4：2.74 万亿参数、跑在国产芯片上的开源旗舰",
+      "path": "reports/大模型技术/MiniMax-M4技术报告深度解读-20261204.md",
+      "bucket": "专题",
+      "group": "大模型技术",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-04",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "智谱（Z.AI，02513.HK）投资研究报告",
       "path": "reports/智谱/智谱-research-20261203.md",
