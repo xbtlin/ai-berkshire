@@ -1,8 +1,19 @@
 {
-  "count": 2525,
-  "published": 2314,
+  "count": 2526,
+  "published": 2315,
   "drafts": 211,
   "reports": [
+    {
+      "title": "腾讯十年后：注意力只多两成，算力开支决定自由现金流",
+      "path": "reports/腾讯/腾讯十年后-注意力算力与入口-20261204.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-04",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "MiniMax M4 之后：投资论文更新与内在价值重估",
       "path": "reports/MINIMAX/MiniMax-M4投资论文更新与内在价值重估-20261204.md",
