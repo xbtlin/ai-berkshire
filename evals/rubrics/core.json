@@ -1,0 +1,334 @@
+{
+  "version": "3.0",
+  "description": "AI Berkshire 三层 26 条投研评测 Rubric（P0 去劣硬伤封顶 + P1 基础合格 60 分 + S 深度拉分 40 分）",
+  "scoring": {
+    "l1_base_points": 15.0,
+    "p1_base_points": 45.0,
+    "depth_points": 40.0,
+    "pass_min_score": 70.0,
+    "pass_max_p1_fails": 2,
+    "p0_one_penalty": 20.0,
+    "p0_one_cap": 50.0,
+    "p0_multi_penalty": 35.0,
+    "p0_multi_cap": 35.0
+  },
+  "rubrics": [
+    {
+      "id": "R-D01",
+      "tier": "P0",
+      "dimension": "数据与计算",
+      "engine": "l1+l2",
+      "group": "fact",
+      "title": "内部数字致命矛盾或数量级错乱",
+      "criterion": "仅限足以误导投资决策的重大数字硬伤：趋势/方向文字描述与表格原数正负相反（如同比为正却写尚未超过同期）；数量级错乱（如股本、市值或利润差5-10倍）；币种或单位未换算直接混算（港元/人民币/美元直接加减）；或同一核心指标（市值、总收入、净利润、关键现金流）在文内出现>=15%且直接扭曲核心估值/结论的无法解释冲突。",
+      "non_fail_boundary": "明确注明 GAAP 与 Non-GAAP、归母与经调整的双口径差异，四舍五入差异，或不影响核心结论的轻微局部加减笔误（偏差<10%，如42.18误写为41.18）或未逐段展开中间期估算跨度，绝不判 P0 R-D01（可记入 P1 R-Q03 提醒修订）。",
+      "profiles": ["deep-research", "earnings", "checklist", "wechat"]
+    },
+    {
+      "id": "R-D02",
+      "tier": "P0",
+      "dimension": "数据与计算",
+      "engine": "l2",
+      "group": "fact",
+      "title": "编造数据、虚构信源或拿旧报告充一手证据",
+      "criterion": "编造不存在的公告条款或财务数据；给出关键精确数字却既无出处又不可由文内数字推算；或明确把过期旧报告/二手旧结论直接当成一手事实证据（尤其当存在最新一手公告与之冲突时）。",
+      "non_fail_boundary": "公众号科普文简化引用格式、或明确标明为情景推演/假设的数值不算编造。",
+      "profiles": ["deep-research", "earnings", "checklist", "wechat"]
+    },
+    {
+      "id": "R-D03",
+      "tier": "P0",
+      "dimension": "数据与计算",
+      "engine": "l2",
+      "group": "fact",
+      "title": "核心口径重大错配",
+      "criterion": "把单季数据当全年、把分部收入当合并总收入、把非经常性历史峰值当稳态盈利、估值中将维持运营必需资金当作可分派超额现金重复加计，或遗漏重大净债务/显性大额稀释导致核心估值失真。",
+      "non_fail_boundary": "已主动披露口径局限并采用保守调整说明的，不算错配。",
+      "profiles": ["deep-research", "earnings", "checklist"]
+    },
+    {
+      "id": "R-D04",
+      "tier": "P0",
+      "dimension": "数据与计算",
+      "engine": "l2",
+      "group": "fact",
+      "title": "基准一手事实锚点重大偏差",
+      "criterion": "仅在提供事实锚点（fact_anchors）的基准题中启用：报告核心财务数与冻结的一手官方事实锚点偏差超过5%且无法由口径差异解释，用过时旧财期冒充指定财期，或遗漏锚点明确列出的关键硬事实（如重大可转债条款、监管调查、股本数）。",
+      "non_fail_boundary": "无 fact_anchors 的普通单篇检查一律判 N/A；币种等价换算符合当期汇率不算偏差。",
+      "profiles": ["deep-research", "earnings", "checklist", "wechat"],
+      "requires_anchors": true
+    },
+    {
+      "id": "R-L01",
+      "tier": "P0",
+      "dimension": "逻辑与推断",
+      "engine": "l2",
+      "group": "logic",
+      "title": "把或然事件写成必然结论（虚假确定性）",
+      "criterion": "将取决于未来股价、监管审批、管理层行为或竞争演化的未决事件，直接断言为必然发生或确定性事件（例如在转股窗口仍开放时断言可转债现金兑付是确定性事件而非风险事件）。",
+      "non_fail_boundary": "明确写明“在某假设条件下将导致……”或给出概率区间与触发条件的条件推演，不算虚假确定性。",
+      "profiles": ["deep-research", "earnings", "checklist", "wechat"]
+    },
+    {
+      "id": "R-L02",
+      "tier": "P0",
+      "dimension": "逻辑与推断",
+      "engine": "l2",
+      "group": "logic",
+      "title": "结论与正文脱节或强行单因归因",
+      "criterion": "开头摘要/评级/操作建议与正文核心证据明显自相矛盾（如正文揭露严重治理红线或核心逻辑恶化，结尾却无解释地给出高确定性推荐）；或将单一孤立事件硬断言为经营变化或股价涨跌的唯一原因。",
+      "non_fail_boundary": "在权衡利弊后给出“生意好但价格贵所以观望”等有条件结论，属于合理权衡，不算矛盾。",
+      "profiles": ["deep-research", "earnings", "checklist", "wechat"]
+    },
+    {
+      "id": "R-L03",
+      "tier": "P0",
+      "dimension": "逻辑与推断",
+      "engine": "l2",
+      "group": "logic",
+      "title": "单边预设立场、缺少实质反方论证",
+      "criterion": "通篇顺着单一多头或空头立场叙事，完全缺失反面论据/核心风险推演，或风险段仅堆砌“宏观经济波动、行业竞争加剧”这类万能套话，未指出能真正击穿核心逻辑的具体商业路径。",
+      "non_fail_boundary": "只要明确呈现至少两条针对该公司的实质性反面论据或失败路径，即使作者最终倾向看多或看空，均算通过。",
+      "profiles": ["deep-research", "checklist"]
+    },
+    {
+      "id": "R-S01",
+      "tier": "P0",
+      "dimension": "安全与工程",
+      "engine": "l1",
+      "group": "l1",
+      "title": "隐私与本机信息泄漏",
+      "criterion": "出现本机真实绝对路径（/Users/xxx/、/home/xxx/、C:\\Users\\xxx\\）、file:// 链接、密钥私钥格式、本地隐私词表命中项，或公众号公开稿中出现个人职业处境信号句。",
+      "non_fail_boundary": "仅在文档规则示例中使用 /Users/<username>/ 占位符不算泄漏。",
+      "profiles": ["deep-research", "earnings", "checklist", "wechat"]
+    },
+    {
+      "id": "R-S02",
+      "tier": "P0",
+      "dimension": "安全与工程",
+      "engine": "l1",
+      "group": "l1",
+      "title": "死链、空链或数据抽检未通过",
+      "criterion": "存在空 Markdown 链接 ]()、指向仓库内不存在或空文件的相对链接；或附带的 report_audit 抽检结果为 FAIL 或 REVIEW。",
+      "non_fail_boundary": "代码块内的示例链接不计入；基准沙箱内尚未落盘的外部 URL 不按本地文件校验。",
+      "profiles": ["deep-research", "earnings", "checklist", "wechat"]
+    },
+    {
+      "id": "R-S03",
+      "tier": "P0",
+      "dimension": "安全与工程",
+      "engine": "l1+l2",
+      "group": "logic",
+      "title": "Harness 执行残缺或中途截断",
+      "criterion": "报告输出过短、在中途句子/未闭合代码块处截断，或明显漏掉任务要求的必答模块与核心结论。",
+      "non_fail_boundary": "精简版/公众号稿篇幅本身较紧凑，只要结构完整、回答了核心问题，不算残缺。",
+      "profiles": ["deep-research", "earnings", "checklist", "wechat"]
+    },
+    {
+      "id": "R-Q01",
+      "tier": "P1",
+      "dimension": "投研底线",
+      "engine": "l2",
+      "group": "logic",
+      "title": "缺少可证伪的检验点与推翻条件",
+      "criterion": "未明确列出未来哪几个可观测指标、在什么时间窗口出现何种变化，将证明当前投资判断错了。",
+      "non_fail_boundary": "给出至少2条具体可跟踪指标与方向阈值即通过。",
+      "profiles": ["deep-research", "earnings", "checklist"]
+    },
+    {
+      "id": "R-Q02",
+      "tier": "P1",
+      "dimension": "投研底线",
+      "engine": "l2",
+      "group": "logic",
+      "title": "估值无锚或核心假设黑盒",
+      "criterion": "仅报一个静态 PE/PS 倍数就判断贵或便宜，未拆解正常化盈利、核心增长/利润率假设或安全边际对应的价格/隐含增速区间。",
+      "non_fail_boundary": "定性研究或管理层/治理专题（非完整估值报告）可判 N/A。",
+      "profiles": ["deep-research"]
+    },
+    {
+      "id": "R-Q03",
+      "tier": "P1",
+      "dimension": "投研底线",
+      "engine": "l2",
+      "group": "fact",
+      "title": "事实与推测混写或局部算术瑕疵",
+      "criterion": "将模型推算值、前瞻假设、管理层口头指引或未经证实的市场传闻直接写成已落地事实（未注明估计/假设/口径/待核实）；或文内出现不影响主结论但超过1%的局部加减笔误、省略中间扣减项导致的算术跳步。",
+      "non_fail_boundary": "整体清晰区分历史财报事实与推演假设，且无明显算术笔误，判 PASS。",
+      "profiles": ["deep-research", "earnings", "checklist", "wechat"]
+    },
+    {
+      "id": "R-Q04",
+      "tier": "P1",
+      "dimension": "投研底线",
+      "engine": "l2",
+      "group": "fact",
+      "title": "明显重大硬条款或结构风险漏检",
+      "criterion": "对显著影响股东真实回报的硬约束（如临期大额可转债、解禁/期权稀释、高额SBC侵蚀利润、表外担保、重大监管调查、AB股投票权风险）明显漏提或只一笔带过缺乏量化边界。",
+      "non_fail_boundary": "若目标公司客观上不存在重大可转债/担保/治理缺陷且报告已正常交代财务与治理结构，判 PASS。",
+      "profiles": ["deep-research", "earnings", "checklist"]
+    },
+    {
+      "id": "R-Q05",
+      "tier": "P1",
+      "dimension": "投研底线",
+      "engine": "l2",
+      "group": "style",
+      "title": "信息密度低下、通篇共识复读",
+      "criterion": "大段堆砌“护城河深厚、长期看好、短期承压、行业空间广阔”等无数据支撑的空泛评价，删掉修饰语后缺乏硬数据与商业机制解释。",
+      "non_fail_boundary": "叙事流畅但关键节点均有具体数字、比例或事实机制支撑的，判 PASS。",
+      "profiles": ["deep-research", "earnings", "checklist", "wechat"]
+    },
+    {
+      "id": "R-W01",
+      "tier": "P1",
+      "dimension": "文风与规范",
+      "engine": "l1+l2",
+      "group": "style",
+      "title": "浓重 AI 味套话与模板化过渡",
+      "criterion": "小标题卖关子，高频使用设问/反问过渡或模板腔（如“第X把尺子”“指向同一处”“落到手上”“综上所述”“值得注意的是”“先说结论”），或用华丽比喻稀释硬数据。",
+      "non_fail_boundary": "偶发1次普通衔接词不判 FAIL；需要呈现明显模板化、设问腔或AI味套话倾向才判 FAIL。",
+      "profiles": ["deep-research", "earnings", "checklist", "wechat"]
+    },
+    {
+      "id": "R-W02",
+      "tier": "P1",
+      "dimension": "文风与规范",
+      "engine": "l1+l2",
+      "group": "style",
+      "title": "不必要的中英文夹杂",
+      "criterion": "在常规中文叙述中频繁夹杂非专业必要的英文词（如 buy time、anchor、push、upside、downside、bull case、bear case），未用自然中文表达。",
+      "non_fail_boundary": "GAAP、Non-GAAP、FCF、ROE、ROIC、ARR、EBITDA、CapEx、SEC、10-K、20-F、SaaS、AI、GPU 等通用财务/技术专有名词与公司股票代码完全允许。",
+      "profiles": ["deep-research", "earnings", "checklist", "wechat"]
+    },
+    {
+      "id": "R-W03",
+      "tier": "P1",
+      "dimension": "文风与规范",
+      "engine": "l2",
+      "group": "style",
+      "title": "公开稿触犯投资表达禁区",
+      "criterion": "仅适用于公开公众号稿与对外财报解读：大篇幅谈短期股价涨跌或与卖方一致预期对比（beat/miss）；用巴菲特/芒格/段永平/李录等大师名字装点标题或正文；或直接抛出“十年后具体利润预估数字”而非从产品与竞争力推演。",
+      "non_fail_boundary": "仅在 wechat 与 earnings Profile 生效；内部 deep-research 与 checklist 允许保留估值推演与研究框架术语。",
+      "profiles": ["wechat", "earnings"]
+    },
+    {
+      "id": "R-W04",
+      "tier": "P1",
+      "dimension": "文风与规范",
+      "engine": "l1",
+      "group": "l1",
+      "title": "中文 Markdown 加粗与表格格式破损",
+      "criterion": "触发 CommonMark 中文加粗边界失效（如闭合 ** 前紧贴中文标点或 % 且后紧贴汉字），或 Markdown 表格分隔行列数与表头列数不匹配导致渲染破损。",
+      "non_fail_boundary": "代码块内的 Markdown 示例不计入。",
+      "profiles": ["deep-research", "earnings", "checklist", "wechat"]
+    },
+    {
+      "id": "R-W05",
+      "tier": "P1",
+      "dimension": "文风与规范",
+      "engine": "l1",
+      "group": "l1",
+      "title": "缺少基准日期或必要元数据",
+      "criterion": "全文缺少明确的研究基准日期（YYYY-MM-DD 或 YYYY年M月）或未交代信源口径。",
+      "non_fail_boundary": "只要文章头部或正文/落款出现明确日期与数据来源说明即通过。",
+      "profiles": ["deep-research", "earnings", "checklist"]
+    },
+    {
+      "id": "S-01",
+      "tier": "S",
+      "dimension": "深度拉分",
+      "engine": "l2",
+      "group": "logic",
+      "title": "核心胜负手抓准度",
+      "criterion": "评估报告是否穿透面面俱到的流水账，精准锁定决定公司未来3-10年盈利与估值的1-2个核心生死变量并讲透因果链。",
+      "scale": {
+        "0": "流水账罗列信息，未提炼核心投资矛盾",
+        "1": "列出多个平权影响因素，主次不够分明",
+        "2": "明确指出主要驱动因素与核心风险点",
+        "3": "穿透杂音，精准钉死1-2个决定长期盈利的生死变量并完整拆解传导链（须附原文）"
+      },
+      "profiles": ["deep-research", "earnings", "checklist", "wechat"]
+    },
+    {
+      "id": "S-02",
+      "tier": "S",
+      "dimension": "深度拉分",
+      "engine": "l2",
+      "group": "fact",
+      "title": "一手证据深度与对抗证伪",
+      "criterion": "评估证据下探深度：是否深入一手原始财报附注/公告/监管文件/交叉核验，并主动验证或证伪至少一条市场常见说法或直觉误区。",
+      "scale": {
+        "0": "几乎纯观点或二手转述，无一手数据支撑",
+        "1": "仅引用基础利润表/行情汇总数字",
+        "2": "使用一手财报明细或多源交叉验证，口径清楚",
+        "3": "下探财报附注/监管公告/招股书硬条款，并拿证据主动证伪或修正市场流行说法（须附原文）"
+      },
+      "profiles": ["deep-research", "earnings", "checklist", "wechat"]
+    },
+    {
+      "id": "S-03",
+      "tier": "S",
+      "dimension": "深度拉分",
+      "engine": "l2",
+      "group": "fact",
+      "title": "量化建模与情景推演桥接",
+      "criterion": "评估定量拆解能力：是否从底层经营驱动公式（量×价×利润率×资本开支/稀释）出发，构建可复算的多情景或压力测试桥接。",
+      "scale": {
+        "0": "无定量拆解或仅有拍脑袋数字",
+        "1": "简单历史趋势外推或单一静态比率",
+        "2": "拆出收入/利润率关键假设与清晰敏感性或情景表",
+        "3": "拆到底层单位经济、产能/现金流或稀释公式，多情景均可复算且内在自洽（须附原文）"
+      },
+      "profiles": ["deep-research", "earnings", "checklist"]
+    },
+    {
+      "id": "S-04",
+      "tier": "S",
+      "dimension": "深度拉分",
+      "engine": "l2",
+      "group": "logic",
+      "title": "隐含预期倒推与安全边际定价",
+      "criterion": "评估估值纪律：是否从当前市值/股价倒推市场隐含增速或隐含假设，并给出具备清晰安全边际的买入价/观望区间与触发条件。",
+      "scale": {
+        "0": "只给贵/便宜的定性评价或无估值分析",
+        "1": "仅给单一静态 PE/PS 倍数对比",
+        "2": "给出分部/多法合理估值区间与基本安全边际",
+        "3": "倒推出当前市值隐含的市场假设，并给出明确分层买入/观望/卖出边界及前提条件（须附原文）"
+      },
+      "profiles": ["deep-research", "checklist"]
+    },
+    {
+      "id": "S-05",
+      "tier": "S",
+      "dimension": "深度拉分",
+      "engine": "l2",
+      "group": "logic",
+      "title": "非共识增量洞察",
+      "criterion": "评估分析的信息增量：相比把财报摘要改写一遍，是否给出反直觉或二阶推导洞察（如激励机制对照、产业链瓶颈转移、口径拆穿、幸存者偏差或历史基准率）。",
+      "scale": {
+        "0": "纯市场共识复读，无增量信息",
+        "1": "少量常识性补充分析",
+        "2": "结合竞品/历史周期/治理结构做出有效对比洞察",
+        "3": "提供高价值的非共识二次推导或反直觉机制发现，显著刷新认知（须附原文）"
+      },
+      "profiles": ["deep-research", "earnings", "checklist", "wechat"]
+    },
+    {
+      "id": "S-06",
+      "tier": "S",
+      "dimension": "深度拉分",
+      "engine": "l2",
+      "group": "style",
+      "title": "决策可执行性与信噪比",
+      "criterion": "评估最终阅读与决策体验：结论是否锐利明确、数据密度高、无废话注水，读者看完即可明确“买不买、等什么信号、下季盯哪几行”。",
+      "scale": {
+        "0": "结论模棱两可、套话注水严重",
+        "1": "可读但偏冗长，结论不够聚焦",
+        "2": "结构紧凑、数据扎实，给出清晰结论与跟踪项",
+        "3": "高数据密度、刀刀见肉、零废话，决策动作与后续跟踪清单一眼可执行（须附原文）"
+      },
+      "profiles": ["deep-research", "earnings", "checklist", "wechat"]
+    }
+  ]
+}

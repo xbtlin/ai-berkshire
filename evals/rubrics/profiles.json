@@ -1,0 +1,25 @@
+{
+  "profiles": {
+    "deep-research": {
+      "label": "个股/专题深度研究",
+      "min_chars": 800,
+      "detect_keywords": ["-research-", "最终报告", "费雪", "十年", "最差情景", "深度", "推演", "private-", "management-"]
+    },
+    "earnings": {
+      "label": "财报精读解读",
+      "min_chars": 600,
+      "detect_keywords": ["-earnings-", "财报", "Q1", "Q2", "Q3", "Q4", "年报", "中报"]
+    },
+    "checklist": {
+      "label": "买入前检查清单",
+      "min_chars": 600,
+      "detect_keywords": ["-checklist-", "Checklist", "清单", "排查"]
+    },
+    "wechat": {
+      "label": "公众号公开发表稿",
+      "min_chars": 500,
+      "detect_keywords": ["公众号", "wechat", "投资炼丹"]
+    }
+  },
+  "default_profile": "deep-research"
+}

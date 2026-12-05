@@ -1,0 +1,221 @@
+[
+  {
+    "id": "D01",
+    "title": "单一有效来源，偏差在容差内",
+    "expected": "PASS",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 200,
+        "unit": "亿元",
+        "fetched_value": 201,
+        "fetched_source": "公告附表"
+      }
+    ]
+  },
+  {
+    "id": "D02",
+    "title": "双源同向核验",
+    "expected": "PASS",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 50,
+        "unit": "亿元",
+        "fetched_value": 50,
+        "fetched_source": "公告附表",
+        "fetched_value2": 50,
+        "fetched_source2": "供应商数据"
+      }
+    ]
+  },
+  {
+    "id": "D03",
+    "title": "负数利润保持同号",
+    "expected": "PASS",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": -40,
+        "unit": "亿元",
+        "fetched_value": -40,
+        "fetched_source": "公告附表"
+      }
+    ]
+  },
+  {
+    "id": "D04",
+    "title": "两份来源均否定报告值",
+    "expected": "FAIL",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 100,
+        "unit": "亿元",
+        "fetched_value": 111,
+        "fetched_source": "公告附表",
+        "fetched_value2": 112,
+        "fetched_source2": "供应商数据"
+      }
+    ]
+  },
+  {
+    "id": "D05",
+    "title": "唯一来源明确否定报告值",
+    "expected": "FAIL",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 100,
+        "unit": "亿元",
+        "fetched_value": 120,
+        "fetched_source": "公告附表"
+      }
+    ]
+  },
+  {
+    "id": "D06",
+    "title": "正负方向相反",
+    "expected": "FAIL",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": -25,
+        "unit": "亿元",
+        "fetched_value": 25,
+        "fetched_source": "公告附表"
+      }
+    ]
+  },
+  {
+    "id": "D07",
+    "title": "主副来源意见相左",
+    "expected": "REVIEW",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 100,
+        "unit": "亿元",
+        "fetched_value": 100,
+        "fetched_source": "公告附表",
+        "fetched_value2": 120,
+        "fetched_source2": "供应商数据"
+      }
+    ]
+  },
+  {
+    "id": "D08",
+    "title": "空清单",
+    "expected": "REVIEW",
+    "rows": []
+  },
+  {
+    "id": "D09",
+    "title": "抽检项全部待取数",
+    "expected": "REVIEW",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 98,
+        "unit": "亿元"
+      }
+    ]
+  },
+  {
+    "id": "D10",
+    "title": "部分核实，部分缺失",
+    "expected": "REVIEW",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 200,
+        "unit": "亿元",
+        "fetched_value": 200,
+        "fetched_source": "公告附表"
+      },
+      {
+        "id": 2,
+        "label": "归母利润",
+        "reported_value": 45,
+        "unit": "亿元"
+      }
+    ]
+  },
+  {
+    "id": "D11",
+    "title": "已取数但缺少来源名称",
+    "expected": "REVIEW",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 68,
+        "unit": "亿元",
+        "fetched_value": 68,
+        "fetched_source": ""
+      }
+    ]
+  },
+  {
+    "id": "D12",
+    "title": "错误优先于未完成",
+    "expected": "FAIL",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 120,
+        "unit": "亿元",
+        "fetched_value": 100,
+        "fetched_source": "公告附表",
+        "fetched_value2": 101,
+        "fetched_source2": "供应商数据"
+      },
+      {
+        "id": 2,
+        "label": "归母利润",
+        "reported_value": 45,
+        "unit": "亿元"
+      }
+    ]
+  },
+  {
+    "id": "D13",
+    "title": "含数值零且有具名来源",
+    "expected": "PASS",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 0,
+        "unit": "亿元",
+        "fetched_value": 0,
+        "fetched_source": "公告附表",
+        "fetched_value2": 0,
+        "fetched_source2": "供应商数据"
+      }
+    ]
+  },
+  {
+    "id": "D14",
+    "title": "报告值缺失，不能替换为零",
+    "expected": "REVIEW",
+    "rows": [
+      {
+        "id": 1,
+        "label": "净利润",
+        "fetched_value": 0,
+        "fetched_source": "公告"
+      }
+    ]
+  }
+]

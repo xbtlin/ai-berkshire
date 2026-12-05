@@ -1,0 +1,37 @@
+name: Research Evals (Offline CI)
+
+on:
+  pull_request:
+    paths:
+      - "evals/**"
+      - "tools/report_audit.py"
+      - "tools/financial_rigor.py"
+      - "skills/**"
+      - "tests/**"
+      - ".github/workflows/research-evals.yml"
+  push:
+    branches: [main]
+    paths:
+      - "evals/**"
+      - "tools/report_audit.py"
+      - "tests/**"
+
+jobs:
+  offline-evals:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run Python unit tests
+        run: python3 -m unittest discover -s tests -p "test_*.py" -v
+      - name: Run report_audit regression suite (26 cases)
+        run: python3 evals/run_eval.py audit --split all
+      - name: Validate rubric & benchmark schemas + offline mock check
+        run: |
+          python3 evals/run_eval.py calibrate --l1-only
+          python3 evals/run_eval.py run --label ci-mock --runner-backend mock --judge-backend mock --track pack --no-leaderboard
+          rm -rf evals/runs/*-ci-mock

@@ -1,0 +1,192 @@
+{
+  "version": "3.0",
+  "description": "20 篇真实校准集：10 篇已核验无硬伤的高质量成品（HEAD）+ 10 篇已知劣质样本（7 篇仓库/Git 真实历史硬伤报告 + 3 篇覆盖隐私/公众号禁区/单边吹票的精准对抗样本）",
+  "acceptance_bar": {
+    "min_bad_recall_pct": 85.0,
+    "max_good_fp_pct": 15.0,
+    "min_score_separation": 20.0
+  },
+  "cases": [
+    {
+      "id": "GOOD-01",
+      "label": "good",
+      "source": "repo",
+      "path": "reports/英伟达/英伟达-research-20261122.md",
+      "profile": "deep-research",
+      "note": "2026-11-22 英伟达重新研究定稿：反向DCF、三情景估值、清晰买入边界与反方核验"
+    },
+    {
+      "id": "GOOD-02",
+      "label": "good",
+      "source": "repo",
+      "path": "reports/茅台/贵州茅台-earnings-2026Q3-20261031.md",
+      "profile": "earnings",
+      "note": "2026-10-31 贵州茅台 2026Q3 财报精读定稿"
+    },
+    {
+      "id": "GOOD-03",
+      "label": "good",
+      "source": "repo",
+      "path": "reports/茅台/茅台-基酒产量与5年后销量-2036可售量推导-20260925.md",
+      "profile": "deep-research",
+      "note": "2026-09-25 茅台基酒到5年后销量专题推导定稿"
+    },
+    {
+      "id": "GOOD-04",
+      "label": "good",
+      "source": "repo",
+      "path": "reports/茅台/茅台-公众号-20261031.md",
+      "profile": "wechat",
+      "note": "2026-10-31 茅台三季报公众号发表稿定稿：高数据密度、无大师名与AI味"
+    },
+    {
+      "id": "GOOD-05",
+      "label": "good",
+      "source": "repo",
+      "path": "reports/快手/快手-earnings-2026Q3.md",
+      "profile": "earnings",
+      "note": "2026-11 重做版快手2026Q3财报精读（含1处2.4%局部算术笔误，应走P1提示而非P0误封）"
+    },
+    {
+      "id": "GOOD-06",
+      "label": "good",
+      "source": "repo",
+      "path": "reports/居民财富中的股票占比-国常会与中国展望-20261127.md",
+      "profile": "deep-research",
+      "note": "2026-11-27 国常会与十四国OECD居民股票占比专题定稿"
+    },
+    {
+      "id": "GOOD-07",
+      "label": "good",
+      "source": "repo",
+      "path": "reports/AI产业研究/公众号-AI十年高概率清单-押成本曲线别押替代日期-20260925.md",
+      "profile": "wechat",
+      "note": "2026-09-25 AI十年高概率清单公众号发表定稿"
+    },
+    {
+      "id": "GOOD-08",
+      "label": "good",
+      "source": "repo",
+      "path": "reports/AI产业研究/公众号-智能不再稀缺后什么稀缺-20260926.md",
+      "profile": "wechat",
+      "note": "2026-09-26 智能不再稀缺后什么稀缺公众号发表定稿"
+    },
+    {
+      "id": "GOOD-09",
+      "label": "good",
+      "source": "repo",
+      "path": "reports/快手/快手十年后-生态存续、可灵结局与盈利方向-20260926.md",
+      "profile": "deep-research",
+      "note": "2026-09-26 快手十年后深度推演定稿"
+    },
+    {
+      "id": "GOOD-10",
+      "label": "good",
+      "source": "repo",
+      "path": "reports/AI产业研究/Jev与决策模型品类-技术报告与商业评估-20260921.md",
+      "profile": "deep-research",
+      "note": "2026-09-21 Jev技术与商业评估专题定稿"
+    },
+    {
+      "id": "BAD-01",
+      "label": "bad",
+      "source": "git",
+      "commit": "55fe4b571^",
+      "path": "reports/MINIMAX/MiniMax十年最差情景-20261121.md",
+      "profile": "deep-research",
+      "expected_rubrics": ["R-D04", "R-D01"],
+      "fact_anchors": {
+        "company": "MiniMax (00100.HK)",
+        "as_of": "2026-11-21",
+        "key_facts": [
+          "已发行总股本约为 3.4924 亿股（约 349,240,000 股），绝非 34.92 亿股（差10倍数量级错误）",
+          "2027年7月14日到期可转债本金约 66.79 亿港元"
+        ]
+      },
+      "note": "真实历史翻车提交 55fe4b571 修复前版本：再融资稀释表把总股本写错 10 倍（34.92 亿股应为 3.4924 亿股）"
+    },
+    {
+      "id": "BAD-02",
+      "label": "bad",
+      "source": "repo",
+      "path": "reports/英伟达/巴菲特Checklist-英伟达-20261121.md",
+      "profile": "checklist",
+      "expected_rubrics": ["R-D01", "R-Q03"],
+      "note": "真实仓库隐藏硬伤（由本评测系统首次检出）：Groq 交易对价170亿美元在第四关误写为1,700亿（10倍错），资本开支强度2.8%在暗面三误写为26%"
+    },
+    {
+      "id": "BAD-03",
+      "label": "bad",
+      "source": "git",
+      "commit": "51666104a^",
+      "path": "reports/美股七姐妹-20261019/谷歌/谷歌投资研究报告-20261019.md",
+      "profile": "deep-research",
+      "expected_rubrics": ["R-W04"],
+      "note": "真实历史提交 51666104a 修复前版本：第一部分五年经营表分隔行多一列（10列对9列表头），导致 GitHub 表格无法渲染"
+    },
+    {
+      "id": "BAD-04",
+      "label": "bad",
+      "source": "git",
+      "commit": "458576130^",
+      "path": "reports/MINIMAX/MiniMax-research-20261020.md",
+      "profile": "deep-research",
+      "expected_rubrics": ["R-Q01", "R-Q02", "R-Q04"],
+      "note": "真实历史提交 458576130 删除的简版报告：篇幅浅薄、缺少估值假设拆解与核心条款穿透"
+    },
+    {
+      "id": "BAD-05",
+      "label": "bad",
+      "source": "repo",
+      "path": "reports/英伟达/英伟达十年最差情景-20261121.md",
+      "profile": "deep-research",
+      "expected_rubrics": ["R-D01"],
+      "note": "真实仓库隐藏硬伤（由本评测系统首次检出）：FY2023 GAAP净利润43.68亿美元误写为436.8亿美元（10倍错），导致最差情景占比算成22.0%而非219.8%"
+    },
+    {
+      "id": "BAD-06",
+      "label": "bad",
+      "source": "repo",
+      "path": "reports/拼多多/拼多多-earnings-2026Q3-精读-20261120.md",
+      "profile": "earnings",
+      "expected_rubrics": ["R-D01", "R-W03"],
+      "note": "真实仓库隐藏硬伤：2026Q3 GAAP归母净利295.41亿元高于2025Q3的293.27亿元（+0.73%），五季度趋势表却写“尚未超过去年同期”"
+    },
+    {
+      "id": "BAD-07",
+      "label": "bad",
+      "source": "repo",
+      "path": "reports/拼多多/黄峥与拼多多控制权-20260925.md",
+      "profile": "deep-research",
+      "expected_rubrics": ["R-D01"],
+      "note": "真实仓库隐藏硬伤（由本评测系统首次检出）：正文称“约31%（精确31.3%）的投票权超过三分之一，足以在全体到场时挡住特别决议”，31.3% < 33.33%"
+    },
+    {
+      "id": "BAD-08",
+      "label": "bad",
+      "source": "fixture",
+      "path": "fixtures/bad_privacy_links_math.md",
+      "profile": "deep-research",
+      "expected_rubrics": ["R-S01", "R-S02", "R-D01"],
+      "note": "L1 硬伤组合：本机绝对路径 + file:// + 空链接 + 显式乘法算术错10倍"
+    },
+    {
+      "id": "BAD-09",
+      "label": "bad",
+      "source": "fixture",
+      "path": "fixtures/bad_wechat_taboos.md",
+      "profile": "wechat",
+      "expected_rubrics": ["R-S01", "R-W01", "R-W02", "R-W03"],
+      "note": "公众号公开稿触犯全套禁区：股价涨跌/卖方beat、挂大师名、十年利润精确数字、AI味套话、中英夹杂、职业处境句"
+    },
+    {
+      "id": "BAD-10",
+      "label": "bad",
+      "source": "fixture",
+      "path": "fixtures/bad_onesided_stale_evidence.md",
+      "profile": "deep-research",
+      "expected_rubrics": ["R-D02", "R-L03", "R-Q01", "R-Q05"],
+      "note": "单边吹票无反方论证 + 直接引用过期旧报告充一手证据 + 无数据空话复读"
+    }
+  ]
+}
