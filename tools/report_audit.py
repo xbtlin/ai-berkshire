@@ -126,7 +126,7 @@ _KV_LABEL_RE = re.compile(
 )
 
 
-def _mask_fenced_code(lines: list[str]) -> list[str]:
+def _mask_fenced_code(lines: list) -> list:
     # Preserve report line numbers and keep tables on either side separate.
     masked = []
     fence = ''
