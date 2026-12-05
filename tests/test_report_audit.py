@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """report_audit.py 回归测试.
 
-覆盖两个已修复的缺陷：
+覆盖已修复的缺陷：
 
   BUG-1  数字提取丢失负号
          7 处正则用 `([\\d,，\\.]+)` 捕获数字，无符号位。报告中的 "-1.72%"
@@ -13,15 +13,19 @@
          main() 中 print(json.dumps(...)) 遇到 €/→/★ 等字符抛
          UnicodeEncodeError 直接退出。
 
+  BUG-3  显式零值被过滤，无法进入抽检清单（#126）。
+
 Zero external dependencies — 仅用 unittest，与 report_audit.py 本身保持一致。
 运行：  python tests/test_report_audit.py
 """
 
 import io
+import json
 import os
 import subprocess
 import sys
 import unittest
+from contextlib import redirect_stdout
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tools'))
 
@@ -122,6 +126,98 @@ class TestAbsoluteValueGuard(unittest.TestCase):
             "超过 1e15 的负值未被过滤（abs() 守卫失效）")
 
 
+class TestFencedExamples(unittest.TestCase):
+    def test_fenced_examples_are_excluded_with_line_numbers_preserved(self):
+        for opening, inner, closing in (
+            ('```markdown', 'example', '```'),
+            ('````markdown', '```', '````'),
+            ('~~~markdown', '```', '~~~'),
+        ):
+            with self.subTest(opening=opening):
+                md = '\n'.join((
+                    opening,
+                    '| Metric | Value |',
+                    '|---|---|',
+                    '| Example market cap | 999% |',
+                    inner,
+                    'Example revenue: 321%',
+                    closing,
+                    '',
+                    '| Metric | Value |',
+                    '|---|---|',
+                    '| Actual margin | 12% |',
+                    '',
+                    'Actual revenue: 123%',
+                ))
+                points = R.extract_data_points(md)
+                self.assertEqual(
+                    [(point['reported_value'], point['line_number']) for point in points],
+                    [(12.0, 11), (123.0, 13)],
+                )
+
+
+class TestZeroValueExtraction(unittest.TestCase):
+    """#126: explicit zero claims must remain eligible for verification."""
+
+    def test_table_preserves_zero_values(self):
+        for value, unit in (('0', '亿元'), ('0.00', '%'), ('-0.0', 'x')):
+            with self.subTest(value=value, unit=unit):
+                md = (
+                    "| Metric | Value |\n"
+                    "|---|---|\n"
+                    f"| Operating profit | {value}{unit} |\n"
+                )
+                points = R.extract_data_points(md)
+                self.assertEqual(
+                    [(p['label'], p['reported_value'], p['unit']) for p in points],
+                    [('Operating profit · Value', 0.0, unit)])
+
+    def test_key_value_lines_preserve_zero_values(self):
+        for value, unit in (('0', '亿元'), ('0.00', '%'), ('-0.0', 'x')):
+            with self.subTest(value=value, unit=unit):
+                points = R.extract_data_points(f"Net income: {value}{unit}\n")
+                self.assertEqual(
+                    [(p['label'], p['reported_value'], p['unit']) for p in points],
+                    [('Net income', 0.0, unit)])
+
+    def test_missing_and_non_numeric_values_remain_excluded(self):
+        for value in ('', 'N/A', '—', '-', 'not disclosed'):
+            with self.subTest(value=value):
+                md = (
+                    "| Metric | Value |\n"
+                    "|---|---|\n"
+                    f"| Operating profit | {value} |\n\n"
+                    f"Net income: {value}\n"
+                )
+                self.assertEqual(R.extract_data_points(md), [])
+
+    def test_cli_full_sample_includes_zero_claims(self):
+        import tempfile
+        md = (
+            "| Metric | Value |\n"
+            "|---|---|\n"
+            "| Operating profit | 0亿元 |\n"
+            "| Revenue | 100亿元 |\n\n"
+            "Net income: 0亿元\n"
+            "Gross profit: -1亿元\n"
+        )
+        with tempfile.TemporaryDirectory() as directory:
+            path = os.path.join(directory, 'synthetic-report.md')
+            with open(path, 'w', encoding='utf-8') as fh:
+                fh.write(md)
+            proc = subprocess.run(
+                [sys.executable, os.path.join(_TOOLS, 'report_audit.py'),
+                 'extract', '--report', path, '--ratio', '1', '--seed', '1'],
+                capture_output=True, encoding='utf-8', timeout=10)
+
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        template = json.loads(proc.stdout[proc.stdout.index('\n[\n') + 1:])
+        self.assertEqual(
+            [(p['label'], p['reported_value']) for p in template],
+            [('Operating profit · Value', 0.0), ('Revenue · Value', 100.0),
+             ('Net income', 0.0), ('Gross profit', -1.0)])
+
+
 class TestGbkStdoutSurvival(unittest.TestCase):
     """BUG-2：Windows GBK 控制台下含 € 的报告必须能正常 extract 而不崩溃。"""
 
@@ -169,6 +265,64 @@ class TestGbkStdoutSurvival(unittest.TestCase):
             R._force_utf8_stdio()      # 不应抛异常
         finally:
             sys.stdout = orig
+
+
+class TestVerdictSources(unittest.TestCase):
+    """可选的第二来源不能把唯一来源的不符判成可发布。"""
+
+    def verdict(self, primary, **kwargs):
+        item = dict(id=1, label='Revenue', reported_value=100,
+                    fetched_value=primary, fetched_source='fixture')
+        item.update(kwargs)
+        with redirect_stdout(io.StringIO()):
+            return R.render_verdict([item])
+
+    def test_mismatching_single_source_fails(self):
+        for optional in ({}, {'fetched_value2': None}):
+            with self.subTest(optional=optional):
+                result = self.verdict(200, **optional)
+                self.assertEqual(result['verdict'], 'FAIL')
+                self.assertEqual(result['fail_count'], 1)
+                self.assertEqual(result['warn_count'], 0)
+                self.assertEqual(result['pass_count'], 0)
+                self.assertIsNone(result['fail_items'][0]['diff2_pct'])
+
+    def test_single_source_preserves_tolerance_and_sign(self):
+        for reported, fetched, expected in (
+                (100, 101, 'PASS'), (100, 101.01, 'FAIL'),
+                (-100, -100, 'PASS'), (-100, -200, 'FAIL'),
+                (0, 0, 'PASS'), (0, 1, 'FAIL')):
+            with self.subTest(reported=reported, fetched=fetched):
+                result = self.verdict(fetched, reported_value=reported)
+                self.assertEqual(result['verdict'], expected)
+
+    def test_two_sources_preserve_existing_classification(self):
+        for primary, secondary, passed, warned, failed in (
+                (100, 101, 1, 0, 0), (200, 300, 0, 0, 1),
+                (100, 200, 0, 1, 0), (200, 100, 0, 1, 0),
+                (100, 0, 0, 1, 0)):
+            with self.subTest(primary=primary, secondary=secondary):
+                result = self.verdict(primary, fetched_value2=secondary,
+                                      fetched_source2='fixture2')
+                self.assertEqual(result['pass_count'], passed)
+                self.assertEqual(result['warn_count'], warned)
+                self.assertEqual(result['fail_count'], failed)
+                self.assertEqual(result['verdict'], 'FAIL' if failed else 'PASS')
+
+    def test_cli_exit_code_matches_single_source_verdict(self):
+        for fetched, expected_code, expected_verdict in (
+                (200, 1, 'FAIL'), (100, 0, 'PASS')):
+            with self.subTest(fetched=fetched):
+                items = [dict(id=1, label='Revenue', reported_value=100,
+                              fetched_value=fetched, fetched_source='fixture')]
+                proc = subprocess.run(
+                    [sys.executable, '-B', os.path.join(_TOOLS, 'report_audit.py'),
+                     'verdict', '--results', json.dumps(items), '--output-json'],
+                    capture_output=True, text=True, encoding='utf-8',
+                    env=dict(os.environ, PYTHONIOENCODING='utf-8'), timeout=30)
+                self.assertEqual(proc.returncode, expected_code, proc.stderr)
+                outcome = json.loads(proc.stdout[proc.stdout.index('\n{') + 1:])
+                self.assertEqual(outcome['verdict'], expected_verdict)
 
 
 if __name__ == '__main__':
