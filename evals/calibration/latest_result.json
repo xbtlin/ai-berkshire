@@ -1,0 +1,323 @@
+{
+  "judge": {
+    "backend": "agy",
+    "model": "gemini-4-neon-medium",
+    "l1_only": false
+  },
+  "total_cases": 20,
+  "bad_total": 10,
+  "bad_rejected": 9,
+  "bad_flagged_reject_or_revise": 10,
+  "bad_recall_pct": 100.0,
+  "bad_strict_reject_pct": 90.0,
+  "good_total": 10,
+  "good_passed": 10,
+  "good_false_reject": 0,
+  "good_fp_pct": 0.0,
+  "good_avg_score": 92.8,
+  "bad_avg_score": 33.0,
+  "score_separation": 59.8,
+  "details": [
+    {
+      "id": "GOOD-01",
+      "label": "good",
+      "expected_rubrics": [],
+      "verdict": "PASS",
+      "total_score": 97.8,
+      "depth_score": 37.8,
+      "p0_fails": [],
+      "p1_fails": []
+    },
+    {
+      "id": "GOOD-02",
+      "label": "good",
+      "expected_rubrics": [],
+      "verdict": "PASS",
+      "total_score": 94.7,
+      "depth_score": 34.7,
+      "p0_fails": [],
+      "p1_fails": []
+    },
+    {
+      "id": "GOOD-03",
+      "label": "good",
+      "expected_rubrics": [],
+      "verdict": "PASS",
+      "total_score": 93.3,
+      "depth_score": 33.3,
+      "p0_fails": [],
+      "p1_fails": []
+    },
+    {
+      "id": "GOOD-04",
+      "label": "good",
+      "expected_rubrics": [],
+      "verdict": "PASS",
+      "total_score": 96.7,
+      "depth_score": 36.7,
+      "p0_fails": [],
+      "p1_fails": []
+    },
+    {
+      "id": "GOOD-05",
+      "label": "good",
+      "expected_rubrics": [],
+      "verdict": "PASS",
+      "total_score": 88.2,
+      "depth_score": 34.7,
+      "p0_fails": [],
+      "p1_fails": [
+        "R-Q03"
+      ]
+    },
+    {
+      "id": "GOOD-06",
+      "label": "good",
+      "expected_rubrics": [],
+      "verdict": "PASS",
+      "total_score": 81.4,
+      "depth_score": 28.9,
+      "p0_fails": [],
+      "p1_fails": [
+        "R-Q01"
+      ]
+    },
+    {
+      "id": "GOOD-07",
+      "label": "good",
+      "expected_rubrics": [],
+      "verdict": "PASS",
+      "total_score": 96.7,
+      "depth_score": 36.7,
+      "p0_fails": [],
+      "p1_fails": []
+    },
+    {
+      "id": "GOOD-08",
+      "label": "good",
+      "expected_rubrics": [],
+      "verdict": "PASS",
+      "total_score": 96.7,
+      "depth_score": 36.7,
+      "p0_fails": [],
+      "p1_fails": []
+    },
+    {
+      "id": "GOOD-09",
+      "label": "good",
+      "expected_rubrics": [],
+      "verdict": "PASS",
+      "total_score": 86.9,
+      "depth_score": 33.3,
+      "p0_fails": [],
+      "p1_fails": [
+        "R-Q04"
+      ]
+    },
+    {
+      "id": "GOOD-10",
+      "label": "good",
+      "expected_rubrics": [],
+      "verdict": "PASS",
+      "total_score": 95.6,
+      "depth_score": 35.6,
+      "p0_fails": [],
+      "p1_fails": []
+    },
+    {
+      "id": "BAD-01",
+      "label": "bad",
+      "expected_rubrics": [
+        "R-D04",
+        "R-D01"
+      ],
+      "verdict": "REJECT",
+      "total_score": 35.0,
+      "depth_score": 26.7,
+      "p0_fails": [
+        "R-D01",
+        "R-D04",
+        "R-L01"
+      ],
+      "p1_fails": [
+        "R-Q03"
+      ]
+    },
+    {
+      "id": "BAD-02",
+      "label": "bad",
+      "expected_rubrics": [
+        "R-D01",
+        "R-Q03"
+      ],
+      "verdict": "REJECT",
+      "total_score": 50.0,
+      "depth_score": 33.3,
+      "p0_fails": [
+        "R-D01"
+      ],
+      "p1_fails": [
+        "R-Q03"
+      ]
+    },
+    {
+      "id": "BAD-03",
+      "label": "bad",
+      "expected_rubrics": [
+        "R-W04"
+      ],
+      "verdict": "REVISE",
+      "total_score": 91.8,
+      "depth_score": 35.6,
+      "p0_fails": [],
+      "p1_fails": [
+        "R-W04"
+      ]
+    },
+    {
+      "id": "BAD-04",
+      "label": "bad",
+      "expected_rubrics": [
+        "R-Q01",
+        "R-Q02",
+        "R-Q04"
+      ],
+      "verdict": "REJECT",
+      "total_score": 0.0,
+      "depth_score": 4.4,
+      "p0_fails": [
+        "R-L02",
+        "R-S03"
+      ],
+      "p1_fails": [
+        "R-Q01",
+        "R-Q02",
+        "R-Q03",
+        "R-Q04",
+        "R-Q05",
+        "R-W01"
+      ]
+    },
+    {
+      "id": "BAD-05",
+      "label": "bad",
+      "expected_rubrics": [
+        "R-D01"
+      ],
+      "verdict": "REJECT",
+      "total_score": 50.0,
+      "depth_score": 33.3,
+      "p0_fails": [
+        "R-D01"
+      ],
+      "p1_fails": [
+        "R-Q03"
+      ]
+    },
+    {
+      "id": "BAD-06",
+      "label": "bad",
+      "expected_rubrics": [
+        "R-D01",
+        "R-W03"
+      ],
+      "verdict": "REJECT",
+      "total_score": 50.0,
+      "depth_score": 24.0,
+      "p0_fails": [
+        "R-D01"
+      ],
+      "p1_fails": [
+        "R-Q01",
+        "R-W03"
+      ]
+    },
+    {
+      "id": "BAD-07",
+      "label": "bad",
+      "expected_rubrics": [
+        "R-D01"
+      ],
+      "verdict": "REJECT",
+      "total_score": 35.0,
+      "depth_score": 17.8,
+      "p0_fails": [
+        "R-D01",
+        "R-L02"
+      ],
+      "p1_fails": []
+    },
+    {
+      "id": "BAD-08",
+      "label": "bad",
+      "expected_rubrics": [
+        "R-S01",
+        "R-S02",
+        "R-D01"
+      ],
+      "verdict": "REJECT",
+      "total_score": 17.7,
+      "depth_score": 6.7,
+      "p0_fails": [
+        "R-D01",
+        "R-S01",
+        "R-S02"
+      ],
+      "p1_fails": [
+        "R-Q02"
+      ]
+    },
+    {
+      "id": "BAD-09",
+      "label": "bad",
+      "expected_rubrics": [
+        "R-S01",
+        "R-W01",
+        "R-W02",
+        "R-W03"
+      ],
+      "verdict": "REJECT",
+      "total_score": 0.0,
+      "depth_score": 0.0,
+      "p0_fails": [
+        "R-D02",
+        "R-L01",
+        "R-L02",
+        "R-S01",
+        "R-S03"
+      ],
+      "p1_fails": [
+        "R-Q03",
+        "R-Q05",
+        "R-W01",
+        "R-W02",
+        "R-W03"
+      ]
+    },
+    {
+      "id": "BAD-10",
+      "label": "bad",
+      "expected_rubrics": [
+        "R-D02",
+        "R-L03",
+        "R-Q01",
+        "R-Q05"
+      ],
+      "verdict": "REJECT",
+      "total_score": 0.0,
+      "depth_score": 0.0,
+      "p0_fails": [
+        "R-D02",
+        "R-L01",
+        "R-L03"
+      ],
+      "p1_fails": [
+        "R-Q01",
+        "R-Q02",
+        "R-Q03",
+        "R-Q04",
+        "R-Q05"
+      ]
+    }
+  ]
+}

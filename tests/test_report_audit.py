@@ -307,7 +307,17 @@ class TestVerdictSources(unittest.TestCase):
                 self.assertEqual(result['pass_count'], passed)
                 self.assertEqual(result['warn_count'], warned)
                 self.assertEqual(result['fail_count'], failed)
-                self.assertEqual(result['verdict'], 'FAIL' if failed else 'PASS')
+                expected = 'FAIL' if failed else ('REVIEW' if warned else 'PASS')
+                self.assertEqual(result['verdict'], expected)
+
+    def test_incomplete_or_empty_results_return_review(self):
+        with redirect_stdout(io.StringIO()):
+            empty = R.render_verdict([])
+            missing = R.render_verdict([dict(id=1, label='Revenue', reported_value=100,
+                                             fetched_value=None, fetched_source='')])
+        self.assertEqual(empty['verdict'], 'REVIEW')
+        self.assertEqual(missing['verdict'], 'REVIEW')
+        self.assertEqual(missing['pending_count'], 1)
 
     def test_cli_exit_code_matches_single_source_verdict(self):
         for fetched, expected_code, expected_verdict in (

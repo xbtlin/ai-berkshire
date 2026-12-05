@@ -41,3 +41,6 @@ reports/portfolio-latest.md
 
 # 阅读站点构建产物（由 tools/build_site.py 生成）
 site/
+
+# 评测原始运行产物（汇总榜单已写入 evals/LEADERBOARD.md）
+evals/runs/

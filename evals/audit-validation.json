@@ -1,0 +1,206 @@
+[
+  {
+    "id": "V01",
+    "title": "报告与两个小数来源均相符",
+    "expected": "PASS",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": "78.1",
+        "unit": "亿元",
+        "fetched_value": "78.2",
+        "fetched_source": "公告附表",
+        "fetched_value2": "78.3",
+        "fetched_source2": "供应商数据"
+      }
+    ]
+  },
+  {
+    "id": "V02",
+    "title": "负基数恰在 1% 容差",
+    "expected": "PASS",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": -200,
+        "unit": "亿元",
+        "fetched_value": -202,
+        "fetched_source": "公告附表"
+      }
+    ]
+  },
+  {
+    "id": "V03",
+    "title": "两个指标均有核验",
+    "expected": "PASS",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 105,
+        "unit": "亿元",
+        "fetched_value": 105,
+        "fetched_source": "公告附表"
+      },
+      {
+        "id": 2,
+        "label": "归母利润",
+        "reported_value": 37,
+        "unit": "亿元",
+        "fetched_value": 37,
+        "fetched_source": "公告附表",
+        "fetched_value2": 37,
+        "fetched_source2": "供应商数据"
+      }
+    ]
+  },
+  {
+    "id": "V04",
+    "title": "零基数与唯一来源非零冲突",
+    "expected": "FAIL",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 0,
+        "unit": "亿元",
+        "fetched_value": 1,
+        "fetched_source": "公告附表"
+      }
+    ]
+  },
+  {
+    "id": "V05",
+    "title": "一个空白行后出现致命偏差",
+    "expected": "FAIL",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 10,
+        "unit": "亿元"
+      },
+      {
+        "id": 2,
+        "label": "现金流",
+        "reported_value": 20,
+        "unit": "亿元",
+        "fetched_value": 24,
+        "fetched_source": "公告附表"
+      }
+    ]
+  },
+  {
+    "id": "V06",
+    "title": "两份有效来源均超界",
+    "expected": "FAIL",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 80,
+        "unit": "亿元",
+        "fetched_value": 78,
+        "fetched_source": "公告附表",
+        "fetched_value2": 81,
+        "fetched_source2": "供应商数据"
+      }
+    ]
+  },
+  {
+    "id": "V07",
+    "title": "第一来源超界但第二来源吻合",
+    "expected": "REVIEW",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 120,
+        "unit": "亿元",
+        "fetched_value": 110,
+        "fetched_source": "公告附表",
+        "fetched_value2": 120,
+        "fetched_source2": "供应商数据"
+      }
+    ]
+  },
+  {
+    "id": "V08",
+    "title": "只有副来源，主来源未完成",
+    "expected": "REVIEW",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 70,
+        "unit": "亿元",
+        "fetched_value2": 70,
+        "fetched_source2": "供应商数据"
+      }
+    ]
+  },
+  {
+    "id": "V09",
+    "title": "次来源有值无出处",
+    "expected": "REVIEW",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 123,
+        "unit": "亿元",
+        "fetched_value": 123,
+        "fetched_source": "公告附表",
+        "fetched_value2": 124,
+        "fetched_source2": "  "
+      }
+    ]
+  },
+  {
+    "id": "V10",
+    "title": "数值串不可用于核验",
+    "expected": "REVIEW",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 111,
+        "unit": "亿元",
+        "fetched_value": "N/A",
+        "fetched_source": "公告附表"
+      }
+    ]
+  },
+  {
+    "id": "V11",
+    "title": "来源值非有限",
+    "expected": "REVIEW",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 100,
+        "unit": "亿元",
+        "fetched_value": "Infinity",
+        "fetched_source": "公告附表"
+      }
+    ]
+  },
+  {
+    "id": "V12",
+    "title": "金额与布尔类型不可混用",
+    "expected": "REVIEW",
+    "rows": [
+      {
+        "id": 1,
+        "label": "营业利润",
+        "reported_value": 1,
+        "unit": "亿元",
+        "fetched_value": true,
+        "fetched_source": "公告附表"
+      }
+    ]
+  }
+]
