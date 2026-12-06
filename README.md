@@ -749,6 +749,7 @@ REM 可选：安装 Codex slash prompts
 - [ ] 历史回测：AI研报 vs 实际股价表现
 - [ ] 宏观经济周期分析框架
 - [ ] 基于MCP的实时数据接入（Wind/Bloomberg/Yahoo Finance）
+- [SEC EDGAR Filings 10-K and 8-K MCP](https://www.mcpstamp.com/free-servers/sec-edgar-filings-10k-8k-mcp/) - Free MCP server for live US SEC 10-K, 10-Q, and 8-K company filings.
 
 ---
 
