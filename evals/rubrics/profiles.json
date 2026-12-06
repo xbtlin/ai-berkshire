@@ -1,25 +1,26 @@
 {
+  "version": "3.1",
+  "default_profile": "deep-research",
   "profiles": {
     "deep-research": {
-      "label": "个股/专题深度研究",
+      "label": "深度个股/专题研究",
       "min_chars": 800,
-      "detect_keywords": ["-research-", "最终报告", "费雪", "十年", "最差情景", "深度", "推演", "private-", "management-"]
+      "detect_keywords": ["research", "深度研究", "投资研究", "十年后", "最差情景", "价值重估"]
     },
     "earnings": {
-      "label": "财报精读解读",
-      "min_chars": 600,
-      "detect_keywords": ["-earnings-", "财报", "Q1", "Q2", "Q3", "Q4", "年报", "中报"]
+      "label": "财报精读",
+      "min_chars": 700,
+      "detect_keywords": ["earnings", "财报", "季报", "年报", "Q1", "Q2", "Q3", "Q4"]
     },
     "checklist": {
-      "label": "买入前检查清单",
-      "min_chars": 600,
-      "detect_keywords": ["-checklist-", "Checklist", "清单", "排查"]
+      "label": "买入前 Checklist",
+      "min_chars": 700,
+      "detect_keywords": ["checklist", "Checklist", "六关", "筛选"]
     },
     "wechat": {
       "label": "公众号公开发表稿",
       "min_chars": 500,
-      "detect_keywords": ["公众号", "wechat", "投资炼丹"]
+      "detect_keywords": ["公众号", "wechat", "复利炼丹炉"]
     }
-  },
-  "default_profile": "deep-research"
+  }
 }

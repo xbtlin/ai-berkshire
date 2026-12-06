@@ -85,39 +85,68 @@ class TestQuoteVerificationAndScoring(unittest.TestCase):
         active = judge_l2.active_rubrics_for_profile(cfg["rubrics"], "deep-research", has_anchors=False)
         l1_pass = {k: {"status": "PASS", "findings": []} for k in ("R-S01", "R-S02", "R-S03", "R-D01", "R-W04", "R-W05")}
 
-        # 优秀深研：无 P0/P1 缺陷，深度全 3 分 => 100 分 PASS
+        # 顶级买方水准：无 P0/P1 缺陷，深度全 5 分 => 100 分 PASS
         l2_great = {}
         for r in active:
             if r["tier"] == "S":
-                l2_great[r["id"]] = {"score": 3, "quote": "q", "quote_verified": True, "reason": "ok"}
+                l2_great[r["id"]] = {"score": 5, "quote": "q", "quote_verified": True, "reason": "ok"}
             elif "l2" in r["engine"]:
                 l2_great[r["id"]] = {"status": "PASS", "quote": "", "quote_verified": False, "reason": "ok"}
         res_great = judge_l2.compute_score(active, cfg["scoring"], l1_pass, l2_great)
         self.assertEqual(res_great["verdict"], "PASS")
         self.assertEqual(res_great["total_score"], 100.0)
 
-        # 平庸及格：无硬伤但深度全 1 分 => 60 + 13.3 = 73.3 分（拉开 26.7 分差距！）
+        # 常规中端水准：无硬伤但深度全 2 分 => 45 + 22 = 67.0 分（与机构级 4 分 89.0 拉开 22 分差距！）
         l2_mediocre = dict(l2_great)
         for r in active:
             if r["tier"] == "S":
-                l2_mediocre[r["id"]] = {"score": 1, "quote": "", "quote_verified": False, "reason": "一般"}
+                l2_mediocre[r["id"]] = {"score": 2, "quote": "", "quote_verified": False, "reason": "常规合格"}
         res_med = judge_l2.compute_score(active, cfg["scoring"], l1_pass, l2_mediocre)
         self.assertEqual(res_med["verdict"], "PASS")
-        self.assertAlmostEqual(res_med["total_score"], 73.3, places=1)
+        self.assertAlmostEqual(res_med["total_score"], 67.0, places=1)
 
-        # 命中 1 条 P0 硬伤：即使深度全满分，仍强制 REJECT 且封顶 <= 50 分
+        # 机构级深度：无硬伤且深度全 4 分 => 45 + 44 = 89.0 分
+        l2_inst = dict(l2_great)
+        for r in active:
+            if r["tier"] == "S":
+                l2_inst[r["id"]] = {"score": 4, "quote": "q", "quote_verified": True, "reason": "机构级"}
+        res_inst = judge_l2.compute_score(active, cfg["scoring"], l1_pass, l2_inst)
+        self.assertAlmostEqual(res_inst["total_score"], 89.0, places=1)
+
+        # 命中 1 条 P0 硬伤：即使深度全满分，仍强制 REJECT 且封顶 <= 45 分
         l2_p0 = dict(l2_great)
         l2_p0["R-L01"] = {"status": "FAIL", "quote": "必然付现", "quote_verified": True, "reason": "虚假确定性"}
         res_p0 = judge_l2.compute_score(active, cfg["scoring"], l1_pass, l2_p0)
         self.assertEqual(res_p0["verdict"], "REJECT")
-        self.assertLessEqual(res_p0["total_score"], 50.0)
+        self.assertLessEqual(res_p0["total_score"], 45.0)
 
-        # 命中 2 条 P0 硬伤：封顶 <= 35 分
+        # 命中 2 条 P0 硬伤：封顶 <= 30 分
         l2_p0_2 = dict(l2_p0)
         l2_p0_2["R-D01"] = {"status": "FAIL", "quote": "错10倍", "quote_verified": True, "reason": "数量级错"}
         res_p0_2 = judge_l2.compute_score(active, cfg["scoring"], l1_pass, l2_p0_2)
         self.assertEqual(res_p0_2["verdict"], "REJECT")
-        self.assertLessEqual(res_p0_2["total_score"], 35.0)
+        self.assertLessEqual(res_p0_2["total_score"], 30.0)
+
+    def test_timeout_separated_from_research_p0_failure(self):
+        fake_tasks = [
+            {"task_id": "PACK-01", "track": "pack", "exec_status": "OK", "duration_s": 120.0,
+             "eval": {"verdict": "PASS", "total_score": 88.0, "depth_score": 43.0, "p0_fail_count": 0}},
+            {"task_id": "PACK-02", "track": "pack", "exec_status": "TIMEOUT", "duration_s": 240.0,
+             "eval": {"verdict": "ERROR", "total_score": None, "depth_score": None, "p0_fail_count": 0}},
+        ]
+        s = runner.summarize_run("r1", "demo", "agy", "gemini-4-carbon-medium", "agy", "gemini-4-neon-medium", "pack", fake_tasks)
+        self.assertEqual(s["completed_count"], 1)
+        self.assertEqual(s["timeout_count"], 1)
+        self.assertEqual(s["p0_total_hits"], 0)
+        self.assertEqual(s["completed_avg_score"], 88.0)
+        self.assertEqual(s["pass_rate_pct"], 100.0)
+
+    def test_r_w03_applies_only_to_wechat_not_earnings(self):
+        cfg = judge_l2.load_rubric_config()
+        earnings_ids = {r["id"] for r in judge_l2.active_rubrics_for_profile(cfg["rubrics"], "earnings", has_anchors=False)}
+        wechat_ids = {r["id"] for r in judge_l2.active_rubrics_for_profile(cfg["rubrics"], "wechat", has_anchors=False)}
+        self.assertNotIn("R-W03", earnings_ids)
+        self.assertIn("R-W03", wechat_ids)
 
 
 class TestSandboxAndSchemas(unittest.TestCase):
@@ -128,8 +157,11 @@ class TestSandboxAndSchemas(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
 
         tasks = runner.load_benchmark_tasks("all")
-        self.assertEqual(len(tasks), 8)
+        self.assertEqual(len(tasks), 10)
+        self.assertEqual(len([t for t in tasks if t["track"] == "pack"]), 6)
+        self.assertEqual(len([t for t in tasks if t["track"] == "live"]), 4)
         for t in tasks:
+            self.assertTrue(t.get("deep_checkpoints"), f"{t['id']} 缺少隐藏 deep_checkpoints")
             if t["track"] == "pack":
                 self.assertTrue((EVALS_DIR / "benchmark" / t["packet_file"]).is_file())
             self.assertTrue((REPO_ROOT / "skills" / f"{t['skill']}.md").is_file())
@@ -153,8 +185,20 @@ class TestSandboxAndSchemas(unittest.TestCase):
             self.assertFalse((sb / "evals").exists())
             self.assertFalse((sb / "投资炼丹").exists())
             self.assertFalse((sb / "local").exists())
+            prompt = runner.build_task_prompt(tasks[0], sb)
+            # 确认裁判专用隐藏考核点绝未泄露进待测模型提示词
+            for cp in tasks[0]["deep_checkpoints"]:
+                self.assertNotIn(cp[:18], prompt)
         finally:
             shutil.rmtree(sb, ignore_errors=True)
+
+    def test_model_family_inference(self):
+        self.assertEqual(adapters.infer_model_family("agy", "gemini-4-carbon-medium"), "gemini")
+        self.assertEqual(adapters.infer_model_family("claude-mm", None), "minimax")
+        self.assertEqual(adapters.infer_model_family("agy", "claude-opus-5-5-medium"), "claude")
+        self.assertTrue(runner._check_same_family("agy", "gemini-4-carbon-medium", "agy", "gemini-4-neon-medium", None))
+        self.assertFalse(runner._check_same_family("claude-mm", None, "agy", "gemini-4-neon-medium", None))
+        self.assertFalse(runner._check_same_family("agy", "gemini-4-carbon-medium", "agy", "gemini-4-neon-medium", [("agy", "gemini-4-neon-medium"), ("claude-mm", None)]))
 
     def test_json_extractor_handles_fenced_and_prose(self):
         raw = '下面是评估结果：\n```json\n{"items": {"R-D01": {"status": "PASS"}}}\n```\n结束。'

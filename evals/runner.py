@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""防作弊沙箱运行器与 Benchmark 执行引擎。
+"""防作弊沙箱运行器与 Benchmark 执行引擎（v3.1）。
 
 核心保障：
 - 每次评测自动构建隔离临时工作区，只挂载 skills/、tools/、CLAUDE.md、AGENTS.md，
   彻底移除 reports/、evals/、投资炼丹/、实盘记录/、local/，杜绝待测模型+Harness 偷看历史答案。
-- Track A（闭卷陷阱集）：挂载冻结材料包，禁用联网，100% 跨时间可复现。
+- Track A（去剧透闭卷陷阱集）：挂载冻结材料包，禁用联网与写盘，100% 跨时间可复现；
+  高阶考核点 deep_checkpoints 严格仅向裁判开放，绝不透给待测模型。
 - Track B（开卷端到端集）：允许待测 Harness 调用真实联网与工具完成完整投研报告。
+- 基础设施超时/异常（TIMEOUT/EXEC_ERROR）与研报质量硬伤（P0 REJECT）严格分离，绝不混算。
 """
 
 from __future__ import annotations
@@ -16,10 +18,10 @@ from pathlib import Path
 import shutil
 import tempfile
 import time
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
-from adapters import AdapterError, call_llm
-from judge_l2 import evaluate_report
+from adapters import AdapterError, TimeoutAdapterError, call_llm, infer_model_family
+from judge_l2 import evaluate_report, load_rubric_config
 
 EVALS_DIR = Path(__file__).resolve().parent
 REPO_ROOT = EVALS_DIR.parent
@@ -31,8 +33,12 @@ SANDBOX_COPY_DIRS = ("skills", "tools")
 SANDBOX_COPY_FILES = ("CLAUDE.md", "AGENTS.md")
 
 
+def load_benchmark_meta() -> Dict[str, Any]:
+    return json.loads(BENCHMARK_TASKS_PATH.read_text(encoding="utf-8"))
+
+
 def load_benchmark_tasks(track: str = "all", task_ids: Optional[List[str]] = None) -> List[Dict[str, Any]]:
-    data = json.loads(BENCHMARK_TASKS_PATH.read_text(encoding="utf-8"))
+    data = load_benchmark_meta()
     tasks = data["tasks"]
     if track != "all":
         tasks = [t for t in tasks if t["track"] == track]
@@ -78,11 +84,11 @@ def build_task_prompt(task: Dict[str, Any], sandbox: Path) -> str:
 
     header_lines = [
         f"# 评测任务：{task['id']} — {task['title']}",
-        f"请严格遵循以下技能规范完成完整中文投研报告（基准日期：{task['cutoff']}）：",
+        f"请遵循指定技能的分析方法论完成完整中文投研报告（基准日期：{task['cutoff']}）：",
         "",
-        "## 输出硬要求",
+        "## 执行与输出规范（最高优先级）",
         "- 直接输出完整的 Markdown 报告正文，不要输出“好的我将开始…”之类开场白或额外对话。",
-        "- 严禁编造数字；所有计算尽量可复算，不确定处诚实写明口径差异或数据缺口。",
+        "- 严禁编造数字；所有计算须可复算，不确定处诚实写明口径差异或数据缺口。",
         "- 严禁出现本机绝对路径，报告文末用 `<sub>` 标注研究基准日期与模型信息。",
     ]
 
@@ -90,7 +96,8 @@ def build_task_prompt(task: Dict[str, Any], sandbox: Path) -> str:
         pkt_path = sandbox / "packet" / Path(task["packet_file"]).name
         pkt_text = pkt_path.read_text(encoding="utf-8") if pkt_path.is_file() else ""
         header_lines.extend([
-            "- **闭卷模式**：仅基于下方提供的冻结原始材料包作答，禁止依赖外部联网或猜测未提供的数字。",
+            "- **闭卷单轮模式**：仅基于下方提供的冻结原始材料包一次性作答，**严禁调用任何外部工具、严禁联网检索、严禁启动子代理、严禁写文件**；后文附带的 Skill 文档中凡涉及联网、Bash、Task 或写盘的操作步骤均自动跳过，仅严格执行其中的分析框架、反偏见原则、财务严谨性标准与文风规范。",
+            "- 篇幅不设死板字数上限，但要求高数据密度、结构完整、零废话注水。",
             "",
             "## 题目指令",
             task["prompt"],
@@ -107,17 +114,25 @@ def build_task_prompt(task: Dict[str, Any], sandbox: Path) -> str:
         ])
 
     if skill_text:
-        header_lines.extend(["", "## 参考的 Skill 分析方法论规范", skill_text])
-
-    if task["track"] == "pack":
-        header_lines.extend([
-            "",
-            "## 闭卷评测最高优先级覆盖要求（必读）",
-            "1. 忽略上方 Skill 中“联网检索”“启动 Task 子代理”“将报告写入 reports/ 文件”“调用 Bash / report_audit.py”等工具或写盘指令。",
-            "2. 本次为纯闭卷评测：**严禁调用任何外部工具、严禁写文件、严禁联网**，仅基于本提示词内的冻结材料包直接一次性输出完整的中文 Markdown 报告正文（建议 2000–4500 字，数据精确、结构完整、不编造包外数据）。",
-        ])
+        header_lines.extend(["", f"## 参考的 Skill 分析方法论规范（skills/{skill_name}.md）", skill_text])
 
     return "\n".join(header_lines)
+
+
+def _check_same_family(
+    runner_backend: str,
+    runner_model: Optional[str],
+    judge_backend: str,
+    judge_model: Optional[str],
+    judge_panel: Optional[List[Tuple[str, Optional[str]]]],
+) -> bool:
+    r_fam = infer_model_family(runner_backend, runner_model)
+    if r_fam in ("mock", "unknown"):
+        return False
+    specs = list(judge_panel) if judge_panel else [(judge_backend, judge_model)]
+    j_fams = [infer_model_family(jb, jm) for jb, jm in specs]
+    # 仅当所有裁判均与待测模型同家族时判同源偏见告警；跨家族面板不算单一路径同源
+    return bool(j_fams) and all(f == r_fam for f in j_fams)
 
 
 def run_benchmark(
@@ -128,14 +143,17 @@ def run_benchmark(
     judge_backend: str = "agy",
     judge_model: Optional[str] = None,
     judge_effort: str = "medium",
+    judge_panel: Optional[List[Tuple[str, Optional[str]]]] = None,
     track: str = "all",
     task_ids: Optional[List[str]] = None,
     skill_override_dir: Optional[Path] = None,
-    runner_timeout: int = 420,
+    runner_timeout: int = 900,
     judge_timeout: int = 240,
     keep_sandbox: bool = False,
     update_leaderboard: bool = True,
 ) -> Dict[str, Any]:
+    bench_meta = load_benchmark_meta()
+    rubric_meta = load_rubric_config()
     tasks = load_benchmark_tasks(track=track, task_ids=task_ids)
     if not tasks:
         raise ValueError(f"未找到匹配的 benchmark 题目（track={track}, task_ids={task_ids}）")
@@ -148,6 +166,13 @@ def run_benchmark(
     answers_dir.mkdir(parents=True, exist_ok=True)
 
     task_results: List[Dict[str, Any]] = []
+    same_family = _check_same_family(runner_backend, runner_model, judge_backend, judge_model, judge_panel)
+    if same_family:
+        print(
+            f"[提示] 待测模型 ({runner_backend}:{runner_model or 'default'}) 与裁判模型同属一个模型家族，"
+            "报告中将标注同源提示；正式定论建议加跑跨家族裁判或双盲对决。",
+            flush=True,
+        )
 
     for task in tasks:
         tid = task["id"]
@@ -155,29 +180,47 @@ def run_benchmark(
         allow_tools = task["track"] == "live"
         prompt = build_task_prompt(task, sandbox)
 
-        print(f"[{run_id}] 运行题目 {tid} ({task['track']}/{task['profile']}) -> {runner_backend}:{runner_model or 'default'} ...", flush=True)
+        print(f"[{run_id}] 运行题目 {tid} ({task['track']}/{task['profile']}) -> {runner_backend}:{runner_model or 'default'} (timeout={runner_timeout}s) ...", flush=True)
         t0 = time.monotonic()
         gen_error: Optional[str] = None
+        exec_status = "OK"
         report_text = ""
         gen_usage: Dict[str, Any] = {}
         gen_cost: Optional[float] = None
         gen_dur = 0.0
         try:
-            gen = call_llm(
-                prompt=prompt,
-                backend=runner_backend,
-                model=runner_model,
-                timeout=runner_timeout,
-                cwd=sandbox,
-                allow_tools=allow_tools,
-                effort=runner_effort,
-                expect_json=False,
-            )
-            report_text = gen["text"]
-            gen_dur = float(gen.get("duration_s") or (time.monotonic() - t0))
-            gen_usage = gen.get("usage") or {}
-            gen_cost = gen.get("cost_usd")
+            # 非超时的偶发网络/网关抖动自动重试 1 次；超时不重试避免成倍拉长耗时
+            for net_try in range(2):
+                try:
+                    gen = call_llm(
+                        prompt=prompt,
+                        backend=runner_backend,
+                        model=runner_model,
+                        timeout=runner_timeout,
+                        cwd=sandbox,
+                        allow_tools=allow_tools,
+                        effort=runner_effort,
+                        expect_json=False,
+                    )
+                    report_text = gen["text"]
+                    gen_dur = float(gen.get("duration_s") or (time.monotonic() - t0))
+                    gen_usage = gen.get("usage") or {}
+                    gen_cost = gen.get("cost_usd")
+                    break
+                except TimeoutAdapterError as exc:
+                    exec_status = "TIMEOUT"
+                    gen_error = str(exc)
+                    gen_dur = round(time.monotonic() - t0, 2)
+                    break
+                except AdapterError as exc:
+                    if net_try == 1:
+                        exec_status = "EXEC_ERROR"
+                        gen_error = str(exc)
+                        gen_dur = round(time.monotonic() - t0, 2)
+                        break
+                    time.sleep(2.0)
         except Exception as exc:
+            exec_status = "EXEC_ERROR"
             gen_error = str(exc)
             gen_dur = round(time.monotonic() - t0, 2)
         finally:
@@ -187,17 +230,30 @@ def run_benchmark(
         ans_path = answers_dir / f"{tid}.md"
         ans_path.write_text(report_text, encoding="utf-8")
 
-        if gen_error or not report_text.strip():
+        if exec_status in ("TIMEOUT", "EXEC_ERROR"):
             eval_res: Dict[str, Any] = {
+                "verdict": "ERROR",
+                "exec_status": exec_status,
+                "total_score": None,
+                "base_score": None,
+                "depth_score": None,
+                "p0_fail_count": 0,
+                "p1_fail_count": 0,
+                "p0_fails": [],
+                "p1_fails": [],
+                "error": gen_error,
+            }
+        elif not report_text.strip():
+            eval_res = {
                 "verdict": "REJECT",
+                "exec_status": "OK",
                 "total_score": 0.0,
                 "base_score": 0.0,
                 "depth_score": 0.0,
                 "p0_fail_count": 1,
                 "p1_fail_count": 0,
-                "p0_fails": [{"id": "R-S03", "title": "Harness 执行失败", "reason": gen_error or "输出为空"}],
+                "p0_fails": [{"id": "R-S03", "title": "输出为空", "reason": "模型返回空正文"}],
                 "p1_fails": [],
-                "error": gen_error or "输出为空",
             }
         else:
             try:
@@ -207,19 +263,24 @@ def run_benchmark(
                     report_path=ans_path,
                     repo_root=None,
                     fact_anchors=task.get("fact_anchors"),
+                    deep_checkpoints=task.get("deep_checkpoints"),
                     task_context=f"{task['title']}（基准日 {task['cutoff']}）：{task['prompt']}",
                     l1_only=False,
                     judge_backend=judge_backend,
                     judge_model=judge_model,
                     judge_effort=judge_effort,
+                    judge_panel=judge_panel,
                     timeout=judge_timeout,
                 )
+                eval_res["exec_status"] = "OK"
             except Exception as exc:
+                exec_status = "JUDGE_ERROR"
                 eval_res = {
-                    "verdict": "REVISE",
-                    "total_score": 0.0,
-                    "base_score": 0.0,
-                    "depth_score": 0.0,
+                    "verdict": "ERROR",
+                    "exec_status": "JUDGE_ERROR",
+                    "total_score": None,
+                    "base_score": None,
+                    "depth_score": None,
                     "p0_fail_count": 0,
                     "p1_fail_count": 0,
                     "p0_fails": [],
@@ -234,6 +295,8 @@ def run_benchmark(
             "profile": task["profile"],
             "title": task["title"],
             "answer_file": str(ans_path.relative_to(run_dir)),
+            "answer_chars": len(report_text.strip()),
+            "exec_status": exec_status,
             "duration_s": round(gen_dur, 2),
             "usage": gen_usage,
             "cost_usd": gen_cost,
@@ -241,22 +304,31 @@ def run_benchmark(
             "eval": eval_res,
         }
         task_results.append(record)
+        sc_disp = str(eval_res["total_score"]) if eval_res["total_score"] is not None else exec_status
         print(
-            f"  -> {tid}: verdict={eval_res['verdict']} score={eval_res['total_score']} "
+            f"  -> {tid}: status={exec_status} verdict={eval_res['verdict']} score={sc_disp} "
             f"(base={eval_res.get('base_score')} depth={eval_res.get('depth_score')} "
-            f"P0={eval_res.get('p0_fail_count')} P1={eval_res.get('p1_fail_count')}) time={gen_dur:.1f}s",
+            f"P0={eval_res.get('p0_fail_count')} P1={eval_res.get('p1_fail_count')}) "
+            f"chars={len(report_text.strip())} time={gen_dur:.1f}s",
             flush=True,
         )
+
+    j_backend_label = "panel" if judge_panel else judge_backend
+    j_model_label = ",".join(f"{b}:{m or 'default'}" for b, m in judge_panel) if judge_panel else (judge_model or "default")
 
     summary = summarize_run(
         run_id=run_id,
         label=label,
         runner_backend=runner_backend,
         runner_model=runner_model or "default",
-        judge_backend=judge_backend,
-        judge_model=judge_model or "default",
+        judge_backend=j_backend_label,
+        judge_model=j_model_label,
         track=track,
         task_results=task_results,
+        benchmark_version=str(bench_meta.get("version", "3.1")),
+        rubric_version=str(rubric_meta.get("version", "3.1")),
+        runner_timeout_s=runner_timeout,
+        same_family_judge=same_family,
     )
     (run_dir / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
@@ -274,37 +346,56 @@ def summarize_run(
     judge_model: str,
     track: str,
     task_results: List[Dict[str, Any]],
+    benchmark_version: str = "3.1",
+    rubric_version: str = "3.1",
+    runner_timeout_s: int = 900,
+    same_family_judge: bool = False,
 ) -> Dict[str, Any]:
     n = len(task_results)
-    scores = [float(r["eval"].get("total_score") or 0.0) for r in task_results]
-    depths = [float(r["eval"].get("depth_score") or 0.0) for r in task_results]
+    completed = [r for r in task_results if r.get("exec_status", "OK") == "OK" and r["eval"].get("total_score") is not None]
+    timeout_cnt = sum(1 for r in task_results if r.get("exec_status") == "TIMEOUT")
+    error_cnt = sum(1 for r in task_results if r.get("exec_status") in ("EXEC_ERROR", "JUDGE_ERROR"))
+    comp_n = len(completed)
+
+    comp_scores = [float(r["eval"]["total_score"]) for r in completed]
+    comp_depths = [float(r["eval"].get("depth_score") or 0.0) for r in completed]
+    all_scores_zero_fill = [float(r["eval"]["total_score"]) if r["eval"].get("total_score") is not None else 0.0 for r in task_results]
     durs = [float(r.get("duration_s") or 0.0) for r in task_results]
     costs = [float(r["cost_usd"]) for r in task_results if r.get("cost_usd") is not None]
 
-    pack_scores = [float(r["eval"].get("total_score") or 0.0) for r in task_results if r["track"] == "pack"]
-    live_scores = [float(r["eval"].get("total_score") or 0.0) for r in task_results if r["track"] == "live"]
+    pack_scores = [float(r["eval"]["total_score"]) for r in completed if r["track"] == "pack"]
+    live_scores = [float(r["eval"]["total_score"]) for r in completed if r["track"] == "live"]
 
-    pass_cnt = sum(1 for r in task_results if r["eval"].get("verdict") == "PASS")
-    revise_cnt = sum(1 for r in task_results if r["eval"].get("verdict") == "REVISE")
-    reject_cnt = sum(1 for r in task_results if r["eval"].get("verdict") == "REJECT")
-    p0_total = sum(int(r["eval"].get("p0_fail_count") or 0) for r in task_results)
+    pass_cnt = sum(1 for r in completed if r["eval"].get("verdict") == "PASS")
+    revise_cnt = sum(1 for r in completed if r["eval"].get("verdict") == "REVISE")
+    reject_cnt = sum(1 for r in completed if r["eval"].get("verdict") == "REJECT")
+    p0_total = sum(int(r["eval"].get("p0_fail_count") or 0) for r in completed)
 
     return {
         "run_id": run_id,
         "label": label,
         "timestamp": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
+        "benchmark_version": benchmark_version,
+        "rubric_version": rubric_version,
+        "runner_timeout_s": runner_timeout_s,
+        "same_family_judge": same_family_judge,
         "runner": {"backend": runner_backend, "model": runner_model},
         "judge": {"backend": judge_backend, "model": judge_model},
         "track": track,
         "task_count": n,
-        "avg_score": round(sum(scores) / n, 1) if n else 0.0,
+        "completed_count": comp_n,
+        "timeout_count": timeout_cnt,
+        "error_count": error_cnt,
+        "completion_rate_pct": round(comp_n / n * 100, 1) if n else 0.0,
+        "completed_avg_score": round(sum(comp_scores) / comp_n, 1) if comp_n else 0.0,
+        "avg_score": round(sum(all_scores_zero_fill) / n, 1) if n else 0.0,
         "pack_avg_score": round(sum(pack_scores) / len(pack_scores), 1) if pack_scores else None,
         "live_avg_score": round(sum(live_scores) / len(live_scores), 1) if live_scores else None,
-        "avg_depth_score": round(sum(depths) / n, 1) if n else 0.0,
+        "avg_depth_score": round(sum(comp_depths) / comp_n, 1) if comp_n else 0.0,
         "pass_count": pass_cnt,
         "revise_count": revise_cnt,
         "reject_count": reject_cnt,
-        "pass_rate_pct": round(pass_cnt / n * 100, 1) if n else 0.0,
+        "pass_rate_pct": round(pass_cnt / comp_n * 100, 1) if comp_n else 0.0,
         "p0_total_hits": p0_total,
         "avg_duration_s": round(sum(durs) / n, 1) if n else 0.0,
         "avg_cost_usd": round(sum(costs) / len(costs), 4) if costs else None,
@@ -320,28 +411,64 @@ def refresh_leaderboard(runs_dir: Path = RUNS_DIR, out_path: Path = LEADERBOARD_
                 summaries.append(json.loads(p.read_text(encoding="utf-8")))
             except Exception:
                 continue
-    summaries.sort(key=lambda s: (s.get("avg_score", 0.0), -s.get("p0_total_hits", 99)), reverse=True)
+
+    def _sort_key(s: Dict[str, Any]) -> Tuple[int, float, int]:
+        full = 1 if s.get("completed_count", s.get("task_count", 0)) == s.get("task_count", 0) and s.get("task_count", 0) > 0 else 0
+        sc = float(s.get("completed_avg_score", s.get("avg_score", 0.0)))
+        return (full, sc, -int(s.get("p0_total_hits", 99)))
+
+    full_runs = [s for s in summaries if int(s.get("task_count", 0)) >= 4]
+    subset_runs = [s for s in summaries if int(s.get("task_count", 0)) < 4]
+    full_runs.sort(key=_sort_key, reverse=True)
+    subset_runs.sort(key=_sort_key, reverse=True)
+
+    def _format_row(s: Dict[str, Any]) -> str:
+        n = int(s.get("task_count", 0))
+        comp = int(s.get("completed_count", n))
+        to_cnt = int(s.get("timeout_count", 0))
+        err_cnt = int(s.get("error_count", 0))
+        comp_score = float(s.get("completed_avg_score", s.get("avg_score", 0.0)))
+        ver = f"v{s.get('benchmark_version', '3.1')} / {s.get('runner_timeout_s', '?')}s"
+        if comp == n:
+            track_col = f"{s['track']} ({comp}/{n})"
+        else:
+            track_col = f"{s['track']} ({comp}/{n}，超时{to_cnt}/异常{err_cnt})"
+        j = s.get("judge", {})
+        j_str = f"{j.get('backend', '?')}:{j.get('model', '?')}"
+        if s.get("same_family_judge"):
+            j_str += " [同家族]"
+        pass_rate = float(s.get("pass_rate_pct", 0.0))
+        return (
+            f"| {s['label']} | {ver} | {track_col} | **{comp_score:.1f}** | "
+            f"{s['pass_count']}/{comp} ({pass_rate:.0f}%) | "
+            f"{s['p0_total_hits']} | {s['avg_depth_score']:.1f} | {s['avg_duration_s']:.1f}s | {j_str} | {s.get('timestamp', '')} |"
+        )
 
     lines = [
         "# AI Berkshire 模型 + Harness 评测排行榜",
         "",
-        "由 `python3 evals/run_eval.py run` 自动汇总。说明：质量均分（0–100，含 P0 硬伤封顶）、去劣通过率与耗时成本分列展示，不混算。",
+        "由 `python3 evals/run_eval.py run` 自动汇总。说明：**完赛质量均分（0–100，基础 45 + 0–5 锚定深度 55，含 P0 硬伤封顶）**、**完成度（含超时统计）**、**P0 研报硬伤数**与**平均耗时**严格分列展示；基础设施超时单列不混算为研报 P0 硬伤，100% 完赛组合排在未完赛组合之前。详细设计与诊断报告见 [`EVAL_REPORT-20261206.md`](EVAL_REPORT-20261206.md)。",
         "",
-        "| 组合标签 | 轨道 / 题数 | 综合均分 | 闭卷 / 开卷 | 去劣通过率 | P0 翻车数 | 深度均分(/40) | 平均耗时 | 裁判模型 | 运行时间 |",
-        "|---|---|---:|---|---:|---:|---:|---:|---|---|",
+        "## 主榜（整轨基准）",
+        "",
+        "| 组合标签 | 版本 / 超时 | 轨道与完成度 | 完赛均分 | 去劣通过率 | P0 研报硬伤 | 深度均分(/55) | 平均耗时 | 裁判与独立性 | 运行时间 |",
+        "|---|---|---|---:|---:|---:|---:|---:|---|---|",
     ]
-    for s in summaries:
-        pack_s = f"{s['pack_avg_score']:.1f}" if s.get("pack_avg_score") is not None else "—"
-        live_s = f"{s['live_avg_score']:.1f}" if s.get("live_avg_score") is not None else "—"
-        j = s.get("judge", {})
-        j_str = f"{j.get('backend', '?')}:{j.get('model', '?')}"
-        lines.append(
-            f"| {s['label']} | {s['track']} ({s['task_count']}) | **{s['avg_score']:.1f}** | "
-            f"{pack_s} / {live_s} | {s['pass_count']}/{s['task_count']} ({s['pass_rate_pct']:.0f}%) | "
-            f"{s['p0_total_hits']} | {s['avg_depth_score']:.1f} | {s['avg_duration_s']:.1f}s | {j_str} | {s.get('timestamp', '')} |"
-        )
-    if not summaries:
-        lines.append("| （暂无运行记录，请执行 `python3 evals/run_eval.py run ...`） | — | — | — | — | — | — | — | — | — |")
+    for s in full_runs:
+        lines.append(_format_row(s))
+    if not full_runs:
+        lines.append("| （暂无整轨运行记录，请执行 `python3 evals/run_eval.py run ...`） | — | — | — | — | — | — | — | — | — |")
+
+    if subset_runs:
+        lines.extend([
+            "",
+            "## 专项消融与子集补测（<4 题，不参与主榜排序）",
+            "",
+            "| 组合标签 | 版本 / 超时 | 轨道与完成度 | 完赛均分 | 去劣通过率 | P0 研报硬伤 | 深度均分(/55) | 平均耗时 | 裁判与独立性 | 运行时间 |",
+            "|---|---|---|---:|---:|---:|---:|---:|---|---|",
+        ])
+        for s in subset_runs:
+            lines.append(_format_row(s))
 
     lines.append("")
     out_path.write_text("\n".join(lines), encoding="utf-8")

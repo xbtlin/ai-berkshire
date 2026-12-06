@@ -28,6 +28,39 @@ class AdapterError(RuntimeError):
     """适配器调用失败。"""
 
 
+class TimeoutAdapterError(AdapterError):
+    """适配器调用超时（属于运行预算/基础设施超时，非研报内容硬伤）。"""
+
+
+def infer_model_family(backend: str, model: Optional[str] = None) -> str:
+    """推断模型家族，用于检测待测模型与裁判模型是否存在同源偏见风险。"""
+    b = (backend or "").lower().strip()
+    m = (model or "").lower().strip()
+    if b == "mock":
+        return "mock"
+    if "gemini" in m or "google" in m:
+        return "gemini"
+    if "claude" in m or "opus" in m or "sonnet" in m or "haiku" in m:
+        return "claude"
+    if "minimax" in m or b == "claude-mm":
+        return "minimax"
+    if "gpt" in m or "o1" in m or "o3" in m or "o4" in m or "codex" in m or b == "codex":
+        return "openai"
+    if "deepseek" in m:
+        return "deepseek"
+    if "kimi" in m or "moonshot" in m:
+        return "kimi"
+    if "qwen" in m:
+        return "qwen"
+    if b == "anthropic" or b == "claude":
+        return "claude"
+    if b == "openai":
+        return "openai"
+    if b == "agy":
+        return "gemini"
+    return "unknown"
+
+
 def extract_json_object(text: str) -> Dict[str, Any]:
     """从模型自由文本输出中稳健提取第一个 JSON 对象。"""
     s = text.strip()
@@ -112,7 +145,7 @@ def _call_mock(prompt: str, expect_json: bool = False) -> Dict[str, Any]:
         results = {}
         for rid in ids:
             if rid.startswith("S-"):
-                results[rid] = {"score": 2, "quote": "", "reason": "mock 基准分"}
+                results[rid] = {"score": 3, "quote": "", "reason": "mock 基准分"}
             else:
                 results[rid] = {"status": "PASS", "quote": "", "reason": "mock 通过"}
         return {"text": json.dumps({"items": results}, ensure_ascii=False), "duration_s": 0.01, "usage": {}, "cost_usd": 0.0}
@@ -158,17 +191,20 @@ def _call_agy(
             capture_output=True,
             text=True,
             encoding="utf-8",
-            timeout=timeout,
+            timeout=timeout + 30,
         )
     except subprocess.TimeoutExpired as exc:
-        raise AdapterError(f"agy 调用超时（{timeout}s）") from exc
+        raise TimeoutAdapterError(f"agy 调用超时（{timeout}s）") from exc
     finally:
         if tmp_prompt_file and tmp_prompt_file.exists():
             tmp_prompt_file.unlink()
 
     duration = time.monotonic() - t0
     if proc.returncode != 0:
-        raise AdapterError(f"agy 返回码 {proc.returncode}：{(proc.stderr or proc.stdout)[-400:]}")
+        err_tail = (proc.stderr or proc.stdout)[-400:]
+        if proc.returncode == 3 or "DEADLINE_EXCEEDED" in err_tail or "print timeout" in err_tail:
+            raise TimeoutAdapterError(f"agy 调用超时（{timeout}s）：{err_tail[:220]}")
+        raise AdapterError(f"agy 返回码 {proc.returncode}：{err_tail}")
 
     data = _parse_last_json_line(proc.stdout)
     if data.get("status") not in (None, "SUCCESS"):
@@ -210,7 +246,7 @@ def _call_claude(
             timeout=timeout,
         )
     except subprocess.TimeoutExpired as exc:
-        raise AdapterError(f"{cli_bin} 调用超时（{timeout}s）") from exc
+        raise TimeoutAdapterError(f"{cli_bin} 调用超时（{timeout}s）") from exc
 
     duration = time.monotonic() - t0
     if proc.returncode != 0:
@@ -265,7 +301,7 @@ def _call_codex(
         duration = time.monotonic() - t0
         out_text = out_path.read_text(encoding="utf-8") if out_path.exists() else ""
     except subprocess.TimeoutExpired as exc:
-        raise AdapterError(f"codex exec 超时（{timeout}s）") from exc
+        raise TimeoutAdapterError(f"codex exec 超时（{timeout}s）") from exc
     finally:
         if out_path.exists():
             out_path.unlink()

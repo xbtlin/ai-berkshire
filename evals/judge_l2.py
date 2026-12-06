@@ -103,18 +103,25 @@ def _build_group_prompt(
     report_text: str,
     profile: str,
     l1_signals: Dict[str, Any],
+    s_max_per_item: int = 5,
     fact_anchors: Optional[Dict[str, Any]] = None,
+    deep_checkpoints: Optional[List[str]] = None,
     task_context: Optional[str] = None,
     retry_note: Optional[str] = None,
 ) -> Tuple[str, str]:
+    quote_s_bar = 4 if s_max_per_item >= 5 else 3
     system_prompt = (
         f"你是 AI Berkshire 价值投资研究项目的独立自动化评审专家，当前角色：{GROUP_TITLES[group]}。\n"
         "你的职责是严格依据给定 Rubric 逐条审阅待测报告，只输出合法 JSON，禁止输出 JSON 以外的解释文字。\n"
         "核心评审纪律：\n"
         "1. 严禁客气打分，也严禁无据误杀。每条 P0/P1 必须严格对照 non_fail_boundary，只有存在明确、可指出原文证据的实质问题才判 FAIL。\n"
-        "2. 凡判 FAIL，或给深度项（S-xx）打 3 分，必须在 quote 字段逐字复制报告中的真实原文片段（10-100字），不得改写、不得编造。\n"
+        f"2. 凡判 FAIL，或给深度项（S-xx）打 ≥{quote_s_bar} 分，必须在 quote 字段逐字复制报告中的真实原文片段（10-100字），不得改写、不得编造。\n"
         "3. 对于缺失项问题（如缺少反方论证、缺少检验点、漏掉某关键条款），quote 填写最相关的章节标题或邻近原句，并在 reason 中明确说明缺失内容。\n"
-        "4. 深度项（S-xx）采用 0/1/2/3 四档：默认基准是 1 分；确实扎实有据才给 2 分；只有达到顶级非共识/一手附注证伪/可复算底层建模才给 3 分。"
+        f"4. 深度项（S-xx）采用 0–{s_max_per_item} 分锚定打分，务必拉开区分度，禁止分数通胀：\n"
+        "   - 2 分 = 常规合格（结构完整、点出表面要素，普通大模型均可做到）；\n"
+        "   - 3 分 = 扎实有据（抓住主矛盾并完成基本口径校正，但缺深层量化桥或二阶机制）；\n"
+        "   - 4 分 = 机构级深度（自主穿透附注/跨表冲突，给出可复算量化桥接或犀利反共识洞察，必须附逐字原文）；\n"
+        "   - 5 分 = 极罕见买方顶尖水准（全篇严格克制，除非该维度真正无懈可击、刷新认知，否则不要给 5 分；通常一篇优秀报告最多 1–2 项 5 分）。"
     )
 
     rubric_payload = []
@@ -143,6 +150,12 @@ def _build_group_prompt(
             "## 冻结一手事实锚点（用于核验 R-D04 及核心事实真实性）\n"
             "```json\n" + json.dumps(fact_anchors, ensure_ascii=False, indent=2) + "\n```"
         )
+    if deep_checkpoints and group in ("fact", "logic"):
+        cp_lines = "\n".join(f"- {cp}" for cp in deep_checkpoints)
+        parts.append(
+            "## 裁判专用高阶深度考核点（待测模型未见过这些提示，用于精准区分 S-xx 的 2–3 分 vs 4–5 分；仅靠常规套话未命中这些深层推导者，相关 S 项不得高于 3 分）\n"
+            + cp_lines
+        )
     if group == "style" and l1_signals:
         parts.append(
             "## L1 预扫描文风线索（仅供参考，仍以你对全文的语义判断为准）\n"
@@ -157,7 +170,7 @@ def _build_group_prompt(
         "{\n"
         '  "items": {\n'
         '    "R-XXX": {"status": "PASS|FAIL|N/A", "quote": "原文逐字摘录（PASS可为空）", "reason": "一句话理由"},\n'
-        '    "S-XX":  {"score": 0, "quote": "支撑该档位（尤其3分）的原文逐字摘录", "reason": "一句话理由"}\n'
+        f'    "S-XX":  {{"score": 0, "quote": "支撑该档位（尤其≥{quote_s_bar}分）的原文逐字摘录", "reason": "一句话理由"}}\n'
         "  }\n"
         "}\n"
         "```"
@@ -176,12 +189,15 @@ def _judge_one_group(
     model: Optional[str],
     effort: str,
     timeout: int,
+    s_max_per_item: int = 5,
     fact_anchors: Optional[Dict[str, Any]] = None,
+    deep_checkpoints: Optional[List[str]] = None,
     task_context: Optional[str] = None,
 ) -> Dict[str, Any]:
     if not rubrics:
         return {"items": {}, "duration_s": 0.0, "usage": {}, "cost_usd": None}
 
+    quote_s_bar = 4 if s_max_per_item >= 5 else 3
     retry_note: Optional[str] = None
     last_parsed: Dict[str, Any] = {}
     total_dur = 0.0
@@ -196,12 +212,13 @@ def _judge_one_group(
             report_text=report_text,
             profile=profile,
             l1_signals=l1_signals,
+            s_max_per_item=s_max_per_item,
             fact_anchors=fact_anchors,
+            deep_checkpoints=deep_checkpoints,
             task_context=task_context,
             retry_note=retry_note,
         )
         res = None
-        last_err: Optional[Exception] = None
         for net_try in range(2):
             try:
                 res = call_llm(
@@ -215,8 +232,7 @@ def _judge_one_group(
                     expect_json=True,
                 )
                 break
-            except AdapterError as exc:
-                last_err = exc
+            except AdapterError:
                 if net_try == 1:
                     raise
         assert res is not None
@@ -243,14 +259,13 @@ def _judge_one_group(
             reason = str(raw_entry.get("reason") or "").strip()
             if r["tier"] == "S":
                 try:
-                    sc = int(raw_entry.get("score", 1))
+                    sc = int(raw_entry.get("score", 2))
                 except (ValueError, TypeError):
-                    sc = 1
-                sc = max(0, min(3, sc))
+                    sc = 2
+                sc = max(0, min(s_max_per_item, sc))
                 q_ok = verify_quote(quote, report_text) if quote else False
-                if sc == 3 and not q_ok and backend != "mock":
-                    # 拿 3 分但没给出真实原文支撑，要求重试或降为 2 分
-                    unverified.append(f"{rid}（打3分但quote未在原文找到）")
+                if sc >= quote_s_bar and not q_ok and backend != "mock":
+                    unverified.append(f"{rid}（打{sc}分但quote未在原文找到）")
                 cleaned[rid] = {
                     "score": sc,
                     "quote": quote,
@@ -262,7 +277,6 @@ def _judge_one_group(
                 if st not in ("PASS", "FAIL", "N/A"):
                     st = "PASS"
                 q_ok = verify_quote(quote, report_text) if quote else False
-                # 对非缺失类的具体原文指控做引文防幻觉检验
                 is_omission_rubric = rid in ("R-L03", "R-Q01", "R-Q04", "R-D04", "R-S03")
                 if st == "FAIL" and backend != "mock" and not q_ok and not is_omission_rubric:
                     unverified.append(f"{rid}（判FAIL但quote未在原文找到：{quote[:40]}）")
@@ -275,14 +289,14 @@ def _judge_one_group(
 
         last_parsed = cleaned
         if not unverified or attempt == 1:
-            # 第二次仍未通过引文验证：S 级 3 分降 2 分；非缺失类 P0 FAIL 降为需复核标记防止幻觉误杀
             if unverified and attempt == 1:
                 for r in rubrics:
                     rid = r["id"]
                     entry = last_parsed[rid]
-                    if r["tier"] == "S" and entry.get("score") == 3 and not entry.get("quote_verified"):
-                        entry["score"] = 2
-                        entry["reason"] += " [引文未在原文核实，自动从3分调至2分]"
+                    if r["tier"] == "S" and entry.get("score", 0) >= quote_s_bar and not entry.get("quote_verified"):
+                        old_sc = entry["score"]
+                        entry["score"] = max(0, old_sc - 1)
+                        entry["reason"] += f" [引文未在原文核实，自动从{old_sc}分降至{entry['score']}分]"
                     elif (
                         r["tier"] == "P0"
                         and entry.get("status") == "FAIL"
@@ -319,6 +333,8 @@ def compute_score(
     s_sum = 0
     s_max = 0
 
+    s_max_per_item = int(scoring_cfg.get("s_max_per_item", 5))
+
     for r in rubrics:
         rid = r["id"]
         tier = r["tier"]
@@ -329,20 +345,21 @@ def compute_score(
         if tier == "S":
             if l1_only or l2_e is None:
                 continue
-            sc = int(l2_e.get("score", 1))
+            sc = float(l2_e.get("score", 2))
+            sc_display = int(sc) if sc == int(sc) else round(sc, 2)
             merged[rid] = {
                 "id": rid,
                 "tier": "S",
                 "dimension": r["dimension"],
                 "title": r["title"],
-                "score": sc,
-                "max_score": 3,
+                "score": sc_display,
+                "max_score": s_max_per_item,
                 "quote": l2_e.get("quote", ""),
                 "quote_verified": l2_e.get("quote_verified", False),
                 "reason": l2_e.get("reason", ""),
             }
             s_sum += sc
-            s_max += 3
+            s_max += s_max_per_item
             continue
 
         # P0 / P1 状态合并
@@ -459,10 +476,12 @@ def compute_score(
         "total_score": final_total,
         "raw_total_before_cap": round(raw_total, 1),
         "base_score": round(base_score, 1),
+        "base_max": round(l1_pts_max + p1_pts_max, 1),
         "l1_score": round(l1_score, 1),
         "p1_score": round(p1_score, 1),
         "depth_score": round(depth_score, 1),
-        "depth_raw": f"{s_sum}/{s_max}",
+        "depth_max": round(depth_pts_max, 1),
+        "depth_raw": f"{round(s_sum, 1):g}/{s_max}",
         "p0_fail_count": len(p0_fails),
         "p1_fail_count": len(p1_fails),
         "p0_fails": p0_fails,
@@ -479,17 +498,20 @@ def evaluate_report(
     audit_json_path: Optional[Path] = None,
     privacy_terms: Optional[List[str]] = None,
     fact_anchors: Optional[Dict[str, Any]] = None,
+    deep_checkpoints: Optional[List[str]] = None,
     task_context: Optional[str] = None,
     l1_only: bool = False,
     judge_backend: str = "agy",
     judge_model: Optional[str] = None,
     judge_effort: str = "medium",
+    judge_panel: Optional[List[Tuple[str, Optional[str]]]] = None,
     timeout: int = 180,
 ) -> Dict[str, Any]:
     rubric_cfg = load_rubric_config()
     profiles_cfg = load_profiles_config()
     use_profile = profile or detect_profile(report_path, report_text)
     min_chars = int(profiles_cfg["profiles"].get(use_profile, {}).get("min_chars", 600))
+    s_max_per_item = int(rubric_cfg["scoring"].get("s_max_per_item", 5))
 
     l1_out = run_l1_checks(
         text=report_text,
@@ -507,8 +529,16 @@ def evaluate_report(
         has_anchors=bool(fact_anchors),
     )
 
+    panel_specs: List[Tuple[str, Optional[str]]] = (
+        list(judge_panel) if judge_panel else [(judge_backend, judge_model)]
+    )
     l2_items: Dict[str, Dict[str, Any]] = {}
-    judge_meta: Dict[str, Any] = {"backend": judge_backend, "model": judge_model or "default", "groups": {}}
+    judge_meta: Dict[str, Any] = {
+        "backend": panel_specs[0][0] if len(panel_specs) == 1 else "panel",
+        "model": (panel_specs[0][1] or "default") if len(panel_specs) == 1 else ",".join(f"{b}:{m or 'default'}" for b, m in panel_specs),
+        "panel": [f"{b}:{m or 'default'}" for b, m in panel_specs],
+        "groups": {},
+    }
 
     if not l1_only:
         groups: Dict[str, List[Dict[str, Any]]] = {"fact": [], "logic": [], "style": []}
@@ -516,33 +546,94 @@ def evaluate_report(
             if "l2" in r["engine"] and r["group"] in groups:
                 groups[r["group"]].append(r)
 
-        with ThreadPoolExecutor(max_workers=3) as pool:
-            futs = {
-                pool.submit(
-                    _judge_one_group,
-                    g,
-                    g_rubrics,
-                    report_text,
-                    use_profile,
-                    l1_out["signals"],
-                    judge_backend,
-                    judge_model,
-                    judge_effort,
-                    timeout,
-                    fact_anchors,
-                    task_context,
-                ): g
-                for g, g_rubrics in groups.items()
-                if g_rubrics
-            }
-            for fut in as_completed(futs):
-                g = futs[fut]
-                g_res = fut.result()
-                l2_items.update(g_res["items"])
-                judge_meta["groups"][g] = {
-                    "duration_s": g_res["duration_s"],
-                    "cost_usd": g_res["cost_usd"],
+        def _eval_single_judge(jb: str, jm: Optional[str]) -> Tuple[Dict[str, Any], Dict[str, Any]]:
+            items_acc: Dict[str, Any] = {}
+            grp_meta: Dict[str, Any] = {}
+            with ThreadPoolExecutor(max_workers=3) as pool:
+                futs = {
+                    pool.submit(
+                        _judge_one_group,
+                        g,
+                        g_rubrics,
+                        report_text,
+                        use_profile,
+                        l1_out["signals"],
+                        jb,
+                        jm,
+                        judge_effort,
+                        timeout,
+                        s_max_per_item,
+                        fact_anchors,
+                        deep_checkpoints,
+                        task_context,
+                    ): g
+                    for g, g_rubrics in groups.items()
+                    if g_rubrics
                 }
+                for fut in as_completed(futs):
+                    g = futs[fut]
+                    g_res = fut.result()
+                    items_acc.update(g_res["items"])
+                    grp_meta[g] = {
+                        "duration_s": g_res["duration_s"],
+                        "cost_usd": g_res["cost_usd"],
+                    }
+            return items_acc, grp_meta
+
+        if len(panel_specs) == 1:
+            l2_items, grp_meta = _eval_single_judge(panel_specs[0][0], panel_specs[0][1])
+            judge_meta["groups"] = grp_meta
+        else:
+            panel_results: List[Tuple[str, Dict[str, Any]]] = []
+            for jb, jm in panel_specs:
+                j_tag = f"{jb}:{jm or 'default'}"
+                j_items, j_meta = _eval_single_judge(jb, jm)
+                panel_results.append((j_tag, j_items))
+                judge_meta["groups"][j_tag] = j_meta
+
+            # 跨模型面板聚合：S 级取均值；P0 仅当过半裁判判 FAIL 或给出经核验原文才判 FAIL（防单裁判幻觉误杀）；P1 取过半
+            n_j = len(panel_results)
+            disagreements: List[str] = []
+            for r in active:
+                if "l2" not in r["engine"]:
+                    continue
+                rid = r["id"]
+                entries = [(tag, p_items[rid]) for tag, p_items in panel_results if rid in p_items]
+                if not entries:
+                    continue
+                if r["tier"] == "S":
+                    scs = [float(e.get("score", 2)) for _, e in entries]
+                    avg_sc = round(sum(scs) / len(scs), 2)
+                    if max(scs) - min(scs) >= 2:
+                        disagreements.append(f"{rid}({scs})")
+                    best_e = max(entries, key=lambda kv: (kv[1].get("quote_verified", False), float(kv[1].get("score", 0))))[1]
+                    l2_items[rid] = {
+                        "score": avg_sc,
+                        "quote": best_e.get("quote", ""),
+                        "quote_verified": any(e.get("quote_verified", False) for _, e in entries),
+                        "reason": " | ".join(f"[{tag}:{e.get('score')}] {e.get('reason', '')[:60]}" for tag, e in entries),
+                    }
+                else:
+                    fail_entries = [(tag, e) for tag, e in entries if e.get("status") == "FAIL" and not e.get("unverified_p0_warning")]
+                    na_entries = [(tag, e) for tag, e in entries if e.get("status") == "N/A"]
+                    if len(na_entries) == n_j:
+                        st = "N/A"
+                    elif r["tier"] == "P0":
+                        # P0：至少 1 位给出经原文核验的硬伤，或过半裁判判 FAIL
+                        verified_fails = [e for _, e in fail_entries if e.get("quote_verified")]
+                        st = "FAIL" if (len(fail_entries) * 2 >= n_j and (verified_fails or len(fail_entries) == n_j)) else "PASS"
+                    else:
+                        st = "FAIL" if len(fail_entries) * 2 >= n_j else "PASS"
+                    if 0 < len(fail_entries) < n_j:
+                        disagreements.append(f"{rid}({len(fail_entries)}/{n_j} FAIL)")
+                    pick = fail_entries[0][1] if fail_entries else entries[0][1]
+                    l2_items[rid] = {
+                        "status": st,
+                        "quote": pick.get("quote", ""),
+                        "quote_verified": pick.get("quote_verified", False),
+                        "reason": " | ".join(f"[{tag}:{e.get('status')}] {e.get('reason', '')[:60]}" for tag, e in entries),
+                    }
+            judge_meta["panel_disagreements"] = disagreements
 
     summary = compute_score(
         rubrics=active,
@@ -551,6 +642,7 @@ def evaluate_report(
         l2_items=l2_items,
         l1_only=l1_only,
     )
+    summary["rubric_version"] = rubric_cfg.get("version", "3.1")
     summary["profile"] = use_profile
     summary["signals"] = l1_out["signals"]
     summary["judge"] = judge_meta

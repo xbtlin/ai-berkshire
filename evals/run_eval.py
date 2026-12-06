@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""AI Berkshire 自动化评测统一 CLI。
+"""AI Berkshire 自动化评测统一 CLI（v3.1）。
 
 子命令：
-  check <report.md>        单篇报告质检（L1 确定性检查 + L2 三组并行大模型裁判）
-  calibrate                在真实 Git 历史正反校准集上校验裁判拦截率、误杀率与分差
+  check <report.md>        单篇报告质检（L1 确定性检查 + L2 三组并行大模型裁判，支持跨家族面板）
+  calibrate                在真实 Git 历史正反校准集上盲测校验裁判拦截率、误杀率与区分度（严格零 note 泄露）
   run                      在防作弊隔离沙箱中对「模型 + Harness」跑 Benchmark 并刷新排行榜
   compare <runA> <runB>    两套「模型 + Harness」跑分对比 + 位置交换成对盲测
   audit                    运行 report_audit.py 的 26 项确定性防误放回归校验
@@ -17,7 +17,7 @@ import json
 from pathlib import Path
 import subprocess
 import sys
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
 EVALS_DIR = Path(__file__).resolve().parent
 REPO_ROOT = EVALS_DIR.parent
@@ -29,14 +29,41 @@ from judge_l2 import compare_reports_pairwise, evaluate_report
 from runner import RUNS_DIR, run_benchmark
 
 
+def _resolve_judge_model(backend: str, model: Optional[str]) -> Optional[str]:
+    if model is not None:
+        return None if model.strip() in ("", "default") else model.strip()
+    if backend == "agy":
+        return "gemini-4-neon-medium"
+    return None
+
+
+def _parse_judge_panel(panel_str: Optional[str]) -> Optional[List[Tuple[str, Optional[str]]]]:
+    if not panel_str:
+        return None
+    specs: List[Tuple[str, Optional[str]]] = []
+    for raw in panel_str.split(","):
+        token = raw.strip()
+        if not token:
+            continue
+        if ":" in token:
+            b, m = token.split(":", 1)
+            m_clean = None if m.strip() in ("", "default") else m.strip()
+            specs.append((b.strip(), m_clean))
+        else:
+            specs.append((token, None))
+    return specs or None
+
+
 def _print_check_report(res: Dict[str, Any]) -> None:
     print("=" * 72)
     print(f"评测裁决：{res['verdict']}   文体：{res.get('profile')}   模式：{res.get('mode')}")
     if res.get("total_score") is not None:
+        base_max = int(res.get("base_max", 45))
+        depth_max = int(res.get("depth_max", 55))
         print(
             f"综合评分：{res['total_score']}/100"
-            f"（基础分 {res['base_score']}/60 [L1={res['l1_score']} + P1={res['p1_score']}]"
-            f" + 深度分 {res['depth_score']}/40 [{res['depth_raw']}]"
+            f"（基础分 {res['base_score']}/{base_max} [L1={res['l1_score']} + P1={res['p1_score']}]"
+            f" + 深度分 {res['depth_score']}/{depth_max} [{res['depth_raw']}]"
             + (f"，封顶前 {res['raw_total_before_cap']}" if res["raw_total_before_cap"] != res["total_score"] else "")
             + "）"
         )
@@ -56,10 +83,11 @@ def _print_check_report(res: Dict[str, Any]) -> None:
                 print(f"    原句：{item['quote'][:120]}")
     s_items = [v for v in res.get("items", {}).values() if v.get("tier") == "S"]
     if s_items:
-        print("\n[S 深度拉分明细（0-3分）]")
+        s_max_each = s_items[0].get("max_score", 5)
+        print(f"\n[S 深度拉分明细（0-{s_max_each}分）]")
         for item in s_items:
             mark = "✓" if item.get("quote_verified") else "·"
-            print(f"  {mark} {item['id']} {item['title']}: {item['score']}/3 — {item.get('reason', '')[:100]}")
+            print(f"  {mark} {item['id']} {item['title']}: {item['score']}/{item.get('max_score', s_max_each)} — {item.get('reason', '')[:100]}")
 
 
 def cmd_check(args: argparse.Namespace) -> int:
@@ -73,6 +101,7 @@ def cmd_check(args: argparse.Namespace) -> int:
         anchors = json.loads(Path(args.anchors).read_text(encoding="utf-8"))
     terms = load_privacy_terms(Path(args.privacy_terms) if args.privacy_terms else None)
     audit_path = Path(args.audit_json) if args.audit_json else None
+    panel = _parse_judge_panel(args.judge_panel)
 
     res = evaluate_report(
         report_text=text,
@@ -84,8 +113,9 @@ def cmd_check(args: argparse.Namespace) -> int:
         fact_anchors=anchors,
         l1_only=args.l1_only,
         judge_backend=args.judge_backend,
-        judge_model=args.judge_model,
+        judge_model=_resolve_judge_model(args.judge_backend, args.judge_model),
         judge_effort=args.judge_effort,
+        judge_panel=panel,
         timeout=args.timeout,
     )
     if args.output_json:
@@ -117,21 +147,23 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
     cases = manifest["cases"]
     if args.limit:
         cases = cases[:args.limit]
+    panel = _parse_judge_panel(args.judge_panel)
 
     def _eval_case(case: Dict[str, Any]) -> Dict[str, Any]:
         text = _load_calibration_text(case)
-        # 对历史文件不检查本地相对路径存在性（因可能来自旧 commit），专注核心内容与格式
+        # 严格盲测：绝不把 manifest.note 传给裁判，彻底杜绝标签泄露！
         res = evaluate_report(
             report_text=text,
             profile=case["profile"],
             report_path=None,
             repo_root=None,
             fact_anchors=case.get("fact_anchors"),
-            task_context=case.get("note"),
+            task_context=None,
             l1_only=args.l1_only,
             judge_backend=args.judge_backend,
             judge_model=args.judge_model,
             judge_effort=args.judge_effort,
+            judge_panel=panel,
             timeout=args.timeout,
         )
         return {"case": case, "result": res}
@@ -148,7 +180,7 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
             hit_ids = [x["id"] for x in r["p0_fails"]] + [x["id"] for x in r["p1_fails"]]
             print(
                 f"  [{c['id']}] label={c['label']:4s} verdict={r['verdict']:6s} "
-                f"score={str(r.get('total_score')):>5s} hits={hit_ids}",
+                f"score={str(r.get('total_score')):>5s} depth={str(r.get('depth_score')):>5s} hits={hit_ids}",
                 flush=True,
             )
 
@@ -156,7 +188,6 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
     bad_rows = [r for r in rows if r["case"]["label"] == "bad"]
     good_rows = [r for r in rows if r["case"]["label"] == "good"]
 
-    # 劣质拦截口径：bad 样本被判 REJECT 或 REVISE（含预期目标硬伤命中）
     bad_caught_strict = sum(1 for r in bad_rows if r["result"]["verdict"] == "REJECT")
     bad_caught_any = sum(1 for r in bad_rows if r["result"]["verdict"] in ("REJECT", "REVISE"))
     good_fp_reject = sum(1 for r in good_rows if r["result"]["verdict"] == "REJECT")
@@ -164,12 +195,21 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
 
     good_scores = [float(r["result"]["total_score"]) for r in good_rows if r["result"].get("total_score") is not None]
     bad_scores = [float(r["result"]["total_score"]) for r in bad_rows if r["result"].get("total_score") is not None]
+    good_depths = [float(r["result"]["depth_score"]) for r in good_rows if r["result"].get("depth_score") is not None]
     good_avg = round(sum(good_scores) / len(good_scores), 1) if good_scores else None
     bad_avg = round(sum(bad_scores) / len(bad_scores), 1) if bad_scores else None
     sep = round(good_avg - bad_avg, 1) if (good_avg is not None and bad_avg is not None) else None
 
+    judge_info = (
+        {"backend": "panel", "model": args.judge_panel, "l1_only": args.l1_only}
+        if panel
+        else {"backend": args.judge_backend, "model": args.judge_model or "default", "l1_only": args.l1_only}
+    )
+
     summary = {
-        "judge": {"backend": args.judge_backend, "model": args.judge_model or "default", "l1_only": args.l1_only},
+        "rubric_version": rows[0]["result"].get("rubric_version", "3.1") if rows else "3.1",
+        "blind_no_note_leakage": True,
+        "judge": judge_info,
         "total_cases": len(rows),
         "bad_total": len(bad_rows),
         "bad_rejected": bad_caught_strict,
@@ -181,6 +221,8 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
         "good_false_reject": good_fp_reject,
         "good_fp_pct": round(good_fp_reject / len(good_rows) * 100, 1) if good_rows else 0.0,
         "good_avg_score": good_avg,
+        "good_score_range": [min(good_scores), max(good_scores)] if good_scores else None,
+        "good_depth_range": [min(good_depths), max(good_depths)] if good_depths else None,
         "bad_avg_score": bad_avg,
         "score_separation": sep,
         "details": [
@@ -191,6 +233,7 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
                 "verdict": r["result"]["verdict"],
                 "total_score": r["result"].get("total_score"),
                 "depth_score": r["result"].get("depth_score"),
+                "depth_raw": r["result"].get("depth_raw"),
                 "p0_fails": [x["id"] for x in r["result"]["p0_fails"]],
                 "p1_fails": [x["id"] for x in r["result"]["p1_fails"]],
             }
@@ -199,11 +242,14 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
     }
 
     print("\n" + "=" * 72)
-    print(f"校准集总结（{len(rows)} 篇：bad={len(bad_rows)}, good={len(good_rows)}）")
+    print(f"零泄露盲测校准集总结（{len(rows)} 篇：bad={len(bad_rows)}, good={len(good_rows)}）")
     print(f"- 劣质拦截率（REJECT/REVISE）：{bad_caught_any}/{len(bad_rows)} ({summary['bad_recall_pct']}%)，其中硬拦截 REJECT：{bad_caught_strict}/{len(bad_rows)}")
     print(f"- 好报告误杀率（REJECT）：{good_fp_reject}/{len(good_rows)} ({summary['good_fp_pct']}%)，直接 PASS：{good_pass}/{len(good_rows)}")
     if sep is not None:
-        print(f"- 好坏均分区分度：好报告 {good_avg} 分 vs 劣质报告 {bad_avg} 分（分差 +{sep} 分）")
+        print(
+            f"- 好坏均分区分度：好报告 {good_avg} 分（区间 {min(good_scores)}–{max(good_scores)}，深度 {min(good_depths)}–{max(good_depths)}/55）"
+            f" vs 劣质报告 {bad_avg} 分（分差 +{sep} 分）"
+        )
     print("=" * 72)
 
     if args.output_json:
@@ -213,14 +259,16 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
 
 def cmd_run(args: argparse.Namespace) -> int:
     task_ids = [t.strip() for t in args.tasks.split(",") if t.strip()] if args.tasks else None
+    panel = _parse_judge_panel(args.judge_panel)
     summary = run_benchmark(
         label=args.label,
         runner_backend=args.runner_backend,
         runner_model=args.runner_model,
         runner_effort=args.runner_effort,
         judge_backend=args.judge_backend,
-        judge_model=args.judge_model,
+        judge_model=_resolve_judge_model(args.judge_backend, args.judge_model),
         judge_effort=args.judge_effort,
+        judge_panel=panel,
         track=args.track,
         task_ids=task_ids,
         skill_override_dir=Path(args.skills_dir).resolve() if args.skills_dir else None,
@@ -231,9 +279,11 @@ def cmd_run(args: argparse.Namespace) -> int:
     )
     print("\n" + "=" * 72)
     print(
-        f"基准跑分完成：{summary['label']}  综合均分={summary['avg_score']}  "
-        f"PASS={summary['pass_count']}/{summary['task_count']}  "
-        f"P0翻车={summary['p0_total_hits']}  深度均分={summary['avg_depth_score']}/40  "
+        f"基准跑分完成：{summary['label']}  完赛={summary['completed_count']}/{summary['task_count']}"
+        f"（超时={summary['timeout_count']}, 异常={summary['error_count']}）  "
+        f"完赛均分={summary['completed_avg_score']}  "
+        f"PASS={summary['pass_count']}/{summary['completed_count']}  "
+        f"P0研报硬伤={summary['p0_total_hits']}  深度均分={summary['avg_depth_score']}/55  "
         f"平均耗时={summary['avg_duration_s']}s"
     )
     print("=" * 72)
@@ -260,24 +310,31 @@ def cmd_compare(args: argparse.Namespace) -> int:
     by_id_b = {t["task_id"]: t for t in sum_b["tasks"]}
     common_ids = sorted(set(by_id_a) & set(by_id_b))
 
-    print("=" * 78)
-    print(f"横向对比：A={sum_a['label']} ({sum_a['avg_score']}分) vs B={sum_b['label']} ({sum_b['avg_score']}分)")
-    print(f"  PASS率：A={sum_a['pass_count']}/{sum_a['task_count']} vs B={sum_b['pass_count']}/{sum_b['task_count']}")
-    print(f"  P0硬伤：A={sum_a['p0_total_hits']} vs B={sum_b['p0_total_hits']}")
-    print(f"  深度分：A={sum_a['avg_depth_score']}/40 vs B={sum_b['avg_depth_score']}/40")
-    print(f"  耗时  ：A={sum_a['avg_duration_s']}s vs B={sum_b['avg_duration_s']}s")
-    print("=" * 78)
+    ca_sc = sum_a.get("completed_avg_score", sum_a.get("avg_score", 0.0))
+    cb_sc = sum_b.get("completed_avg_score", sum_b.get("avg_score", 0.0))
+    ca_n = sum_a.get("completed_count", sum_a["task_count"])
+    cb_n = sum_b.get("completed_count", sum_b["task_count"])
+
+    print("=" * 80)
+    print(f"横向对比：A={sum_a['label']} (完赛均分 {ca_sc}, 完成 {ca_n}/{sum_a['task_count']}) vs B={sum_b['label']} (完赛均分 {cb_sc}, 完成 {cb_n}/{sum_b['task_count']})")
+    print(f"  PASS率 ：A={sum_a['pass_count']}/{ca_n} vs B={sum_b['pass_count']}/{cb_n}")
+    print(f"  P0硬伤 ：A={sum_a['p0_total_hits']} vs B={sum_b['p0_total_hits']}")
+    print(f"  深度分 ：A={sum_a['avg_depth_score']}/55 vs B={sum_b['avg_depth_score']}/55")
+    print(f"  耗时   ：A={sum_a['avg_duration_s']}s vs B={sum_b['avg_duration_s']}s")
+    print("=" * 80)
 
     pairwise_rows: List[Dict[str, Any]] = []
     wins = {"A": 0, "B": 0, "TIE": 0, "SPLIT": 0}
 
     for tid in common_ids:
         ta, tb = by_id_a[tid], by_id_b[tid]
-        sa, sb = ta["eval"]["total_score"], tb["eval"]["total_score"]
+        sa, sb = ta["eval"].get("total_score"), tb["eval"].get("total_score")
         va, vb = ta["eval"]["verdict"], tb["eval"]["verdict"]
-        line = f"  {tid}: A={sa:>5}({va:6s}) vs B={sb:>5}({vb:6s})  Δ(A-B)={sa-sb:+.1f}"
-        pw = None
-        if args.pairwise and va != "REJECT" and vb != "REJECT":
+        sa_s = f"{sa:>5.1f}" if sa is not None else "  ERR"
+        sb_s = f"{sb:>5.1f}" if sb is not None else "  ERR"
+        delta_s = f"{sa - sb:+.1f}" if (sa is not None and sb is not None) else "  N/A"
+        line = f"  {tid}: A={sa_s}({va:6s}) vs B={sb_s}({vb:6s})  Δ(A-B)={delta_s}"
+        if args.pairwise and va not in ("REJECT", "ERROR") and vb not in ("REJECT", "ERROR"):
             text_a = (dir_a / ta["answer_file"]).read_text(encoding="utf-8")
             text_b = (dir_b / tb["answer_file"]).read_text(encoding="utf-8")
             pw = compare_reports_pairwise(
@@ -301,8 +358,8 @@ def cmd_compare(args: argparse.Namespace) -> int:
         out = {
             "run_a": sum_a["label"],
             "run_b": sum_b["label"],
-            "avg_score_a": sum_a["avg_score"],
-            "avg_score_b": sum_b["avg_score"],
+            "completed_avg_score_a": ca_sc,
+            "completed_avg_score_b": cb_sc,
             "pairwise_wins": wins,
             "pairwise_details": pairwise_rows,
         }
@@ -311,7 +368,7 @@ def cmd_compare(args: argparse.Namespace) -> int:
 
 
 def cmd_audit(args: argparse.Namespace) -> int:
-    """运行 report_audit.py CLI 回归测试集（保留 PR #137 的有效审计验证）。"""
+    """运行 report_audit.py CLI 回归测试集。"""
     splits = ["dev", "validation"] if args.split == "all" else [args.split]
     cli_path = REPO_ROOT / "tools" / "report_audit.py"
     total = 0
@@ -364,35 +421,38 @@ def build_parser() -> argparse.ArgumentParser:
     p_chk.add_argument("--audit-json", default=None, help="可选 report_audit verdict 输出 JSON")
     p_chk.add_argument("--privacy-terms", default=None, help="可选本地隐私敏感词文件")
     p_chk.add_argument("--judge-backend", default="agy")
-    p_chk.add_argument("--judge-model", default="gemini-4-neon-medium")
+    p_chk.add_argument("--judge-model", default=None)
     p_chk.add_argument("--judge-effort", default="medium")
+    p_chk.add_argument("--judge-panel", default=None, help="可选跨家族多裁判面板，如 agy:gemini-4-neon-medium,claude-mm:default")
     p_chk.add_argument("--timeout", type=int, default=240)
     p_chk.add_argument("--strict", action="store_true", help="裁决为 REJECT 时返回非零退出码")
     p_chk.add_argument("--output-json", default=None)
 
-    p_cal = sub.add_parser("calibrate", help="在真实历史正反校准集上检验裁判准度")
+    p_cal = sub.add_parser("calibrate", help="在真实历史正反校准集上盲测检验裁判准度")
     p_cal.add_argument("--manifest", default=None)
     p_cal.add_argument("--l1-only", action="store_true")
     p_cal.add_argument("--limit", type=int, default=None)
     p_cal.add_argument("--concurrency", type=int, default=2)
     p_cal.add_argument("--judge-backend", default="agy")
-    p_cal.add_argument("--judge-model", default="gemini-4-neon-medium")
+    p_cal.add_argument("--judge-model", default=None)
     p_cal.add_argument("--judge-effort", default="medium")
+    p_cal.add_argument("--judge-panel", default=None, help="可选跨家族多裁判面板")
     p_cal.add_argument("--timeout", type=int, default=240)
     p_cal.add_argument("--output-json", default=None)
 
     p_run = sub.add_parser("run", help="在隔离沙箱中跑模型+Harness Benchmark 并打分")
-    p_run.add_argument("--label", required=True, help="本次组合标签，如 claude-mm-m4-skills")
+    p_run.add_argument("--label", required=True, help="本次组合标签，如 agy-gemini4-carbon-skills")
     p_run.add_argument("--runner-backend", required=True, help="待测后端：agy / claude / claude-mm / codex / openai / anthropic / mock")
     p_run.add_argument("--runner-model", default=None)
     p_run.add_argument("--runner-effort", default="medium")
     p_run.add_argument("--judge-backend", default="agy")
-    p_run.add_argument("--judge-model", default="gemini-4-neon-medium")
+    p_run.add_argument("--judge-model", default=None)
     p_run.add_argument("--judge-effort", default="medium")
+    p_run.add_argument("--judge-panel", default=None, help="可选跨家族多裁判面板")
     p_run.add_argument("--track", choices=["pack", "live", "all"], default="pack")
     p_run.add_argument("--tasks", default=None, help="逗号分隔题号，如 PACK-01,PACK-02")
     p_run.add_argument("--skills-dir", default=None, help="可选：覆盖待测 skills 目录用于测改版 skill")
-    p_run.add_argument("--runner-timeout", type=int, default=420)
+    p_run.add_argument("--runner-timeout", type=int, default=900)
     p_run.add_argument("--judge-timeout", type=int, default=240)
     p_run.add_argument("--keep-sandbox", action="store_true")
     p_run.add_argument("--no-leaderboard", action="store_true")
@@ -400,9 +460,9 @@ def build_parser() -> argparse.ArgumentParser:
     p_cmp = sub.add_parser("compare", help="横向对比两套 run 结果，支持位置交换盲测")
     p_cmp.add_argument("run_a")
     p_cmp.add_argument("run_b")
-    p_cmp.add_argument("--pairwise", action="store_true", help="对双方均未 REJECT 的同题加跑双轮盲测")
+    p_cmp.add_argument("--pairwise", action="store_true", help="对双方均未 REJECT/ERROR 的同题加跑双轮盲测")
     p_cmp.add_argument("--judge-backend", default="agy")
-    p_cmp.add_argument("--judge-model", default="gemini-4-neon-medium")
+    p_cmp.add_argument("--judge-model", default=None)
     p_cmp.add_argument("--judge-effort", default="medium")
     p_cmp.add_argument("--timeout", type=int, default=240)
     p_cmp.add_argument("--output-json", default=None)

@@ -23,10 +23,10 @@ This skill is generated from `skills/eval-bench.md` so Claude Code and Codex use
 
 ## 核心原则
 
-1. **先去劣、再选优**：任何命中 P0 致命硬伤（数字自相矛盾/数量级错 10 倍、编造或抄旧报告、把或然写成必然、无实质反方论证、隐私/死链等）的报告直接判 `REJECT` 且总分封顶 ≤50 分。
-2. **禁止自评同源偏见**：跑模型评测时，裁判模型（`--judge-model`）须与待测模型（`--runner-model`）保持独立；换模型横评时全场锁定同一个裁判版本。
-3. **强制原句取证**：大模型裁判所有 `FAIL` 判定与深度项 `3 分` 均须附带逐字原文 `quote`，并由程序反查原文防止裁判幻觉。
-4. **沙箱防泄露**：跑 Benchmark 时，`evals/runner.py` 会自动建立干净沙箱，仅挂载 `skills/`、`tools/`、`CLAUDE.md`、`AGENTS.md`，彻底移除 `reports/` 与 `evals/`，杜绝待测 Harness 偷看历史成品。
+1. **先去劣、再拉分**：10 条 P0 致命硬伤（数字自相矛盾/10 倍数量级错、编造或沿用过期旧报告、口径错配、或然写必然、无实质反方论证、隐私/死链等）直接判 `REJECT` 且封顶 ≤45 分（≥2 条封顶 ≤30 分）；零 P0 后按「基础合格 45 分 + 0–5 锚定深度 55 分」拉开中端与旗舰模型差距。
+2. **超时与研报质量严格分离**：Runner 超时记为 `TIMEOUT`（不混计入研报 P0 硬伤），重型思考模型默认给予 `--runner-timeout 900` 秒预算，杜绝因限时过紧误伤强模型。
+3. **跨家族独立裁判与防幻觉取证**：裁判模型须与待测模型保持独立（支持 `--judge-panel` 跨家族多裁判聚合，同家族单裁判自动输出告警）；所有 `FAIL` 判定与 `S 级 ≥ 4 分` 均须附逐字原文 `quote` 并由程序反查原文。
+4. **防泄露隔离沙箱**：跑 Benchmark 时，`evals/runner.py` 自动构建干净沙箱，仅挂载 `skills/`、`tools/`、`CLAUDE.md`、`AGENTS.md`，彻底移除 `reports/` 与 `evals/`；裁判专用高阶考核点 `deep_checkpoints` 严禁透给待测模型。
 
 ---
 
@@ -41,6 +41,7 @@ python3 evals/run_eval.py check <报告路径> \
   [--profile deep-research|earnings|checklist|wechat] \
   [--judge-backend agy|claude|claude-mm|codex|openai|anthropic] \
   [--judge-model <裁判模型>] \
+  [--judge-panel agy:gemini-4-neon-medium,claude-mm:default] \
   [--l1-only] [--strict]
 ```
 
@@ -53,19 +54,21 @@ python3 evals/run_eval.py check <报告路径> \
 
 ```bash
 python3 evals/run_eval.py run \
-  --label "<组合名称，如 opus55-research-v2>" \
+  --label "<组合名称，如 agy-gemini4-carbon-skills>" \
   --runner-backend <agy|claude|claude-mm|codex|openai|anthropic> \
   --runner-model "<待测模型名>" \
   --track <pack|live|all> \
+  --runner-timeout 900 \
   --judge-backend <独立裁判后端> \
   --judge-model "<固定裁判模型>" \
+  [--judge-panel <可选：跨家族多裁判面板>] \
   [--tasks PACK-01,PACK-02] \
   [--skills-dir <可选：自定义待测 skills 目录>]
 ```
 
-- `--track pack`（默认）：跑 4 道永久不漂移的闭卷高难陷阱题（约 3–8 分钟），最适合快速迭代 Skill 指令与模型推理对比。
+- `--track pack`（默认）：跑 6 道去剧透、永久不漂移的闭卷高难陷阱题（含财报口径、旧报告污染、可转债烧钱、公众号改写、8x PE 价值陷阱、四源渠道压货侦查）。
 - `--track live`：跑 4 道真实联网端到端实战题（美股/港股/A股/次新稀缺标的），测整套 Harness 的检索、验算与长文产出能力。
-- `--track all`：跑齐全部 8 题，结果自动写入 `evals/runs/<run_id>/summary.json` 并刷新 `evals/LEADERBOARD.md`。
+- `--track all`：跑齐全部 10 题，结果自动写入 `evals/runs/<run_id>/summary.json` 并刷新 `evals/LEADERBOARD.md`。
 
 ### 3. 两套「模型 + Harness」横评与成对盲测（`/eval-bench compare <runA> <runB>`）
 
@@ -76,12 +79,12 @@ python3 evals/run_eval.py compare <run_id_A> <run_id_B> \
   --judge-model "<固定裁判模型>"
 ```
 
-- 输出逐题分数差、去劣通过率、P0 翻车数、深度均分与耗时对比。
-- 加 `--pairwise` 时，对双方均未 `REJECT` 的同题自动执行**位置交换双轮盲测（甲乙互换）**，消除大模型位置偏见。
+- 输出逐题分数差、完成度、去劣通过率、P0 研报硬伤数、深度均分（/55）与耗时对比。
+- 加 `--pairwise` 时，对双方均未 `REJECT`/`ERROR` 的同题自动执行**位置交换双轮盲测（甲乙互换）**，消除大模型位置偏见。
 
-### 4. 裁判自身校准（`/eval-bench calibrate`）
+### 4. 裁判自身盲测校准（`/eval-bench calibrate`）
 
-每次修改 `evals/rubrics/core.json` 或切换默认裁判模型前，必须先跑真实历史正反校准集：
+每次修改 `evals/rubrics/core.json` 或切换默认裁判模型前，必须先跑 20 篇零泄露盲测校准集（程序强制不传 `note`）：
 
 ```bash
 python3 evals/run_eval.py calibrate \
@@ -97,6 +100,6 @@ python3 evals/run_eval.py calibrate \
 ## 汇报规范
 
 执行完成后，用简明纯中文汇报：
-1. 综合裁决与关键数字（综合均分、去劣通过率、P0 翻车数、深度分、耗时）；
+1. 综合裁决与关键数字（完成度与超时数、完赛均分、去劣通过率、P0 研报硬伤数、深度均分 `/55`、耗时）；
 2. 若命中 P0/P1 缺陷，逐条列出 Rubric 编号、原文片段与修改方向；
-3. 附对应产物路径（如 `evals/LEADERBOARD.md`、`evals/runs/<run_id>/summary.json`）。
+3. 附对应产物路径（如 `evals/LEADERBOARD.md`、`evals/EVAL_REPORT-20261206.md`、`evals/runs/<run_id>/summary.json`）。
