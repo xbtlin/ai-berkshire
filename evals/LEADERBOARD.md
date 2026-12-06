@@ -6,6 +6,7 @@
 
 | 组合标签 | 版本 / 超时 | 轨道与完成度 | 完赛均分 | 去劣通过率 | P0 研报硬伤 | 深度均分(/55) | 平均耗时 | 裁判与独立性 | 运行时间 |
 |---|---|---|---:|---:|---:|---:|---:|---|---|
+| agy-gemini4-neon-skills | v3.1 / 900s | pack (6/6) | **84.6** | 6/6 (100%) | 0 | 44.4 | 153.6s | panel:agy:gemini-4-carbon-low,claude-mm:default | 2026-12-07 00:43 |
 | agy-gemini4-hydrogen-skills | v3.1 / 600s | pack (6/6) | **81.9** | 5/6 (83%) | 0 | 41.5 | 68.7s | agy:gemini-4-neon-medium [同家族] | 2026-12-06 10:36 |
 | agy-gemini4-carbon-skills | v3.1 / 600s | pack (5/6，超时1/异常0) | **86.0** | 5/5 (100%) | 0 | 44.8 | 388.7s | agy:gemini-4-neon-medium [同家族] | 2026-12-06 11:11 |
 | claude-mm-m4-skills | v3.1 / 600s | pack (3/6，超时3/异常0) | **67.4** | 2/3 (67%) | 1 | 42.9 | 452.4s | agy:gemini-4-neon-medium | 2026-12-06 11:11 |

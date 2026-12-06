@@ -591,7 +591,7 @@ def evaluate_report(
                 panel_results.append((j_tag, j_items))
                 judge_meta["groups"][j_tag] = j_meta
 
-            # 跨模型面板聚合：S 级取均值；P0 仅当过半裁判判 FAIL 或给出经核验原文才判 FAIL（防单裁判幻觉误杀）；P1 取过半
+            # 跨模型面板聚合：S 级取均值；P0/P1 采用严格过半共识（n=2 须 2/2 一致，n=3 须 >=2/3），避免双裁判退化为或门放大误杀
             n_j = len(panel_results)
             disagreements: List[str] = []
             for r in active:
@@ -618,12 +618,9 @@ def evaluate_report(
                     na_entries = [(tag, e) for tag, e in entries if e.get("status") == "N/A"]
                     if len(na_entries) == n_j:
                         st = "N/A"
-                    elif r["tier"] == "P0":
-                        # P0：至少 1 位给出经原文核验的硬伤，或过半裁判判 FAIL
-                        verified_fails = [e for _, e in fail_entries if e.get("quote_verified")]
-                        st = "FAIL" if (len(fail_entries) * 2 >= n_j and (verified_fails or len(fail_entries) == n_j)) else "PASS"
                     else:
-                        st = "FAIL" if len(fail_entries) * 2 >= n_j else "PASS"
+                        # 严格过半：n=2 时须 2/2 共识，n=3 时须 >=2/3，单裁判分歧仅记入 panel_disagreements 供复核
+                        st = "FAIL" if len(fail_entries) * 2 > n_j else "PASS"
                     if 0 < len(fail_entries) < n_j:
                         disagreements.append(f"{rid}({len(fail_entries)}/{n_j} FAIL)")
                     pick = fail_entries[0][1] if fail_entries else entries[0][1]
@@ -667,7 +664,8 @@ def compare_reports_pairwise(
         "2. 核心胜负手抓准度与逻辑严密性\n"
         "3. 量化建模、隐含预期与安全边际清晰度\n"
         "4. 数据密度、去 AI 味与决策可执行性\n"
-        "仅输出 JSON：{\"winner\": \"甲|乙|平局\", \"margin\": \"明显|微弱|无\", \"reason\": \"2-3句具体对比理由，必须点出关键差异\"}"
+        "仅输出单行合法 JSON（禁止截断，reason 控制在 80–120 字内）："
+        "{\"winner\": \"甲|乙|平局\", \"margin\": \"明显|微弱|无\", \"reason\": \"2句以内具体对比理由，点出关键差异\"}"
     )
 
     def _run_one(first_text: str, second_text: str) -> Dict[str, Any]:
@@ -676,17 +674,23 @@ def compare_reports_pairwise(
             + "## 报告甲\n" + clip_report_for_judge(first_text, 22000)
             + "\n\n---\n\n## 报告乙\n" + clip_report_for_judge(second_text, 22000)
         )
-        res = call_llm(
-            prompt=usr_p,
-            system_prompt=sys_p,
-            backend=judge_backend,
-            model=judge_model,
-            timeout=timeout,
-            allow_tools=False,
-            effort=judge_effort,
-            expect_json=True,
-        )
-        return extract_json_object(res["text"])
+        for attempt in range(2):
+            try:
+                res = call_llm(
+                    prompt=usr_p,
+                    system_prompt=sys_p,
+                    backend=judge_backend,
+                    model=judge_model,
+                    timeout=timeout,
+                    allow_tools=False,
+                    effort=judge_effort,
+                    expect_json=True,
+                )
+                return extract_json_object(res["text"])
+            except AdapterError:
+                if attempt == 1:
+                    raise
+        raise AdapterError("成对盲测重试后仍失败")
 
     with ThreadPoolExecutor(max_workers=2) as pool:
         f1 = pool.submit(_run_one, text_a, text_b)

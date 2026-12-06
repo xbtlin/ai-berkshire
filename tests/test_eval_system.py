@@ -148,6 +148,12 @@ class TestQuoteVerificationAndScoring(unittest.TestCase):
         self.assertNotIn("R-W03", earnings_ids)
         self.assertIn("R-W03", wechat_ids)
 
+    def test_pack04_fact_anchors_exclude_style_taboos(self):
+        t = runner.load_benchmark_tasks(task_ids=["PACK-04"])[0]
+        joined = " ".join(t["fact_anchors"]["key_facts"])
+        self.assertNotIn("巴菲特", joined)
+        self.assertIn("402.7", joined)
+
 
 class TestSandboxAndSchemas(unittest.TestCase):
     def test_rubrics_benchmark_and_calibration_schemas_valid(self):
