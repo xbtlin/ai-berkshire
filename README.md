@@ -431,7 +431,7 @@ REM 可选：安装 Codex slash prompts
 > [!NOTE]
 > **联网权限**：投研 skill 需要联网获取最新行情和财报。Claude Code 用户请把 `WebSearch` 加入 `permissions.allow`（或运行 `/permissions` 勾选）；Codex 用户如果看到“外部网络受限”，请在 Codex 的沙箱/审批设置中开启网络访问与网页搜索。未联网时模型只能按训练知识作答，数据会停留在训练截止日。
 >
-> **其他客户端**：维护者只测试 Claude Code 与 Codex。`codex-skills/*/SKILL.md` 采用通用 SKILL.md 格式，OpenCode、WorkBuddy、GitHub Copilot CLI 等客户端可以直接导入。不支持团队编排 API 的客户端，会把各角色改为独立并行子任务执行。主仓库不单独维护第三方客户端的安装脚本。
+> **其他客户端**：除 Claude Code、Codex 和 WorkBuddy 外，维护者没有实测其他客户端。`codex-skills/*/SKILL.md` 采用通用 SKILL.md 格式，OpenCode、GitHub Copilot CLI 等客户端可以直接导入。不支持团队编排 API 的客户端，会把各角色改为独立并行子任务执行。主仓库不单独维护第三方客户端的安装脚本。
 
 ---
 

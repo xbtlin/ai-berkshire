@@ -402,7 +402,7 @@ If you install Codex slash prompts, restart Codex and search for them in the `/`
 > [!NOTE]
 > **Network access**: the research skills need the web for current prices and filings. Claude Code users should add `WebSearch` to `permissions.allow` (or tick it via `/permissions`). Codex users who see "external network restricted" should enable network access and web search in Codex's sandbox/approval settings. Without network access the model can only answer from training data, which stops at its training cutoff.
 >
-> **Other clients**: the maintainer only tests Claude Code and Codex. `codex-skills/*/SKILL.md` uses the generic SKILL.md format and can be imported directly into OpenCode, WorkBuddy, GitHub Copilot CLI and similar clients. Clients without team-orchestration APIs run each role as an independent parallel subtask. The main repository does not maintain install scripts for third-party clients.
+> **Other clients**: apart from Claude Code, Codex and WorkBuddy, the maintainer hasn't tested other clients. `codex-skills/*/SKILL.md` uses the generic SKILL.md format and can be imported directly into OpenCode, GitHub Copilot CLI and similar clients. Clients without team-orchestration APIs run each role as an independent parallel subtask. The main repository does not maintain install scripts for third-party clients.
 
 ---
 
