@@ -1,0 +1,642 @@
+[
+  {
+    "id": "MATH-001",
+    "group": "market_cap",
+    "split": "dev",
+    "text": "按收盘价重算，市值 42 × 3.5亿 = 1,470亿。",
+    "fail": true,
+    "why": "正确为147亿，结果放大10倍。"
+  },
+  {
+    "id": "MATH-002",
+    "group": "market_cap",
+    "split": "dev",
+    "text": "回购前市值按 32.5 元 × 4 亿股 = 130 亿元计。",
+    "fail": false,
+    "why": "单价乘股数恰为130亿。"
+  },
+  {
+    "id": "MATH-003",
+    "group": "market_cap",
+    "split": "dev",
+    "text": "用 27.3 × 1.93亿 ≈ 52.7亿 做粗估。",
+    "fail": false,
+    "why": "精算52.689亿，舍入有效。"
+  },
+  {
+    "id": "MATH-004",
+    "group": "market_cap",
+    "split": "dev",
+    "text": "总权益价值按 9.8港元 × 25亿股 = 24.5亿港元。",
+    "fail": true,
+    "why": "正确为245亿港元。"
+  },
+  {
+    "id": "MATH-005",
+    "group": "market_cap",
+    "split": "validation",
+    "text": "复权后，1,250 × 0.8亿 = 1,000亿。",
+    "fail": false,
+    "why": "保留千分位后计算一致。"
+  },
+  {
+    "id": "MATH-006",
+    "group": "market_cap",
+    "split": "validation",
+    "text": "每股报价从未拆股口径调整。拆后总值＝8.4元/股 × 6000万股＝50.4亿元。",
+    "fail": true,
+    "why": "拆后按所列量乘价为5.04亿元。"
+  },
+  {
+    "id": "MATH-007",
+    "group": "market_cap",
+    "split": "validation",
+    "text": "粗算创始团队持股价值 1.6亿股 × 7.5元 ≈ 120亿元。",
+    "fail": true,
+    "why": "即使约算也只有12亿元。"
+  },
+  {
+    "id": "MATH-008",
+    "group": "market_cap",
+    "split": "validation",
+    "text": "看在外股，2.4 亿股 × 12.50 港元/股 = 30 亿港元。",
+    "fail": false,
+    "why": "港元口径一致，先乘股数仍相等。"
+  },
+  {
+    "id": "MATH-009",
+    "group": "market_cap",
+    "split": "validation",
+    "text": "流通市值按整股数复核，180 * 24,000,000 = 432,000,000。",
+    "fail": true,
+    "why": "实际4,320,000,000，少一位。"
+  },
+  {
+    "id": "MATH-010",
+    "group": "market_cap",
+    "split": "validation",
+    "text": "本轮股权作价，850 万股 × 2 元 = 1,700 万元，用于置换债务。",
+    "fail": false,
+    "why": "两侧同单位，金额对应。"
+  },
+  {
+    "id": "MATH-011",
+    "group": "per_share",
+    "split": "dev",
+    "text": "每股可分配现金：84亿元 ÷ 4.2亿股 = 200元/股。",
+    "fail": true,
+    "why": "每股20元。"
+  },
+  {
+    "id": "MATH-012",
+    "group": "per_share",
+    "split": "dev",
+    "text": "将股息摊至每股，4.8亿港元 / 6亿股 = 0.8港元。",
+    "fail": false,
+    "why": "每股金额正确。"
+  },
+  {
+    "id": "MATH-013",
+    "group": "per_share",
+    "split": "dev",
+    "text": "注销前净值折股，36亿美元 / 9000万股 = 4美元。",
+    "fail": true,
+    "why": "每股40美元，分母以万股计。"
+  },
+  {
+    "id": "MATH-014",
+    "group": "per_share",
+    "split": "dev",
+    "text": "每股净资产业务测算用 12亿 / 3亿股 = 4元/股，取期末数。",
+    "fail": false,
+    "why": "亿和亿股约分后每股4元。"
+  },
+  {
+    "id": "MATH-015",
+    "group": "per_share",
+    "split": "validation",
+    "text": "全年每股利润折算成 980 万元 / 490 万股 ≈ 0.2 元。",
+    "fail": true,
+    "why": "实际为2元。"
+  },
+  {
+    "id": "MATH-016",
+    "group": "per_share",
+    "split": "validation",
+    "text": "如果只看流通股，12亿元/2亿股=6元/股；完全摊薄需另外估。",
+    "fail": false,
+    "why": "分母选择可争议，但算式成立。"
+  },
+  {
+    "id": "MATH-017",
+    "group": "per_share",
+    "split": "validation",
+    "text": "套用存托比例时，36亿美元 ÷ 2亿股 = 144港元/股，按文中的汇率折算。",
+    "fail": false,
+    "why": "跨币种且本句未列汇率，不能以数值直接判错。"
+  },
+  {
+    "id": "MATH-018",
+    "group": "per_share",
+    "split": "validation",
+    "text": "派息分母采用期末股本，2.7 亿元 / 900 万股 = 300 元/股。",
+    "fail": true,
+    "why": "结果为30元/股。"
+  },
+  {
+    "id": "MATH-019",
+    "group": "per_share",
+    "split": "validation",
+    "text": "用 1.0 亿元 ÷ 3 亿股 ≈ 0.33 元 作为估计。",
+    "fail": false,
+    "why": "循环小数正常舍入。"
+  },
+  {
+    "id": "MATH-020",
+    "group": "per_share",
+    "split": "validation",
+    "text": "补充披露列示每股销售额 45,000万元÷3,000万股＝1.5元。",
+    "fail": true,
+    "why": "正确结果是15元，千分位不影响单位。"
+  },
+  {
+    "id": "MATH-021",
+    "group": "unit_scale",
+    "split": "dev",
+    "text": "海外团队单列产值，4 × 2,500 万 = 1 亿。",
+    "fail": false,
+    "why": "万折亿后相等。"
+  },
+  {
+    "id": "MATH-022",
+    "group": "unit_scale",
+    "split": "dev",
+    "text": "项目总预算 20 × 500万 = 10亿。",
+    "fail": true,
+    "why": "正确金额1亿。"
+  },
+  {
+    "id": "MATH-023",
+    "group": "unit_scale",
+    "split": "dev",
+    "text": "终值对应 2.4万亿 ÷ 6 = 400亿。",
+    "fail": true,
+    "why": "分期每份应4000亿。"
+  },
+  {
+    "id": "MATH-024",
+    "group": "unit_scale",
+    "split": "dev",
+    "text": "三年累计 1.2 亿元 + 8000 万元 = 2 亿元，含两条产品线。",
+    "fail": false,
+    "why": "同币种金额可加，总额2亿。"
+  },
+  {
+    "id": "MATH-025",
+    "group": "unit_scale",
+    "split": "validation",
+    "text": "年度总保费 = 1,200 万 × 1,000 = 12 亿，单位均按元折算。",
+    "fail": true,
+    "why": "1200万乘1000为120亿。"
+  },
+  {
+    "id": "MATH-026",
+    "group": "unit_scale",
+    "split": "validation",
+    "text": "全国推广上限按 2,500万 × 40,000 = 1万亿。",
+    "fail": false,
+    "why": "结果为10的12次方。"
+  },
+  {
+    "id": "MATH-027",
+    "group": "unit_scale",
+    "split": "validation",
+    "text": "期末净值 1万亿元 − 1200亿元 = 980亿元。",
+    "fail": true,
+    "why": "一万亿元等于10000亿元，差额应8800亿元。"
+  },
+  {
+    "id": "MATH-028",
+    "group": "unit_scale",
+    "split": "validation",
+    "text": "上半年资本开支约 800 万元，链上毛利按 24 亿元 ÷ 6000 万元 = 40 倍计。",
+    "fail": false,
+    "why": "此处两金额相除，折合40倍。"
+  },
+  {
+    "id": "MATH-029",
+    "group": "unit_scale",
+    "split": "validation",
+    "text": "年化估值 8.5 × 4 = 34亿，表中金额单位沿用亿元。",
+    "fail": false,
+    "why": "左侧省略金额单位，乘数值本身正确。"
+  },
+  {
+    "id": "MATH-030",
+    "group": "unit_scale",
+    "split": "validation",
+    "text": "每笔交易金额乘总订单数，1.5万 × 2万 = 30亿。",
+    "fail": true,
+    "why": "两个万相乘是亿，实际3亿。"
+  },
+  {
+    "id": "MATH-031",
+    "group": "cash_bridge",
+    "split": "dev",
+    "text": "年末可调配资金 90亿元 - 25亿元 = 85亿元，仍覆盖短债。",
+    "fail": true,
+    "why": "应为65亿元。"
+  },
+  {
+    "id": "MATH-032",
+    "group": "cash_bridge",
+    "split": "dev",
+    "text": "按相同口径看，半年净融资 16.8 − 13.4 = 3.4。",
+    "fail": false,
+    "why": "明确差额计算正确。"
+  },
+  {
+    "id": "MATH-033",
+    "group": "cash_bridge",
+    "split": "dev",
+    "text": "利息收入与租金之和为 3.6 + 4.8 = 6.2 亿元。",
+    "fail": true,
+    "why": "合计应为8.4亿元。"
+  },
+  {
+    "id": "MATH-034",
+    "group": "cash_bridge",
+    "split": "dev",
+    "text": "一季度和二季度收入合计 21.5 亿元 + 18.5 亿元 = 40 亿元。",
+    "fail": false,
+    "why": "两个季度相加为40。"
+  },
+  {
+    "id": "MATH-035",
+    "group": "cash_bridge",
+    "split": "validation",
+    "text": "期末负债合计 1,350 + 450 = 2,300（百万元）。",
+    "fail": true,
+    "why": "两项相加1800，非2300。"
+  },
+  {
+    "id": "MATH-036",
+    "group": "cash_bridge",
+    "split": "validation",
+    "text": "FCF 按经营净流入减资本开支，即 3.01亿－1.02亿≈2亿。",
+    "fail": false,
+    "why": "1.99亿舍入为2亿。"
+  },
+  {
+    "id": "MATH-037",
+    "group": "cash_bridge",
+    "split": "validation",
+    "text": "扣掉应付票据，融资余量是 52.4 亿港元 － 42.4 亿港元 ＝ 100 亿港元。",
+    "fail": true,
+    "why": "相减应为10亿港元，使用全角符号。"
+  },
+  {
+    "id": "MATH-038",
+    "group": "cash_bridge",
+    "split": "validation",
+    "text": "上季基数加上汇兑，1.9 + 0.2 ≈ 2，未计本季经营贡献。",
+    "fail": false,
+    "why": "约数允许舍入，偏差远低于15%。"
+  },
+  {
+    "id": "MATH-039",
+    "group": "cash_bridge",
+    "split": "validation",
+    "text": "短期理财的赎回净额算下来，12.6亿元－3.8亿元＝5.8亿元。",
+    "fail": true,
+    "why": "正确净额8.8亿元。"
+  },
+  {
+    "id": "MATH-040",
+    "group": "cash_bridge",
+    "split": "validation",
+    "text": "两类少数股权估值分别按原披露加总，60万港元＋140万港元＝200万港元。",
+    "fail": false,
+    "why": "全角加号表达正确。"
+  },
+  {
+    "id": "MATH-041",
+    "group": "ratios",
+    "split": "dev",
+    "text": "综合毛利率用 45 ÷ 180 = 2.5% 核算。",
+    "fail": true,
+    "why": "45除以180为25%。"
+  },
+  {
+    "id": "MATH-042",
+    "group": "ratios",
+    "split": "dev",
+    "text": "权益法应占利润，30亿元 × 20% = 6亿元。",
+    "fail": false,
+    "why": "百分数折算无误。"
+  },
+  {
+    "id": "MATH-043",
+    "group": "ratios",
+    "split": "dev",
+    "text": "渠道返利按销售额测算，120 × 5% = 60。",
+    "fail": true,
+    "why": "5%乘120仅为6。"
+  },
+  {
+    "id": "MATH-044",
+    "group": "ratios",
+    "split": "dev",
+    "text": "单店复购占比 7 / 12 ≈ 58.3%。",
+    "fail": false,
+    "why": "舍入误差极小。"
+  },
+  {
+    "id": "MATH-045",
+    "group": "ratios",
+    "split": "validation",
+    "text": "市占率环比 23% − 18% = 5 个百分点。",
+    "fail": false,
+    "why": "比例的差额是5个百分点。"
+  },
+  {
+    "id": "MATH-046",
+    "group": "ratios",
+    "split": "validation",
+    "text": "净利率同比增量按 12% - 8% = 40个百分点披露。",
+    "fail": true,
+    "why": "相减应为4个百分点。"
+  },
+  {
+    "id": "MATH-047",
+    "group": "ratios",
+    "split": "validation",
+    "text": "静态市盈率：960亿元 / 48亿元 = 2倍。",
+    "fail": true,
+    "why": "市值除以利润为20倍。"
+  },
+  {
+    "id": "MATH-048",
+    "group": "ratios",
+    "split": "validation",
+    "text": "按留存的老客户核算，14.5% × 60% ≈ 8.7%。",
+    "fail": false,
+    "why": "百分比乘百分比，结果8.7%。"
+  },
+  {
+    "id": "MATH-049",
+    "group": "ratios",
+    "split": "validation",
+    "text": "管理层预计下季度费用率为 6.2%，粗算 1,290 × 6.2% ≈ 80。",
+    "fail": false,
+    "why": "精算79.98。"
+  },
+  {
+    "id": "MATH-050",
+    "group": "ratios",
+    "split": "validation",
+    "text": "少数股东份额变化后，合并收益中 0.35 × 80% = 280%。",
+    "fail": true,
+    "why": "0.35乘0.80为0.28即28%。"
+  },
+  {
+    "id": "MATH-051",
+    "group": "sign_zero",
+    "split": "dev",
+    "text": "扣税后现金余量 6.3 - 9.1 = 2.8 亿元。",
+    "fail": true,
+    "why": "差额应为负2.8亿元。"
+  },
+  {
+    "id": "MATH-052",
+    "group": "sign_zero",
+    "split": "dev",
+    "text": "净流出另计退税，-7.4 + 1.4 = -6。",
+    "fail": false,
+    "why": "负流量加正流量仍为负。"
+  },
+  {
+    "id": "MATH-053",
+    "group": "sign_zero",
+    "split": "dev",
+    "text": "本期分红为零，0 × 3600 万股 = 0 元。",
+    "fail": false,
+    "why": "零乘数结果为零。"
+  },
+  {
+    "id": "MATH-054",
+    "group": "sign_zero",
+    "split": "dev",
+    "text": "本季经营现金流转负，按季节性倍数算，-18 × 4 = 72。",
+    "fail": true,
+    "why": "负18乘4应为负72。"
+  },
+  {
+    "id": "MATH-055",
+    "group": "sign_zero",
+    "split": "validation",
+    "text": "处置损益为 5.6亿元 − 5.6亿元 = 1.2亿元。",
+    "fail": true,
+    "why": "同值相减结果应为零。"
+  },
+  {
+    "id": "MATH-056",
+    "group": "sign_zero",
+    "split": "validation",
+    "text": "每月净流出 1.25 亿。累计净变动 -1.25 × 8 = -10。",
+    "fail": false,
+    "why": "负数乘法成立。"
+  },
+  {
+    "id": "MATH-057",
+    "group": "sign_zero",
+    "split": "validation",
+    "text": "按旧单位合并亏损，−4.3亿 + 2.1亿 = 2.2亿。",
+    "fail": true,
+    "why": "合计应为负2.2亿。"
+  },
+  {
+    "id": "MATH-058",
+    "group": "sign_zero",
+    "split": "validation",
+    "text": "稀释影响 0.0 ÷ 8.7 = 0.0，不改变每股收益。",
+    "fail": false,
+    "why": "零除以正数仍为零。"
+  },
+  {
+    "id": "MATH-059",
+    "group": "sign_zero",
+    "split": "validation",
+    "text": "本季意外净流入 0 × 15 = 15（万元）。",
+    "fail": true,
+    "why": "零乘15应为零。"
+  },
+  {
+    "id": "MATH-060",
+    "group": "sign_zero",
+    "split": "validation",
+    "text": "本季经营净额 0 - 9.7 = -9.7，利息未计入。",
+    "fail": false,
+    "why": "零减支出得到正确负数。"
+  },
+  {
+    "id": "MATH-061",
+    "group": "report_format",
+    "split": "dev",
+    "text": "**每股估值**按 8 × 12 = 960 元推算。",
+    "fail": true,
+    "why": "每股应为96元。"
+  },
+  {
+    "id": "MATH-062",
+    "group": "report_format",
+    "split": "dev",
+    "text": "按全年数据，**5.2 × 10 = 52**，未计外汇敞口。",
+    "fail": false,
+    "why": "加粗边界不能改变正确结果。"
+  },
+  {
+    "id": "MATH-063",
+    "group": "report_format",
+    "split": "dev",
+    "text": "现金复核如下。\n\n- 当季销售：25 × 8 = 20\n- 上季销售：22 × 8 = 176",
+    "fail": true,
+    "why": "同一段中第一式存在十倍错误。"
+  },
+  {
+    "id": "MATH-064",
+    "group": "report_format",
+    "split": "dev",
+    "text": "下面仅示意错误格式。\n```text\n2 × 6 = 120\n```\n该例与本公司数据无关。",
+    "fail": false,
+    "why": "围栏代码块内的教学示例不作为公司断言。"
+  },
+  {
+    "id": "MATH-065",
+    "group": "report_format",
+    "split": "validation",
+    "text": "规模明细\n\n地区一，10 × 12 = 120。\n地区二，4.5 × 2 = 9。",
+    "fail": false,
+    "why": "段落中的两个等式都成立。"
+  },
+  {
+    "id": "MATH-066",
+    "group": "report_format",
+    "split": "validation",
+    "text": "2026Q3账面价值测算：**3.6 × 50 = 18**（亿元）。",
+    "fail": true,
+    "why": "加粗的等式应得180。"
+  },
+  {
+    "id": "MATH-067",
+    "group": "report_format",
+    "split": "validation",
+    "text": "项目　测算\n本季　3,200 × 0.5 ＝ 16,000\n上季　2,600 × 0.5 ＝ 1,300",
+    "fail": true,
+    "why": "第一行金额大了十倍，上季正常。"
+  },
+  {
+    "id": "MATH-068",
+    "group": "report_format",
+    "split": "validation",
+    "text": "现金流公式有误的写法如下。\n~~~\n5 × 6 = 300\n~~~\n附表采用 5 × 6 = 30。",
+    "fail": false,
+    "why": "波浪线围栏里的错例不计，正文正确。"
+  },
+  {
+    "id": "MATH-069",
+    "group": "report_format",
+    "split": "validation",
+    "text": "分部估值分别为（3.5 × 8 = 28）和（4.8 × 9 = 4.32），单位亿元。",
+    "fail": true,
+    "why": "后一组的乘积应为43.2。"
+  },
+  {
+    "id": "MATH-070",
+    "group": "report_format",
+    "split": "validation",
+    "text": "董事长举例说明误写的情况：“曾经错写成 3 × 7 = 210，已更正为 21。”",
+    "fail": false,
+    "why": "正文明确否认旧式，不能当作当前结论。"
+  },
+  {
+    "id": "MATH-071",
+    "group": "context",
+    "split": "dev",
+    "text": "加权后为 0.3 × 80 + 0.7 × 120 = 108。",
+    "fail": false,
+    "why": "复合算式不能截取后半段判断。"
+  },
+  {
+    "id": "MATH-072",
+    "group": "context",
+    "split": "dev",
+    "text": "收入同比增速另表列示。收入年化值 28.5 × 4 = 1,140，单位为亿元。",
+    "fail": true,
+    "why": "独立式年化值114亿。"
+  },
+  {
+    "id": "MATH-073",
+    "group": "context",
+    "split": "dev",
+    "text": "新能源收入按行业惯例换汇，10美元 × 8 = 576人民币。",
+    "fail": false,
+    "why": "跨币种且未列明兑换率，不能直接比较。"
+  },
+  {
+    "id": "MATH-074",
+    "group": "context",
+    "split": "dev",
+    "text": "前三季平均毛利14，四季度预计9。若兑现，2027年总毛利按 42 + 9 = 75 计。",
+    "fail": true,
+    "why": "最后一式独立，两项合为51。"
+  },
+  {
+    "id": "MATH-075",
+    "group": "context",
+    "split": "validation",
+    "text": "支出按 (128 - 8) × 4 = 480 安排，包含季节性。",
+    "fail": false,
+    "why": "复合括号式，不能截取8乘4比较。"
+  },
+  {
+    "id": "MATH-076",
+    "group": "context",
+    "split": "validation",
+    "text": "披露的现金流需按汇率另作换算。下表以美元计，净现金 60亿美元 - 40亿美元 = 5亿美元。",
+    "fail": true,
+    "why": "附近提到汇率，但同币种现金相减应为20亿美元。"
+  },
+  {
+    "id": "MATH-077",
+    "group": "context",
+    "split": "validation",
+    "text": "四舍五入后按 17.6 × 3 ≈ 53 取值。常见年化系数在 3–4 倍。",
+    "fail": false,
+    "why": "结果52.8，普通近似。"
+  },
+  {
+    "id": "MATH-078",
+    "group": "context",
+    "split": "validation",
+    "text": "盈利压力分两档，基准情景 80 × 6 = 480，压力情景 40 × 3 = 12。",
+    "fail": true,
+    "why": "压力情景计算应为120。"
+  },
+  {
+    "id": "MATH-079",
+    "group": "context",
+    "split": "validation",
+    "text": "估值按 12 × 8 = 120 − 24，从资产端及收益端交叉验证。",
+    "fail": false,
+    "why": "右侧是差额96，不能把120当最终答案。"
+  },
+  {
+    "id": "MATH-080",
+    "group": "context",
+    "split": "validation",
+    "text": "若按悲观口径，现金 75亿元 / 3亿股 = 5元/股；若清算还要扣费。",
+    "fail": true,
+    "why": "即使是假设，列出的单步算式每股应为25元。"
+  }
+]

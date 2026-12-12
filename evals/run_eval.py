@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""AI Berkshire 自动化评测统一 CLI（v3.1）。
+"""AI Berkshire 自动化评测统一 CLI（v3.3）。
 
 子命令：
   check <report.md>        单篇报告质检（L1 确定性检查 + L2 三组并行大模型裁判，支持跨家族面板）
   calibrate                在真实 Git 历史正反校准集上盲测校验裁判拦截率、误杀率与区分度（严格零 note 泄露）
   run                      在防作弊隔离沙箱中对「模型 + Harness」跑 Benchmark 并刷新排行榜
   compare <runA> <runB>    两套「模型 + Harness」跑分对比 + 位置交换成对盲测
+  forecast                 十年归母利润预测与事前盲评
+  rsi / gate               同技能配对实验及离线复核
   audit                    运行 report_audit.py 的 26 项确定性防误放回归校验
 """
 
@@ -24,8 +26,13 @@ REPO_ROOT = EVALS_DIR.parent
 if str(EVALS_DIR) not in sys.path:
     sys.path.insert(0, str(EVALS_DIR))
 
+import forecast
+import numeric
+import reliability
+import rsi
+from adapters import AdapterError
 from checks_l1 import load_privacy_terms
-from judge_l2 import compare_reports_pairwise, evaluate_report
+from judge_l2 import compare_reports_pairwise, evaluate_report, full_report
 from runner import RUNS_DIR, run_benchmark
 
 
@@ -51,7 +58,9 @@ def _parse_judge_panel(panel_str: Optional[str]) -> Optional[List[Tuple[str, Opt
             specs.append((b.strip(), m_clean))
         else:
             specs.append((token, None))
-    return specs or None
+    if not specs or len(specs) != len(set(specs)) or any(not b for b, _ in specs):
+        raise ValueError("裁判面板不得为空或含重复成员")
+    return specs
 
 
 def _print_check_report(res: Dict[str, Any]) -> None:
@@ -69,6 +78,13 @@ def _print_check_report(res: Dict[str, Any]) -> None:
         )
     print(f"硬伤统计：P0 命中 {res['p0_fail_count']} 条，P1 缺陷 {res['p1_fail_count']} 条")
     print("=" * 72)
+    judge = res.get("judge", {})
+    if judge.get("skipped"):
+        print(judge["skipped"])
+    for rid, votes in judge.get("p0_disputes", {}).items():
+        print(f"[P0 分歧，需人工复核] {rid}")
+        for vote in votes:
+            print(f"  {vote['judge']} {vote['reason']} 原句「{vote['quote'][:160]}」")
     if res["p0_fails"]:
         print("\n[P0 致命硬伤 — 一票否决]")
         for item in res["p0_fails"]:
@@ -112,6 +128,7 @@ def cmd_check(args: argparse.Namespace) -> int:
         privacy_terms=terms,
         fact_anchors=anchors,
         l1_only=args.l1_only,
+        fast=args.fast or not text.strip(),
         judge_backend=args.judge_backend,
         judge_model=_resolve_judge_model(args.judge_backend, args.judge_model),
         judge_effort=args.judge_effort,
@@ -121,36 +138,31 @@ def cmd_check(args: argparse.Namespace) -> int:
     if args.output_json:
         Path(args.output_json).write_text(json.dumps(res, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     _print_check_report(res)
-    if args.strict and res["verdict"] == "REJECT":
+    if args.strict and (res["verdict"] == "REJECT" or res["judge"].get("p0_disputes")):
         return 1
     return 0
-
-
-def _load_calibration_text(entry: Dict[str, Any]) -> str:
-    if entry.get("source") == "fixture":
-        return (EVALS_DIR / "calibration" / entry["path"]).read_text(encoding="utf-8")
-    if entry.get("source") == "git":
-        proc = subprocess.run(
-            ["git", "-C", str(REPO_ROOT), "show", f"{entry['commit']}:{entry['path']}"],
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-            check=True,
-        )
-        return proc.stdout
-    return (REPO_ROOT / entry["path"]).read_text(encoding="utf-8")
 
 
 def cmd_calibrate(args: argparse.Namespace) -> int:
     manifest_path = Path(args.manifest) if args.manifest else (EVALS_DIR / "calibration" / "manifest.json")
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     cases = manifest["cases"]
-    if args.limit:
+    if args.limit is not None:
+        if args.limit < 1:
+            raise ValueError("limit 须为正整数")
         cases = cases[:args.limit]
     panel = _parse_judge_panel(args.judge_panel)
+    model = _resolve_judge_model(args.judge_backend, args.judge_model)
+    config = reliability.judge_config(args.judge_backend, model, panel, args.judge_effort, args.timeout)
+    texts = {c["id"]: reliability.calibration_text(c) for c in cases}
+    reliability.validate_cases(cases, texts)
+    if not args.l1_only:
+        for text in texts.values():
+            full_report(text)
+    digest = reliability.calibration_hash(manifest, texts.values())
 
     def _eval_case(case: Dict[str, Any]) -> Dict[str, Any]:
-        text = _load_calibration_text(case)
+        text = texts[case["id"]]
         # 严格盲测：绝不把 manifest.note 传给裁判，彻底杜绝标签泄露！
         res = evaluate_report(
             report_text=text,
@@ -161,7 +173,7 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
             task_context=None,
             l1_only=args.l1_only,
             judge_backend=args.judge_backend,
-            judge_model=args.judge_model,
+            judge_model=model,
             judge_effort=args.judge_effort,
             judge_panel=panel,
             timeout=args.timeout,
@@ -203,12 +215,14 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
     judge_info = (
         {"backend": "panel", "model": args.judge_panel, "l1_only": args.l1_only}
         if panel
-        else {"backend": args.judge_backend, "model": args.judge_model or "default", "l1_only": args.l1_only}
+        else {"backend": args.judge_backend, "model": model or "default", "l1_only": args.l1_only}
     )
 
     summary = {
         "rubric_version": rows[0]["result"].get("rubric_version", "3.1") if rows else "3.1",
         "blind_no_note_leakage": True,
+        "judge_config": config,
+        "calibration_sha256": digest,
         "judge": judge_info,
         "total_cases": len(rows),
         "bad_total": len(bad_rows),
@@ -234,6 +248,7 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
                 "total_score": r["result"].get("total_score"),
                 "depth_score": r["result"].get("depth_score"),
                 "depth_raw": r["result"].get("depth_raw"),
+                "table_broken": r["result"].get("table_broken", False),
                 "p0_fails": [x["id"] for x in r["result"]["p0_fails"]],
                 "p1_fails": [x["id"] for x in r["result"]["p1_fails"]],
             }
@@ -252,9 +267,18 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
         )
     print("=" * 72)
 
+    status = reliability.calibration_status(manifest, summary)
+    summary["acceptance"] = status
+    counts = status["label_counts"]
+    print(f"好坏样本裁决分布 {status['matrix']}")
+    print(f"逐项命中 {counts['matched']}/{counts['annotated']}，坏样本共报 {counts['reported_on_bad']} 项")
+    print(f"预标缺陷至少命中一项：{status['targeted_hits']}/{status['bad_count']}，漏检 {status['missed_cases']}")
+    scope = "离线回归（仅 L1，不代表裁判合格）" if args.l1_only else "裁判校准"
+    print(f"{scope}：" + ("通过" if status["passed"] else " / ".join(status["errors"])))
     if args.output_json:
+        Path(args.output_json).parent.mkdir(exist_ok=True, parents=True)
         Path(args.output_json).write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    return 0
+    return int(args.strict and not status["passed"])
 
 
 def cmd_run(args: argparse.Namespace) -> int:
@@ -276,6 +300,7 @@ def cmd_run(args: argparse.Namespace) -> int:
         judge_timeout=args.judge_timeout,
         keep_sandbox=args.keep_sandbox,
         update_leaderboard=not args.no_leaderboard,
+        numbers=args.numbers,
     )
     print("\n" + "=" * 72)
     print(
@@ -287,7 +312,13 @@ def cmd_run(args: argparse.Namespace) -> int:
         f"平均耗时={summary['avg_duration_s']}s"
     )
     print("=" * 72)
-    return 0
+    print(f"运行记录 {summary['run_id']}" + ("（模拟运行，不能用于质量结论）" if summary["is_mock"] else ""))
+    if args.numbers:
+        print(f"核算全对 {summary['numeric_pass_count']}/{summary['task_count']}")
+    if summary["completed_count"] != summary["task_count"]:
+        return 2
+    return int(args.strict and (summary["pass_count"] != summary["task_count"] or
+                               (args.numbers and summary["numeric_pass_count"] != summary["task_count"])))
 
 
 def _resolve_run_dir(arg: str) -> Path:
@@ -308,7 +339,16 @@ def cmd_compare(args: argparse.Namespace) -> int:
 
     by_id_a = {t["task_id"]: t for t in sum_a["tasks"]}
     by_id_b = {t["task_id"]: t for t in sum_b["tasks"]}
-    common_ids = sorted(set(by_id_a) & set(by_id_b))
+    if (not by_id_a or by_id_a.keys() != by_id_b.keys()
+            or len(by_id_a) != len(sum_a["tasks"]) or len(by_id_b) != len(sum_b["tasks"])
+            or len(by_id_a) != sum_a["task_count"] or len(by_id_b) != sum_b["task_count"]):
+        raise ValueError("题目集合不一致或有重复，不能直接横评")
+    common_ids = sorted(by_id_a)
+    if (sum_a.get("protocol_sha256") != sum_b.get("protocol_sha256")
+            or bool(sum_a.get("numbers")) != bool(sum_b.get("numbers"))):
+        raise ValueError("评测协议不一致")
+    if any(sum_a.get(k) != sum_b.get(k) for k in ("judge_config", "judge", "runner_timeout_s")):
+        print("注意：裁判或预算不同，只能作描述性比较。")
 
     ca_sc = sum_a.get("completed_avg_score", sum_a.get("avg_score", 0.0))
     cb_sc = sum_b.get("completed_avg_score", sum_b.get("avg_score", 0.0))
@@ -337,6 +377,9 @@ def cmd_compare(args: argparse.Namespace) -> int:
         if args.pairwise and va not in ("REJECT", "ERROR") and vb not in ("REJECT", "ERROR"):
             text_a = (dir_a / ta["answer_file"]).read_text(encoding="utf-8")
             text_b = (dir_b / tb["answer_file"]).read_text(encoding="utf-8")
+            if sum_a.get("numbers"):
+                text_a = numeric.verify(tid, text_a)[0]
+                text_b = numeric.verify(tid, text_b)[0]
             pw = compare_reports_pairwise(
                 text_a=text_a,
                 text_b=text_b,
@@ -364,7 +407,7 @@ def cmd_compare(args: argparse.Namespace) -> int:
             "pairwise_details": pairwise_rows,
         }
         Path(args.output_json).write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    return 0
+    return 2 if ca_n != len(common_ids) or cb_n != len(common_ids) else 0
 
 
 def cmd_audit(args: argparse.Namespace) -> int:
@@ -406,7 +449,7 @@ def cmd_audit(args: argparse.Namespace) -> int:
                     file=sys.stderr,
                 )
     print(f"report_audit 回归校验：{passed}/{total} 通过")
-    return 0 if passed == total else 1
+    return 0 if total and passed == total else 1
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -425,7 +468,8 @@ def build_parser() -> argparse.ArgumentParser:
     p_chk.add_argument("--judge-effort", default="medium")
     p_chk.add_argument("--judge-panel", default=None, help="可选跨家族多裁判面板，如 agy:gemini-4-neon-medium,claude-mm:default")
     p_chk.add_argument("--timeout", type=int, default=240)
-    p_chk.add_argument("--strict", action="store_true", help="裁决为 REJECT 时返回非零退出码")
+    p_chk.add_argument("--fast", action="store_true", help="L1 已发现 P0 时跳过模型评阅")
+    p_chk.add_argument("--strict", action="store_true", help="裁决为 REJECT 或有 P0 分歧时返回非零退出码")
     p_chk.add_argument("--output-json", default=None)
 
     p_cal = sub.add_parser("calibrate", help="在真实历史正反校准集上盲测检验裁判准度")
@@ -439,6 +483,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_cal.add_argument("--judge-panel", default=None, help="可选跨家族多裁判面板")
     p_cal.add_argument("--timeout", type=int, default=240)
     p_cal.add_argument("--output-json", default=None)
+    p_cal.add_argument("--strict", action="store_true", help="校准未达标时返回 1，L1 只验离线样本")
 
     p_run = sub.add_parser("run", help="在隔离沙箱中跑模型+Harness Benchmark 并打分")
     p_run.add_argument("--label", required=True, help="本次组合标签，如 agy-gemini4-carbon-skills")
@@ -456,6 +501,8 @@ def build_parser() -> argparse.ArgumentParser:
     p_run.add_argument("--judge-timeout", type=int, default=240)
     p_run.add_argument("--keep-sandbox", action="store_true")
     p_run.add_argument("--no-leaderboard", action="store_true")
+    p_run.add_argument("--numbers", action="store_true", help="闭卷另交数字附页，不混入普通榜单")
+    p_run.add_argument("--strict", action="store_true", help="任一报告或核算未通过时返回 1")
 
     p_cmp = sub.add_parser("compare", help="横向对比两套 run 结果，支持位置交换盲测")
     p_cmp.add_argument("run_a")
@@ -470,11 +517,19 @@ def build_parser() -> argparse.ArgumentParser:
     p_aud = sub.add_parser("audit", help="运行 report_audit.py 确定性审计测试集")
     p_aud.add_argument("--split", choices=["dev", "validation", "all"], default="all")
 
+    forecast.add_commands(sub)
+    rsi.add_commands(sub)
     return p
 
 
-def main(argv: Optional[List[str]] = None) -> int:
+def _dispatch(argv: Optional[List[str]] = None) -> int:
     args = build_parser().parse_args(argv)
+    if args.command == "forecast":
+        return forecast.cli(args)
+    if args.command == "rsi":
+        return rsi.experiment(args, _parse_judge_panel(args.judge_panel))
+    if args.command == "gate":
+        return rsi.replay(args, _resolve_run_dir)
     if args.command == "check":
         return cmd_check(args)
     if args.command == "calibrate":
@@ -486,6 +541,14 @@ def main(argv: Optional[List[str]] = None) -> int:
     if args.command == "audit":
         return cmd_audit(args)
     return 1
+
+
+def main(argv: Optional[List[str]] = None) -> int:
+    try:
+        return _dispatch(argv)
+    except (AdapterError, ValueError, OSError, KeyError, TypeError, subprocess.SubprocessError) as exc:
+        print(f"评测无效：{exc}", file=sys.stderr)
+        return 2
 
 
 if __name__ == "__main__":

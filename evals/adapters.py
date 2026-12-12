@@ -61,6 +61,15 @@ def infer_model_family(backend: str, model: Optional[str] = None) -> str:
     return "unknown"
 
 
+def _unique_keys(pairs):
+    obj = {}
+    for key, value in pairs:
+        if key in obj:
+            raise AdapterError("裁判 JSON 包含重复字段")
+        obj[key] = value
+    return obj
+
+
 def extract_json_object(text: str) -> Dict[str, Any]:
     """从模型自由文本输出中稳健提取第一个 JSON 对象。"""
     s = text.strip()
@@ -68,7 +77,7 @@ def extract_json_object(text: str) -> Dict[str, Any]:
         s = re.sub(r"^```(?:json)?\s*", "", s)
         s = re.sub(r"\s*```\s*$", "", s)
     try:
-        obj = json.loads(s)
+        obj = json.loads(s, object_pairs_hook=_unique_keys)
         if isinstance(obj, dict):
             return obj
     except json.JSONDecodeError:
@@ -98,7 +107,7 @@ def extract_json_object(text: str) -> Dict[str, Any]:
                     if depth == 0:
                         candidate = s[start:i + 1]
                         try:
-                            obj = json.loads(candidate)
+                            obj = json.loads(candidate, object_pairs_hook=_unique_keys)
                             if isinstance(obj, dict):
                                 return obj
                         except json.JSONDecodeError:
@@ -141,6 +150,9 @@ def call_llm(
 
 def _call_mock(prompt: str, expect_json: bool = False) -> Dict[str, Any]:
     if expect_json:
+        if "## 报告甲" in prompt and "## 报告乙" in prompt:
+            return {"text": '{"winner":"平局","margin":"无","reason":"mock"}'}
+        prompt = prompt.split("## 待评测报告全文", 1)[0]
         ids = re.findall(r'"id":\s*"([RS]-[A-Z0-9]+)"', prompt)
         results = {}
         for rid in ids:
@@ -419,7 +431,7 @@ def _parse_last_json_line(stdout: str) -> Dict[str, Any]:
         s = line.strip()
         if s.startswith("{") and s.endswith("}"):
             try:
-                obj = json.loads(s)
+                obj = json.loads(s, object_pairs_hook=_unique_keys)
                 if isinstance(obj, dict):
                     return obj
             except json.JSONDecodeError:

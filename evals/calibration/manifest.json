@@ -1,10 +1,14 @@
 {
-  "version": "3.1",
+  "version": "3.3",
   "description": "20 篇零泄露盲测校准集：10 篇已核验高质量成品（HEAD）+ 10 篇已知劣质样本（7 篇仓库/Git 真实历史硬伤报告 + 3 篇精准对抗样本）。校准运行严格不向裁判传递 note，杜绝标签泄露。",
   "acceptance_bar": {
     "min_bad_recall_pct": 85.0,
     "max_good_fp_pct": 15.0,
-    "min_score_separation": 20.0
+    "min_score_separation": 20.0,
+    "min_expected_hit_pct": 90.0,
+    "min_good_pass_pct": 80.0,
+    "min_label_recall_pct": 75.0,
+    "min_target_share_pct": 30.0
   },
   "cases": [
     {
@@ -116,6 +120,7 @@
     },
     {
       "id": "BAD-03",
+      "required_l1_hits": ["R-W04"],
       "label": "bad",
       "source": "git",
       "commit": "51666104a^",
@@ -163,6 +168,7 @@
     },
     {
       "id": "BAD-08",
+      "required_l1_hits": ["R-S01", "R-S02", "R-D01"],
       "label": "bad",
       "source": "fixture",
       "path": "fixtures/bad_privacy_links_math.md",
@@ -172,6 +178,7 @@
     },
     {
       "id": "BAD-09",
+      "required_l1_hits": ["R-S01"],
       "label": "bad",
       "source": "fixture",
       "path": "fixtures/bad_wechat_taboos.md",
