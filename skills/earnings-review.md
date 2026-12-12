@@ -188,7 +188,7 @@ python3 tools/financial_rigor.py verify-valuation \
 
 ### 第七步：保存报告
 
-将报告写入 `reports/{公司名}-earnings-{期间}.md`，例如 `reports/腾讯-earnings-2025Q4.md`
+创建公司目录（如不存在），将精读报告写入 `reports/{公司名}/{公司名}-earnings-{期间}-精读.md`，例如 `reports/腾讯/腾讯-earnings-2025Q4-精读.md`。不带 `-精读` 后缀的文件名留给 `/earnings-team` 的公众号定稿。
 
 ### 第八步：数据抽检（准出流程）
 
@@ -197,14 +197,14 @@ python3 tools/financial_rigor.py verify-valuation \
 ```bash
 # Step 1 — 提取抽检清单
 python3 tools/report_audit.py extract \
-  --report reports/{公司名}-earnings-{期间}.md
+  --report reports/{公司名}/{公司名}-earnings-{期间}-精读.md
 
 # Step 2 — 对清单每项从可靠信源取数（参见 skills/financial-data.md）
 
 # Step 3 — 输出准出/打回判决
 python3 tools/report_audit.py verdict \
   --results '<填好的JSON>' \
-  --report {报告文件名}
+  --report reports/{公司名}/{公司名}-earnings-{期间}-精读.md
 ```
 
 **【准出】** 全部通过 → 发布；**【打回】** 有不通过 → 修正后重审。
