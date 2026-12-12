@@ -8,11 +8,22 @@
 
 ## 十年后，这家公司的利润是多少？
 
-[十年利润 Benchmark](long_horizon/README.md) 单独衡量盈利预测的好坏，避免研报写作分掩盖预测误差。对 12 家公司进行 FY2014 → FY2024 历史回放。采用 75 分程序验证和 25 分事前盲评。每次离线检查都会复算已保存的匿名答卷与选票，结果见 `evals/runs/offline/forecast.json`。
+[两档评测指南](long_horizon/panel/README.md) · [逐公司预测与披露](long_horizon/panel/companies.md) · [原 12 家完整试跑](long_horizon/README.md)
+
+| 场景 | 运行哪一档 | 正式实测的单版本开销 |
+|---|---|---|
+| 调整提示词、单位、字段或单个推演步骤后快速排错 | `forecast daily`，开发组 2 家固定、4 家轮换。每轮深入复核 1 份论证，6 轮覆盖 25 家 | 6 次生成 + 1 次盲评，约 5,300 个可见 token |
+| 换模型、改评分或研究框架、快测结论不稳、合并发布或声称提升前 | `forecast full`，50 家，开发与公开验证各半。每份都核验数值并独立盲评 | 50 次生成 + 50 次盲评，约 157,000 个可见 token |
+
+以下命令不调用模型。`--plan` 只看预算，不加参数则重算已保存的匿名数值答卷。只有用 `--live` 指定模型和独立裁判才能检验新方法。快测只用来发现问题，完整测试仍需查看基线、验证组和盈亏方向。估算按默认方法和历史答卷长度计算，未含重试和推理，A/B 两边都跑时预算约翻倍。
 
 ```bash
-python3 -S evals/run_eval.py forecast pilot --output-json evals/runs/forecast-pilot.json
+python3 -S evals/run_eval.py forecast daily --round 1 --plan
+python3 -S evals/run_eval.py forecast daily --round 1
+python3 -S evals/run_eval.py forecast full --output-json evals/runs/full-replay.json
 ```
+
+固定答卷回放中，50 家有 27 家中位预测在实际利润的一半至两倍之间，7 家由盈转亏全部漏判。CI 额外复核三个历史起点共 96 题，按公司等权。详见 `evals/runs/offline/forecast-panel50.json` 和 `forecast-multi.json`。
 
 ## 从这里开始
 

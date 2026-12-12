@@ -121,7 +121,7 @@ def _unique_keys(pairs):
     return obj
 
 
-def evaluate(packet: dict, answer: dict, *, backend: str, model: str, timeout: int = 180) -> dict:
+def evaluate(packet: dict, answer: dict, *, backend: str, model: str, timeout: int = 180, call=None) -> dict:
     """一次独立盲评，调用失败或投票无效时至多重试一次，失败不产生分数。"""
     if any(not isinstance(v, str) or v.strip().lower() in ("", "default", "mock")
            for v in (backend, model)):
@@ -132,7 +132,7 @@ def evaluate(packet: dict, answer: dict, *, backend: str, model: str, timeout: i
         system = _SYSTEM + ("\n上轮失败，请重新提交完整投票，逐字核对引文。" if attempt else "")
         try:
             with tempfile.TemporaryDirectory(prefix="forecast_judge_") as tmp:
-                result = adapters.call_llm(
+                result = (call or adapters.call_llm)(
                     prompt=prompt, system_prompt=system, backend=backend, model=model,
                     timeout=timeout, cwd=Path(tmp), allow_tools=False, expect_json=True,
                 )

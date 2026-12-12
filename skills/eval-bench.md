@@ -29,7 +29,9 @@ python3 -S evals/offline.py
 
 ## 十年利润预测（`/eval-bench forecast`）
 
-评估看懂公司长期盈利能力的请求，按项目中的 `evals/long_horizon/README.md` 执行。默认用 `python3 -S evals/run_eval.py forecast pilot --output-json evals/runs/forecast-pilot.json` 离线复算已归档的匿名预测和盲评。测试新方法时仅向答题者发放 `forecast export` 的题面，锁定预测和评审后才核对结局。未经授权不调用外部服务。公开历史回放可能受预训练记忆与存续样本偏差影响。
+评估长期盈利能力时，按 `evals/long_horizon/panel/README.md` 选择两档。调整提示词、单位、字段或局部推演后，用 `python3 -S evals/run_eval.py forecast daily --round 1 --plan` 查看日常快测预算。开发题固定 2 家、轮换 4 家，6 轮覆盖 25 家。实测时每轮选 1 道轮换题做完整论证与独立盲评，其余 5 家仅做数值预测。单版本通常 7 次调用。快测只用于排错，A/B 必须同一轮。
+
+换模型、改评分规则、研究框架发生变化、快测结论冲突、合并发布或宣称提升前，使用 `python3 -S evals/run_eval.py forecast full --plan`。全面测试覆盖 50 家，单版本通常 50 次生成和 50 次盲评。去掉 `--plan` 默认只复算冻结的数值答卷。检验新方法时按指南显式指定 `--live`、预测模型、异家族裁判、方法和输出文件，记录实际调用数及可用的 token 统计。未经授权不调用外部服务。真实推理、重试和工具开销可能不同。原 12 家试跑用 `forecast pilot` 复算。完整答卷及盲评锁定后才打开结局。公开历史回放可能受预训练记忆与存续样本偏差影响。
 
 按开发组、验证组和全组报告相对两种基线的预测增益、标准化 WIS、区间命中、盈亏方向、利润倍数和最差案例。单列基期亏损组和基期非亏损组，指出结论是否受少数公司主导。区分程序验证 75 分、主观评审 25 分、其中与实际结果直接相关的 45 分。机械基线和无裁判运行不计算总分。只把 `REVIEW` 用作人工复核信号。
 

@@ -1,0 +1,272 @@
+{
+  "I01": {
+    "company": "贵州茅台",
+    "currency": "CNY",
+    "unit": 1,
+    "filed": "2015-04-21",
+    "prev_revenue": 30921801316.6,
+    "prev_profit": 15136639784.35,
+    "revenue": 31573928530.94,
+    "profit": 15349804322.27,
+    "source": "https://static.cninfo.com.cn/finalpage/2015-04-21/1200877309.PDF",
+    "drivers": [
+      "核心白酒收入同比增长 5.44%，毛利率为 93.67%，营业成本同比增长 23.11%。",
+      "其余系列白酒收入同比下降 49.87%，毛利率降至 57.20%。"
+    ],
+    "ticker": "600519.SH",
+    "month": 12,
+    "locator": "年报摘要第2页营业收入及归母利润，第5页主营业务分产品。"
+  },
+  "I02": {
+    "company": "中国平安",
+    "currency": "CNY",
+    "unit": 1000000,
+    "filed": "2015-03-20",
+    "prev_revenue": 362631,
+    "prev_profit": 28154,
+    "revenue": 462882,
+    "profit": 39279,
+    "source": "https://static.cninfo.com.cn/finalpage/2015-03-20/1200719857.PDF",
+    "drivers": [
+      "寿险规模保费同比增长 15.2%，新业务价值同比增长 20.9%。",
+      "财险保费收入同比增长 23.8%，综合成本率为 95.3%。"
+    ],
+    "ticker": "601318.SH",
+    "month": 12,
+    "locator": "年报第8页营业收入及归母利润，第10页险种经营数据。"
+  },
+  "I03": {
+    "company": "比亚迪",
+    "currency": "CNY",
+    "unit": 1,
+    "filed": "2015-03-30",
+    "prev_revenue": 52863284000,
+    "prev_profit": 553059000,
+    "revenue": 58195878000,
+    "profit": 433525000,
+    "source": "https://static.cninfo.com.cn/finalpage/2015-03-30/1200756884.PDF",
+    "drivers": [
+      "汽车及相关产品收入同比增长 3.03%，手机部件及组装收入同比增长 23.21%。",
+      "新能源汽车销售量同比增长 9 倍，电池产能不足导致订单积压，公司正在扩产。"
+    ],
+    "ticker": "002594.SZ",
+    "month": 12,
+    "locator": "年报摘要第1页营业收入及归母利润，第4页业务回顾。"
+  },
+  "I04": {
+    "company": "万科企业",
+    "currency": "CNY",
+    "unit": 1,
+    "filed": "2015-03-31",
+    "prev_revenue": 135418791080.35,
+    "prev_profit": 15118549405.78,
+    "revenue": 146388004498.44,
+    "profit": 15745454144.7,
+    "source": "https://static.cninfo.com.cn/finalpage/2015-03-31/1200767944.PDF",
+    "drivers": [
+      "全年销售面积同比增长 21.2%，销售金额同比增长 25.9%，地产结算面积仅增长 2.3%。",
+      "房地产业务结算毛利率下降 1.55 个百分点至 20.76%，结算净利率下降 0.60 个百分点至 11.41%。"
+    ],
+    "ticker": "000002.SZ",
+    "month": 12,
+    "locator": "年报摘要第3页营业收入及归母利润，第7页销售与结算。"
+  },
+  "I05": {
+    "company": "海螺水泥",
+    "currency": "CNY",
+    "unit": 1000,
+    "filed": "2015-03-24",
+    "prev_revenue": 55261677,
+    "prev_profit": 9380159,
+    "revenue": 60758501,
+    "profit": 10993022,
+    "source": "https://static.cninfo.com.cn/finalpage/2015-03-24/1200733223.PDF",
+    "drivers": [
+      "水泥产量同比增长 18%，熟料产量增长 11%，两者合计净销量增长 9.29%。",
+      "南部市场产品销量同比增长 16.91%，售价上涨 7.13%，西部销量增长 29.29%。"
+    ],
+    "ticker": "600585.SH",
+    "month": 12,
+    "locator": "年报摘要第1页营业收入及归母利润，第4至5页产销及分区市场。"
+  },
+  "I06": {
+    "company": "海尔智家",
+    "currency": "CNY",
+    "unit": 1,
+    "filed": "2015-03-31",
+    "prev_revenue": 86605646350.15,
+    "prev_profit": 4174017416.61,
+    "revenue": 88775444479.11,
+    "profit": 4991557360.87,
+    "source": "https://static.cninfo.com.cn/finalpage/2015-03-31/1200767028.PDF",
+    "drivers": [
+      "白色家电收入增长 4.36%，白电毛利率同比提升约 1.51 个百分点。",
+      "空调收入增长 11.64%，冰箱收入下降 2.61%，但冰箱毛利率同比提高 2.14 个百分点。"
+    ],
+    "ticker": "600690.SH",
+    "month": 12,
+    "locator": "青岛海尔年报摘要第1页营业收入及归母利润，上年取调整后列，第3页分业务表现。"
+  },
+  "I07": {
+    "company": "Toyota",
+    "currency": "JPY",
+    "unit": 1000000,
+    "filed": "2014-05-08",
+    "prev_revenue": 22064192,
+    "prev_profit": 962163,
+    "revenue": 25691911,
+    "profit": 1823119,
+    "source": "https://global.toyota/pages/global_toyota/ir/financial-results/archives/en/May_8_2014_summary.pdf#page=2",
+    "drivers": [
+      "集团汽车销量同比增长2.8%，海外销量增长2.4%，主要受北美和欧洲等市场扩张带动。",
+      "汽车业务收入增长16.5%，汇率变化与降本推动分部营业利润增长105.2%。"
+    ],
+    "ticker": "7203.T",
+    "month": 3,
+    "locator": "年度业绩 Financial Summary 第2页净营收及归属丰田汽车公司净利润，经营数据取 Financial Results 与 Segment Operating Results。"
+  },
+  "I08": {
+    "company": "Roche",
+    "currency": "CHF",
+    "unit": 1000000,
+    "filed": "2015-01-28",
+    "prev_revenue": 46780,
+    "prev_profit": 11164,
+    "revenue": 47462,
+    "profit": 9332,
+    "source": "https://assets.roche.com/f/176343/x/16c28f682d/fb14e.pdf",
+    "drivers": [
+      "按固定汇率，制药销售增长4%，其中一组乳腺癌靶向药销售增长20%，另有药品在欧美专利到期后销售下滑。",
+      "按固定汇率，诊断业务销售增长6%。专业诊断占该业务销售的56%，在免疫诊断带动下增长8%。"
+    ],
+    "ticker": "ROG.SW",
+    "month": 12,
+    "locator": "Finance Report 的 Key results 取销售额及归属罗氏股东净利润，经营依据取 Financial Review 业务分部。"
+  },
+  "I09": {
+    "company": "BHP",
+    "currency": "USD",
+    "unit": 1000000,
+    "filed": "2014-08-19",
+    "prev_revenue": 65953,
+    "prev_profit": 11223,
+    "revenue": 67206,
+    "profit": 13832,
+    "source": "https://www.bhp.com/-/media/bhp/documents/investors/news/2014/140819_bhpbillitonresultsfortheyearended30june2014.pdf",
+    "drivers": [
+      "铁矿石产量同比增长20%，新矿提前投产与生产率提升扩大了矿区到港口的供应能力。",
+      "铁矿石销售价格通常挂钩装船当月指数，本期平均实现价格下降6%，新项目增产也带来更高折旧摊销。"
+    ],
+    "ticker": "BHP.AX",
+    "month": 6,
+    "locator": "Consolidated Income Statement 取收入和归属英澳双母公司股东的利润，比较期取重列数。经营依据见 Iron Ore。"
+  },
+  "I10": {
+    "company": "Petrobras",
+    "currency": "BRL",
+    "unit": 1000000,
+    "filed": "2015-04-23",
+    "prev_revenue": 304890,
+    "prev_profit": 23570,
+    "revenue": 337260,
+    "profit": -21587,
+    "source": "https://www.sec.gov/Archives/edgar/data/1119639/000129281415000912/pbradfifrs4q14rs_6k.htm",
+    "drivers": [
+      "国内市场的销售额同比增长14.4%，占集团全年销售额的77.7%。",
+      "本期资产减值损失相当于全年销售额的13.2%，上年这一比例仅为0.4%。"
+    ],
+    "ticker": "PETR4.SA",
+    "month": 12,
+    "locator": "6-K 合并利润表的销售收入、归属公司股东损益及减值行，附注24国内市场。"
+  },
+  "I11": {
+    "company": "Infosys",
+    "currency": "INR",
+    "unit": 10000000,
+    "filed": "2014-04-15",
+    "prev_revenue": 40352,
+    "prev_profit": 9421,
+    "revenue": 50133,
+    "profit": 10648,
+    "source": "https://www.infosys.com/investors/reports-filings/quarterly-results/2013-2014/q4/documents/consol-fy14-year-finstatement.pdf",
+    "drivers": [
+      "北美市场贡献了全年收入的60.7%，欧洲市场收入同比增长31.2%。",
+      "金融服务与保险行业客户贡献了全年收入的29.3%，该分部收入同比增长20.1%。"
+    ],
+    "ticker": "INFY.NS",
+    "month": 3,
+    "locator": "IFRS 合并综合收益表第2至3页收入及归属公司所有者利润，附注2.19.1及2.19.2。"
+  },
+  "I12": {
+    "company": "Samsung Electronics",
+    "currency": "KRW",
+    "unit": 1000000,
+    "filed": "2015-03-13",
+    "prev_revenue": 228692667,
+    "prev_profit": 29821215,
+    "revenue": 206205987,
+    "profit": 23082499,
+    "source": "https://images.samsung.com/is/content/samsung/p5/global/ir/docs/2014_con_quarter04_note.pdf",
+    "drivers": [
+      "信息技术与移动通信部门的营业利润同比下降41.6%。",
+      "半导体业务营业利润同比增长27.4%，显示面板业务营业利润同比下降77.9%。"
+    ],
+    "ticker": "005930.KS",
+    "month": 12,
+    "locator": "合并利润表第6至7页，韩元百万列的收入与归属母公司所有者的利润，附注33(A)。"
+  },
+  "I13": {
+    "company": "HSBC Holdings",
+    "currency": "USD",
+    "unit": 1000000,
+    "filed": "2015-02-23",
+    "prev_revenue": 64645,
+    "prev_profit": 16204,
+    "revenue": 61248,
+    "profit": 13688,
+    "source": "https://www.hsbc.com/-/files/hsbc/investors/investing-in-hsbc/all-reporting/group/2014/annual-results-2014/hsbc-holdings-plc/annual-results-2014.pdf",
+    "drivers": [
+      "亚洲、中东和北非合计贡献集团经调整税前利润的70%以上。",
+      "集团报告成本收入比由59.6%升至67.3%，员工薪酬和福利以及一般行政费用均有增加。"
+    ],
+    "ticker": "HSBA.L",
+    "month": 12,
+    "locator": "年度业绩第9页合并利润表，贷款减值及其他信贷风险拨备前净营业收入和归属母公司全部股东利润。经营数据见第1页及集团行政总裁回顾。"
+  },
+  "I14": {
+    "company": "ASML",
+    "currency": "EUR",
+    "unit": 1000000,
+    "filed": "2015-01-21",
+    "prev_revenue": 5245.3,
+    "prev_profit": 1015.5,
+    "revenue": 5856.3,
+    "profit": 1196.6,
+    "source": "https://www.sec.gov/Archives/edgar/data/937966/000119312515015629/d854985dex994.htm",
+    "drivers": [
+      "设备销量同比减少约13.4%，平均售价上升约22.8%，设备销售收入仍增长约6.3%。",
+      "服务和现场选配收入同比增长约28.9%，集团毛利率从41.5%提高至44.3%。"
+    ],
+    "ticker": "ASML.AS",
+    "month": 12,
+    "locator": "6-K 附件99.4 美国会计准则损益表全年净销售额及净利润，经营数据见 Ratios and Other Data。"
+  },
+  "I15": {
+    "company": "LVMH",
+    "currency": "EUR",
+    "unit": 1000000,
+    "filed": "2015-02-03",
+    "prev_revenue": 29016,
+    "prev_profit": 3436,
+    "revenue": 30638,
+    "profit": 5648,
+    "source": "https://www.lvmh.com/en/publications/excellent-performance-of-lvmh-in-2014",
+    "drivers": [
+      "时装与皮具收入增长10%，同口径增长3%。经销商去库存拖累酒类业务，其经常性经营利润下降16%。",
+      "集团经常性经营利润下降5%，净利润却大幅上升。本期集团将所持另一家奢侈品公司的股份分配给股东。"
+    ],
+    "ticker": "MC.PA",
+    "month": 12,
+    "locator": "年度业绩首张表收入与归属集团净利润，比较期重列。附分部收入、经常性经营利润和董事长评述。"
+  }
+}

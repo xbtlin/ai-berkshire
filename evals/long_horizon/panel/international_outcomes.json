@@ -1,0 +1,153 @@
+{
+  "I01": {
+    "target_filed": "2025-04-03",
+    "target_profit": 86228146421.62,
+    "target_source": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF",
+    "note": "600519.SH，2014 年报摘要 PDF 第 2 页营业收入与归属于上市公司股东的净利润，第 5 页主营业务分产品。2024 年报 PDF 第 5 页归母净利润。两端人民币元，收入取营业收入，未加财务公司利息收入。",
+    "unit": 1,
+    "currency": "CNY",
+    "ticker": "600519.SH"
+  },
+  "I02": {
+    "target_filed": "2025-03-20",
+    "target_profit": 126607,
+    "target_source": "https://static.cninfo.com.cn/finalpage/2025-03-20/1222847467.PDF",
+    "note": "601318.SH，2014 年报 PDF 第 8 页营业收入、归属于母公司股东净利润，第 10 页险种经营数据。2024 年报摘要 PDF 第 4 页归属于母公司股东的净利润。均为中国会计准则、人民币百万元。跨度内保险合同计量口径有变化，使用各期报告值，不作同口径追溯。",
+    "unit": 1000000,
+    "currency": "CNY",
+    "ticker": "601318.SH"
+  },
+  "I03": {
+    "target_filed": "2025-03-25",
+    "target_profit": 40254346000,
+    "target_source": "https://static.cninfo.com.cn/finalpage/2025-03-25/1222881496.PDF",
+    "note": "002594.SZ，2014 年报摘要 PDF 第 1 页营业收入与归属于上市公司股东的净利润，第 4 页业务回顾。2024 年报 PDF 第 11 页归母净利润。均为人民币元，基期扣非净利润为负，目标口径采用含非经常性损益的归母净利润。",
+    "unit": 1,
+    "currency": "CNY",
+    "ticker": "002594.SZ"
+  },
+  "I04": {
+    "target_filed": "2025-04-01",
+    "target_profit": -49478429211.96,
+    "target_source": "https://static.cninfo.com.cn/finalpage/2025-04-01/1222974110.PDF",
+    "note": "000002.SZ，2014 年报摘要 PDF 第 3 页营业收入与归属于上市公司股东的净利润，第 7 页销售与结算。2024 年报摘要 PDF 第 4 页归属于上市公司股东的净利润，括号表示亏损。两端人民币元。",
+    "unit": 1,
+    "currency": "CNY",
+    "ticker": "000002.SZ"
+  },
+  "I05": {
+    "target_filed": "2025-03-25",
+    "target_profit": 7696118,
+    "target_source": "https://static.cninfo.com.cn/finalpage/2025-03-25/1222882791.PDF",
+    "note": "600585.SH，2014 年报摘要 PDF 第 1 页营业收入、归属于上市公司股东的净利润，第 4–5 页产销及分区市场。2024 年报摘要 PDF 第 2 页归母净利润。两端采用中国会计准则、人民币千元，避免混入同期国际准则数字。",
+    "unit": 1000,
+    "currency": "CNY",
+    "ticker": "600585.SH"
+  },
+  "I06": {
+    "target_filed": "2025-03-28",
+    "target_profit": 18741120122.93,
+    "target_source": "https://static.cninfo.com.cn/finalpage/2025-03-28/1222926259.PDF",
+    "note": "600690.SH，基期公司名青岛海尔。2014 年报摘要 PDF 第 1 页营业收入与归属于上市公司股东的净利润，2013 年取同表调整后列，第 3 页分业务表现。2024 年报摘要 PDF 第 11 页归母净利润。均为人民币元，沿用上市主体合并口径，未剔除并购。",
+    "unit": 1,
+    "currency": "CNY",
+    "ticker": "600690.SH"
+  },
+  "I07": {
+    "target_filed": "2024-05-08",
+    "target_profit": 4944933,
+    "target_source": "https://global.toyota/pages/global_toyota/ir/financial-results/2024_4q_summary_en.pdf#page=2",
+    "note": "3月31日年结，日期取年度业绩发布日。两期 Financial Summary 的 PDF 第2页取净营收及归属丰田汽车公司的净利润。基期按美国会计准则，目标期按 IFRS，取合并总额，拆股不调整。经营数据见基期 Financial Results 第2页与 Segment Operating Results 第3页。",
+    "unit": 1000000,
+    "currency": "JPY",
+    "ticker": "7203.T"
+  },
+  "I08": {
+    "target_filed": "2025-01-30",
+    "target_profit": 8277,
+    "target_source": "https://assets.roche.com/f/176343/x/38d96ed8ec/fb24e.pdf",
+    "note": "12月31日年结，日期取年度业绩发布日。两期 Finance Report 的 Key results 取集团销售额及归属罗氏股东的净利润，保留 IFRS 减值与重组费用。经营数据见基期 Financial Review 中 Pharmaceuticals Division 与 Diagnostics Division，增速采用固定汇率。",
+    "unit": 1000000,
+    "currency": "CHF",
+    "ticker": "ROG.SW",
+    "date_sources": [
+      "https://assets.cwp.roche.com/imported/en/med-cor-2015-01-28-e.pdf",
+      "https://www.roche.com/investors/events/annual-results-2024"
+    ]
+  },
+  "I09": {
+    "target_filed": "2024-08-27",
+    "target_profit": 7897,
+    "target_source": "https://www.bhp.com/-/media/documents/media/reports-and-presentations/2024/240827_bhpresultsfortheyearended30june2024.pdf",
+    "note": "6月30日年结，日期取年度业绩发布日。基期 Consolidated Income Statement 取收入和归属英澳双母公司股东的利润，2013年采用同表重列数。经营数据见 Iron Ore。目标期附录1第20页取 Attributable profit，保留特殊项目。期间分拆 South32、合并双重上市架构及剥离油气业务，按存续集团披露计，不回加剥离资产收益。",
+    "unit": 1000000,
+    "currency": "USD",
+    "ticker": "BHP.AX"
+  },
+  "I10": {
+    "target_filed": "2025-02-27",
+    "target_profit": 36606,
+    "target_source": "https://www.sec.gov/Archives/edgar/data/1119639/000129281425000670/pbrfs4q24rs_6k.htm",
+    "note": "12月末结账。两年6-K合并利润表的销售收入及归属公司股东损益，取合并列，巴西雷亚尔百万元。基期经营数据来自附注24的国内市场行和利润表减值行。日期按SEC的6-K入档日，均晚于董事会批准日一天。",
+    "unit": 1000000,
+    "currency": "BRL",
+    "ticker": "PETR4.SA"
+  },
+  "I11": {
+    "target_filed": "2024-04-18",
+    "target_profit": 26233,
+    "target_source": "https://www.infosys.com/investors/reports-filings/quarterly-results/2023-2024/q4/documents/consolifrsinr-fy24-q4-and-12m-finstatement.pdf",
+    "note": "3月末结账。IFRS合并综合收益表第2及3页，全年列收入与利润中归属公司所有者项，单位为千万印度卢比。基期经营数据取第36页附注2.19.1和2.19.2，日期采用公司年度业绩发布日。",
+    "unit": 10000000,
+    "currency": "INR",
+    "ticker": "INFY.NS",
+    "date_sources": [
+      "https://www.infosys.com/investors/reports-filings/quarterly-results/2013-2014/q4.html",
+      "https://www.infosys.com/Q4FY24/"
+    ]
+  },
+  "I12": {
+    "target_filed": "2025-03-19",
+    "target_profit": 33621363,
+    "target_source": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_SEC_Consolidated_Financial_statements.pdf",
+    "note": "12月末结账。合并利润表第6及7页，取韩元百万列的收入及归属母公司所有者的利润。基期附注33(A)的各分部营业利润。采用第46和56届股东大会审议财报的结果公告日作保守截止日，并非首次业绩发布日。",
+    "unit": 1000000,
+    "currency": "KRW",
+    "ticker": "005930.KS",
+    "date_sources": [
+      "https://www.samsung.com/global/ir/reports-disclosures/public-disclosure-view.70622/",
+      "https://www.samsung.com/global/ir/reports-disclosures/public-disclosure-view.84325/"
+    ]
+  },
+  "I13": {
+    "target_filed": "2025-02-19",
+    "target_profit": 23979,
+    "target_source": "https://www.hsbc.com/-/files/hsbc/investors/hsbc-results/2024/annual/pdfs/hsbc-holdings-plc/250219-annual-results-2024-media-release.pdf?download=1",
+    "note": "12月31日年结。基期年度业绩第9页合并利润表，收入取贷款减值及其他信贷风险拨备前净营业收入，利润归属母公司全部股东。经营数据见第1页及集团行政总裁回顾。目标期合并权益变动表 Profit for the year 行全体股东列，普通股东22,917加其他权益持有人1,062，剔除非控股权益1,020。",
+    "unit": 1000000,
+    "currency": "USD",
+    "ticker": "HSBA.L"
+  },
+  "I14": {
+    "target_filed": "2025-01-29",
+    "target_profit": 7571.6,
+    "target_source": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000003/financialstatementsusgaapq.htm",
+    "note": "12月31日年结。两期6-K附件99.4与99.3均取美国会计准则合并损益表全年列的净销售额、净利润，未单列少数股东损益。设备销量、均价、服务及现场选配销售的增速按基期报表与 Ratios and Other Data 两年数值计算。",
+    "unit": 1000000,
+    "currency": "EUR",
+    "ticker": "ASML.AS",
+    "date_sources": [
+      "https://www.sec.gov/Archives/edgar/data/937966/000119312515015629/d854985d6k.htm",
+      "https://www.sec.gov/Archives/edgar/data/937966/000093796625000003/pressreleasequarterlyresul.htm"
+    ]
+  },
+  "I15": {
+    "target_filed": "2025-01-28",
+    "target_profit": 12550,
+    "target_source": "https://www.lvmh.com/en/publications/lvmh-achieves-a-solid-performance-despite-an-unfavorable-global-economic-environment",
+    "note": "12月31日年结。年度业绩首张财务表取收入与归属集团净利润。2013年按 IFRS 10 和 11 重列，2014年有爱马仕股权实物分配，保留当期报告利润。经营数据见基期分部收入、经常性经营利润表及董事长评述。",
+    "unit": 1000000,
+    "currency": "EUR",
+    "ticker": "MC.PA"
+  }
+}

@@ -10,6 +10,7 @@ import sys
 import unittest
 
 import forecast
+import forecast_panel
 import meta_eval
 import numeric
 import runner
@@ -42,6 +43,10 @@ def main():
     historical = forecast.pilot()
     (out / "forecast.json").write_text(
         json.dumps(historical, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    panels = {name: forecast_panel.replay(name) for name in ("panel50", "multi")}
+    for name, record in panels.items():
+        (out / f"forecast-{name}.json").write_text(
+            json.dumps(record, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     record = out / "calibration.json"
     if run_eval.main(["calibrate", "--l1-only", "--strict", "--output-json", str(record)]):
         return 1
@@ -100,6 +105,17 @@ def main():
         report += (f"| {group} | {g['forecast45']:.2f} | {g['vr']:.2f} | {g['total']:.2f} | "
                    f"{g['hits']}/{g['n']} | {g['sign_errors']} | {g['within_factor_two']}/{g['n']} |\n")
     report += "\n只复算公开历史答卷。逐家公司原币误差及基线见 forecast.json。\n"
+    report += "\n### 十年利润数值回放（公司等权，固定答卷对比年增 5% 基线）\n\n"
+    report += "| 题组 | 公司 | 题数 | 基线标准化绝对误差 | 试跑误差 | 倍数命中 | 方向错误 | 80% 区间覆盖 | 转亏识别（题） |\n"
+    report += "|---|---:|---:|---:|---:|---:|---:|---:|---:|\n"
+    for name, panel in panels.items():
+        for split, group in panel["groups"].items():
+            b, c = group["baseline"], group["candidate"]
+            flips = group["transitions"]["profit_to_loss"]
+            report += (f"| {name} {split} | {group['firms']} | {group['n']} | {b['scaled_abs_error']:.3f} | "
+                       f"{c['scaled_abs_error']:.3f} | {c['factor_two_rate']:.1%} | {c['sign_error_rate']:.1%} | "
+                       f"{c['coverage']:.1%} | {flips['candidate']['predicted_losses']}/{flips['n']} |\n")
+    report += "\n公开试跑只作诊断。多窗口包含重复公司，转亏识别按题计数。详细数据见 forecast-panel50.json 和 forecast-multi.json。\n"
     (out / "summary.md").write_text(report, encoding="utf-8")
     print(report)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
