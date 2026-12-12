@@ -1,0 +1,98 @@
+{
+  "H01": {
+    "ticker": "MSFT",
+    "published": "2024-07-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+    "locator": "10-K 第56页 Income Statements，Net income（百万美元），财年截至 2024-06-30。",
+    "profit": 88136,
+    "period_end": "2024-06-30"
+  },
+  "H02": {
+    "ticker": "0700.HK",
+    "published": "2025-03-19",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0319/2025031900336.pdf",
+    "locator": "年度业绩公告第25页 Consolidated Income Statement，2024全年 Attributable to 下的 Equity holders of the Company，人民币百万元。",
+    "profit": 194073,
+    "period_end": "2024-12-31"
+  },
+  "H03": {
+    "ticker": "BA",
+    "published": "2025-02-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292725000015/ba-20241231.htm",
+    "locator": "10-K 第54页 Consolidated Statements of Operations，Net loss attributable to Boeing shareholders，2024年12月31日止财年，百万美元。已扣除少数股东损益，尚未扣除优先股股息，括号表示负数。",
+    "profit": -11817,
+    "period_end": "2024-12-31"
+  },
+  "H04": {
+    "ticker": "KO",
+    "published": "2025-02-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm",
+    "locator": "10-K 第62页 Consolidated Statements of Income，Net Income Attributable to Shareowners of The Coca-Cola Company 行，2024年12月31日止年度，百万美元，已扣除少数股东损益1,800万美元。",
+    "profit": 10631,
+    "period_end": "2024-12-31"
+  },
+  "H05": {
+    "ticker": "JD",
+    "published": "2025-03-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1549802/000119312525047729/d922533dex991.htm",
+    "locator": "6-K 附件99.1第16页 Unaudited Condensed Consolidated Statements of Operations，For the year ended 2024年人民币列 Net income attributable to the Company’s ordinary shareholders，人民币百万元。",
+    "profit": 41359,
+    "period_end": "2024-12-31"
+  },
+  "H06": {
+    "ticker": "INTC",
+    "published": "2025-01-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm",
+    "locator": "10-K 第57页 Consolidated Statements of Operations，Net income (loss) attributable to Intel（百万美元），财年截至 2024-12-28。合并净亏损19,233，少数股东承担477，归母净亏损18,756。",
+    "profit": -18756,
+    "period_end": "2024-12-28"
+  },
+  "H07": {
+    "ticker": "XOM",
+    "published": "2025-02-19",
+    "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408825000010/xom-20241231.htm",
+    "locator": "10-K 第77页 Consolidated Statement of Income，Net income (loss) attributable to ExxonMobil，2024年12月31日止财年，百万美元。",
+    "profit": 33680,
+    "period_end": "2024-12-31"
+  },
+  "H08": {
+    "ticker": "AMZN",
+    "published": "2025-02-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+    "locator": "10-K 第37页 Consolidated Statements of Operations，Net income (loss) 行，2024年12月31日止年度，百万美元。",
+    "profit": 59248,
+    "period_end": "2024-12-31"
+  },
+  "H09": {
+    "ticker": "MCD",
+    "published": "2025-02-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000012/mcd-20241231.htm",
+    "locator": "10-K 第40页 Consolidated Statement of Income，Net income 行，2024年12月31日止年度，百万美元。附注 Consolidation 说明报表按百万美元取整，税前利润减所得税与净利润列示值相差100万美元，取净利润原值。",
+    "profit": 8223,
+    "period_end": "2024-12-31"
+  },
+  "H10": {
+    "ticker": "CAT",
+    "published": "2025-02-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823025000008/cat-20241231.htm",
+    "locator": "10-K 第57页 Statement 1，Consolidated Results of Operations，Profit（脚注1，归属普通股股东），2024年12月31日止财年，百万美元。",
+    "profit": 10792,
+    "period_end": "2024-12-31"
+  },
+  "H11": {
+    "ticker": "BIDU",
+    "published": "2025-02-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312525028182/d896079dex991.htm",
+    "locator": "6-K 附件99.1第9页 Condensed Consolidated Statements of Income，Twelve Months Ended 2024年人民币列 Net income attributable to Baidu，集团合并口径，人民币百万元。",
+    "profit": 23760,
+    "period_end": "2024-12-31"
+  },
+  "H12": {
+    "ticker": "AAPL",
+    "published": "2024-11-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+    "locator": "10-K 第29页 Consolidated Statements of Operations，Net income（百万美元），财年截至 2024-09-28。",
+    "profit": 93736,
+    "period_end": "2024-09-28"
+  }
+}

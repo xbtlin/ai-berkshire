@@ -1,0 +1,230 @@
+{
+  "H01": {
+    "company": "Microsoft Corporation",
+    "ticker": "MSFT",
+    "sector": "软件与云服务",
+    "currency": "USD",
+    "split": "dev",
+    "published": "2014-07-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312514289961/d722626d10k.htm",
+    "locator": "10-K 第53页 Income Statements，Revenue、Net income（百万美元）。FY2013、FY2014 分别截至 2013-06-30、2014-06-30。经营数据见第35页 Commercial Other。",
+    "revenue_2013": 77849,
+    "profit_2013": 21863,
+    "revenue": 86833,
+    "profit": 22074,
+    "drivers": [
+      "商用云服务收入同比增长116%，主要由企业在线办公服务带动。",
+      "云业务扩张推高了数据中心支出，这是其他商用业务营业成本增长20%的主因。"
+    ],
+    "period_end": "2014-06-30"
+  },
+  "H02": {
+    "company": "腾讯",
+    "ticker": "0700.HK",
+    "sector": "互联网平台",
+    "currency": "CNY",
+    "split": "validation",
+    "published": "2015-03-18",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2015/0318/ltn20150318376.pdf",
+    "locator": "年度业绩公告第1页 Financial Performance Highlights，2014、2013全年列的 Revenues 和 Profit attributable to equity holders of the Company，人民币百万元。第30–31页合并利润表可复核，业务分析见第11–12页。",
+    "revenue_2013": 60437,
+    "profit_2013": 15502,
+    "revenue": 78932,
+    "profit": 23810,
+    "drivers": [
+      "增值服务占全年收入的80%。网络游戏收入增长40%，客户端游戏和接入社交应用的手机游戏均有贡献。",
+      "视频观众增加、移动端社交效果广告贡献上升，推动网络广告收入增长65%。"
+    ],
+    "period_end": "2014-12-31"
+  },
+  "H03": {
+    "company": "The Boeing Company",
+    "ticker": "BA",
+    "sector": "航空航天",
+    "currency": "USD",
+    "split": "dev",
+    "published": "2015-02-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/12927/000001292715000011/a201412dec3110k.htm",
+    "locator": "10-K 第48页 Consolidated Statements of Operations，Total revenues、Net earnings，2013及2014年12月31日止财年，百万美元。第52页权益变动表核对母公司留存收益，2013年含终止经营损失。经营依据见第26页商用飞机分部及第55页 Program Accounting。",
+    "revenue_2013": 86623,
+    "profit_2013": 4585,
+    "revenue": 90762,
+    "profit": 5446,
+    "drivers": [
+      "本期商用飞机交付量由648架升至723架，分部收入增长13%，营业利润率由10.9%降至10.7%。",
+      "商用飞机交付验收后确认收入，销售成本按项目剩余批次的预计成本率分摊，预计项目亏损须当期确认。"
+    ],
+    "period_end": "2014-12-31"
+  },
+  "H04": {
+    "company": "The Coca-Cola Company",
+    "ticker": "KO",
+    "sector": "非酒精饮料",
+    "currency": "USD",
+    "split": "validation",
+    "published": "2015-02-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134415000005/a2014123110-k.htm",
+    "locator": "10-K 第73页 Consolidated Statements of Income，Net Operating Revenues、Net Income Attributable to Shareowners of The Coca-Cola Company 行，2013及2014年12月31日止年度，百万美元。经营依据见 Item 7 第30至31页 Our Business。",
+    "revenue_2013": 46854,
+    "profit_2013": 8584,
+    "revenue": 45998,
+    "profit": 7098,
+    "drivers": [
+      "本期浓缩液业务对应全球标准箱销量的73%，贡献营业净收入的38%。",
+      "公司通常向授权装瓶商销售浓缩液和糖浆，由装瓶商生产成品饮料。成品饮料业务的毛利率通常低于浓缩液业务。"
+    ],
+    "period_end": "2014-12-31"
+  },
+  "H05": {
+    "company": "京东",
+    "ticker": "JD",
+    "sector": "互联网平台",
+    "currency": "CNY",
+    "split": "dev",
+    "published": "2015-03-03",
+    "url": "https://ir.jd.com/static-files/1c0c4778-6ff2-4769-80ce-a95dac968a97",
+    "locator": "全年业绩公告第12页合并经营报表，For the year ended 2013、2014年人民币列 Total net revenues 和 Net loss，人民币千元除以1000。两年均无少数股东损益，取优先股赎回价值增计前的归母亏损。业务及费用说明见第5–6、13页。",
+    "revenue_2013": 69339.812,
+    "profit_2013": -49.899,
+    "revenue": 115002.317,
+    "profit": -4996.358,
+    "drivers": [
+      "自营销售净收入增长62%，第三方商家和广告业务带动服务及其他净收入增长178%。",
+      "为平台商家扩大配送服务并向较小城市扩建仓配网络，履约费用增长96%。全年股权激励费用约为收入的3.7%，加上收购产生的无形资产摊销，亏损扩大。"
+    ],
+    "period_end": "2014-12-31"
+  },
+  "H06": {
+    "company": "Intel Corporation",
+    "ticker": "INTC",
+    "sector": "半导体",
+    "currency": "USD",
+    "split": "validation",
+    "published": "2015-02-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086315000015/a10kdocument12272014.htm",
+    "locator": "10-K 第55页 Consolidated Statements of Income，Net revenue、Net income（百万美元）。FY2013、FY2014 分别截至 2013-12-28、2014-12-27。经营数据见第32页全年业绩分析。",
+    "revenue_2013": 52708,
+    "profit_2013": 9620,
+    "revenue": 55870,
+    "profit": 11704,
+    "drivers": [
+      "数据中心业务收入增长18%，其中平台平均售价提高10%，销量增长8%。",
+      "平台单位成本和投产成本下降，加上销量增加，推动整体毛利率上升约4个百分点至约64%。"
+    ],
+    "period_end": "2014-12-27"
+  },
+  "H07": {
+    "company": "Exxon Mobil Corporation",
+    "ticker": "XOM",
+    "sector": "综合油气",
+    "currency": "USD",
+    "split": "dev",
+    "published": "2015-02-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408815000013/xom10k2014.htm",
+    "locator": "10-K 第62页 Consolidated Statement of Income，Sales and other operating revenue（脚注1，含销售税，未计入权益法投资收益及其他收入）、Net income attributable to ExxonMobil，2013及2014年12月31日止财年，百万美元。经营依据见第44–45页 Upstream。",
+    "revenue_2013": 420836,
+    "profit_2013": 32580,
+    "revenue": 394105,
+    "profit": 32520,
+    "drivers": [
+      "本期日均油气产量降至396.9万桶油当量，同比下降4.9%，其中陆上特许权到期减少日产量13.5万桶油当量。",
+      "售价下跌压低上游利润，资产出售及递延所得税利好等其他因素的合计增利略高于这部分减利。"
+    ],
+    "period_end": "2014-12-31"
+  },
+  "H08": {
+    "company": "Amazon.com, Inc.",
+    "ticker": "AMZN",
+    "sector": "电子商务",
+    "currency": "USD",
+    "split": "validation",
+    "published": "2015-01-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872415000006/amzn-20141231x10k.htm",
+    "locator": "10-K 第39页 Consolidated Statements of Operations，Total net sales、Net income (loss) 行，2013及2014年12月31日止年度，百万美元，括号表示亏损。经营依据见 Item 7 的 Overview 和第28页 Cost of Sales 下的毛利率表。",
+    "revenue_2013": 74452,
+    "profit_2013": 274,
+    "revenue": 88988,
+    "profit": -241,
+    "drivers": [
+      "本期服务收入占比上升，推动毛利率从27.2%升至29.5%，但营业利润同比下降约76%。",
+      "自营商品通常按销售总额确认收入，第三方交易仅将平台分成计入服务收入。服务收入还包括云计算、广告和数字订阅。"
+    ],
+    "period_end": "2014-12-31"
+  },
+  "H09": {
+    "company": "McDonald’s Corporation",
+    "ticker": "MCD",
+    "sector": "连锁餐饮",
+    "currency": "USD",
+    "split": "dev",
+    "published": "2015-02-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390815000016/mcd-12312014x10k.htm",
+    "locator": "10-K 第29页 Consolidated Statement of Income，Total revenues、Net income 行，2013及2014年12月31日止年度，百万美元。经营依据见 Item 1(c) 的 General。",
+    "revenue_2013": 28105.7,
+    "profit_2013": 5585.9,
+    "revenue": 27441.3,
+    "profit": 4757.8,
+    "drivers": [
+      "约80%的餐厅由独立加盟商持有和经营，特许经营合同期限通常为20年。",
+      "传统加盟模式下，公司持有或长期租赁店址，按销售额收取租金和特许权使用费，并约定最低租金。"
+    ],
+    "period_end": "2014-12-31"
+  },
+  "H10": {
+    "company": "Caterpillar Inc.",
+    "ticker": "CAT",
+    "sector": "工程机械",
+    "currency": "USD",
+    "split": "validation",
+    "published": "2015-02-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823015000061/cat_exx13x12312014.htm",
+    "locator": "10-K 附件13 第A-5页 Statement 1，Consolidated Results of Operations，Total sales and revenues（含金融业务）、Profit（脚注1，归属普通股股东），2013及2014年12月31日止财年，百万美元。经营依据见第A-100至A-101页 Consolidated Sales and Revenues。",
+    "revenue_2013": 55656,
+    "profit_2013": 3789,
+    "revenue": 55184,
+    "profit": 3695,
+    "drivers": [
+      "本期矿业客户削减资本开支，资源行业分部销售额下降24%，能源与运输分部销售额增长8%。",
+      "经销商按需求预期及交货周期调整库存，去库存规模降至约为上年的三分之一，部分抵消矿山设备需求走弱的影响。"
+    ],
+    "period_end": "2014-12-31"
+  },
+  "H11": {
+    "company": "百度",
+    "ticker": "BIDU",
+    "sector": "互联网平台",
+    "currency": "CNY",
+    "split": "dev",
+    "published": "2015-02-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312515045611/d873298dex991.htm",
+    "locator": "6-K 附件99.1，Condensed Consolidated Statements of Income，Twelve Months Ended 下2014、2013年 Total revenues 和 Net income attributable to Baidu, Inc.，人民币千元除以1000。经营数据见 Fiscal Year 2014 Results。",
+    "revenue_2013": 31943.924,
+    "profit_2013": 10518.966,
+    "revenue": 49052.318,
+    "profit": 13187.069,
+    "drivers": [
+      "在线营销活跃客户增至约81.3万户，同比增长8%，每户收入增长40.8%，是营销收入增长的主要动力。",
+      "流量获取成本占收入比重从11.6%升至12.9%，移动产品推广开支增加也推高了销售及管理费用。"
+    ],
+    "period_end": "2014-12-31"
+  },
+  "H12": {
+    "company": "Apple Inc.",
+    "ticker": "AAPL",
+    "sector": "消费电子",
+    "currency": "USD",
+    "split": "validation",
+    "published": "2014-10-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000119312514383437/d783162d10k.htm",
+    "locator": "10-K 第45页 Consolidated Statements of Operations，Net sales、Net income（百万美元）。FY2013、FY2014 分别截至 2013-09-28、2014-09-27。经营数据见第28页手机业务分析。",
+    "revenue_2013": 170910,
+    "profit_2013": 37037,
+    "revenue": 182795,
+    "profit": 39510,
+    "drivers": [
+      "智能手机贡献了全年净销售额的56%，上年为53%。",
+      "新品上市和分销渠道扩大带动手机销量增长13%，整体平均售价基本持平。"
+    ],
+    "period_end": "2014-09-27"
+  }
+}

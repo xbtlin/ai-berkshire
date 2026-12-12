@@ -6,6 +6,14 @@
 
 当前版本建议用于辅助复核。在最后一批独立构造的 40 条财务断言中，L1 抓到 10/20 条错误并误报 1 条。遇到自然语言推算、跨列表格、历史更正或跨单位换算时，请回到原文核验。
 
+## 十年后，这家公司的利润是多少？
+
+[十年利润 Benchmark](long_horizon/README.md) 单独衡量盈利预测的好坏，避免研报写作分掩盖预测误差。对 12 家公司进行 FY2014 → FY2024 历史回放。采用 75 分程序验证和 25 分事前盲评。每次离线检查都会复算已保存的匿名答卷与选票，结果见 `evals/runs/offline/forecast.json`。
+
+```bash
+python3 -S evals/run_eval.py forecast pilot --output-json evals/runs/forecast-pilot.json
+```
+
 ## 从这里开始
 
 在仓库根目录运行。离线流程只用 Python 标准库和 Git，CI 使用 Python 3.12。三篇校准材料来自旧提交，浅克隆需先运行 `git fetch --unshallow`。

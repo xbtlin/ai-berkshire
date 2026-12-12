@@ -6,6 +6,7 @@
   calibrate                在真实 Git 历史正反校准集上盲测校验裁判拦截率、误杀率与区分度（严格零 note 泄露）
   run                      在防作弊隔离沙箱中对「模型 + Harness」跑 Benchmark 并刷新排行榜
   compare <runA> <runB>    两套「模型 + Harness」跑分对比 + 位置交换成对盲测
+  forecast                 十年归母利润预测与事前盲评
   rsi / gate               同技能配对实验及离线复核
   audit                    运行 report_audit.py 的 26 项确定性防误放回归校验
 """
@@ -25,6 +26,7 @@ REPO_ROOT = EVALS_DIR.parent
 if str(EVALS_DIR) not in sys.path:
     sys.path.insert(0, str(EVALS_DIR))
 
+import forecast
 import numeric
 import reliability
 import rsi
@@ -515,12 +517,15 @@ def build_parser() -> argparse.ArgumentParser:
     p_aud = sub.add_parser("audit", help="运行 report_audit.py 确定性审计测试集")
     p_aud.add_argument("--split", choices=["dev", "validation", "all"], default="all")
 
+    forecast.add_commands(sub)
     rsi.add_commands(sub)
     return p
 
 
 def _dispatch(argv: Optional[List[str]] = None) -> int:
     args = build_parser().parse_args(argv)
+    if args.command == "forecast":
+        return forecast.cli(args)
     if args.command == "rsi":
         return rsi.experiment(args, _parse_judge_panel(args.judge_panel))
     if args.command == "gate":

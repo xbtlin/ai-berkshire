@@ -9,6 +9,7 @@ import subprocess
 import sys
 import unittest
 
+import forecast
 import meta_eval
 import numeric
 import runner
@@ -38,6 +39,9 @@ def main():
         json.dumps(metrics, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     reference = json.loads((meta_eval.DATA / "reference.json").read_text(encoding="utf-8"))
     failures = regressions(metrics, reference["known_errors"])
+    historical = forecast.pilot()
+    (out / "forecast.json").write_text(
+        json.dumps(historical, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     record = out / "calibration.json"
     if run_eval.main(["calibrate", "--l1-only", "--strict", "--output-json", str(record)]):
         return 1
@@ -89,6 +93,13 @@ def main():
     if all_errors:
         report += "\n仍有已知漏检或误报，需人工复核。离线通过不能批准自动放行或否决。\n"
     report += "\n新误判 ID " + (", ".join(sorted(failures)) or "无") + "。分组及全部误判见 verification.json。\n"
+    report += "\n### 十年归母利润试跑复算（固定答卷与选票）\n\n"
+    report += "| 组别 | 预测 /45 | VR /75 | 总分 /100 | 80% 区间内 | 盈亏方向错 | 一半到两倍内 |\n"
+    report += "|---|---:|---:|---:|---:|---:|---:|\n"
+    for group, g in historical["groups"].items():
+        report += (f"| {group} | {g['forecast45']:.2f} | {g['vr']:.2f} | {g['total']:.2f} | "
+                   f"{g['hits']}/{g['n']} | {g['sign_errors']} | {g['within_factor_two']}/{g['n']} |\n")
+    report += "\n只复算公开历史答卷。逐家公司原币误差及基线见 forecast.json。\n"
     (out / "summary.md").write_text(report, encoding="utf-8")
     print(report)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
