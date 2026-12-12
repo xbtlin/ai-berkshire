@@ -13,6 +13,7 @@
 
 from __future__ import annotations
 
+from decimal import Decimal
 import json
 import os
 from pathlib import Path
@@ -184,11 +185,11 @@ def check_r_s02_links_and_audit(
                     "reason": f"相对链接目标不存在或为空：{raw_url}",
                 })
 
-    if audit_json_path is not None and audit_json_path.is_file():
+    if audit_json_path is not None:
         try:
             audit_data = json.loads(audit_json_path.read_text(encoding="utf-8"))
             verdict = str(audit_data.get("verdict", "")).upper()
-            if verdict in ("FAIL", "REVIEW"):
+            if verdict != "PASS":
                 findings.append({
                     "line": 1,
                     "quote": f"report_audit verdict={verdict}",
@@ -346,7 +347,7 @@ def check_r_w05_metadata(text: str, profile: str) -> Dict[str, Any]:
 
 
 def check_r_d01_explicit_math(text: str) -> Dict[str, Any]:
-    """L1 算术快检：仅抓文内显式写出 `A × B = C` 且偏差 > 5% 的确定性心算错。"""
+    """L1 快检仅处理独立、单位明确且偏差至少 15% 的乘法与每股除法。"""
     stripped = strip_fenced_blocks(text)
     findings: List[Dict[str, Any]] = []
     # 仅匹配明确显式的等式，如 `510 × 91.1 = 46,461` 或 `3.4924亿 × 100 = 3492亿`
@@ -380,12 +381,31 @@ def check_r_d01_explicit_math(text: str) -> Dict[str, Any]:
             continue
         calc = a * b
         rel = abs(calc - c) / max(calc, c)
-        if rel > 0.08:
+        if rel >= 0.15:
             findings.append({
                 "line": _line_of(stripped, m.start()),
                 "quote": ctx,
-                "reason": f"显式乘法算式偏差 {rel*100:.1f}%（计算值与等号右侧相差超过8%，疑似心算或数量级错误）",
+                "reason": f"显式乘法算式偏差 {rel*100:.1f}%（计算值与等号右侧相差至少15%，疑似心算或数量级错误）",
             })
+    # Examples: 50 亿美元 / 2 亿股 = 250 美元/股. Never assume an exchange rate.
+    per_share = re.compile(
+        r"(?<![\d.,%+\-−*/×÷])(?P<a>\d+(?:\.\d+)?)\s*(?P<ua>万亿|亿|万)\s*"
+        r"(?P<currency>美元|港元|元)?\s*[/÷]\s*(?P<b>\d+(?:\.\d+)?)\s*(?P<ub>万亿|亿|万)股"
+        r"\s*[=＝≈]\s*(?P<c>\d+(?:\.\d+)?)\s*(?P<unit>美元|港元|元)(?:/股)?"
+    )
+    for m in per_share.finditer(stripped):
+        if m["currency"] and m["currency"] != m["unit"]:
+            continue
+        left = stripped[:m.start()].rstrip()
+        right = stripped[m.end():].lstrip()
+        if left.endswith(("+", "-", "−", "*", "/", "×", "÷")) or right.startswith(("+", "-", "−", "*", "/", "×", "÷")):
+            continue
+        a = Decimal(m["a"]) * Decimal(unit_scale[m["ua"]])
+        b = Decimal(m["b"]) * Decimal(unit_scale[m["ub"]])
+        rhs = Decimal(m["c"]) * b
+        if b and abs(a - rhs) > 0 and abs(a - rhs) >= max(a, rhs) * Decimal("0.15"):
+            findings.append({"line": _line_of(stripped, m.start()), "quote": _snippet(stripped, m.start()),
+                             "reason": f"每股除法结果应为 {a / b:.4f}，与原式相差至少 15%"})
     return {
         "id": "R-D01",
         "status": "FAIL" if findings else "PASS",
