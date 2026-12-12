@@ -4,6 +4,8 @@
 
 感谢你对 AI Berkshire 的关注。这个项目起点是我个人的投资研究流程，开源出来是希望方法论对更多人有用。为了让维护可持续，请在提交 issue 或 PR 前花两分钟读完这份指南。
 
+优先修复可复现的问题，尽量少引入新依赖。暂不接入商业 API 或 MCP。
+
 ## 欢迎的贡献
 
 - **Skill 的 bug 修复**：提示词错漏、流程跑不通、输出格式问题等。请在 PR 描述里说明：哪个 skill、什么场景下出的问题、修复后你实际跑过的结果。
@@ -51,6 +53,8 @@
 # Contributing Guide (English)
 
 Thanks for your interest in AI Berkshire. This project grew out of my personal investment research workflow; it is open-sourced so the methodology can be useful to others. Please read this short guide before opening an issue or PR.
+
+We prioritize fixes for reproducible bugs and keep dependencies to a minimum. Commercial API and MCP integrations are currently out of scope.
 
 ## Welcome contributions
 
