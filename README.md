@@ -18,9 +18,9 @@
 >
 > 用 AI 重新定义投资研究的深度与效率。
 
-**AI Berkshire** 是一套同时兼容 Claude Code 与 Codex 的投资研究 Skill 合集，将巴菲特、芒格、段永平、李录四位价值投资大师的方法论系统化、结构化，通过 AI Agent 实现专业级投资研究。
+**AI Berkshire** 是一套可在 Claude Code、Codex 和 WorkBuddy 中使用的投资研究 Skill 合集，将巴菲特、芒格、段永平、李录四位价值投资大师的方法论系统化、结构化，通过 AI Agent 实现专业级投资研究。
 
-一个人 + Claude Code / Codex = 一个投研团队。
+一个人 + AI Agent = 一个投研团队。
 
 > 📮 **仓库是全量框架，公众号是精选。** 真正值得深研的公司，加上报告之外我自己的判断与取舍，都在微信公众号「**复利炼丹炉**」——[扫码关注 ↓](#精选研究首发于公众号)
 
@@ -256,6 +256,16 @@ AI Berkshire 确保：**同样的输入 → 结构一致、深度一致的输出
 ---
 
 ## 快速开始
+
+### 让 Agent 安装 Skills
+
+打开 WorkBuddy，把本仓库的 GitHub 网址发给 Agent，请它安装这个项目的 Skills。可以直接复制这句话。
+
+```text
+请帮我安装 https://github.com/xbtlin/ai-berkshire 这个项目的 Skills。
+```
+
+其他支持 Skills 的 Agent Harness 也可以尝试同样的方式，维护者尚未实测。
 
 ### 成本与模型选择
 
