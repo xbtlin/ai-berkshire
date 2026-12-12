@@ -1,8 +1,8 @@
 """Paired experiments for changes to ONE skill. No publishing or automatic promotion."""
 from __future__ import annotations
 
-import json
 import datetime as dt
+import json
 from pathlib import Path
 from statistics import mean
 import subprocess
@@ -71,8 +71,12 @@ def _score(task, record, raw):
     body, numbers = numeric.verify(tid, raw)
     if record["numeric"] != numbers:
         raise ValueError(f"{tid} 数字附页与记录不一致")
-    if not body.strip() and ev["verdict"] == "REJECT" and ev["total_score"] == 0:
-        return ev, numbers
+    if not body.strip():
+        raise ValueError(f"{tid} 缺少可比较的报告正文")
+    if record["judge_clipped"] or len(body) > 48000:
+        raise ValueError(f"{tid} 正文超出裁判完整阅读范围，不能用于正式比较")
+    if type(ev["total_score"]) not in (int, float) or not 0 <= ev["total_score"] <= 100:
+        raise ValueError(f"{tid} 无效总分")
     profile = task["profile"]
     cfg = load_rubric_config()
     active = active_rubrics_for_profile(cfg["rubrics"], profile, has_anchors=True)
@@ -126,7 +130,11 @@ def _load_run(folder, tasks, protocol, config):
             raise ValueError(f"{tid} 技能或分组不匹配")
         raw = (folder / "answers" / (tid + ".md")).read_text(encoding="utf-8")
         ev, numbers = _score(task, row, raw)
+        expected_panel = [f"{b}:{m}" for b, m in config["models"]]
+        if ev["judge"]["panel"] != expected_panel:
+            raise ValueError(f"{tid} 实际裁判与记录不一致")
         result[tid] = {
+            "depth": {k: vote["score"] for k, vote in ev["items"].items() if vote["tier"] == "S"},
             "score": ev["total_score"], "verdict": ev["verdict"],
             "p0": [r["id"] for r in ev["p0_fails"]], "p1": [r["id"] for r in ev["p1_fails"]],
             "disputes": ev.get("judge", {}).get("panel_disagreements", []),
@@ -147,9 +155,16 @@ def decide(tasks, pairs):
     block, hold, details = [], [], {}
     p0 = {r["id"] for r in load_rubric_config()["rubrics"] if r["tier"] == "P0"}
     for tid, task in tasks.items():
-        a, b = [list(col) for col in zip(*[(x[tid], y[tid]) for x, y in pairs])]
+        a = [x[tid] for x, _ in pairs]
+        b = [y[tid] for _, y in pairs]
         change = round(mean(y["score"] - x["score"] for x, y in zip(a, b)), 6)
-        details[tid] = {"split": task["split"], "baseline": a, "candidate": b, "delta": change}
+        depth = {k: round(mean(y["depth"][k] - x["depth"][k] for x, y in zip(a, b)), 2)
+                 for k in a[0].get("depth", {})}
+        old = {key for r in a for key in r["p0"] + r.get("p1", [])}
+        new = {key for r in b for key in r["p0"] + r.get("p1", [])}
+        details[tid] = {"split": task["split"], "baseline": a, "candidate": b, "delta": change,
+                        "new_failures": sorted(new - old), "resolved": sorted(old - new),
+                        "depth_delta": depth}
         if any(r["p0"] or r["verdict"] == "REJECT" for r in b):
             block.append(f"{tid} 候选出现硬伤或被拒")
         if any(r["numeric_errors"] for r in b):
@@ -166,6 +181,8 @@ def decide(tasks, pairs):
              for s in ("dev", "validation")}
     delta = round(mean(d["delta"] for d in details.values()), 6)
     rounds = [round(mean(y[t]["score"] - x[t]["score"] for t in tasks), 6) for x, y in pairs]
+    # Diagnose improvements that disappear if one particularly favorable task is removed.
+    without_best = round(mean(sorted(d["delta"] for d in details.values())[:-1]), 6)
     if delta < POLICY["min_mean_gain"]:
         hold.append("平均增益不足")
     if gains["validation"] <= 0:
@@ -174,7 +191,7 @@ def decide(tasks, pairs):
         hold.append("正增益轮次未过半")
     return {"decision": "BLOCK" if block else ("HOLD" if hold else "REVIEW"),
             "reasons": block + hold, "policy": POLICY, "delta": delta, "split_delta": gains,
-            "round_deltas": rounds, "tasks": details}
+            "round_deltas": rounds, "delta_without_best_task": without_best, "tasks": details}
 
 
 def evaluate(skill, dirs, calibration):
@@ -277,10 +294,11 @@ def _execute(args, action):
         print(f"复核记录 {path}")
     if "delta" in result:
         for tid, info in result["tasks"].items():
-            print(f"{tid} {info['split']}  Δ {info['delta']:+.2f}")
+            print(f"{tid} {info['split']}  Δ {info['delta']:+.2f}  新增 {info['new_failures']}  消除 {info['resolved']}")
+        print(f"去掉增益最大的一题后平均 Δ {result['delta_without_best_task']:+.2f}")
         print(f"平均 Δ {result['delta']:+.2f}  分组 {result['split_delta']}  逐轮 {result['round_deltas']}")
     print(result["decision"], " / ".join(result.get("reasons", [])))
-    return EXIT.get(result["decision"], 0)
+    return 0 if result["decision"] == "PLAN" else EXIT[result["decision"]]
 
 
 def experiment(args, panel):

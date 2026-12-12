@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 from contextlib import redirect_stdout, redirect_stderr
-import copy
 import io
 import json
 from pathlib import Path
@@ -137,16 +136,23 @@ class TestJudgeContract(unittest.TestCase):
         with patch.object(judge_l2, "call_llm", side_effect=ballot):
             self.assertEqual(judge_l2.compare_reports_pairwise("A", "B")["winner"], "SPLIT")
 
-    def test_archive_caught_a_bad_case_for_the_wrong_reason(self):
+    def test_rejection_for_the_wrong_reason_is_not_a_targeted_hit(self):
         manifest = json.loads(rel.MANIFEST.read_text(encoding="utf-8"))
-        old = json.loads((rel.MANIFEST.parent / "latest_result.json").read_text(encoding="utf-8"))
-        old["judge_config"] = {"models": [["agy", "historical"]]}
-        status = rel.calibration_status(manifest, old)
+        rows = []
+        for case in manifest["cases"]:
+            bad = case["label"] == "bad"
+            rows.append({"id": case["id"], "label": case["label"], "p1_fails": [],
+                         "p0_fails": case.get("expected_rubrics", []),
+                         "verdict": "REJECT" if bad else "PASS", "total_score": 30 if bad else 90})
+        summary = {"details": rows, "judge": {"l1_only": False}, "judge_config": {"models": [["agy", "test"]]}}
+        bad_rows = [r for r in rows if r["label"] == "bad"]
+        bad_rows[0]["p0_fails"] = ["R-L01"]
+        status = rel.calibration_status(manifest, summary)
         self.assertEqual(status["missed_cases"], ["BAD-01"])
         self.assertEqual(status["targeted_hits"], 9)
-        old["details"][1]["p0_fails"] = ["R-L01"]
-        old["details"][1]["p1_fails"] = []
-        self.assertFalse(rel.calibration_status(manifest, old)["passed"])
+        self.assertTrue(status["passed"])
+        bad_rows[1]["p0_fails"] = ["R-L01"]
+        self.assertFalse(rel.calibration_status(manifest, summary)["passed"])
 
 
 class TestDecisions(unittest.TestCase):
@@ -173,6 +179,15 @@ class TestDecisions(unittest.TestCase):
         candidate = self.one(80, 80)
         candidate["A"]["disputes"] = ["R-L01(1/2 FAIL)"]
         self.assertEqual(rsi.decide(self.tasks, [(baseline, candidate)] * 2)["decision"], "HOLD")
+
+    def test_one_outlier_is_visible_in_diagnostics(self):
+        baseline = self.one(70, 70)
+        trial = self.one(69, 95)
+        trial["A"]["p1"] = ["R-Q01"]
+        result = rsi.decide(self.tasks, [(baseline, trial)] * 2)
+        self.assertGreater(result["delta"], 0)
+        self.assertEqual(result["delta_without_best_task"], -1)
+        self.assertEqual(result["tasks"]["A"]["new_failures"], ["R-Q01"])
 
     def test_review_only_for_repeatable_improvement(self):
         pair = self.one(80, 80), self.one(82, 82)
@@ -296,6 +311,8 @@ class TestCli(unittest.TestCase):
         result = json.loads(self.out.read_text(encoding="utf-8"))
         self.assertEqual(result["decision"], "REVIEW")
         self.assertEqual(result["delta"], 11)
+        self.assertEqual(result["delta_without_best_task"], 11)
+        self.assertEqual(result["tasks"]["PACK-04"]["depth_delta"]["S-01"], 1)
         return result
 
     def test_paired_experiment_and_gate_reject_tampering(self):
