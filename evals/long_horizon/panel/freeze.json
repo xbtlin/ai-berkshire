@@ -1,0 +1,10 @@
+{
+  "../inputs.json": "1794666e6bdc7fdac81bbb7cf4bd391369f11a614d7308b86e29ad1e647e7f52",
+  "firms.csv": "c43a3482bc7e15497bc62c1efec7bea74e6774f90211bc2bcb1dd3d502a25c0b",
+  "international_inputs.json": "3121fd5272b833f0f154e888774048badaad926c225dbc49bfaac9a4d1b210a5",
+  "sec_inputs.csv": "ffbe7883437d80b1d30cbfe094b041972b179cd3eb7b7c154fd4795212e117e2",
+  "../outcomes.json": "bce0bfc6a58f5468da3c0f7d66fbc134d263b631d388c69e74bdc53a0fc0f234",
+  "international_outcomes.json": "d656575b16baa959c6e6addd5e8e8a38d51fcf923f6934e704e5ed5a92c19de3",
+  "sec_outcomes.csv": "02839e1e0ae07de2c31b5957c68aecff89ba5b77f9f29a5dc5ced2803dc36e63",
+  "trial.json": "0a7540ab6f93def91448930d30923340c3f8bb5250be241235b87488280b30a9"
+}

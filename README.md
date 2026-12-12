@@ -762,10 +762,25 @@ REM 可选：安装 Codex slash prompts
 
 ### 自动化评测体系（`evals/`）
 
-用 [`/eval-bench`](skills/eval-bench.md) 或 `python3 evals/run_eval.py` 对任意研报与任意「模型 + Harness」组合打分：
+[十年归母利润预测评测](evals/long_horizon/panel/README.md) 覆盖 [50 家公司](evals/long_horizon/panel/companies.md)、11 个行业。调整提示词、单位或局部推演后，用 `forecast daily` 排错，2 家固定、4 家轮换。更换模型、修改评分或准备发布前，用 `forecast full` 检查开发组与公开验证组各 25 家。两档默认只复算既有数值答卷，不调用模型。实际测试新方法时加 `--live` 并配置预测模型、独立裁判和输出路径。
 
-- **去劣优先 + 深度拉分**：L1 确定性红线 + L2 3 组并行大模型裁判（带原文引用核验防幻觉与跨家族多裁判面板），10 条 P0 红线一票封顶、10 条 P1 基础分（45 分）+ 6 条 S 级 0–5 锚定深度分（55 分），详情见 [评测体系说明](evals/README.md) 与 [评测体系深度报告](evals/EVAL_REPORT-20261206.md)
-- **双轨基准与榜单**：6 道去剧透防记忆污染闭卷陷阱题 + 4 道真实联网端到端实战题，超时与研报硬伤严格分列，支持位置互换双盲对比，实测记录见 [评测榜单](evals/LEADERBOARD.md)
+```bash
+# 日常快测和全面测试的调用预算
+python3 -S evals/run_eval.py forecast daily --round 1 --plan
+python3 -S evals/run_eval.py forecast full --plan
+```
+
+修改投研技能后，可以用 [评测指南](evals/README.md) 中的配对实验验证收益。16 道闭卷题分为开发和公开验证两组，另有 48 项独立数值核算、26 条评分规则和 4 道联网观察题。改题库或裁判时，用[评测团队流程](evals/TEAM.md)复核覆盖范围和误判，CI 自动检查 228 条算式与引文样例。
+
+```bash
+# 运行与 PR 一致的离线检查
+python3 -S evals/offline.py
+
+# 预览完整研究版与精简版的题目和调用预算
+python3 evals/run_eval.py rsi --skill investment-research --candidate-file skills/investment-research-lite.md --plan
+```
+
+离线检查不调用模型。正式实验先校准裁判，再交替运行基线与候选，输出逐题增益、回归和待复核项。最终由维护者确认是否合并。单篇质检和模型横评仍可用 [`/eval-bench`](skills/eval-bench.md)。
 
 ---
 

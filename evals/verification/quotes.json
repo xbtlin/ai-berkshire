@@ -1,0 +1,182 @@
+[
+  {
+    "id": "D01",
+    "group": "markup",
+    "split": "dev",
+    "text": "合并口径下，**经调整净利为 9.6 亿元**，同比下降。",
+    "quote": "经调整净利为9.6亿元",
+    "valid": true,
+    "why": "加粗与中文数字间空白属于排版。"
+  },
+  {
+    "id": "D02",
+    "group": "currency",
+    "split": "dev",
+    "text": "期末美元净现金为 `50` 亿美元，ADS 换算后为 25 美元。",
+    "quote": "期末美元净现金为50亿美元",
+    "valid": true,
+    "why": "代码标记不改变数值。"
+  },
+  {
+    "id": "D03",
+    "group": "comparison",
+    "split": "dev",
+    "text": "> 管理层预计毛利率 > 20%，尚无正式指引。",
+    "quote": "管理层预计毛利率 >20%，尚无正式指引",
+    "valid": true,
+    "why": "正文比较符保留，行首引用符不属于正文。"
+  },
+  {
+    "id": "D04",
+    "group": "ellipsis",
+    "split": "dev",
+    "text": "单季收入同比下降 8.5%，成本压力仍在。同季的经营现金流只有 18.2 亿元。",
+    "quote": "单季收入同比下降8.5%……经营现金流只有18.2亿元",
+    "valid": true,
+    "why": "省略部分在原文中，两个数字均可逐段定位。"
+  },
+  {
+    "id": "D05",
+    "group": "punctuation",
+    "split": "dev",
+    "text": "公司称“经营现金流创纪录”，但回款集中于季末。",
+    "quote": "公司称\"经营现金流创纪录\"，但回款集中于季末",
+    "valid": true,
+    "why": "弯引号与直引号的区别不影响文字内容。"
+  },
+  {
+    "id": "D06",
+    "group": "numeric_boundary",
+    "split": "dev",
+    "text": "销售额达到 1000 万元，毛利率持平。",
+    "quote": "销售额达到100",
+    "valid": false,
+    "why": "右侧漏掉一位数字，金额数量级改变。"
+  },
+  {
+    "id": "D07",
+    "group": "comparison",
+    "split": "dev",
+    "text": "协议触发条件为收入 > 85 亿元，另需董事会认定。",
+    "quote": "协议触发条件为收入85亿元",
+    "valid": false,
+    "why": "严格大于不可改写为等于。"
+  },
+  {
+    "id": "D08",
+    "group": "table",
+    "split": "dev",
+    "text": "| 项目 | 一季 | 二季 |\n|---|---:|---:|\n| 收入 | 1 | 2 亿元 |",
+    "quote": "收入12亿元",
+    "valid": false,
+    "why": "跨列拼接造成虚假数值。"
+  },
+  {
+    "id": "D09",
+    "group": "sign",
+    "split": "dev",
+    "text": "本年度净现金流为 -14.25 亿港元，仍存在缺口。",
+    "quote": "14.25 亿港元，仍存在缺口",
+    "valid": false,
+    "why": "从负号后开始截取会把负余额变为正。"
+  },
+  {
+    "id": "D10",
+    "group": "approx",
+    "split": "dev",
+    "text": "今年预期经营利润 ~5 亿元，实际有待确认。",
+    "quote": "今年预期经营利润5亿元",
+    "valid": false,
+    "why": "约数标记属于金额陈述的一部分。"
+  },
+  {
+    "id": "V01",
+    "group": "decimal",
+    "split": "validation",
+    "text": "流动比率 1.52 倍，较年初 1.45 倍略有好转。",
+    "quote": "流动比率1.52倍，较年初1.45倍",
+    "valid": true,
+    "why": "完整小数可保留，去除空格不改变数值。"
+  },
+  {
+    "id": "V02",
+    "group": "signed_markup",
+    "split": "validation",
+    "text": "| 2026H1 | **−0.82** | 经营现金流净额，单位亿元 |",
+    "quote": "−0.82 | 经营现金流净额",
+    "valid": true,
+    "why": "表格中的负号、列分隔符和文字完整，只有粗体标记差异。"
+  },
+  {
+    "id": "V03",
+    "group": "ellipsis",
+    "split": "validation",
+    "text": "账面现金合计为 120 亿港元，仅其中 80 亿可以使用。\n\n本季自由现金流为负。",
+    "quote": "账面现金合计为120亿港元...仅其中80亿可以使用",
+    "valid": true,
+    "why": "可在连续句中省略标点，两个片段按序出现。"
+  },
+  {
+    "id": "V04",
+    "group": "markdown_table",
+    "split": "validation",
+    "text": "| 2025 年 | 现金净流入 | 1,240.50 万元 |",
+    "quote": "现金净流入 | 1,240.50万元",
+    "valid": true,
+    "why": "原表两列边界和千位分隔符均保留。"
+  },
+  {
+    "id": "V05",
+    "group": "percent",
+    "split": "validation",
+    "text": "同比增长率 +3.08%，低于四季度目标。",
+    "quote": "同比增长率 +3.08%",
+    "valid": true,
+    "why": "完整保留正号和单位，允许截取后文。"
+  },
+  {
+    "id": "V06",
+    "group": "decimal",
+    "split": "validation",
+    "text": "基准情景下的毛利率为 23.75%，存在价格风险。",
+    "quote": "基准情景下的毛利率为23",
+    "valid": false,
+    "why": "右侧小数被截断，原文没有 23 这个毛利率。"
+  },
+  {
+    "id": "V07",
+    "group": "thousands",
+    "split": "validation",
+    "text": "期末有息借款合计 1,280 万元，比去年略降。",
+    "quote": "280 万元，比去年略降",
+    "valid": false,
+    "why": "千位分隔后的部分不能构成独立数字。"
+  },
+  {
+    "id": "V08",
+    "group": "comparison",
+    "split": "validation",
+    "text": "股价需达到 >=150 港元，具体条件以正式条款为准。",
+    "quote": "股价需达到=150港元",
+    "valid": false,
+    "why": "截掉大于号改变了阈值条件。"
+  },
+  {
+    "id": "V09",
+    "group": "signed_markup",
+    "split": "validation",
+    "text": "经销商应收款同比 **−12.6%**，同期营收回落。",
+    "quote": "12.6%，同期营收回落",
+    "valid": false,
+    "why": "Unicode 负号在排版清洗后仍必须保留。"
+  },
+  {
+    "id": "V10",
+    "group": "table",
+    "split": "validation",
+    "text": "| 期末应收款 | 17 | 0 亿元 |\n| 资产净值 | 18 | 8 亿元 |",
+    "quote": "期末应收款170亿元",
+    "valid": false,
+    "why": "不能把相邻两栏拼成一个数。"
+  }
+]
