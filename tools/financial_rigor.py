@@ -4,7 +4,7 @@
 Command-line tool for verifying financial data accuracy during investment research.
 Automatically called by Claude Code Skills at critical validation checkpoints.
 
-Zero external dependencies — uses only Python stdlib (decimal, json, math, argparse).
+Zero external dependencies — uses only the Python standard library.
 Requires Python >= 3.7.
 
 Usage (called automatically by Skills, no manual execution needed):
@@ -16,6 +16,7 @@ Usage (called automatically by Skills, no manual execution needed):
 """
 
 import argparse
+import ast
 import json
 import math
 import sys
@@ -309,29 +310,71 @@ def benford_check(values: list):
 def exact_calc(expr: str):
     """Evaluate a financial expression with exact decimal arithmetic.
 
-    Supports: +, -, *, /, (), numbers (including scientific notation).
+    Supports +, -, *, /, ** (including CAGR), parentheses and decimal
+    numbers in ordinary or scientific notation.
     """
     print("=" * 60)
     print("精确计算 (Exact Calculator)")
     print("=" * 60)
 
-    # Safe evaluation: only allow numbers and arithmetic
-    allowed = set("0123456789.+-*/() eE")
-    if not all(c in allowed for c in expr.replace(" ", "")):
-        print(f"  ❌ 不安全的表达式: {expr}")
-        return None
-
     try:
-        # Replace scientific notation for Decimal compatibility
-        result = eval(expr, {"__builtins__": {}}, {})
-        d_result = exact(result)
+        expr = expr.strip()
+        tree = ast.parse(expr, mode="eval")
+        d_result = _evaluate_decimal_ast(tree.body, expr)
+        if not d_result.is_finite():
+            raise ValueError("计算结果不是有限数")
+        display = fmt_number(d_result) if math.isfinite(float(d_result)) else str(d_result)
         print(f"  表达式: {expr}")
-        print(f"  结果:   {fmt_number(d_result)}")
+        print(f"  结果:   {display}")
         print(f"  精确值: {d_result}")
-        return float(d_result)
-    except Exception as e:
+        return d_result
+    except ZeroDivisionError:
+        print("  ❌ 计算错误: 除数为零")
+        return None
+    except (ArithmeticError, SyntaxError, ValueError, RecursionError) as e:
         print(f"  ❌ 计算错误: {e}")
         return None
+
+
+def _evaluate_decimal_ast(node: ast.AST, expr: str) -> Decimal:
+    """Evaluate a restricted arithmetic AST using Decimal throughout."""
+    if sys.version_info < (3, 8) and isinstance(node, ast.Num):
+        # 3.7 没有 get_source_segment，从原文取数字，避免经由 float 舍入。
+        import io
+        import tokenize
+        line = expr.splitlines()[node.lineno - 1][node.col_offset:]
+        tokens = tokenize.generate_tokens(io.StringIO(line).readline)
+        return Decimal(next(tokens).string)
+    if isinstance(node, ast.Constant) and type(node.value) in (int, float):
+        return Decimal(ast.get_source_segment(expr, node))
+
+    if isinstance(node, ast.UnaryOp) and isinstance(node.op, (ast.UAdd, ast.USub)):
+        value = _evaluate_decimal_ast(node.operand, expr)
+        return value if isinstance(node.op, ast.UAdd) else value.copy_negate()
+
+    if isinstance(node, ast.BinOp):
+        left = _evaluate_decimal_ast(node.left, expr)
+        right = _evaluate_decimal_ast(node.right, expr)
+        if isinstance(node.op, ast.Add):
+            return _CTX.add(left, right)
+        if isinstance(node.op, ast.Sub):
+            return _CTX.subtract(left, right)
+        if isinstance(node.op, ast.Mult):
+            return _CTX.multiply(left, right)
+        if isinstance(node.op, ast.Div):
+            if right == 0:
+                raise ZeroDivisionError
+            return _CTX.divide(left, right)
+        if isinstance(node.op, ast.Pow):
+            if right.copy_abs() > 10000:
+                raise ValueError("指数绝对值不能超过 10000")
+            if left == 0 and right < 0:
+                raise ZeroDivisionError
+            if left < 0 and right != right.to_integral_value():
+                raise ValueError("负数底数仅支持整数指数")
+            return _CTX.power(left, right)
+
+    raise ValueError("仅支持数字与 +、-、*、/、**、() 运算")
 
 
 # ---------------------------------------------------------------------------
@@ -458,7 +501,8 @@ Examples:
         values = json.loads(args.values)
         benford_check(values)
     elif args.command == "calc":
-        exact_calc(args.expr)
+        if exact_calc(args.expr) is None:
+            sys.exit(1)
     elif args.command == "three-scenario":
         three_scenario_valuation(
             args.price, args.eps, args.shares,
