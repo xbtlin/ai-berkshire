@@ -1,0 +1,405 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>腾讯还值多少？让微信的利润先付完算力账单 · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/146743c9d211.html" data-title="腾讯还值多少？让微信的利润先付完算力账单"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><aside class="memorial" id="buffett-memorial" aria-label="悼念沃伦·巴菲特" hidden><strong>悼念沃伦·巴菲特</strong><p>感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。</p><span>AI Berkshire 因你的理念而受益，谨致哀思与谢意。 · 悼念周：2026年12月2日至12月8日</span></aside><script>
+(function(){var n=document.getElementById('buffett-memorial');if(!n)return;
+var now=Date.now(),start=Date.parse('2026-12-02T00:00:00+08:00'),end=Date.parse('2026-12-09T00:00:00+08:00');
+if(now>=start&&now<end)n.hidden=false;else n.remove()})();
+</script><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/腾讯/index.html">腾讯</a></div><div class="layout"><div><h1>腾讯还值多少？让微信的利润先付完算力账单</h1><div class="meta"><a href="../companies/腾讯/index.html">腾讯</a> ｜ 2026-12-12 · 研究 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E8%85%BE%E8%AE%AF/%E8%85%BE%E8%AE%AF-investment-team-20261212.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">结论</a></li>
+<li><a href="#_2">四个视角的判断</a></li>
+<li><a href="#_3">谁愿意持续付钱</a></li>
+<li><a href="#_4">利润和现金的差距</a><ul>
+<li><a href="#_5">行情与口径</a></li>
+</ul>
+</li>
+<li><a href="#_6">对手会拿走哪部分利润</a></li>
+<li><a href="#_7">管理层、资本配置与十年风险</a></li>
+<li><a href="#_8">估值与反证</a><ul>
+<li><a href="#_9">现价要求的经营结果</a></li>
+</ul>
+</li>
+<li><a href="#_10">看多与看空的五组理由</a></li>
+<li><a href="#_11">巴菲特买入前十项检查</a></li>
+<li><a href="#_12">下一次决策</a><ul>
+<li><a href="#_13">最终判断</a></li>
+</ul>
+</li>
+<li><a href="#_14">复算记录</a></li>
+</ul>
+</div>
+</details><article><blockquote>
+<p><strong>腾讯 · 0700.HK</strong> ｜ 四视角投研 ｜ 资料截至 2026-12-12（北京时间）。交易价取 2026-12-11 当地收盘。</p>
+<p><a href="../r/f20947c00e67.html">返回十家公司横评</a> · <a href="../r/ae110bb8c263.html">回看上篇研究</a></p>
+</blockquote>
+<h2 id="_1">结论</h2>
+<p><strong>优先跟踪。</strong> 若现金回流得到验证，可进入分批买入的候选范围。微信的关系链仍在，股价留下了一定折价。若算力付款连续侵蚀回购与分红，这一折价会迅速消失。</p>
+<p>收盘 <strong>347.20</strong>，基准现值 <strong>451.98</strong>，退出市盈率减少两倍、期末股数再增一成后 <strong>363.40</strong>，单位为港元/股。</p>
+<p><strong>与前次研究相比。</strong> 上篇把注意力、算力与入口拆到 2036 年。这次把检验期缩到五年。最可能提前推翻旧判断的信号，是预付算力款消化后，实际资本付款和租赁支出仍居高不下。短剧、外部助手分流的是广告转化，未必先表现为微信月活下滑。</p>
+<h2 id="_2">四个视角的判断</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>参考框架</th>
+<th style="text-align: right;">五分制</th>
+<th>核心判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>商业模式与护城河</td>
+<td>段永平</td>
+<td style="text-align: right;">4.8</td>
+<td>微信关系链稳固，新增广告利润能否覆盖算力成本仍待验证。</td>
+</tr>
+<tr>
+<td>财务质量</td>
+<td>巴菲特</td>
+<td style="text-align: right;">3.5</td>
+<td>归母净利微增掩盖了经营利润下滑，算力预付和设备购置已把公司推入净负债状态。</td>
+</tr>
+<tr>
+<td>竞争地位</td>
+<td>芒格</td>
+<td style="text-align: right;">4.5</td>
+<td>自研游戏与微信成交环节仍能留住利润，红果争夺的是娱乐入口和广告预算。</td>
+</tr>
+<tr>
+<td>治理与风险承受力</td>
+<td>李录</td>
+<td style="text-align: right;">4</td>
+<td>回购注销已有记录，长期模型预算能否接受同等严格的回报检验仍待观察。</td>
+</tr>
+</tbody>
+</table></div>
+<p>四项等权 <strong>4.20 / 5</strong>。评分描述经营与证据质量，不能替代价格判断。各视角借鉴表中投资人的分析方法，判断均为本次研究所作。</p>
+<p><strong>信息丰富度 A 级。</strong> 公开材料充分，重点检查市场共识可能遗漏的反证。AI 研究仍有限制，无法从公开披露拆出每批服务器的利用率、真实经济寿命及广告增量归因。</p>
+<h2 id="_3">谁愿意持续付钱</h2>
+<p><strong>微信最难搬走的是一群人。</strong> 个人可以随时安装另一个应用，但要同时迁移家人、客户、工作群、服务通知和商户关系，协调成本很高。小程序和支付让商家从获客、下单到复购少走几步，商家越多，用户越愿意回到微信办事。这种网络效应在通讯和交易环节最强，在看短剧、问 AI 时弱得多。</p>
+<p><strong>不同业务的定价权来自不同地方。</strong> <a href="https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf">腾讯三季报</a>与<a href="https://www.beijing.gov.cn/fuwu/lqfw/gggs/202611/t20261119_4952165.html">北京商报报道</a>显示，2026 年第三季度增值服务、营销服务、金融科技及企业服务收入分别约 983 亿、430 亿、637 亿元。游戏靠内容更新和朋友组队维持付费，广告靠每元投放带来的成交争取预算，支付靠交易频次。云业务扩张还要持续采购设备，不能套用社交产品的成本结构。</p>
+<p><strong>广告增长给出了一半答案。</strong> 营销收入同比增长 19%，短剧和微信小店能在应用内完成转化，推荐改善有机会直接增收。但本土游戏收入增长 11% 的同时，国际游戏收入下降 9%，可见社交入口不能保证每款产品常青。若用户在外部助手完成选品，只回微信支付，腾讯可能守住交易次数，却失去利润更高的广告预算。</p>
+<h2 id="_4">利润和现金的差距</h2>
+<p>人民币亿元，按国际财务报告准则。年度取<a href="https://static.www.tencent.com/uploads/2025/04/08/1132b72b565389d1b913aea60a648d73.pdf">2024 年报</a>与<a href="https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf">2025 年报</a>，季度取<a href="https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf">2026 年第三季业绩</a>与<a href="https://static.www.tencent.com/uploads/2025/11/13/3ff004e913507e0309f3f62a553185b2.pdf#page=21">上年同期演示第 21 页</a>，单季经营现金流用<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800448.pdf#page=24">前三季现金流量表</a>减去<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500556.pdf#page=34">中期现金流量表</a>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期间</th>
+<th style="text-align: right;">收入</th>
+<th style="text-align: right;">经营利润</th>
+<th style="text-align: right;">归母净利</th>
+<th style="text-align: right;">经营现金流</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2023</td>
+<td style="text-align: right;">6,090.15</td>
+<td style="text-align: right;">1,600.74</td>
+<td style="text-align: right;">1,152.16</td>
+<td style="text-align: right;">2,219.62</td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align: right;">6,602.57</td>
+<td style="text-align: right;">2,080.99</td>
+<td style="text-align: right;">1,940.73</td>
+<td style="text-align: right;">2,585.21</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align: right;">7,517.66</td>
+<td style="text-align: right;">2,415.62</td>
+<td style="text-align: right;">2,248.42</td>
+<td style="text-align: right;">3,030.52</td>
+</tr>
+<tr>
+<td>2025 年第三季</td>
+<td style="text-align: right;">1,928.69</td>
+<td style="text-align: right;">635.54</td>
+<td style="text-align: right;">631.33</td>
+<td style="text-align: right;">853.12</td>
+</tr>
+<tr>
+<td>2026 年第三季</td>
+<td style="text-align: right;">2,073.36</td>
+<td style="text-align: right;">591.47</td>
+<td style="text-align: right;">636.12</td>
+<td style="text-align: right;">26.52</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>利润增量主要来自哪里？</strong> 收入同比增约 8%，毛利率 55.9%，经营利润率 28.5%。经营利润少了 44.07 亿，投资及其他收益净额却从 28.20 亿升至 100.57 亿，帮助抵消主业压力，归母净利最终增 0.8%。扣除新 AI 产品后，非国际准则经营利润约 833 亿，含新 AI 为 681 亿，差额约 152 亿。该差额只能衡量特定产品当期损益，不能替代全部 AI 投入。</p>
+<p><strong>三种算力数字需要分开。</strong> 第三季确认资本开支 814.33 亿，实际资本付款约 651 亿，另有算力预付影响经营现金流。<a href="https://www.tencent.com/wp-content/uploads/2026/11/C700_3Qresults.pdf#page=17">公司口径自由现金流</a>还要扣媒体内容与租赁付款，同比从约 585 亿转至负 691 亿。剔除预付后可回到正 169 亿，仍远低于去年同期。两种口径相差约 860 亿，只有未来采购付款随之减少或利用率显著提升，股东才真正受益。</p>
+<p><strong>现金流质量决定便宜程度。</strong> <a href="https://www.tencent.com/wp-content/uploads/2026/11/C700_3Qresults.pdf#page=24">前三季公告</a>显示经营净流入 1,567.13 亿，同比降 33.8%。季末总现金约 5,257 亿，按公司“现金、定存及其他减借款和票据”的口径，净负债 137.02 亿。一年前为净现金 1,024.22 亿。上市投资公允价值和非上市投资账面值不能按同一流动性折现，若用含投资收益的盈利估值，再全额加回持股价值还会重复计价。</p>
+<p><strong>校核。</strong> <a href="https://stockanalysis.com/quote/hkg/0700/financials/">第三方财务表</a>与公告的三年收入、归母净利及经营现金流相符，其标准化经营利润 2023 年、2025 年分别高 1.81% 和 1.68%，取公司口径。其净负债 738.22 亿也与公司定义差异显著，不混用。<a href="https://www.ithome.com/1/028/910.htm">IT 之家</a>核对季度收入及归母净利均一致。<a href="https://stockanalysis.com/quote/hkg/0700/financials/ratios/">同一数据商的比率</a>显示，滚动 ROE 和 ROA 各为 18.89%、10.68%，市盈率 11.58 倍低于 2024、2025 年末的 18.44、21.63 倍。历史倍数仅作参照，今天每元利润产生的现金明显减少。</p>
+<h3 id="_5">行情与口径</h3>
+<p>估值代入每股收益 25.62，每股净资产 133.28（人民币），复算区统一为交易币种。</p>
+<p><a href="https://stockanalysis.com/quote/hkg/0700/history/">12 月 11 日日线</a>收盘 <strong>347.20 港元/股</strong>。按 90.90558139 亿股计算，股权市值 31,562.42 亿港元。市盈率 11.61 倍，市净率 2.23 倍。</p>
+<p><a href="https://hk.finance.yahoo.com/quote/0700.HK/history/">雅虎香港</a>与 <a href="https://stockanalysis.com/quote/hkg/0700/">Stock Analysis</a> 均报收 347.20 港元。股本取<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401692.pdf#page=3">11 月股份变动月报</a> 9,090,558,139 股，经<a href="https://basic.10jqka.com.cn/72/00700/equity.html">同花顺</a>核对。复算贴合 <a href="https://stockinsky.com/stock/HK/00700">Stockinsky</a> 的 31,562.42 亿港元。Stock Analysis 以约 90 亿股列示约 3.12 万亿港元，较复算低约 1.15%，采用已发行股口径。</p>
+<p>2026 年 9 月止滚动稀释 EPS 和 9 月末归母权益按 11 月末股本计算的 BVPS，均为人民币。2026 年第三季营收的两处记录为 2073.36 与 2073.36 亿元，以首项为分母相差 0.000%。 <a href="https://www.chinamoney.com.cn/chinese/bkccpr/index.html?tab=2">中国外汇交易中心中间价</a>及<a href="https://news.smm.cn/news/2TULJYXXCZTHPE6I2IBATE6CMGXANRRJDUMPYUY">汇率公告</a>取 12 月 11 日 1 美元兑 6.7088 元、1 港元兑 0.85653 元人民币，预测期汇率固定。</p>
+<h2 id="_6">对手会拿走哪部分利润</h2>
+<p><strong>游戏增长里，产品结构比名次更值钱。</strong> <a href="https://www.cnfin.com/gs-lb/detail/20261020/4483870_1.html">游戏工委季度报告</a>显示，三季度国内游戏实际销售收入 925.22 亿元，同比增长 5.11%。腾讯本土游戏收入增长 11%，《三角洲行动》等产品贡献增长，自研游戏占比提高还带动增值服务毛利率上升（<a href="https://www.tencent.com/wp-content/uploads/2026/11/C700_3Qresults.pdf#page=6">腾讯季报</a>、<a href="https://www.thepaper.cn/newsDetail_forward_34510678">澎湃新闻</a>）。厂商会计收入与行业销售统计有确认时点等差异，不能相除得份额。</p>
+<p><strong>字节可以绕过社交关系赚钱。</strong> <a href="https://news.bjd.com.cn/2026/11/03/12016219.shtml">QuestMobile 秋季数据</a>显示，9 月红果免费短剧去重用户达 4.3 亿。即使聊天仍发生在微信，用户也可能在红果追剧、在抖音发现商品。字节争取的是内容分发和购买决策两笔收入，无须先做出另一个微信。腾讯的反制是让视频号和小程序里的广告更容易完成交易，商家能追踪效果才愿意持续加价。</p>
+<p><strong>反证从两处找。</strong> 若本土游戏连续两个季度跑输行业，同时增值服务毛利率回落，要排查网易等对手是否抢走了高付费玩家。若视频号时长仍增，营销收入却持续落后于同行，则应下调每分钟注意力可变现的金额。</p>
+<h2 id="_7">管理层、资本配置与十年风险</h2>
+<p><strong>马化腾同时掌舵董事会与经营团队。</strong> 这有利于把微信、游戏与云的资源放在一起调度，也使股东更依赖<a href="https://www.tencent.com/our-actions/governance/board-of-directors/">董事会</a>对大额投资的独立判断。<a href="https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf">三季报</a>确认当季回购股份随后注销。衡量股东回报应再扣除员工激励引起的新增股份，并检查每股自由现金流能否同步增长。</p>
+<p><strong>要把刘炽平团队的承诺拆开检验。</strong> 在<a href="https://www.stcn.com/article/detail/4342826.html">业绩会</a>上，管理层区分广告系统的短期回报和基础模型的长期投入，并预计基础设施复用、硬件降价与推理效率提升会在 2028 年缓解压力。硬件降价也可能加速现有设备过时。广告增量毛利能否覆盖新增折旧，云客户是否愿意持续付费，分别决定两笔投入的成败。</p>
+<p><strong>十年后微信可能仍很常用，却少收一笔钱。</strong> 若外部助手先决定品牌和商户，用户最后才回到微信确认付款，广告预算就可能跟着决策环节转移。反过来，若小微可在用户授权下完成从发现商品到售后的闭环，商家会更愿意留在微信经营。跟踪商家复投和自然成交比跟踪模型调用更有用，隐私授权将约束这种闭环能走多远。</p>
+<h2 id="_8">估值与反证</h2>
+<h3 id="_9">现价要求的经营结果</h3>
+<p>固定基准的收入、退出倍数、股本与股息，按年化 10% 的要求回报率倒推，<strong>2031 年要赚 2,546.99 亿元人民币，净利率要达到 21.22%</strong>。基准假设为 28%，相差 6.78 个百分点。这是让买入价成立的一组条件，无法凭股价唯一反推出市场预期。</p>
+<p>若长青游戏和广告支持收入达到 1.2 万亿元，服务器折旧和新产品亏损收敛后，28% 归母净利率略低于 2025 年。按 16 倍计，市场仍要求它保持平台式资本回报。若 AI 成为长期采购负担，取 21% 和 11 倍。期末 90 亿股只给极小净回购，每年股息假设 5 港元，持股收益已在利润内，投资组合不另加。</p>
+<p>表内收入及利润单位为亿元人民币，价格单位为港元/股。估计期末股本 90 亿股，每年末每股派息 5 港元。以下都是研究假设，三种情景没有赋予概率。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>五年后</th>
+<th style="text-align: right;">收入</th>
+<th style="text-align: right;">归母净利率</th>
+<th style="text-align: right;">归母净利</th>
+<th style="text-align: right;">期末市盈率</th>
+<th style="text-align: right;">期末价格</th>
+<th style="text-align: right;">今日折现值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>悲观</td>
+<td style="text-align: right;">9,100</td>
+<td style="text-align: right;">21%</td>
+<td style="text-align: right;">1,911.00</td>
+<td style="text-align: right;">11 倍</td>
+<td style="text-align: right;">272.69</td>
+<td style="text-align: right;"><strong>188.27</strong></td>
+</tr>
+<tr>
+<td>基准</td>
+<td style="text-align: right;">12,000</td>
+<td style="text-align: right;">28%</td>
+<td style="text-align: right;">3,360.00</td>
+<td style="text-align: right;">16 倍</td>
+<td style="text-align: right;">697.39</td>
+<td style="text-align: right;"><strong>451.98</strong></td>
+</tr>
+<tr>
+<td>乐观</td>
+<td style="text-align: right;">14,500</td>
+<td style="text-align: right;">31%</td>
+<td style="text-align: right;">4,495.00</td>
+<td style="text-align: right;">21 倍</td>
+<td style="text-align: right;">1,224.51</td>
+<td style="text-align: right;"><strong>779.28</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>期末价格按归母净利乘市盈率、除期末股本、再换成交易币种。折现值为期末价格除以 (1 + 10%) 的五次方，加五次期末股息现值合计 18.95。未单列富余现金或未并表持股，也未另加回购收益。基准安全边际按 1 减收盘价除以折现值计算，为 <strong>23.2%</strong>。负值表示报价高于模型。</p>
+<p><strong>反方检验。</strong> 若算力采购占用现金成为常态，即使第五年赚到 3,360 亿元，假设其中仅 75% 转为自由现金流，也只剩 2,520 亿元。若市场按这笔现金流给 16 倍估值，相当于 12 倍市盈率，含原定分红的每股现值降至 343.72 港元。预付款何时抵扣会改变这项压力测试的结论。</p>
+<p>在同一基准下，退出市盈率少给两倍，现值为 397.85。期末股数比假设多一成，现值为 412.61。两者同时发生则为 <strong>363.40 港元/股</strong>。这里保持每股股息不变，只对期末权益做稀释。若同时取消未来股息，叠加压力后的估值为 344.45 港元，略低于观察价。</p>
+<h2 id="_10">看多与看空的五组理由</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>支持</th>
+<th>反对</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>客户群、小程序和支付记录共同提高商家切换平台的成本。</td>
+<td>外部智能助手若接管购买决策，微信留住支付也可能丢掉获客预算。</td>
+</tr>
+<tr>
+<td>广告匹配改善可以通过现有交易场景直接变现。</td>
+<td>字节能在用户保留微信的同时拿走追剧、发现商品和首次下单的时间。</td>
+</tr>
+<tr>
+<td>自研长青游戏增加能减少外部分成，微信内可追踪的成交有助于留住广告主。</td>
+<td>若新游戏主要靠代理或高额买量，流水增长对利润的贡献会显著减弱。</td>
+</tr>
+<tr>
+<td>广告系统可先验证增量毛利，给长期模型投入提供较短周期的回报参照。</td>
+<td>芯片换代过快可能缩短设备经济寿命，管理层预期的成本缓解会推迟。</td>
+</tr>
+<tr>
+<td>预付算力若替代未来采购，付款高峰过后经营现金流可以快于净利润修复。</td>
+<td>若长期按高利用率安排服务器采购而需求不足，预付抵扣后仍需承担闲置和折旧。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_11">巴菲特买入前十项检查</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>买入前的问题</th>
+<th>结论</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>能否理解利润来源</td>
+<td>是</td>
+<td>通信连接交易和内容</td>
+</tr>
+<tr>
+<td>护城河能否延续</td>
+<td>是</td>
+<td>群体迁移成本高</td>
+</tr>
+<tr>
+<td>能否保持定价权</td>
+<td>有条件</td>
+<td>广告看转化</td>
+</tr>
+<tr>
+<td>利润能否变成现金</td>
+<td>否</td>
+<td>近期现金转化差</td>
+</tr>
+<tr>
+<td>偿债资源是否足够</td>
+<td>有条件</td>
+<td>已转为净负债</td>
+</tr>
+<tr>
+<td>盈利口径能否外推</td>
+<td>有条件</td>
+<td>需剔除投资波动</td>
+</tr>
+<tr>
+<td>再投资回报是否清楚</td>
+<td>待证</td>
+<td>算力回报未形成记录</td>
+</tr>
+<tr>
+<td>普通股东利益有保障吗</td>
+<td>有条件</td>
+<td>看净回购与股息</td>
+</tr>
+<tr>
+<td>基准折价至少两成吗</td>
+<td>是</td>
+<td>按当前价和基准现值为 23.2%</td>
+</tr>
+<tr>
+<td>双重压力下仍覆盖报价吗</td>
+<td>是</td>
+<td>压力现值 363.40，收盘 347.20</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_12">下一次决策</h2>
+<p><strong>优先跟踪，等现金验证。</strong> 微信关系链稳固，新增广告利润能否覆盖算力成本仍待验证。回购注销已有记录，长期模型预算能否接受同等严格的回报检验仍待观察。</p>
+<p>以基准现值打九折、八折和七折设置三个观察上限。折价是研究规则，价格和经营条件需同时满足。若下列反证出现，先重估再考虑行动。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>风险偏好</th>
+<th style="text-align: right;">进入复核区间（港元/股）</th>
+<th>还需看到的证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>较高</td>
+<td style="text-align: right;">≤ 406.78</td>
+<td>连续两个季度含预付的自由现金流为正</td>
+</tr>
+<tr>
+<td>中等</td>
+<td style="text-align: right;">≤ 361.58</td>
+<td>新 AI 产品对经营利润的拖累连续两季缩小</td>
+</tr>
+<tr>
+<td>较低</td>
+<td style="text-align: right;">≤ 316.38</td>
+<td>广告收入和毛利同步增长且净股数下降</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>下调判断的信号</strong></p>
+<ul>
+<li>预付减少但资本付款与租赁合计继续上升。</li>
+<li>小程序交易增长而广告变现持续减速。</li>
+<li>净负债扩大且分红或回购再收缩。</li>
+</ul>
+<h3 id="_13">最终判断</h3>
+<p>本轮愿意先研究腾讯，理由是通信、游戏和交易有各自的付费来源。真正的危险在于按轻资产平台估值，却让股东持续承担重资产回报。先把经营现金、设备付款、租赁和预付放在同一张表上，等两季结果再判断当前折价是否可用。</p>
+<h2 id="_14">复算记录</h2>
+<p>三情景工具从期末每股盈利倒算年增速再复核终值。输出中的目标股价为五年末未折现价格，涨跌幅不含股息。工具显示的增速取整。以下摘录自仓库的 <code>financial_rigor.py</code>。交叉验证工具显示相对中位数的偏差，正文用第一来源作分母。</p>
+<pre><code class="language-text">股价 (Price):       347.2 HKD
+总股本 (Shares):    9.09B
+计算市值:           3.16T HKD
+报告市值:           3.16T HKD
+偏差:               0.00%
+PE (TTM):  347.2 / 29.911386641 = 11.61x
+PB:        347.2 / 155.60459062 = 2.23x
+交叉验证: 2026 年第三季营收 (Cross-Validation)
+✅ 腾讯公告                : 2,073.36 亿元  (偏差 0.00%)
+✅ IT之家                : 2,073.36 亿元  (偏差 0.00%)
+当前EPS:  29.9113866414
+情景                年增速     目标PE      目标EPS       目标股价      涨跌幅
+乐观 (Bull)         14%      21x      58.31    1224.5  +252.7%
+中性 (Base)          8%      16x      43.59     697.4  +100.9%
+悲观 (Bear)         -4%      11x      24.79     272.7   -21.5%
+</code></pre>
+<p><a href="../r/f20947c00e67.html">回到横评与统一假设</a> · 本文供研究交流，不构成投资建议。</p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E8%85%BE%E8%AE%AF%E8%BF%98%E5%80%BC%E5%A4%9A%E5%B0%91%EF%BC%9F%E8%AE%A9%E5%BE%AE%E4%BF%A1%E7%9A%84%E5%88%A9%E6%B6%A6%E5%85%88%E4%BB%98%E5%AE%8C%E7%AE%97%E5%8A%9B%E8%B4%A6%E5%8D%95&amp;ticker=%E8%85%BE%E8%AE%AF&amp;source=reports%2F%E8%85%BE%E8%AE%AF%2F%E8%85%BE%E8%AE%AF-investment-team-20261212.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2F146743c9d211.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/fe1678c4581d.html">AI 会设计好游戏之后，腾讯的游戏护城河会变宽还是变窄？</a><div class="meta">2026-12-12 · 深度系列</div></li><li><a href="../r/ae110bb8c263.html">腾讯十年后：注意力只多两成，算力开支决定自由现金流</a><div class="meta">2026-12-04 · 研究</div></li><li><a href="../r/e12a2e74426a.html">腾讯控股（0700.HK）费雪寻找普通股15条原则深度研究</a><div class="meta">2026-12-02 · 研究</div></li><li><a href="../r/139a7daed2c4.html">腾讯三季报：AI投入正在改写股东回报</a><div class="meta">2026-11-18 · 公众号</div></li><li><a href="../r/ed6f2a9160fa.html">腾讯控股（0700.HK）2026Q3 财报研究报告</a><div class="meta">2026-11-18 · 财报</div></li><li><a href="../r/00a04c13ec9a.html">腾讯控股（00700.HK）投资研究报告</a><div class="meta">2026-10-27 · 研究</div></li><li><a href="../r/a53f610ec809.html">腾讯控股（0700.HK）研究报告</a><div class="meta">2026-10-20 · 研究</div></li><li><a href="../r/2652e82726f6.html">腾讯控股（0700.HK）投资研究报告</a><div class="meta">2026-10-02 · 研究</div></li><li><a href="../r/92482cf26772.html">腾讯（0700.HK）研究报告</a><div class="meta">2026-10-02 · 研究</div></li><li><a href="../r/5e62bf980379.html">腾讯：AI如何影响未来三年利润，2036年能赚多少钱？</a><div class="meta">2026-09-24 · 研究</div></li><li><a href="../r/2aa1ed0db663.html">08｜腾讯值多少，取决于你愿意为哪一条现金路径付钱</a><div class="meta">2026-09-06 · 深度系列</div></li><li><a href="../r/0614b9b3b761.html">07｜买腾讯，也是在判断谁有权决定下一笔钱的去向</a><div class="meta">2026-09-06 · 深度系列</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">结论</a></li>
+<li><a href="#_2">四个视角的判断</a></li>
+<li><a href="#_3">谁愿意持续付钱</a></li>
+<li><a href="#_4">利润和现金的差距</a><ul>
+<li><a href="#_5">行情与口径</a></li>
+</ul>
+</li>
+<li><a href="#_6">对手会拿走哪部分利润</a></li>
+<li><a href="#_7">管理层、资本配置与十年风险</a></li>
+<li><a href="#_8">估值与反证</a><ul>
+<li><a href="#_9">现价要求的经营结果</a></li>
+</ul>
+</li>
+<li><a href="#_10">看多与看空的五组理由</a></li>
+<li><a href="#_11">巴菲特买入前十项检查</a></li>
+<li><a href="#_12">下一次决策</a><ul>
+<li><a href="#_13">最终判断</a></li>
+</ul>
+</li>
+<li><a href="#_14">复算记录</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-12 15:47 UTC</footer></body></html>

@@ -1,0 +1,404 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>英伟达补交季报之后，谁在为下一批 GPU 付款？ · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/c73cc82159d7.html" data-title="英伟达补交季报之后，谁在为下一批 GPU 付款？"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><aside class="memorial" id="buffett-memorial" aria-label="悼念沃伦·巴菲特" hidden><strong>悼念沃伦·巴菲特</strong><p>感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。</p><span>AI Berkshire 因你的理念而受益，谨致哀思与谢意。 · 悼念周：2026年12月2日至12月8日</span></aside><script>
+(function(){var n=document.getElementById('buffett-memorial');if(!n)return;
+var now=Date.now(),start=Date.parse('2026-12-02T00:00:00+08:00'),end=Date.parse('2026-12-09T00:00:00+08:00');
+if(now>=start&&now<end)n.hidden=false;else n.remove()})();
+</script><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/英伟达/index.html">英伟达</a></div><div class="layout"><div><h1>英伟达补交季报之后，谁在为下一批 GPU 付款？</h1><div class="meta"><a href="../companies/英伟达/index.html">英伟达</a> ｜ 2026-12-12 · 研究 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E8%8B%B1%E4%BC%9F%E8%BE%BE/%E8%8B%B1%E4%BC%9F%E8%BE%BE-investment-team-20261212.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">结论</a></li>
+<li><a href="#_2">四个视角的判断</a></li>
+<li><a href="#_3">谁愿意持续付钱</a></li>
+<li><a href="#_4">利润和现金的差距</a><ul>
+<li><a href="#_5">行情与口径</a></li>
+</ul>
+</li>
+<li><a href="#_6">对手会拿走哪部分利润</a></li>
+<li><a href="#_7">管理层、资本配置与十年风险</a></li>
+<li><a href="#_8">估值与反证</a><ul>
+<li><a href="#_9">现价要求的经营结果</a></li>
+</ul>
+</li>
+<li><a href="#_10">看多与看空的五组理由</a></li>
+<li><a href="#_11">巴菲特买入前十项检查</a></li>
+<li><a href="#_12">下一次决策</a><ul>
+<li><a href="#_13">最终判断</a></li>
+</ul>
+</li>
+<li><a href="#_14">复算记录</a></li>
+</ul>
+</div>
+</details><article><blockquote>
+<p><strong>英伟达 · NVDA</strong> ｜ 四视角投研 ｜ 资料截至 2026-12-12（北京时间）。交易价取 2026-12-11 当地收盘。</p>
+<p><a href="../r/f20947c00e67.html">返回十家公司横评</a> · <a href="../r/f2e6b3ed6941.html">回看上篇研究</a></p>
+</blockquote>
+<h2 id="_1">结论</h2>
+<p><strong>跟踪整改与回款。</strong> 平台优势仍强，当前市盈率也明显回落，但估值依赖客户能自行支付下一轮设备款。若供应商长期承担客户融资，股东能分得的现金会显著低于账面盈利。</p>
+<p>收盘 <strong>127.53</strong>，基准现值 <strong>129.16</strong>，退出市盈率减少两倍、期末股数再增一成后 <strong>105.73</strong>，单位为美元/股。</p>
+<p><strong>与前次研究相比。</strong> 十一月旧稿等待补报，十二月初的费雪分析已更新复任。12 月 9 日提交的 10-Q 把问题推进到下一步。先分清重大内控缺陷与已发现的财务错报，再核对股权投资、担保和应收是否在同一批客户集中。</p>
+<h2 id="_2">四个视角的判断</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>参考框架</th>
+<th style="text-align: right;">五分制</th>
+<th>核心判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>商业模式与护城河</td>
+<td>段永平</td>
+<td style="text-align: right;">4.7</td>
+<td>英伟达能缩短整套系统上线时间，规模最大的客户也最有能力自行替代。</td>
+</tr>
+<tr>
+<td>财务质量</td>
+<td>巴菲特</td>
+<td style="text-align: right;">4</td>
+<td>经营杠杆强劲，股权收益与客户生态投资拉大了利润和可分配现金之间的差额。</td>
+</tr>
+<tr>
+<td>竞争地位</td>
+<td>芒格</td>
+<td style="text-align: right;">4.5</td>
+<td>AWS 同时上线 Rubin 和试验自研推理系统，英伟达能赢下扩容，却未必拿走全部增量。</td>
+</tr>
+<tr>
+<td>治理与风险承受力</td>
+<td>李录</td>
+<td style="text-align: right;">2.5</td>
+<td>创始人已复任，董事会仍须证明坏消息能及时送达审计委员会。</td>
+</tr>
+</tbody>
+</table></div>
+<p>四项等权 <strong>3.92 / 5</strong>。评分描述经营与证据质量，不能替代价格判断。各视角借鉴表中投资人的分析方法，判断均为本次研究所作。</p>
+<p><strong>信息丰富度 A 级。</strong> 公开材料充分，重点检查市场共识可能遗漏的反证。AI 研究仍有限制，不能按单个客户配对股权投资、应收和最终租用需求，也无法提前判断独立调查结论。</p>
+<h2 id="_3">谁愿意持续付钱</h2>
+<p><strong>客户买的是算力按时上线。</strong> 对训练团队而言，服务器在机房里等待调试的每一天都要花钱。英伟达同时提供处理器、互连网络、软件库与调试工具，能降低不同部件协作失败的概率。<a href="https://docs.nvidia.com/cuda/cuda-programming-guide/">CUDA 开发文档</a>展示了软件与硬件的结合深度。工程师越熟悉这套环境，企业越倾向采购兼容设备，开发者也越有动力优先适配。重写算子、重新验证精度和培训团队都需要成本。</p>
+<p><strong>客户结构既支撑规模，也限制议价能力。</strong> <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">12 月 9 日提交的季报</a>与<a href="https://www.nbd.com.cn/articles/2026-12-10/4674251.html">每日经济新闻</a>显示，截至 2026 年 10 月 25 日的季度，数据中心收入 1,076.10 亿美元，其中超大规模云客户贡献 601.36 亿美元，AI 云、工业与企业贡献 474.74 亿美元。前者有能力分摊自研芯片成本，后者更看重尽快获得可用系统。</p>
+<p><strong>替代者只需拿走部分任务。</strong> 如果模型变化频繁，通用平台可以减少改造和闲置。若推理任务逐渐固定，专用芯片即使无法覆盖全部软件库，也能接走高频工作。英伟达还披露了对部分客户的融资支持和云服务承诺。判断定价权时，应把客户独立支付能力、设备利用率和下一代产品无额外支持的续购情况放在一起看。</p>
+<h2 id="_4">利润和现金的差距</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>财期（百万美元，GAAP）</th>
+<th style="text-align: right;">收入</th>
+<th style="text-align: right;">营业利润</th>
+<th style="text-align: right;">净利润</th>
+<th style="text-align: right;">营业利润率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FY2024</td>
+<td style="text-align: right;">60,922</td>
+<td style="text-align: right;">32,972</td>
+<td style="text-align: right;">29,760</td>
+<td style="text-align: right;">54.12%</td>
+</tr>
+<tr>
+<td>FY2025</td>
+<td style="text-align: right;">130,497</td>
+<td style="text-align: right;">81,453</td>
+<td style="text-align: right;">72,880</td>
+<td style="text-align: right;">62.42%</td>
+</tr>
+<tr>
+<td>FY2026</td>
+<td style="text-align: right;">215,938</td>
+<td style="text-align: right;">130,387</td>
+<td style="text-align: right;">120,067</td>
+<td style="text-align: right;">60.38%</td>
+</tr>
+<tr>
+<td>FY2026 第三季</td>
+<td style="text-align: right;">57,006</td>
+<td style="text-align: right;">36,010</td>
+<td style="text-align: right;">31,910</td>
+<td style="text-align: right;">63.17%</td>
+</tr>
+<tr>
+<td>FY2027 第三季</td>
+<td style="text-align: right;">115,844</td>
+<td style="text-align: right;">77,520</td>
+<td style="text-align: right;">65,287</td>
+<td style="text-align: right;">66.92%</td>
+</tr>
+</tbody>
+</table></div>
+<p>财年以结束年份命名，FY2026 截至 2026 年 1 月 25 日。三年数据核自 <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000038/a2026-annualxreportxwebxfi.pdf#page=139">SEC 年报第 51 页</a>与 <a href="https://stockanalysis.com/stocks/nvda/financials/">S&amp;P Global 年度序列</a>，<a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx">公司季报</a>与<a href="https://stockanalysis.com/stocks/nvda/financials/income-statement/?p=quarterly">分季表</a>的本季三项金额一致。10 月 25 日止当季收入、营业利润、净利润同比分别增长 103%、115%、105%，毛利率 74.8%。数据中心放量的同时，费用增长跟不上毛利增长，仍有经营杠杆。</p>
+<p><strong>盈利有多少能变成现金？</strong> 本财年前九个月净利润 1,832.97 亿美元，经营现金流 1,226.75 亿。按公司定义再扣购置设备及无形资产 88.56 亿、相关本金 1.47 亿，自由现金流为 1,136.72 亿，约为利润的 62%。同期税前股权证券净收益 254.74 亿，应收账款从年初 384.66 亿升至 810.33 亿，二者从不同方向解释了差距。避免把证券浮盈当成芯片业务常态利润。</p>
+<p><strong>额外的资本需求。</strong> 同期买入减卖出股权证券净花费 486.07 亿美元。若持续投资是维系需求的必要条件，扣掉这笔净额后只剩 650.65 亿。若纯属可选投资，这样扣减会低估价值。两种口径的差额值得跟踪。季末现金及可交易债券合计 535.12 亿，长期债务 323.71 亿，总负债占总资产 28.35%。还应单独审查对客户的担保和采购承诺，表内杠杆解释不了全部风险。<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">10-Q 现金流量表、附注及第四项</a>披露内控重大缺陷，公司称尚未因此发现已披露报表错报。此前关于内控有效性的结论已不能依赖。</p>
+<p><a href="https://stockanalysis.com/stocks/nvda/financials/ratios/">同口径估值序列</a>显示，滚动 ROE 117.36%、ROA 84.85%（数据库定义），滚动市盈率从 FY2026 末 37.98 倍降到 13.70 倍，市值相对自由现金流仍有 20.63 倍。后者采用数据商的滚动现金流定义，与上文公司九个月口径分开使用。投资者应先检验正常化现金利润能否守住，再判断倍数收缩给了多少保护。</p>
+<h3 id="_5">行情与口径</h3>
+<p>估值代入每股收益 9.31，每股净资产 11.08（美元），复算区统一为交易币种。</p>
+<p><a href="https://stockanalysis.com/stocks/nvda/history/">12 月 11 日日线</a>收盘 <strong>127.53 美元/股</strong>。按 240 亿股计算，股权市值 30,607.20 亿美元。市盈率 13.70 倍，市净率 11.51 倍。</p>
+<p><a href="https://finance.yahoo.com/quote/NVDA/history/">Yahoo 历史收盘</a>与 <a href="https://stockanalysis.com/stocks/nvda/financials/ratios/">Stock Analysis</a>均报 127.53 美元。后者市值 30,687.54 亿美元，采用约 240.6 亿股。本文取 <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">10-Q 封面</a>截至 12 月 7 日披露的约 240 亿股，股数精度及日期产生约 0.26% 的差额。</p>
+<p>2026-10-25 止四季摊薄 EPS 合计，BVPS 用该日权益 2,666.66 亿美元除以 240.63 亿在外股。FY2027 第三季收入的两处记录为 115844 与 115844 百万美元，以首项为分母相差 0.000%。</p>
+<h2 id="_6">对手会拿走哪部分利润</h2>
+<p><strong>先看付款方。</strong> <a href="https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion">Synergy Research</a>估计，2026 年三季度全球云基础设施服务支出约 1,680 亿美元，同比增长 55%，亚马逊、微软、谷歌的份额分别为 26%、19%、16%。这是云客户支付的服务费，涵盖传统业务，不能与英伟达数据中心硬件销售额相除来估算芯片份额。</p>
+<p><strong>亚马逊在同一场大会上展示了两条路线。</strong> <a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx">英伟达已开始交付 Rubin</a>，<a href="https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/">AWS 于 12 月 1 日正式提供相应实例</a>，同时<a href="https://aws.amazon.com/jp/blogs/news/aws-weekly-20261130-1/">小范围试用 Trainium3SR</a>，把读取提示词和逐个生成词元交给不同芯片。云厂商有动力用通用 GPU 争取新客户，再把可预测的高频推理迁到自研硬件，留下更多租金收益。预览不代表规模替代已发生。</p>
+<p><strong>另一条压力来自第二供应商。</strong> <a href="https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000188/q32026991.htm">AMD 三季报</a>给出四季度扩大 Helios 生产的计划。即使客户只转移部分订单，也可能获得更好的采购条件。下一轮看同类模型、相同延迟要求下每美元能完成的任务量，并跟踪云端实际租价和可用率。若租金下降且设备长期闲置，硬件厂商的毛利率可能滞后反映压力。</p>
+<h2 id="_7">管理层、资本配置与十年风险</h2>
+<p><strong>接班风险已变，内控风险仍在。</strong> 董事会在 <a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/default.aspx">11 月 12 日</a>宣布黄仁勋辞任，财务负责人 Colette Kress 临时接任。董事会又在 <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm">11 月 23 日</a>一致决定恢复黄仁勋的总裁、CEO 和董事职务，Harvey Jones 继续任董事长。产品决策恢复连续性，独立调查仍要走完。</p>
+<p><strong>董事会能否约束创始人？</strong> <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">12 月 9 日补交的季报，第 4 项</a>披露，利益冲突申报与举报升级程序存在重大内控缺陷，公司同时说明未因此发现历史或当季合并报表错报。<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm">薪酬委员会</a>削减 CEO 薪酬、给其他高管留任奖励，能缓解人员流失，却无法证明报告机制有效。要看独立调查结论及后续审计意见。</p>
+<p><strong>股东最难定价的是承诺。</strong> 公司一面<a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx">回购分红</a>，一面锁定上游产能、为部分云客户提供融资支持。季报附注 10 说明部分承诺仍有生效条件，不能全部当作现时负债。未来十年若云厂自研芯片替代推理需求，或出口限制切断转售市场，存货减值与客户信用损失可能同时出现。若客户能自行融资、外部用户消化算力且应收周转稳定，这条损失链就会减弱。</p>
+<h2 id="_8">估值与反证</h2>
+<h3 id="_9">现价要求的经营结果</h3>
+<p>固定基准的收入、退出倍数、股本与股息，按年化 12% 的要求回报率倒推，<strong>2031 年要赚 2,758.72 亿美元，净利率要达到 42.44%</strong>。基准假设为 43%，相差 0.56 个百分点。这是让买入价成立的一组条件，无法凭股价唯一反推出市场预期。</p>
+<p>基准以 6,500 亿美元收入、43% 净利率、19 倍估值，允许利润率从高点回落，仍要求推理需求接替训练，且客户能支付整套系统的溢价。下行时收入收缩、库存承压、自研芯片压价同时出现。期末按 240 亿股、年股息 1 美元测算。未把未实现股权收益或战略投资组合另加到价值中。</p>
+<p>表内收入及利润单位为亿美元，价格单位为美元/股。估计期末股本 240 亿股，每年末每股派息 1 美元。以下都是研究假设，三种情景没有赋予概率。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>五年后</th>
+<th style="text-align: right;">收入</th>
+<th style="text-align: right;">归母净利率</th>
+<th style="text-align: right;">归母净利</th>
+<th style="text-align: right;">期末市盈率</th>
+<th style="text-align: right;">期末价格</th>
+<th style="text-align: right;">今日折现值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>悲观</td>
+<td style="text-align: right;">3,600</td>
+<td style="text-align: right;">30%</td>
+<td style="text-align: right;">1,080.00</td>
+<td style="text-align: right;">11 倍</td>
+<td style="text-align: right;">49.50</td>
+<td style="text-align: right;"><strong>31.69</strong></td>
+</tr>
+<tr>
+<td>基准</td>
+<td style="text-align: right;">6,500</td>
+<td style="text-align: right;">43%</td>
+<td style="text-align: right;">2,795.00</td>
+<td style="text-align: right;">19 倍</td>
+<td style="text-align: right;">221.27</td>
+<td style="text-align: right;"><strong>129.16</strong></td>
+</tr>
+<tr>
+<td>乐观</td>
+<td style="text-align: right;">9,500</td>
+<td style="text-align: right;">51%</td>
+<td style="text-align: right;">4,845.00</td>
+<td style="text-align: right;">24 倍</td>
+<td style="text-align: right;">484.50</td>
+<td style="text-align: right;"><strong>278.52</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>期末价格按归母净利乘市盈率、除期末股本、再换成交易币种。折现值为期末价格除以 (1 + 12%) 的五次方，加五次期末股息现值合计 3.60。未单列富余现金或未并表持股，也未另加回购收益。基准安全边际按 1 减收盘价除以折现值计算，为 <strong>1.3%</strong>。负值表示报价高于模型。</p>
+<p><strong>反方检验。</strong> 即使第五年收入达到 6,500 亿美元、净利率守住 43%，若自由现金流占净利润的比例仍与本财年前九个月相同，2,795 亿美元净利润只能产生约 1,733 亿美元自由现金流。19 倍市盈率就相当于约 30.6 倍自由现金流。要支撑这一价格，应收账款回收必须跟上出货。</p>
+<p>在同一基准下，退出市盈率少给两倍，现值为 115.94。期末股数比假设多一成，现值为 117.75。两者同时发生则为 <strong>105.73 美元/股</strong>。这里保持每股股息不变，只对期末权益做稀释。</p>
+<h2 id="_10">看多与看空的五组理由</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>支持</th>
+<th>反对</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>软件库和整机协同能节省训练团队的调试时间，降低大规模部署风险。</td>
+<td>云厂商只需把稳定的大规模推理迁到自研芯片，就可能压低通用系统的采购溢价。</td>
+</tr>
+<tr>
+<td>成熟开发环境让缺少自研芯片能力的企业能更快部署新模型。</td>
+<td>云厂商可把稳定的推理请求留给自研芯片，让通用 GPU 承担更波动的负载。</td>
+</tr>
+<tr>
+<td>Rubin 从厂商出货走到云客户可以直接租用，缩短了验证新一代平台实际需求的时间。</td>
+<td>AMD 即使只取得部分机架订单，也能为客户提供采购议价筹码。</td>
+</tr>
+<tr>
+<td>复任保留了产品路线连续性，独立董事仍有机会修复利益冲突报告程序。</td>
+<td>高管违规申报与内部举报升级失效，可能令风险晚于交易发生才被股东发现。</td>
+</tr>
+<tr>
+<td>若生态投资并非客户购买设备的前提，压低当前现金流的股权投入可以收缩。</td>
+<td>云客户融资支持叠加预购产能，需求降温时可能同时伤及资产与毛利。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_11">巴菲特买入前十项检查</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>买入前的问题</th>
+<th>结论</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>能否理解利润来源</td>
+<td>是</td>
+<td>硬件加软件平台</td>
+</tr>
+<tr>
+<td>护城河能否延续</td>
+<td>是</td>
+<td>工具和互联形成迁移成本</td>
+</tr>
+<tr>
+<td>能否保持定价权</td>
+<td>有条件</td>
+<td>大客户可部分自研</td>
+</tr>
+<tr>
+<td>利润能否变成现金</td>
+<td>有条件</td>
+<td>扣股权投资后明显变弱</td>
+</tr>
+<tr>
+<td>偿债资源是否足够</td>
+<td>是</td>
+<td>表内流动性充足</td>
+</tr>
+<tr>
+<td>盈利口径能否外推</td>
+<td>有条件</td>
+<td>证券收益与内控干扰</td>
+</tr>
+<tr>
+<td>再投资回报是否清楚</td>
+<td>待证</td>
+<td>客户融资的回报</td>
+</tr>
+<tr>
+<td>普通股东利益有保障吗</td>
+<td>待证</td>
+<td>等独立调查及整改</td>
+</tr>
+<tr>
+<td>基准折价至少两成吗</td>
+<td>否</td>
+<td>按当前价和基准现值为 1.3%</td>
+</tr>
+<tr>
+<td>双重压力下仍覆盖报价吗</td>
+<td>否</td>
+<td>压力现值 105.73，收盘 127.53</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_12">下一次决策</h2>
+<p><strong>跟踪整改与回款。</strong> 英伟达能缩短整套系统上线时间，规模最大的客户也最有能力自行替代。创始人已复任，董事会仍须证明坏消息能及时送达审计委员会。</p>
+<p>以基准现值打九折、八折和七折设置三个观察上限。折价是研究规则，价格和经营条件需同时满足。若下列反证出现，先重估再考虑行动。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>风险偏好</th>
+<th style="text-align: right;">进入复核区间（美元/股）</th>
+<th>还需看到的证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>较高</td>
+<td style="text-align: right;">≤ 116.24</td>
+<td>独立调查有结论并披露整改测试结果</td>
+</tr>
+<tr>
+<td>中等</td>
+<td style="text-align: right;">≤ 103.33</td>
+<td>应收增速连续两季低于收入</td>
+</tr>
+<tr>
+<td>较低</td>
+<td style="text-align: right;">≤ 90.41</td>
+<td>股权投入下降同时云端设备利用率仍强</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>下调判断的信号</strong></p>
+<ul>
+<li>审计范围扩大或需重述。</li>
+<li>客户延付同时融资担保增加。</li>
+<li>云厂自研推理芯片放量后整机毛利率下行。</li>
+</ul>
+<h3 id="_13">最终判断</h3>
+<p>季报补交后，等待文件本身已没有信息价值。下一步要沿着现金走一圈，看云客户有没有外部需求、谁提供融资、应收何时收回。若这条链独立运转，当前倍数可能低估平台。若设备销售越来越依赖供应商出钱，低倍数有充分理由。</p>
+<h2 id="_14">复算记录</h2>
+<p>三情景工具从期末每股盈利倒算年增速再复核终值。输出中的目标股价为五年末未折现价格，涨跌幅不含股息。工具显示的增速取整。以下摘录自仓库的 <code>financial_rigor.py</code>。交叉验证工具显示相对中位数的偏差，正文用第一来源作分母。</p>
+<pre><code class="language-text">股价 (Price):       127.53 USD
+总股本 (Shares):    24.00B
+计算市值:           3.06T USD
+报告市值:           3.07T USD
+偏差:               0.26%
+PE (TTM):  127.53 / 9.31 = 13.70x
+PB:        127.53 / 11.08 = 11.51x
+交叉验证: FY2027 第三季收入 (Cross-Validation)
+✅ 英伟达                 : 115,844.00 百万美元  (偏差 0.00%)
+✅ Stock Analysis      : 115,844.00 百万美元  (偏差 0.00%)
+当前EPS:  9.31
+情景                年增速     目标PE      目标EPS       目标股价      涨跌幅
+乐观 (Bull)         17%      24x      20.19     484.5  +279.9%
+中性 (Base)          5%      19x      11.65     221.3   +73.5%
+悲观 (Bear)        -14%      11x       4.50      49.5   -61.2%
+</code></pre>
+<p><a href="../r/f20947c00e67.html">回到横评与统一假设</a> · 本文供研究交流，不构成投资建议。</p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%A1%A5%E4%BA%A4%E5%AD%A3%E6%8A%A5%E4%B9%8B%E5%90%8E%EF%BC%8C%E8%B0%81%E5%9C%A8%E4%B8%BA%E4%B8%8B%E4%B8%80%E6%89%B9%20GPU%20%E4%BB%98%E6%AC%BE%EF%BC%9F&amp;ticker=%E8%8B%B1%E4%BC%9F%E8%BE%BE&amp;source=reports%2F%E8%8B%B1%E4%BC%9F%E8%BE%BE%2F%E8%8B%B1%E4%BC%9F%E8%BE%BE-investment-team-20261212.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2Fc73cc82159d7.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/f2e6b3ed6941.html">英伟达（NVDA）费雪寻找普通股15条原则深度分析</a><div class="meta">2026-12-03 · 研究</div></li><li><a href="../r/eb82c0af7db0.html">英伟达投资研究：利润在顶点，创始人离场，账本还没交</a><div class="meta">2026-11-22 · 研究</div></li><li><a href="../r/30de021c572d.html">巴菲特买入前 Checklist：英伟达（NVDA）</a><div class="meta">2026-11-21 · 研究</div></li><li><a href="../r/217ca3de74b3.html">英伟达十年后最差情景：路径、利润与检验指标</a><div class="meta">2026-11-21 · 研究</div></li><li><a href="../r/c0bbc62025d3.html">英伟达：黄仁勋事件、换帅风险与买入价格</a><div class="meta">2026-11-12 · 研究</div></li><li><a href="../r/5f2ae49af9a0.html">英伟达（NVDA）独立投资研究：英伟达仍拥有最强的AI计算系统优势之一，但不能再按完全不承担客户资本风险的供应商估值</a><div class="meta">2026-10-19 · 研究</div></li><li><a href="../r/ca12b2c8a684.html">英伟达（NVIDIA / NASDAQ: NVDA）独立投资研究报告</a><div class="meta">2026-10-19 · 研究</div></li><li><a href="../r/c01444c73652.html">英伟达（NVDA）商业模式与十年利润研究</a><div class="meta">2026-09-07 · 研究</div></li><li><a href="../r/916420ef6d36.html">英伟达这个季度扩张的资产，86.8% 没花在自己身上</a><div class="meta">2026-08-28 · 公众号</div></li><li><a href="../r/fc0dae7fdd42.html">英伟达 FY2027 Q2 三大报表解析：从 SEC 原件到逐项含义</a><div class="meta">2026-08-28 · 财报</div></li><li><a href="../r/40df7ec6911f.html">多少钱值得买，什么信号必须卖</a><div class="meta">2026-08-01 · 深度系列</div></li><li><a href="../r/ed43f9473e6b.html">财报与掌舵人——数字的成色和唯一的钥匙</a><div class="meta">2026-08-01 · 财报</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">结论</a></li>
+<li><a href="#_2">四个视角的判断</a></li>
+<li><a href="#_3">谁愿意持续付钱</a></li>
+<li><a href="#_4">利润和现金的差距</a><ul>
+<li><a href="#_5">行情与口径</a></li>
+</ul>
+</li>
+<li><a href="#_6">对手会拿走哪部分利润</a></li>
+<li><a href="#_7">管理层、资本配置与十年风险</a></li>
+<li><a href="#_8">估值与反证</a><ul>
+<li><a href="#_9">现价要求的经营结果</a></li>
+</ul>
+</li>
+<li><a href="#_10">看多与看空的五组理由</a></li>
+<li><a href="#_11">巴菲特买入前十项检查</a></li>
+<li><a href="#_12">下一次决策</a><ul>
+<li><a href="#_13">最终判断</a></li>
+</ul>
+</li>
+<li><a href="#_14">复算记录</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-12 15:43 UTC</footer></body></html>

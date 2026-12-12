@@ -1,0 +1,404 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>美团扭亏之后，哪一部分利润能留下？ · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/751b3a835520.html" data-title="美团扭亏之后，哪一部分利润能留下？"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><aside class="memorial" id="buffett-memorial" aria-label="悼念沃伦·巴菲特" hidden><strong>悼念沃伦·巴菲特</strong><p>感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。</p><span>AI Berkshire 因你的理念而受益，谨致哀思与谢意。 · 悼念周：2026年12月2日至12月8日</span></aside><script>
+(function(){var n=document.getElementById('buffett-memorial');if(!n)return;
+var now=Date.now(),start=Date.parse('2026-12-02T00:00:00+08:00'),end=Date.parse('2026-12-09T00:00:00+08:00');
+if(now>=start&&now<end)n.hidden=false;else n.remove()})();
+</script><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/美团/index.html">美团</a></div><div class="layout"><div><h1>美团扭亏之后，哪一部分利润能留下？</h1><div class="meta"><a href="../companies/美团/index.html">美团</a> ｜ 2026-12-12 · 研究 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E7%BE%8E%E5%9B%A2/%E7%BE%8E%E5%9B%A2-investment-team-20261212.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">结论</a></li>
+<li><a href="#_2">四个视角的判断</a></li>
+<li><a href="#_3">谁愿意持续付钱</a></li>
+<li><a href="#_4">利润和现金的差距</a><ul>
+<li><a href="#_5">行情与口径</a></li>
+</ul>
+</li>
+<li><a href="#_6">对手会拿走哪部分利润</a></li>
+<li><a href="#_7">管理层、资本配置与十年风险</a></li>
+<li><a href="#_8">估值与反证</a><ul>
+<li><a href="#_9">现价要求的经营结果</a></li>
+</ul>
+</li>
+<li><a href="#_10">看多与看空的五组理由</a></li>
+<li><a href="#_11">巴菲特买入前十项检查</a></li>
+<li><a href="#_12">下一次决策</a><ul>
+<li><a href="#_13">最终判断</a></li>
+</ul>
+</li>
+<li><a href="#_14">复算记录</a></li>
+</ul>
+</div>
+</details><article><blockquote>
+<p><strong>美团 · 3690.HK</strong> ｜ 四视角投研 ｜ 资料截至 2026-12-12（北京时间）。交易价取 2026-12-11 当地收盘。</p>
+<p><a href="../r/f20947c00e67.html">返回十家公司横评</a> · <a href="../r/80e6b793afda.html">回看上篇研究</a></p>
+</blockquote>
+<h2 id="_1">结论</h2>
+<p><strong>等待经营利润兑现。</strong> 核心本地商业确有修复，集团利润仍受到投资重估影响。现价需要比基准更强的持续利润率，下一步要验证补贴退潮能否带来自由现金净流入。</p>
+<p>收盘 <strong>71.90</strong>，基准现值 <strong>55.42</strong>，退出市盈率减少两倍、期末股数再增一成后 <strong>44.45</strong>，单位为港元/股。</p>
+<p><strong>与前次研究相比。</strong> 十月旧稿只看到二季度。三季报让“竞争能否缓和”有了初步答案，但核心本地商业环比利润率回落。现在应把注意力放到非餐自营、海外和总部费用能否同步收窄，避免从分部扭亏直接推导集团利润。</p>
+<h2 id="_2">四个视角的判断</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>参考框架</th>
+<th style="text-align: right;">五分制</th>
+<th>核心判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>商业模式与护城河</td>
+<td>段永平</td>
+<td style="text-align: right;">4</td>
+<td>美团的成本优势按商圈形成，利润还要看补贴和履约条件。</td>
+</tr>
+<tr>
+<td>财务质量</td>
+<td>巴菲特</td>
+<td style="text-align: right;">2.5</td>
+<td>外卖竞争降温，金融投资重估收益占季度经营利润约 86%，滚动自由现金流仍为负。</td>
+</tr>
+<tr>
+<td>竞争地位</td>
+<td>芒格</td>
+<td style="text-align: right;">4</td>
+<td>三家同时改善经营，说明价格战缓和，尚不能证明美团恢复了单方面定价权。</td>
+</tr>
+<tr>
+<td>治理与风险承受力</td>
+<td>李录</td>
+<td style="text-align: right;">3</td>
+<td>王兴承认优选扩张失误，能否给新店和海外城市设退出条件才是下一关。</td>
+</tr>
+</tbody>
+</table></div>
+<p>四项等权 <strong>3.38 / 5</strong>。评分描述经营与证据质量，不能替代价格判断。各视角借鉴表中投资人的分析方法，判断均为本次研究所作。</p>
+<p><strong>信息丰富度 A 级。</strong> 公开材料充分，重点检查市场共识可能遗漏的反证。AI 研究仍有限制，缺少分城市补贴、骑手每小时订单和成熟海外城市现金回收期。</p>
+<h2 id="_3">谁愿意持续付钱</h2>
+<p><strong>午高峰的一公里最有价值。</strong> 同一个商圈里商户越齐，用户越容易找到合适的一餐。订单越密，骑手越容易顺路多送一单，等待和空驶时间下降，平台就能在相同运费下交付更稳定的时效。调度算法提高了效率，但新城市仍需从头积累订单、骑手和商家，国内已有规模不能直接搬到海外。</p>
+<p><strong>收入增长要分清由谁付款。</strong> 配送服务卖的是准时送达，商家服务卖的是获客与成交，自营零售还要承担采购和损耗。<a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700341.pdf">港交所公告</a>与<a href="https://finance.eastmoney.com/a/202611273941990010.html">东方财富报道</a>显示，2026 年第三季度核心本地商业收入约 783 亿元，经营利润约 57 亿元，上年同期亏损约 141 亿元。公司将改善部分归因于减少营销开支，配送收入也受激励收缩推动。这些数字不能直接当成订单增速。</p>
+<p><strong>商户和消费者都能同时使用多个平台。</strong> 竞对只需买下热门商圈的高峰订单，就可能让美团的拼单效率变差。到店、酒旅能借用外卖的访问频次，但用户预订高价酒店仍会比较其他渠道。最有说服力的证据将是连续几个可比旺季里，补贴减少、准时率稳定、商家继续付费三者同时出现，单季分部扭亏还不足以确认。</p>
+<h2 id="_4">利润和现金的差距</h2>
+<p>单位为人民币亿元。经营利润按公司列报，归母净利含投资损益。现金流和资本开支按<a href="https://stockanalysis.com/quote/hkg/3690/financials/cash-flow-statement/">标准化现金流量表</a>列示，自由现金流等于经营现金流减资本开支，未另扣租赁本金。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>年度</th>
+<th style="text-align: right;">收入</th>
+<th style="text-align: right;">经营利润</th>
+<th style="text-align: right;">归母净利</th>
+<th style="text-align: right;">毛利率</th>
+<th style="text-align: right;">经营现金流</th>
+<th style="text-align: right;">资本开支</th>
+<th style="text-align: right;">自由现金流</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2023</td>
+<td style="text-align: right;">2,767.45</td>
+<td style="text-align: right;">134.15</td>
+<td style="text-align: right;">138.56</td>
+<td style="text-align: right;">35.1%</td>
+<td style="text-align: right;">405.2</td>
+<td style="text-align: right;">68.8</td>
+<td style="text-align: right;">336.4</td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align: right;">3,375.92</td>
+<td style="text-align: right;">368.45</td>
+<td style="text-align: right;">358.07</td>
+<td style="text-align: right;">38.4%</td>
+<td style="text-align: right;">571.5</td>
+<td style="text-align: right;">110.0</td>
+<td style="text-align: right;">461.5</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align: right;">3,648.55</td>
+<td style="text-align: right;">−250.41</td>
+<td style="text-align: right;">−233.55</td>
+<td style="text-align: right;">30.4%</td>
+<td style="text-align: right;">−138.2</td>
+<td style="text-align: right;">132.7</td>
+<td style="text-align: right;">−270.9</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>扭亏要拆成两笔账。</strong> <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700342_c.pdf">三季报</a>与<a href="https://companies.caixin.com/2026-11-27/102509394.html">财新</a>均显示，2026 年第三季度收入 1,155.56 亿元，同比增长 21.6%。核心本地商业从上年同期亏损 141 亿元变为盈利 57 亿元。但与二季度相比，分部利润基本不动，利润率由 7.9% 回落到 7.3%。旺季订单增加，用户激励和骑手补贴也随之上升。</p>
+<p><strong>集团每赚一元经营利润，有多少来自投资？</strong> 三季度集团经营利润 27.41 亿元，利润率 2.4%，期内净利润 20.71 亿元。其中计入经营利润的金融投资公允价值收益 23.47 亿元，约占经营利润的 86%。若同时剔除这笔收益和其他收益净额 10.16 亿元，该口径约亏 6.23 亿元，二季度同口径约亏 8.58 亿元。这是两季用同一尺度做的压力测试，其他收益中也可能有可持续项目。公司披露的经调整净利润仍有 18.50 亿元，调整项不同。</p>
+<p><strong>现金决定能承受几轮竞争。</strong> 三季度经营现金净流入约 48 亿元。截至 9 月的滚动全年，经营现金净流入仅 9.3 亿元，资本开支 143.0 亿元，自由现金流约负 133.7 亿元。期末现金及短期理财约 1,575 亿元，对照<a href="https://stockanalysis.com/quote/hkg/3690/financials/balance-sheet/">资产负债表</a>含租赁总债务约 880 亿元、总负债 2,096 亿元。净现金能提供时间，但需为商家结算和日常周转保留流动性。</p>
+<p><strong>市销率回落有原因。</strong> <a href="https://stockanalysis.com/quote/hkg/3690/financials/ratios/">S&amp;P Global 经 Stock Analysis 整理</a>的滚动 ROE、ROA 为 −10.72%、−5.13%，市销率 0.94 倍，2024 和 2025 年末为 2.55 和 1.55 倍。主动扩张自营零售会同时做大收入和进货成本。若新增收入主要来自这部分，沿用轻资产平台时期的收入倍数会高估价值。</p>
+<p><a href="https://www.hkexnews.hk/listedco/listconews/sehk/2025/0428/2025042800236_c.pdf#page=27">2024 年报</a>和<a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400180_c.pdf#page=27">2025 年报</a>与<a href="https://stockanalysis.com/quote/hkg/3690/financials/">数据商</a>三年收入和归母净利差异均低于 1%。<strong>经营利润口径差异显著</strong>，数据商三年依次为 89.97、331.59、−310.36 亿元，均与原报相差超过 5%，金融投资和其他收益的归类会影响可比性。表中沿用原报，回报率和滚动现金流采用数据商口径。</p>
+<h3 id="_5">行情与口径</h3>
+<p>估值代入每股净资产 26.53（人民币），复算区统一为交易币种。</p>
+<p><a href="https://stockanalysis.com/quote/hkg/3690/history/">12 月 11 日日线</a>收盘 <strong>71.90 港元/股</strong>。按 61.75513961 亿股计算，股权市值 4,440.19 亿港元。亏损期不列市盈率，市净率 2.32 倍。</p>
+<p><a href="https://cn.investing.com/equities/meituan-dianping-historical-data">英为财情日线</a>和<a href="https://www.google.com/finance/quote/3690%3AHKG?hl=zh">Google 财经</a>收盘均为 71.90 港元。<a href="https://www.laohu8.com/m/hq/s/03690/">老虎证券</a>股本 61.76 亿股，<a href="https://www.hstong.com/quotes/10000-03690-HK?_p=1">华盛通</a>市值 4,440.19 亿港元。<a href="https://warrants.etnet.com.hk/www/sc/stocks/realtime/quote_ci_basicdata.php?code=3690">经济通</a>列示发行股数 6,175,513,961 股，按 71.90 港元复算与华盛通一致。经济通同页市值 4,183.911 亿对应前收 67.75 港元，低约 5.8%，不采用。<a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032600964.pdf#page=31">年度业绩第 31 页</a>基本及稀释每股亏损为 3.84 和 3.92 元，负盈利时市盈率没有解释力。</p>
+<p>2025 年稀释 EPS，2026 年 9 月末归母权益 1,638.42 亿元除以报价日约 61.76 亿股估算 BVPS。2026 年第三季度收入的两处记录为 1155.55935 与 1155.56 亿元，以首项为分母相差不足 0.001%。 <a href="https://www.chinamoney.com.cn/chinese/bkccpr/index.html?tab=2">中国外汇交易中心中间价</a>及<a href="https://news.smm.cn/news/2TULJYXXCZTHPE6I2IBATE6CMGXANRRJDUMPYUY">汇率公告</a>取 12 月 11 日 1 美元兑 6.7088 元、1 港元兑 0.85653 元人民币，预测期汇率固定。</p>
+<h2 id="_6">对手会拿走哪部分利润</h2>
+<p><strong>先分清新增需求和渠道迁移。</strong> <a href="https://www.cnfin.com/hg-lb/detail/20260923/4474267_1.html">商务部流通产业促进中心披露</a>，2025 年我国即时零售规模 11,936 亿元，同比增长 48.3%。<a href="https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965839.html">国家统计局</a>统计的 2026 年前十个月全国餐饮收入仅增长 2.2%。两者品类、时期均不同，不能拿即时零售增速外推餐饮外卖。非餐商品从店里搬到线上，平台多了配送需求，也多了承担拣货、损耗和退换货的成本。</p>
+<p><strong>三份财报透露竞争方向。</strong> <a href="https://www.meituan.com/news/NN261127296001055">美团</a>三季度<a href="https://www.thepaper.cn/newsDetail_forward_34581240">核心本地商业扭亏</a>，<a href="https://data.alibabagroup.com/ecms-files/1508695866/e5b880c7-446b-454b-8371-592fbeeed571/CN%20Sep%202026%20Q%20-%20Alibaba%20Earnings%20Call.pdf#page=3">阿里电话会</a>称闪购亏损收窄，<a href="https://ir.jd.com/news-releases/news-release-details/jdcom-announces-third-quarter-2026-results">京东</a>也将新业务减亏部分归功于外卖。各家披露范围不同，方向一致却提示行业少发券足以解释部分修复。核心本地商业还包含到店、酒店等业务，分部盈利并不能证明每笔外卖都赚钱。</p>
+<p><strong>关键在非饭点。</strong> 若药品、日百订单提高骑手闲时利用率，原有网络能摊薄成本。反过来，若增加的是远距离、低毛利的自营订单，节省的配送费可能不够抵消库存损耗。下一步看淡季核心利润率和食杂业务亏损能否同步改善，并核查库存周转。</p>
+<h2 id="_7">管理层、资本配置与十年风险</h2>
+<p><strong>管理层愿意认错，资本纪律要看关店和停投。</strong> <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400179.pdf">年度报告</a>列明不同投票权架构，王兴兼任董事长与 CEO。在<a href="https://feng.ifeng.com/c/8yRacWfw1J0">三季度电话会</a>上，他承认美团优选的扩张教训，又表示要推进线下零售。普通股东更应关注同批门店扣除租金、损耗与总部配送投入后的现金回收期，以及不达标门店会否及时退出。</p>
+<p><strong>旺季盈利不能解决冬季成本问题。</strong> 公司披露正推进<a href="https://www.meituan.com/news/NN261127296001055">骑手职业伤害保障和养老保险补贴</a>。在冬季恶劣天气里，平台可能还要额外补贴运力。若消费者不愿涨价、商户又承受不了更高费率，新增成本会直接落在平台。另一面是保障改善能降低骑手流失，减少高峰临时招募和配送超时，应当把两项效果合并评估。</p>
+<p><strong>海外提供了反证，也要求分开记账。</strong> 管理层称 Keeta 在香港和沙特已先后实现盈利，巴西仍在扩张。若成熟城市停止补贴后还能保住复购，海外复制就有依据。十年内最大的威胁来自大型电商把配送当作会员权益长期补贴，迫使美团用国内现金守份额，又要给海外和线下零售输血。需要同时跟踪国内每单贡献与新业务亏损收窄能否跨季延续。</p>
+<h2 id="_8">估值与反证</h2>
+<h3 id="_9">现价要求的经营结果</h3>
+<p>固定基准的收入、退出倍数、股本与股息，按年化 12% 的要求回报率倒推，<strong>2031 年要赚 402.21 亿元人民币，净利率要达到 6.49%</strong>。基准假设为 5%，相差 1.49 个百分点。这是让买入价成立的一组条件，无法凭股价唯一反推出市场预期。</p>
+<p>基准允许收入扩大至 6,200 亿，约半成最终归属股东，接近但仍低于 2024 年的绝对净利。给 17 倍的前提是新业务亏损收窄、配送网络可以复用。若对手把外卖长期当获客费，低于一成的分部利润率再扣总部与新业务成本，集团只能微利。按期末 63 亿股留出股权激励。</p>
+<p>表内收入及利润单位为亿元人民币，价格单位为港元/股。估计期末股本 63 亿股，期间不计现金分红。以下都是研究假设，三种情景没有赋予概率。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>五年后</th>
+<th style="text-align: right;">收入</th>
+<th style="text-align: right;">归母净利率</th>
+<th style="text-align: right;">归母净利</th>
+<th style="text-align: right;">期末市盈率</th>
+<th style="text-align: right;">期末价格</th>
+<th style="text-align: right;">今日折现值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>悲观</td>
+<td style="text-align: right;">4,600</td>
+<td style="text-align: right;">1%</td>
+<td style="text-align: right;">46.00</td>
+<td style="text-align: right;">10 倍</td>
+<td style="text-align: right;">8.52</td>
+<td style="text-align: right;"><strong>4.84</strong></td>
+</tr>
+<tr>
+<td>基准</td>
+<td style="text-align: right;">6,200</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">310.00</td>
+<td style="text-align: right;">17 倍</td>
+<td style="text-align: right;">97.66</td>
+<td style="text-align: right;"><strong>55.42</strong></td>
+</tr>
+<tr>
+<td>乐观</td>
+<td style="text-align: right;">7,700</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">616.00</td>
+<td style="text-align: right;">21 倍</td>
+<td style="text-align: right;">239.73</td>
+<td style="text-align: right;"><strong>136.03</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>期末价格按归母净利乘市盈率、除期末股本、再换成交易币种。折现值为期末价格除以 (1 + 12%) 的五次方，加五次期末股息现值合计 0.00。未单列富余现金或未并表持股，也未另加回购收益。基准安全边际按 1 减收盘价除以折现值计算，为 <strong>-29.7%</strong>。负值表示报价高于模型。</p>
+<p><strong>反方检验。</strong> 自营零售按商品售价确认收入，平台业务只计服务费。前者占比越高，6,200 亿元收入越容易实现，5% 净利率反而越难。若第五年收入达标，净利率只恢复至 3%，利润便从 310 亿元降至 186 亿元。即使仍给 17 倍市盈率，每股现值也只有 33.25 港元。</p>
+<p>在同一基准下，退出市盈率少给两倍，现值为 48.90。期末股数比假设多一成，现值为 50.38。两者同时发生则为 <strong>44.45 港元/股</strong>。这里保持每股股息不变，只对期末权益做稀释。</p>
+<h2 id="_10">看多与看空的五组理由</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>支持</th>
+<th>反对</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>高峰时段顺路拼单可以持续降低配送成本。</td>
+<td>竞争者集中补贴少数高密度商圈，就能削弱最有利润的订单组合。</td>
+</tr>
+<tr>
+<td>外卖访问频次为到店、酒旅和即时零售带来较低成本的获客渠道。</td>
+<td>阿里和京东也能减亏，行业修复未必带来美团相对优势扩大。</td>
+</tr>
+<tr>
+<td>药品和日百订单能填补午晚高峰之间的闲时，现有骑手网络有机会提高利用率。</td>
+<td>非餐自营业务需要承担库存、拣选和损耗，增长可能占用更多现金。</td>
+</tr>
+<tr>
+<td>香港和沙特的盈利进展表明，海外新城有机会逐步摆脱补贴。</td>
+<td>冬季运力和骑手保障成本若无法转嫁，旺季单均利润可能回吐。</td>
+</tr>
+<tr>
+<td>现有流动资金足以为业务调整提供时间，减亏不必完全依赖外部股权融资。</td>
+<td>国内防守、海外开城与门店铺设同时消耗资金，优选时期的扩张失误可能重现。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_11">巴菲特买入前十项检查</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>买入前的问题</th>
+<th>结论</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>能否理解利润来源</td>
+<td>是</td>
+<td>履约与流量收费可理解</td>
+</tr>
+<tr>
+<td>护城河能否延续</td>
+<td>是</td>
+<td>高峰密度难复制</td>
+</tr>
+<tr>
+<td>能否保持定价权</td>
+<td>有条件</td>
+<td>跨平台比价</td>
+</tr>
+<tr>
+<td>利润能否变成现金</td>
+<td>否</td>
+<td>滚动自由现金流为负</td>
+</tr>
+<tr>
+<td>偿债资源是否足够</td>
+<td>有条件</td>
+<td>需留商户周转金</td>
+</tr>
+<tr>
+<td>盈利口径能否外推</td>
+<td>否</td>
+<td>剔除两项收益后仍承压</td>
+</tr>
+<tr>
+<td>再投资回报是否清楚</td>
+<td>待证</td>
+<td>海外与自营回报</td>
+</tr>
+<tr>
+<td>普通股东利益有保障吗</td>
+<td>有条件</td>
+<td>需约束扩张及激励</td>
+</tr>
+<tr>
+<td>基准折价至少两成吗</td>
+<td>否</td>
+<td>按当前价和基准现值为 -29.7%</td>
+</tr>
+<tr>
+<td>双重压力下仍覆盖报价吗</td>
+<td>否</td>
+<td>压力现值 44.45，收盘 71.90</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_12">下一次决策</h2>
+<p><strong>等待经营利润兑现。</strong> 美团的成本优势按商圈形成，利润还要看补贴和履约条件。王兴承认优选扩张失误，能否给新店和海外城市设退出条件才是下一关。</p>
+<p>以基准现值打九折、八折和七折设置三个观察上限。折价是研究规则，价格和经营条件需同时满足。若下列反证出现，先重估再考虑行动。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>风险偏好</th>
+<th style="text-align: right;">进入复核区间（港元/股）</th>
+<th>还需看到的证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>较高</td>
+<td style="text-align: right;">≤ 49.87</td>
+<td>扣除投资变动与其他收益后连续两季盈利</td>
+</tr>
+<tr>
+<td>中等</td>
+<td style="text-align: right;">≤ 44.33</td>
+<td>本地商业经营利润率重新超过一成</td>
+</tr>
+<tr>
+<td>较低</td>
+<td style="text-align: right;">≤ 38.79</td>
+<td>滚动自由现金流转正且应付款周期稳定</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>下调判断的信号</strong></p>
+<ul>
+<li>暑期后补贴重新加码。</li>
+<li>海外亏损抵消本地分部改善。</li>
+<li>自营库存和配送支出持续快于毛利增长。</li>
+</ul>
+<h3 id="_13">最终判断</h3>
+<p>最能改变意见的证据，会是同一商圈减少优惠券以后，骑手每小时完成的订单没有下降，同时集团不靠投资收益也能赚钱。反过来，即使收入增长很快，若来自备货更多、毛利更低的自营商品，股东得到的现金仍可能减少。</p>
+<h2 id="_14">复算记录</h2>
+<p>亏损基期不套用市盈率增长公式。逐情景用精确计算功能核对五年末的未折现股价。以下摘录自仓库的 <code>financial_rigor.py</code>。交叉验证工具显示相对中位数的偏差，正文用第一来源作分母。</p>
+<pre><code class="language-text">股价 (Price):       71.9 HKD
+总股本 (Shares):    6.18B
+计算市值:           444.02B HKD
+报告市值:           444.02B HKD
+偏差:               0.00%
+PB:        71.9 / 30.97381294 = 2.32x
+交叉验证: 2026 年第三季度收入 (Cross-Validation)
+✅ 港交所公告               : 1,155.56 亿元  (偏差 0.00%)
+✅ 财新                  : 1,155.56 亿元  (偏差 0.00%)
+表达式: 4600 * 1 / 100 * 10 / 63 / 0.85653
+精确值: 8.524613617254855740372885132
+表达式: 6200 * 5 / 100 * 17 / 63 / 0.85653
+精确值: 97.66242122376758641688066227
+表达式: 7700 * 8 / 100 * 21 / 63 / 0.85653
+精确值: 239.7269603321930736031818305
+</code></pre>
+<p><a href="../r/f20947c00e67.html">回到横评与统一假设</a> · 本文供研究交流，不构成投资建议。</p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E7%BE%8E%E5%9B%A2%E6%89%AD%E4%BA%8F%E4%B9%8B%E5%90%8E%EF%BC%8C%E5%93%AA%E4%B8%80%E9%83%A8%E5%88%86%E5%88%A9%E6%B6%A6%E8%83%BD%E7%95%99%E4%B8%8B%EF%BC%9F&amp;ticker=%E7%BE%8E%E5%9B%A2&amp;source=reports%2F%E7%BE%8E%E5%9B%A2%2F%E7%BE%8E%E5%9B%A2-investment-team-20261212.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2F751b3a835520.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/80e6b793afda.html">美团（03690.HK）研究报告</a><div class="meta">2026-10-20 · 研究</div></li><li><a href="../r/46875cd48cf3.html">美团（3690.HK）投资研究报告</a><div class="meta">2026-10-02 · 研究</div></li><li><a href="../r/245b47c4d8af.html">美团（03690.HK）研究报告</a><div class="meta">2026-10-02 · 研究</div></li><li><a href="../r/faeed57c9604.html">美团：AI 能创造多少利润，十年后还能留下多少？</a><div class="meta">2026-09-25 · 研究</div></li><li><a href="../r/c0f90d479cfd.html">美团扭亏为盈了</a><div class="meta">2026-08-29 · 公众号</div></li><li><a href="../r/5974385e15ed.html">AI 会不会绕过美团？</a><div class="meta">2026-07-01 · 公众号</div></li><li><a href="../r/f18ab8ccf860.html">全球最赚钱的外卖平台，为什么反而最便宜？</a><div class="meta">2026-06-29 · 公众号</div></li><li><a href="../r/636f49fa1105.html">抖音、京东和骑手成本，谁才是美团真正的威胁？</a><div class="meta">2026-06-29 · 公众号</div></li><li><a href="../r/c24146600d5e.html">全球本地生活投资地图：美团之外，谁更像好生意？</a><div class="meta">2026-06-28 · 公众号</div></li><li><a href="../r/237df92d9661.html">美团到底输在哪里，又赢在哪里？</a><div class="meta">2026-06-28 · 公众号</div></li><li><a href="../r/234f472498ba.html">万物到家的命门，不是流量，是那张配送网</a><div class="meta">2026-06-28 · 公众号</div></li><li><a href="../r/17e2187bbcdd.html">本地生活服务产业链投资研究报告：以美团为核心</a><div class="meta">2026-06-25 · 研究</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">结论</a></li>
+<li><a href="#_2">四个视角的判断</a></li>
+<li><a href="#_3">谁愿意持续付钱</a></li>
+<li><a href="#_4">利润和现金的差距</a><ul>
+<li><a href="#_5">行情与口径</a></li>
+</ul>
+</li>
+<li><a href="#_6">对手会拿走哪部分利润</a></li>
+<li><a href="#_7">管理层、资本配置与十年风险</a></li>
+<li><a href="#_8">估值与反证</a><ul>
+<li><a href="#_9">现价要求的经营结果</a></li>
+</ul>
+</li>
+<li><a href="#_10">看多与看空的五组理由</a></li>
+<li><a href="#_11">巴菲特买入前十项检查</a></li>
+<li><a href="#_12">下一次决策</a><ul>
+<li><a href="#_13">最终判断</a></li>
+</ul>
+</li>
+<li><a href="#_14">复算记录</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-12 15:43 UTC</footer></body></html>

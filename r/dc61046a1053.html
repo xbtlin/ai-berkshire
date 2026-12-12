@@ -1,0 +1,404 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>阿里巴巴的云业务越卖越多，每股能留下多少钱？ · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/dc61046a1053.html" data-title="阿里巴巴的云业务越卖越多，每股能留下多少钱？"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><aside class="memorial" id="buffett-memorial" aria-label="悼念沃伦·巴菲特" hidden><strong>悼念沃伦·巴菲特</strong><p>感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。</p><span>AI Berkshire 因你的理念而受益，谨致哀思与谢意。 · 悼念周：2026年12月2日至12月8日</span></aside><script>
+(function(){var n=document.getElementById('buffett-memorial');if(!n)return;
+var now=Date.now(),start=Date.parse('2026-12-02T00:00:00+08:00'),end=Date.parse('2026-12-09T00:00:00+08:00');
+if(now>=start&&now<end)n.hidden=false;else n.remove()})();
+</script><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/阿里巴巴/index.html">阿里巴巴</a></div><div class="layout"><div><h1>阿里巴巴的云业务越卖越多，每股能留下多少钱？</h1><div class="meta"><a href="../companies/阿里巴巴/index.html">阿里巴巴</a> ｜ 2026-12-12 · 研究 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4-investment-team-20261212.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">结论</a></li>
+<li><a href="#_2">四个视角的判断</a></li>
+<li><a href="#_3">谁愿意持续付钱</a></li>
+<li><a href="#_4">利润和现金的差距</a><ul>
+<li><a href="#_5">行情与口径</a></li>
+</ul>
+</li>
+<li><a href="#_6">对手会拿走哪部分利润</a></li>
+<li><a href="#_7">管理层、资本配置与十年风险</a></li>
+<li><a href="#_8">估值与反证</a><ul>
+<li><a href="#_9">现价要求的经营结果</a></li>
+</ul>
+</li>
+<li><a href="#_10">看多与看空的五组理由</a></li>
+<li><a href="#_11">巴菲特买入前十项检查</a></li>
+<li><a href="#_12">下一次决策</a><ul>
+<li><a href="#_13">最终判断</a></li>
+</ul>
+</li>
+<li><a href="#_14">复算记录</a></li>
+</ul>
+</div>
+</details><article><blockquote>
+<p><strong>阿里巴巴 · 9988.HK</strong> ｜ 四视角投研 ｜ 资料截至 2026-12-12（北京时间）。交易价取 2026-12-11 当地收盘。</p>
+<p><a href="../r/f20947c00e67.html">返回十家公司横评</a> · <a href="../r/d84f0ecbe339.html">回看上篇研究</a></p>
+</blockquote>
+<h2 id="_1">结论</h2>
+<p><strong>观察每股现金回收。</strong> 外部云需求与即时零售减亏同时出现，但现金流仍受服务器采购和配股影响。当前价格大致反映一次成功的利润修复，等每股自由现金流改善再上调判断。</p>
+<p>收盘 <strong>84.40</strong>，基准现值 <strong>86.84</strong>，退出市盈率减少两倍、期末股数再增一成后 <strong>69.83</strong>，单位为港元/股。</p>
+<p><strong>与前次研究相比。</strong> 上篇把云业务、芯片和电商列为增长来源，也提示了股权稀释。这里把问题缩小到两个可以验证的结果，云客户续约时是否继续购买高毛利服务，回购能否抵消增发。暂不为内部使用的芯片另加一笔独立市值。</p>
+<h2 id="_2">四个视角的判断</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>参考框架</th>
+<th style="text-align: right;">五分制</th>
+<th>核心判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>商业模式与护城河</td>
+<td>段永平</td>
+<td style="text-align: right;">4</td>
+<td>电商守住商家预算靠成交，云业务留住客户靠迁移成本。</td>
+</tr>
+<tr>
+<td>财务质量</td>
+<td>巴菲特</td>
+<td style="text-align: right;">3</td>
+<td>云和电商的经营利润有所修复，资本开支仍是季度经营现金流的三倍多，配股摊薄需要单独核算。</td>
+</tr>
+<tr>
+<td>竞争地位</td>
+<td>芒格</td>
+<td style="text-align: right;">4</td>
+<td>阿里在语言模型服务上领先，火山在全品类模型服务上领先，分歧来自统计口径。</td>
+</tr>
+<tr>
+<td>治理与风险承受力</td>
+<td>李录</td>
+<td style="text-align: right;">3</td>
+<td>管理层敢押注自研芯片，但配售已扩大股本，云业务必须交出每股回报。</td>
+</tr>
+</tbody>
+</table></div>
+<p>四项等权 <strong>3.50 / 5</strong>。评分描述经营与证据质量，不能替代价格判断。各视角借鉴表中投资人的分析方法，判断均为本次研究所作。</p>
+<p><strong>信息丰富度 A 级。</strong> 公开材料充分，重点检查市场共识可能遗漏的反证。AI 研究仍有限制，分部资本开支、芯片内部转移价格和客户算力合同期限披露不足。</p>
+<h2 id="_3">谁愿意持续付钱</h2>
+<p><strong>淘宝有两个需要区分的客户。</strong> 消费者需要丰富选择、可靠退换和可比较的评价，商家为可盈利的成交付广告和服务费。更全的供给吸引买家，稳定的成交再吸引商家入驻。但同一品牌可以在多个平台同步开店。闪购能增加打开次数，只有用户顺便购买其他商品，新增频次才会给原有商家带来价值。</p>
+<p><strong>云业务的转换成本更具体。</strong> 企业把数据库、权限、监控和模型服务放在一起，迁移时要重做测试并承担停机风险。<a href="https://www.alibabagroup.com/en-US/document-2060213191907999744">阿里业绩说明</a>与<a href="https://www.yicai.com/news/103446997.html">第一财经</a>显示，截至 2026 年 9 月的季度，AI 云与算力服务收入约 610 亿元，同比增长 53%，外部客户收入增长 64%，分部经调整 EBITA 利润率达 14.5%。外部增速超过整体，说明需求扩张不只来自集团内采购。</p>
+<p><strong>盈利改善还需分清来源。</strong> <a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/1119/2026111900874_c.pdf">港交所季报</a>披露，电商利润增长主要由即时零售减亏推动，客户管理收入还受到营销计划冲减影响。云服务商购买设备时要先付钱，折旧却分多年计入成本。若客户主要租用可随时迁走的通用算力，硬件更新又快于合同续期，分部利润增长与股东可分配现金之间的距离仍可能扩大。</p>
+<h2 id="_4">利润和现金的差距</h2>
+<p>阿里财年截至当年 3 月 31 日。单位为人民币亿元。净利指归属普通股股东净利润。下表自由现金流统一按经营现金流扣除全部资本开支计算，便于跨公司比较。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>财年</th>
+<th style="text-align: right;">收入</th>
+<th style="text-align: right;">经营利润</th>
+<th style="text-align: right;">普通股净利</th>
+<th style="text-align: right;">毛利率</th>
+<th style="text-align: right;">经营现金流</th>
+<th style="text-align: right;">资本开支</th>
+<th style="text-align: right;">自由现金流</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FY2024</td>
+<td style="text-align: right;">9,411.68</td>
+<td style="text-align: right;">1,133.50</td>
+<td style="text-align: right;">797.41</td>
+<td style="text-align: right;">37.7%</td>
+<td style="text-align: right;">1,825.93</td>
+<td style="text-align: right;">320.87</td>
+<td style="text-align: right;">1,505.06</td>
+</tr>
+<tr>
+<td>FY2025</td>
+<td style="text-align: right;">9,963.47</td>
+<td style="text-align: right;">1,409.05</td>
+<td style="text-align: right;">1,294.70</td>
+<td style="text-align: right;">40.0%</td>
+<td style="text-align: right;">1,635.09</td>
+<td style="text-align: right;">859.72</td>
+<td style="text-align: right;">775.37</td>
+</tr>
+<tr>
+<td>FY2026</td>
+<td style="text-align: right;">10,236.70</td>
+<td style="text-align: right;">501.50</td>
+<td style="text-align: right;">1,059.04</td>
+<td style="text-align: right;">39.8%</td>
+<td style="text-align: right;">762.13</td>
+<td style="text-align: right;">1,260.63</td>
+<td style="text-align: right;">−498.50</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>先拆开电商、云与证券投资。</strong> <a href="https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm">2026 年 9 月季度业绩</a>和<a href="https://fund.eastmoney.com/a/202611193935121491.html">财联社</a>显示，FY2027 第二季度收入 2,715.19 亿元，同比增长 10%，经营利润 291.16 亿元，同比增长 443%，利润率回到 10.7%。AI 云与算力服务收入同比增长 53%，但客户管理收入下降 5%，按公司剔除新业务扶持影响后仅增长 1%。利息及投资净收益 733.05 亿元，主要受股权投资市值变动影响。普通股净利 645.35 亿元和调整后净利 199.09 亿元相差很大，不能把当季投资收益按经营利润倍数资本化。</p>
+<p><strong>收入增长离回收投资还有距离。</strong> 季度经营现金流从 100.99 亿增至 156.90 亿元，资本开支也从 315.01 亿升至 504.77 亿元，简单相减为负 347.87 亿元。公司剔除部分园区建设、调整无形资产和商户保障金后，公布的自由现金流为负 344.72 亿元。按该口径，整个上半财年累计流出 791.42 亿元，上年同期流出 406.55 亿元。即使客户预付改善了回款，算力投资的现金缺口仍在扩大。</p>
+<p><strong>流动性改善有股东出资的成分。</strong> 9 月底，公司披露非受限现金及其他流动投资共 4,879.29 亿元，含部分列在长期投资中的资金管理产品。<a href="https://stockanalysis.com/quote/hkg/9988/financials/balance-sheet/">标准化资产负债表</a>仅计现金及短投为 4,272.41 亿元，总债务 2,672.09 亿元，总负债 8,983.70 亿元。季度融资现金净流入 526.95 亿元，主要来自配售新股筹资 800 亿港元，部分被派息抵销。应以每股现金流恢复检验扩张成效。</p>
+<p><strong>估值读数受投资收益影响。</strong> <a href="https://stockanalysis.com/quote/hkg/9988/financials/ratios/">Stock Analysis</a>列示滚动 ROE、ROA 为 9.7%、5.8%，滚动市盈率约 12 倍，FY2025 和 FY2026 年末分别为 17.11 和 18.99 倍。以当前资本强度，单看盈利倍数会低估维持增长所需的再投入。</p>
+<p><a href="https://www.sec.gov/Archives/edgar/data/1577552/000119312526274928/d133513dex991.pdf#page=183">财年报告</a>与<a href="https://stockanalysis.com/quote/hkg/9988/financials/">数据商</a>三年收入、普通股净利、经营现金流及资本开支一致。<strong>经营利润差异超过 5%</strong>，数据商标准化值依次为 1,387.18、1,516.87、629.83 亿元，比公告高 22.4%、7.7%、25.6%。商誉和无形资产减值等分类影响比较，表中沿用公司原报。公司自定义自由现金流依次为 1,562.10、738.70、−466.09 亿元。</p>
+<h3 id="_5">行情与口径</h3>
+<p>估值代入每股收益 5.91，每股净资产 60.67（人民币），复算区统一为交易币种。</p>
+<p><a href="https://stockanalysis.com/quote/hkg/9988/history/">12 月 11 日日线</a>收盘 <strong>84.40 港元/股</strong>。按 199.16161114 亿股计算，股权市值 16,809.24 亿港元。市盈率 12.23 倍，市净率 1.19 倍。</p>
+<p><a href="https://www.hstong.com/quotes/10000-09988-HK">华盛通</a>和<a href="https://www.futunn.com/stock/09988-HK?lang=zh-hk&amp;security_id=208444">富途</a>收 84.40 港元，市值约 1.68 万亿港元。<a href="https://reportify.cn/filings/1326293226646278144">11 月底股本披露</a>为 19,916,161,114 股。<a href="https://content.etnet.com.hk/content/cnyes/tc/stocks/delayed/quote_ci_basicdata.php?code=09988">经济通</a>股数相同，但其市值 16,988.485 亿港元对应前收 85.30 港元，高出约 1.07%。<a href="https://www.sec.gov/Archives/edgar/data/1577552/000110465926133074/tm2630976d1_ex99-1.pdf">中期财务报表 F-5 页</a>的期末在外股数和港交所已发行股数口径不同。数据商用 191.27 亿股得 BVPS 61.43 元，较财报重算高约 1.3%，采用财报同期数。</p>
+<p>截至 2026 年 9 月滚动稀释 EPS，用财年加本半年减上年同期得 5.90 元，与数据商 5.91 元相近。9 月底 BVPS 用同期股东权益 11,749.71 亿元除以财报普通股约 193.676 亿股。2026 年 9 月季度收入的两处记录为 2715.19 与 2715.2 亿元，以首项为分母相差不足 0.001%。 <a href="https://www.chinamoney.com.cn/chinese/bkccpr/index.html?tab=2">中国外汇交易中心中间价</a>及<a href="https://news.smm.cn/news/2TULJYXXCZTHPE6I2IBATE6CMGXANRRJDUMPYUY">汇率公告</a>取 12 月 11 日 1 美元兑 6.7088 元、1 港元兑 0.85653 元人民币，预测期汇率固定。 全文估值使用香港普通股，未套用美股存托凭证的每份收益。</p>
+<h2 id="_6">对手会拿走哪部分利润</h2>
+<p><strong>两个第一可以同时成立。</strong> <a href="https://www.idc.com/resource-center/blog/%E4%B8%AD%E5%9B%BDmaas%E5%B8%82%E5%9C%BA%E5%AE%9E%E7%8E%B0%E8%BF%919%E5%80%8D%E5%A2%9E%E9%95%BF-%E9%AB%98%E5%A2%9E%E9%80%9F%E4%B8%8B%E5%8E%82%E5%95%86%E5%8A%A0%E9%80%9F%E6%B6%8C/">IDC 对中国公有云模型服务的追踪</a>显示，2026 年上半年市场收入 106.3 亿元。按<a href="https://finance.eastmoney.com/a/202611023918652863.html">全品类收入口径</a>，火山引擎占 45.1%，阿里占 25.2%。单看<a href="https://www.aliyun.com/analyst-reports/idc-maas-26h1">大语言模型</a>，阿里以 46.6% 领先。以上份额来自同一项调查，均不能代表整个云计算市场，也不能用调用量替代收入。</p>
+<p><strong>阿里的优势要靠客户多买几项服务兑现。</strong> 企业把编程、客服和数据处理交给千问，可能一并采购存储、网络和安全服务。若只调用一个兼容多个模型的接口，更换供应商就容易得多。9 月季度云业务外部经常性收入同比增长 67%，该口径剔除算力设备解决方案（<a href="https://data.alibabagroup.com/ecms-files/1508695866/e5b880c7-446b-454b-8371-592fbeeed571/CN%20Sep%202026%20Q%20-%20Alibaba%20Earnings%20Call.pdf#page=5">阿里电话会</a>、<a href="https://stcn.com/article/detail/4344665.html">证券时报</a>）。这能排除部分设备销售影响，仍看不出每个客户续约时拿到了多少折扣。</p>
+<p><strong>电商端决定能等多久。</strong> 拼多多争低价货源，美团争即时订单，商户按成交回报分配广告费。如果电商重新加大补贴，同时云客户要求降价，新增机房的回收期就会延长。下一份财报应同时看云外部经常性收入、折旧后的利润及电商经营现金贡献。</p>
+<h2 id="_7">管理层、资本配置与十年风险</h2>
+<p><strong>回购和配售要记在同一本账上。</strong> <a href="https://www.sec.gov/Archives/edgar/data/1577552/000110465926133074/tm2630976d1_ex99-1.pdf">中期报告</a>载明，在章程条件满足时，合伙人有权独家提名最多过半数董事。股东评估资本配置时应注意，八月<a href="https://www.stcn.com/article/detail/4105140.html">配售新增 7.10 亿股</a>，截至九月的整个季度仅<a href="https://finance.sina.com.cn/roll/2026-11-19/doc-inizhmke4512334.shtml">回购 1,795 万股普通股</a>。两者按普通股股数直接比较即可看出，回购只抵消了部分稀释。按<a href="https://data.alibabagroup.com/ecms-files/1567773279/2c7cfa39-3aa7-466f-b4d2-fb597bc48fd5/September%20Quarter%202026%20Results.pdf">季度材料</a>披露的期末在外股数计算，存托股等值数量环比增加。</p>
+<p><strong>平头哥分拆提供了外部定价机会。</strong> <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1110/2026111001062_c.pdf">十一月公告</a>披露平头哥已保密递表，预期分拆后仍为子公司，但持股降幅未定，现有股东保证配额要求已获豁免。若芯片主要由阿里云采购，估值时不能把同一笔内部交易利润在两个板块各计一次。</p>
+<p><strong>十年考验是吴泳铭能否让外部客户持续买单。</strong> <a href="https://data.alibabagroup.com/ecms-files/1508695866/e5b880c7-446b-454b-8371-592fbeeed571/CN%20Sep%202026%20Q%20-%20Alibaba%20Earnings%20Call.pdf">管理层表示</a>，云客户预付款与闪购减亏缓冲了部分设施投入。若推理降价快于芯片降本，设备先折旧、预收款再耗尽，集团可能继续融资。反证是剔除预收款时点影响后，外部云业务的增量毛利覆盖了整轮设备更新，并使每股现金流回升。</p>
+<h2 id="_8">估值与反证</h2>
+<h3 id="_9">现价要求的经营结果</h3>
+<p>固定基准的收入、退出倍数、股本与股息，按年化 11% 的要求回报率倒推，<strong>2031 年要赚 1,485.13 亿元人民币，净利率要达到 8.74%</strong>。基准假设为 9%，相差 0.26 个百分点。这是让买入价成立的一组条件，无法凭股价唯一反推出市场预期。</p>
+<p>基准收入 1.7 万亿元需要云业务增长多年，电商保住收费基础。剔除难重复的证券重估后，9% 的净利率要求云端折旧和即时零售费用受控。16 倍假设新增设备最终产生现金回报。若标准算力竞争把利润让给客户，4% 的结果仍有可能。按 204 亿普通股和每年 1 港元股息测算，不把股权融资当作业务现金。</p>
+<p>表内收入及利润单位为亿元人民币，价格单位为港元/股。估计期末股本 204 亿股，每年末每股派息 1 港元。以下都是研究假设，三种情景没有赋予概率。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>五年后</th>
+<th style="text-align: right;">收入</th>
+<th style="text-align: right;">归母净利率</th>
+<th style="text-align: right;">归母净利</th>
+<th style="text-align: right;">期末市盈率</th>
+<th style="text-align: right;">期末价格</th>
+<th style="text-align: right;">今日折现值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>悲观</td>
+<td style="text-align: right;">12,300</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">492.00</td>
+<td style="text-align: right;">9 倍</td>
+<td style="text-align: right;">25.34</td>
+<td style="text-align: right;"><strong>18.73</strong></td>
+</tr>
+<tr>
+<td>基准</td>
+<td style="text-align: right;">17,000</td>
+<td style="text-align: right;">9%</td>
+<td style="text-align: right;">1,530.00</td>
+<td style="text-align: right;">16 倍</td>
+<td style="text-align: right;">140.10</td>
+<td style="text-align: right;"><strong>86.84</strong></td>
+</tr>
+<tr>
+<td>乐观</td>
+<td style="text-align: right;">22,000</td>
+<td style="text-align: right;">13%</td>
+<td style="text-align: right;">2,860.00</td>
+<td style="text-align: right;">20 倍</td>
+<td style="text-align: right;">327.36</td>
+<td style="text-align: right;"><strong>197.97</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>期末价格按归母净利乘市盈率、除期末股本、再换成交易币种。折现值为期末价格除以 (1 + 11%) 的五次方，加五次期末股息现值合计 3.70。未单列富余现金或未并表持股，也未另加回购收益。基准安全边际按 1 减收盘价除以折现值计算，为 <strong>2.8%</strong>。负值表示报价高于模型。</p>
+<p><strong>反方检验。</strong> 云业务高增长也可能持续消耗现金。9 月季度资本开支占收入 18.59%。若第五年投资强度仍这么高，要使简单自由现金流匹配 1,530 亿元基准利润，经营现金流须占收入 27.59%，而本季只有 5.78%。单季有季节性，但模型仍需证明机房投产后资本开支占比能显著回落。</p>
+<p>在同一基准下，退出市盈率少给两倍，现值为 76.45。期末股数比假设多一成，现值为 79.28。两者同时发生则为 <strong>69.83 港元/股</strong>。这里保持每股股息不变，只对期末权益做稀释。</p>
+<h2 id="_10">看多与看空的五组理由</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>支持</th>
+<th>反对</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>电商交易记录、评价和售后网络仍能降低消费者的筛选成本。</td>
+<td>通用算力容易比价，若硬件更新快于客户续约，利润率改善也未必带来现金回报。</td>
+</tr>
+<tr>
+<td>外部云收入增速高于整个云分部，外部客户正在为算力和配套服务付费。</td>
+<td>多模型接口降低切换成本，单一模型的领先难以直接转化为涨价能力。</td>
+</tr>
+<tr>
+<td>企业在千问之外采购存储、网络和安全服务，可能提高客户留存并分摊获客成本。</td>
+<td>若电商补贴增加，集团留给云基础设施扩张的现金会收紧。</td>
+</tr>
+<tr>
+<td>外部客户若持续复购自研芯片支持的云服务，集团有机会降低长期算力成本。</td>
+<td>配售新增股份多于同期回购，集团利润增长可能无法同比例传导至每股。</td>
+</tr>
+<tr>
+<td>即时零售减亏释放的利润能部分缓解云业务折旧上升的压力。</td>
+<td>云客户预付加速回款，可能暂时掩盖设备更新周期内的现金缺口。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_11">巴菲特买入前十项检查</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>买入前的问题</th>
+<th>结论</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>能否理解利润来源</td>
+<td>是</td>
+<td>电商和算力收费可拆</td>
+</tr>
+<tr>
+<td>护城河能否延续</td>
+<td>有条件</td>
+<td>云迁移壁垒较强</td>
+</tr>
+<tr>
+<td>能否保持定价权</td>
+<td>有条件</td>
+<td>商家跨平台经营</td>
+</tr>
+<tr>
+<td>利润能否变成现金</td>
+<td>否</td>
+<td>云建设占用现金</td>
+</tr>
+<tr>
+<td>偿债资源是否足够</td>
+<td>是</td>
+<td>流动资产可提供缓冲</td>
+</tr>
+<tr>
+<td>盈利口径能否外推</td>
+<td>否</td>
+<td>投资重估影响很大</td>
+</tr>
+<tr>
+<td>再投资回报是否清楚</td>
+<td>待证</td>
+<td>需看新设备回收期</td>
+</tr>
+<tr>
+<td>普通股东利益有保障吗</td>
+<td>有条件</td>
+<td>增发抵消回购</td>
+</tr>
+<tr>
+<td>基准折价至少两成吗</td>
+<td>否</td>
+<td>按当前价和基准现值为 2.8%</td>
+</tr>
+<tr>
+<td>双重压力下仍覆盖报价吗</td>
+<td>否</td>
+<td>压力现值 69.83，收盘 84.40</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_12">下一次决策</h2>
+<p><strong>观察每股现金回收。</strong> 电商守住商家预算靠成交，云业务留住客户靠迁移成本。管理层敢押注自研芯片，但配售已扩大股本，云业务必须交出每股回报。</p>
+<p>以基准现值打九折、八折和七折设置三个观察上限。折价是研究规则，价格和经营条件需同时满足。若下列反证出现，先重估再考虑行动。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>风险偏好</th>
+<th style="text-align: right;">进入复核区间（港元/股）</th>
+<th>还需看到的证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>较高</td>
+<td style="text-align: right;">≤ 78.15</td>
+<td>外部云收入和分部利润连续两季同步增长</td>
+</tr>
+<tr>
+<td>中等</td>
+<td style="text-align: right;">≤ 69.47</td>
+<td>资本开支占经营现金流比例回落至一倍以下</td>
+</tr>
+<tr>
+<td>较低</td>
+<td style="text-align: right;">≤ 60.79</td>
+<td>摊薄股数企稳且每股现金流转正</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>下调判断的信号</strong></p>
+<ul>
+<li>客户管理收入剔除扶持仍下降。</li>
+<li>折旧增速快于云业务毛利。</li>
+<li>再以大额增发补充建设资金。</li>
+</ul>
+<h3 id="_13">最终判断</h3>
+<p>若只看收入，云业务已经能改变集团的增长速度。股东还需要知道，设备寿命结束以前，客户合同带来的现金能否覆盖采购、电费和下一轮换机。下一期优先看资本付款、外部客户续约和期末股数，再看合并利润。</p>
+<h2 id="_14">复算记录</h2>
+<p>三情景工具从期末每股盈利倒算年增速再复核终值。输出中的目标股价为五年末未折现价格，涨跌幅不含股息。工具显示的增速取整。以下摘录自仓库的 <code>financial_rigor.py</code>。交叉验证工具显示相对中位数的偏差，正文用第一来源作分母。</p>
+<pre><code class="language-text">股价 (Price):       84.4 HKD
+总股本 (Shares):    19.92B
+计算市值:           1.68T HKD
+报告市值:           1.68T HKD
+偏差:               0.05%
+PE (TTM):  84.4 / 6.899933452 = 12.23x
+PB:        84.4 / 70.83231177 = 1.19x
+交叉验证: 2026 年 9 月季度收入 (Cross-Validation)
+✅ SEC 季度公告            : 2,715.19 亿元  (偏差 0.00%)
+✅ 财联社                 : 2,715.20 亿元  (偏差 0.00%)
+当前EPS:  6.8999334524
+情景                年增速     目标PE      目标EPS       目标股价      涨跌幅
+乐观 (Bull)         19%      20x      16.37     327.4  +287.9%
+中性 (Base)          5%      16x       8.76     140.1   +66.0%
+悲观 (Bear)        -16%       9x       2.82      25.3   -70.0%
+</code></pre>
+<p><a href="../r/f20947c00e67.html">回到横评与统一假设</a> · 本文供研究交流，不构成投资建议。</p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4%E7%9A%84%E4%BA%91%E4%B8%9A%E5%8A%A1%E8%B6%8A%E5%8D%96%E8%B6%8A%E5%A4%9A%EF%BC%8C%E6%AF%8F%E8%82%A1%E8%83%BD%E7%95%99%E4%B8%8B%E5%A4%9A%E5%B0%91%E9%92%B1%EF%BC%9F&amp;ticker=%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4&amp;source=reports%2F%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4%2F%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4-investment-team-20261212.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2Fdc61046a1053.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/d84f0ecbe339.html">阿里巴巴（09988.HK / BABA）费雪寻找普通股15条原则深度分析</a><div class="meta">2026-12-02 · 研究</div></li><li><a href="../r/bdcc31557861.html">阿里巴巴投资研究：AI扩张能否重新变成每股现金流</a><div class="meta">2026-10-20 · 研究</div></li><li><a href="../r/4f94a55cb583.html">阿里巴巴研究附件（2026-10-20）</a><div class="meta">2026-10-20 · 导读</div></li><li><a href="../r/5eacdfc62656.html">用巴菲特的方式，拆一份利润暴跌 62% 的财报</a><div class="meta">2026-08-18 · 公众号</div></li><li><a href="../r/3e9c0540f78d.html">阿里巴巴（NYSE:BABA / HK:9988）——晨星估值视角的增量分析</a><div class="meta">2026-08-17 · 估值仓位</div></li><li><a href="../r/0c979d59c8de.html">阿里巴巴集团（BABA / 9988.HK）投资研究报告——三场烧钱战</a><div class="meta">2026-08-17 · 研究</div></li><li><a href="../r/eb69737f826c.html">AI 时代，阿里是中国的亚马逊，还是下一个 IBM</a><div class="meta">2026-08-08 · 公众号</div></li><li><a href="../r/e5061154438c.html">淘天：一年被烧掉数百亿利润的现金牛</a><div class="meta">2026-08-05 · 公众号</div></li><li><a href="../r/bc7c11a33df1.html">你以为你看懂了阿里巴巴，其实没有</a><div class="meta">2026-08-01 · 公众号</div></li><li><a href="../r/9376fe7e65ec.html">马云回来了，方向盘在吴泳铭手里——以及多少钱值得买</a><div class="meta">2026-08-01 · 深度系列</div></li><li><a href="../r/8c30a23aa8b0.html">《看懂阿里巴巴》系列说明</a><div class="meta">2026-08-01 · 导读</div></li><li><a href="../r/222942adafa0.html">阿里三周暴跌25%又暴涨10%：市场把一个工地看成了废墟</a><div class="meta">2026-07-10 · 公众号</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">结论</a></li>
+<li><a href="#_2">四个视角的判断</a></li>
+<li><a href="#_3">谁愿意持续付钱</a></li>
+<li><a href="#_4">利润和现金的差距</a><ul>
+<li><a href="#_5">行情与口径</a></li>
+</ul>
+</li>
+<li><a href="#_6">对手会拿走哪部分利润</a></li>
+<li><a href="#_7">管理层、资本配置与十年风险</a></li>
+<li><a href="#_8">估值与反证</a><ul>
+<li><a href="#_9">现价要求的经营结果</a></li>
+</ul>
+</li>
+<li><a href="#_10">看多与看空的五组理由</a></li>
+<li><a href="#_11">巴菲特买入前十项检查</a></li>
+<li><a href="#_12">下一次决策</a><ul>
+<li><a href="#_13">最终判断</a></li>
+</ul>
+</li>
+<li><a href="#_14">复算记录</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-12 15:43 UTC</footer></body></html>

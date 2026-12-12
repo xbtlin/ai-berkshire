@@ -1,0 +1,376 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>AI 会设计好游戏之后，腾讯的游戏护城河会变宽还是变窄？ · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/fe1678c4581d.html" data-title="AI 会设计好游戏之后，腾讯的游戏护城河会变宽还是变窄？"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><aside class="memorial" id="buffett-memorial" aria-label="悼念沃伦·巴菲特" hidden><strong>悼念沃伦·巴菲特</strong><p>感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。</p><span>AI Berkshire 因你的理念而受益，谨致哀思与谢意。 · 悼念周：2026年12月2日至12月8日</span></aside><script>
+(function(){var n=document.getElementById('buffett-memorial');if(!n)return;
+var now=Date.now(),start=Date.parse('2026-12-02T00:00:00+08:00'),end=Date.parse('2026-12-09T00:00:00+08:00');
+if(now>=start&&now<end)n.hidden=false;else n.remove()})();
+</script><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/腾讯/index.html">腾讯</a></div><div class="layout"><div><h1>AI 会设计好游戏之后，腾讯的游戏护城河会变宽还是变窄？</h1><div class="meta"><a href="../companies/腾讯/index.html">腾讯</a> ｜ 2026-12-12 · 深度系列 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E8%85%BE%E8%AE%AF/%E8%85%BE%E8%AE%AF%E6%B8%B8%E6%88%8F%E6%8A%A4%E5%9F%8E%E6%B2%B3%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6-AI%E4%BC%9A%E8%AE%BE%E8%AE%A1%E6%B8%B8%E6%88%8F%E4%B9%8B%E5%90%8E-20261212.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">一、能不能持续做好下一版，为什么重要？</a></li>
+<li><a href="#_2">二、同一家公司，两种相反的结果</a></li>
+<li><a href="#ai">三、AI 能替代多少网络效应？</a><ul>
+<li><a href="#1">1. 凑齐一局的人，最容易被替代</a></li>
+<li><a href="#2">2. 能找到对手，也要有人认可成绩</a></li>
+</ul>
+</li>
+<li><a href="#_3">四、腾讯能否用全行业的创意延长老游戏的寿命？</a><ul>
+<li><a href="#_4">同一家公司的两次选择</a></li>
+<li><a href="#_5">哪些平台已经能把这个优势用起来？</a></li>
+</ul>
+</li>
+<li><a href="#_6">五、老游戏仍然强，头部却可以丢掉份额</a></li>
+<li><a href="#_7">六、对腾讯威胁最大的对手，可能是替你决定下一局的人</a></li>
+<li><a href="#_8">七、回到腾讯的利润表</a></li>
+<li><a href="#_9">八、什么证据会让我改判？</a><ul>
+<li><a href="#_10">可以怎样验证</a></li>
+<li><a href="#_11">数据口径与复核</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</details><article><blockquote>
+<p>腾讯控股（0700.HK）｜专题研究｜2026 年 12 月 12 日（北京时间）<br />
+资料截至当日，最近财报为 2026 年第三季度。财务数字以人民币计，应用商店估算另标美元。公开财务资料充足（A 级），单款游戏的跨季付费、获客成本和利润披露有限。方向判断的置信度为中等。</p>
+</blockquote>
+<p><strong>如果 AI 只负责设计出一款好玩的游戏，我判断腾讯游戏整体的护城河大致持平。如果同一套 AI 能让小团队持续改出好玩的下一版，我判断会小幅变窄。</strong> 后一种情况是我对这类工具普及后三到五年的基准判断。</p>
+<p>最稳的是《王者荣耀》这样的真人竞技社区。最先受到冲击的，是腾讯凭借大团队、制作预算和发行能力，持续拿到下一批热门游戏利润的优势。假如新玩法主要在《和平精英》这样的老游戏里流行，腾讯反而有机会扩大领先。</p>
+<p>想象一个周五晚上，你和老同学打完两局《王者荣耀》。往常你会再单排半小时，这次群里有人发来一款三人合作游戏，剧情用上了你们毕业旅行的梗。你们临时换了个游戏。下周你又回去打排位，却把这个月的娱乐预算分了一部分给新游戏。</p>
+<p>腾讯在这一天的日活统计里没有失去你。<strong>它可能先失去的是你一个人玩时的半小时，以及下一次付钱的机会。</strong> 所以，光证明《王者荣耀》十年后还会有人玩，远远不够。</p>
+<h2 id="_1">一、能不能持续做好下一版，为什么重要？</h2>
+<p>本文假设腾讯、网易、字节和独立团队都能用上同样强的 AI。它能设计规则、难度和奖励，能做出玩家真心喜欢的作品，少数还能冲上热门榜。如果它只能帮到首发，最有利的位置很可能属于手里已经有几千万玩家、可以挑最好的玩法直接加进去的公司。</p>
+<p>我判断持续迭代的成本也会下降。立项时，团队还要猜玩家喜不喜欢。到了第二版，团队已经知道玩家在哪关退出、哪些好友会重复组队，也能观察奖励是否破坏平衡。把这些反馈交给同一个会设计的模型，让它提出改法，再用一部分真实玩家测试，有些工作比从零开始更容易。难点在于少量玩家的反馈能否代表未来的用户，以及团队能否识别牺牲半年留存换首周收入的坏改动。</p>
+<p>衡量护城河，要和<strong>没有这轮 AI 进步的世界</strong>比较。一个有能力的对手，要花多少钱、等多久，才能持续拿走腾讯的玩家和付费，并且自己赚到超过资金成本的回报？哪怕行业扩张让腾讯赚得更多，只要对手做到这一点变容易，护城河就收窄了。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>竞争发生在哪里</th>
+<th>AI 普及后的相对变化</th>
+<th>最关键的原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>新立项的休闲、剧情、轻度合作游戏</td>
+<td>明显变窄</td>
+<td>小团队可以靠更少的付费玩家存活，迅速服务细分兴趣</td>
+</tr>
+<tr>
+<td>成熟的真人排位和赛事社区</td>
+<td>大致稳定</td>
+<td>规则可以重做，段位的公信力、共同记忆和对手密度仍要积累</td>
+</tr>
+<tr>
+<td>老游戏内的创作者玩法</td>
+<td>有条件变宽</td>
+<td>好玩法能直接接触老玩家，玩家带着原来的身份回来</td>
+</tr>
+<tr>
+<td>微信小游戏分发</td>
+<td>有增收机会，相对优势未定</td>
+<td>微信能赚服务费和广告费，抖音也能把兴趣转成试玩与复访</td>
+</tr>
+<tr>
+<td>海外 IP 和发行</td>
+<td>偏窄</td>
+<td>腾讯拥有好作品，选游戏和约朋友的入口可能在别人手里</td>
+</tr>
+</tbody>
+</table></div>
+<p>这个判断有一个前提。<strong>小团队省下的成本，足以让一批原来活不下去的作品在腾讯体系之外长期经营，而且它们会分走一部分原有付费，或抬高腾讯争夺新玩家的成本。</strong> 单个对手不必做到《王者荣耀》的规模，许多对手只需各留住一小群人。若新增供给主要创造了全新的需求，或玩家最终都回到腾讯的游戏里，这条推论就会失效。</p>
+<h2 id="_2">二、同一家公司，两种相反的结果</h2>
+<p>2026 年底的两件事，刚好把这场竞争讲清楚了。</p>
+<p><strong>一边是别人的创意进了腾讯的游戏。</strong> 据<a href="https://www.roic.ai/quote/HKEX-80700/transcripts/2026-year/3-quarter">腾讯三季度电话会记录</a>，团队与《Steal a Brainrot》开发者合作，把新地图 Brainrot Royale 带进《PUBG MOBILE》的 World of Wonder。管理层称，它带来了该沙盒模式上线以来最大的日活增量，当时约 30% 的《PUBG MOBILE》日活用户玩沙盒模式。这是整个模式的参与比例，无法据此算出新地图让全游戏多了多少用户。</p>
+<p><strong>另一边是腾讯的 IP 进了别人的平台。</strong> 12 月 7 日，<a href="https://www.riotgames.com/en/news/league-tft-roblox-games">Riot 公告</a>称与 Twin Atlas 合作，为 Roblox 玩家重做了《英雄联盟》和《云顶之弈》的轻量玩法。Twin Atlas 负责平台适配，Riot 的小团队提供创意反馈。Riot 也表示尚未决定长期安排。<a href="https://about.roblox.com/newsroom/2024/12/join-the-party-on-roblox">Roblox 的 Party 功能</a>允许最多六名好友保持组队状态，在不同游戏间一起切换。</p>
+<p>第一种情况，玩家换了玩法，还留在腾讯的产品里。第二种情况，玩家很喜欢腾讯的角色，明晚却可能直接打开 Roblox，和同一群朋友去玩另一家公司的作品。合作也可能给原版带来增量用户，双方分成和导流效果尚未披露。两次合作说明内容会向两个方向流动。公开材料没有说这两款改编作或这幅地图由 AI 制作。</p>
+<p>关键在于，<strong>能留住队伍的 Roblox，已经能用 AI 大批量生产新游戏</strong>。<a href="https://www.sec.gov/Archives/edgar/data/1315098/000162828026068235/ex991-q32026earningsshar.htm">Roblox 三季度股东信</a>第 1 页称，《Break and Steal an Egg》和《Huss Valley》几乎完全由 AI 制作，都曾进入平台同时在线人数前二十。按<a href="https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond">12 月 8 日的产品披露</a>，五个先行市场已有超过 130 万人使用 Build，发布超过 30 万款游戏。公司没有说这两款热门作品属于上述 Build 样本，两组数字无法用来算命中率。</p>
+<p>当新的玩法供给变得充足，最值得追问的一件事是，<strong>今晚散场以后，谁能让这群人明天再来？</strong></p>
+<h2 id="ai">三、AI 能替代多少网络效应？</h2>
+<h3 id="1">1. 凑齐一局的人，最容易被替代</h3>
+<p>先算一个假想挑战者的账。用月活用户数统一计量，维持一款游戏至少要跨过两个门槛。第一个是收支平衡，第二个是有足够的人在同一时间、地区、水平和模式下凑成好玩的一局。</p>
+<p>取两道门槛中更高的那个，就得到<strong>最低可持续月活</strong>。其中，收支平衡所需月活等于月固定成本除以每名活跃用户的月均净贡献。匹配所需月活取决于各时段的在线人数、分区和玩家愿意等多久。</p>
+<p>净贡献按全体月活用户平均，已经扣掉渠道、按量算力、变动运营和持续补充流失用户的成本。固定成本含开发投入的月度摊销。下面是演示假设，保持人均净贡献为正，先固定玩家对真人匹配的要求。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>假想项目</th>
+<th style="text-align: right;">月固定成本（万元）</th>
+<th style="text-align: right;">人均月净贡献（元）</th>
+<th style="text-align: right;">收支平衡所需月活（万）</th>
+<th style="text-align: right;">匹配所需月活（万）</th>
+<th style="text-align: right;">最低可持续月活（万）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>轻度合作，采用 AI 前</td>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr>
+<td>轻度合作，采用 AI 后</td>
+<td style="text-align: right;">150</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">18.75</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">18.75</td>
+</tr>
+<tr>
+<td>真人排位，采用 AI 前</td>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr>
+<td>真人排位，采用 AI 后</td>
+<td style="text-align: right;">150</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">18.75</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">100</td>
+</tr>
+</tbody>
+</table></div>
+<p>在这组假设下，固定成本减半，即使每名用户每月多花 2 元算力，轻度合作项目的生存门槛也下降了 37.5%。真人排位项目仍需要 100 万月活。如果玩家愿意接受 AI 补位，使匹配门槛降到 20 万月活，排位项目的生存门槛也会随之降至 20 万。</p>
+<p>还有一个容易忽略的分界点。每月节省 150 万元固定成本，每名用户多花 2 元，两项在 <strong>75 万月活</strong>时抵消。超过这一规模，若留存、付费和其他条件不变，这套方案反而少赚钱。大厂可以选择只在开发期使用 AI，或把单位推理成本压得更低。小团队面临相反的风险，若买流量也变贵，人均净贡献降到 5 元，轻度合作项目又需要 30 万月活。</p>
+<p>现实中，<a href="https://ir.netease.com/node/15136">网易《逆水寒》海外版</a>已允许玩家独自进入部分副本，由系统配备不同职业的 AI 队友。腾讯自己也在做。<a href="https://static.nfnews.com/content/202603/13/c12240659.html?enterColumnId=0">《和平精英》团队在 GDC 披露</a>，周末与 AI 队友共玩的活跃玩家超过 1,770 万。AI 补位已经可行，究竟能把匹配门槛降低多少，仍缺少可比资料。</p>
+<h3 id="2">2. 能找到对手，也要有人认可成绩</h3>
+<p>在新手局里，水平较低的 AI 对手可以让人更敢邀请朋友。到了高段位，玩家花几百小时练出的水平，往往需要一群熟悉规则、信任比赛结果的人来认可。一套定制游戏可以恰好让我赢，却很难让其他人也承认这场胜利有多难。</p>
+<p>实际研究发现，玩家对 AI 对手的反应取决于玩法设计。<a href="https://pubsonline.informs.org/doi/10.1287/isre.2024.0996">Yang 等</a>研究一款多人游戏引入较弱且难辨认的 AI 对手，发现参与和好友组队增加，新手尤其明显。<a href="https://aisel.aisnet.org/misq/vol50/iss3/10/">Yuan 等</a>研究一款竞速游戏把规则机器人换成更智能的对手，发现玩家平均参与度和表现下降，AI 对手占比与两者呈倒 U 形。后者还发现，高水平玩家对 AI 对手的接受度更高。两项研究的对照组不同，测的都是对手，均未直接检验段位公信力。</p>
+<p>因此，真正难复制的可能是共同承认的标准。<strong>假如所有玩家都认可同一项防作弊、有统一难度的 AI 挑战，和 AI 比赛一样可以带来荣誉。</strong> 届时，维护榜单和身份的机构仍有价值，必须同时在线的大批真人对手就没那么重要了。</p>
+<p>还要分清两种朋友。<strong>在游戏里结识的战队，能把人留在游戏里。在游戏之外就存在的同学群，也能把人一起带走。</strong> <a href="https://spiral.imperial.ac.uk/entities/publication/678b00d3-cdfe-419b-af1f-ce4bb70a66e6">Chen 与 Nevskaya</a>对一款多人在线游戏的研究发现，玩家之间影响同伴留存的能力差异，远大于他们自身留下意愿的差异。对腾讯来说，那个每周五招呼所有人上线的人，可能比一位单独付费更多的玩家更重要。</p>
+<p><a href="https://newzoo.com/articles/games-market-2026-trends">Newzoo 2026 年 12 月的统计</a>提供了一条线索。到 8 月，Steam 上玩过《PEAK》的人中有 58% 也玩过《R.E.P.O.》。这能说明两款低成本合作游戏共享大量受众，尚不能证明是同一批好友整队迁移。需要验证的恰好是这一步。</p>
+<h2 id="_3">四、腾讯能否用全行业的创意延长老游戏的寿命？</h2>
+<p><a href="https://www.investing.com/news/transcripts/earnings-call-transcript-tencent-q3-2026-profit-slips-as-ai-spending-surges-93CH-5036117">腾讯在 2026 年三季度电话会上的回答</a>值得认真对待。James Mitchell 说，多人、多平台、多模式的长青游戏贡献了腾讯大部分游戏收入。刘炽平提出，未来长青游戏可以同时容纳官方内容和玩家创作，AI 会加速这种变化。两人没有披露这部分利润的具体权重。</p>
+<p>还有一个支持他们的理由。玩家预算有限，越多新作同时争夺注意力，越多团队可能把开发省下来的钱花在推广上。如果获客主要靠朋友邀请和口碑，腾讯有机会省下这笔钱。如果买量主要发生在别家的信息流，广告平台就可能分走行业的降本收益。</p>
+<p>这套逻辑里最有说服力的部分，是腾讯<strong>可以用同一个玩家社区反复验证很多种玩法</strong>。独立团队每次推出新游戏都得设法找到第一批人。《和平精英》只需向少量合适的现有玩家展示新模式，就能观察他们是否愿意第二天再带朋友回来。失败的模式可以撤掉，成功的可以扩大。AI 越能廉价提供不同方案，真实玩家的反馈就越有价值。</p>
+<p>但老玩家擅长评价“我愿意在这款游戏里多玩什么”，很难代表“从来不玩这款游戏的人需要什么”。如果推荐系统只优化老玩家当晚的点击，平台可能越来越会做变体，同时错过下一代玩家真正喜欢的品类。</p>
+<h3 id="_4">同一家公司的两次选择</h3>
+<p><a href="https://supercell.com/en/news/the-best-games-havent-been-made-yet/">Supercell CEO 对 2025 年的复盘</a>里，有一组比技术演示更有用的对照。Supercell 与 Riot 均为<a href="https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf#page=271">腾讯旗下公司</a>。</p>
+<ul>
+<li><strong>《Squad Busters》赢了第一周。</strong> 第二轮封测超过 14 万人，次日留存 61%，第七日留存 38%。后来全球安装量达到 7,500 万，玩家累计消费超过 1 亿美元。团队仍决定停运。复盘承认，试发行只持续一个月，未能验证长期成长系统和付费，全面上线后留存不及测试。按<a href="https://supercell.com/en/news/squad-development-ending/">官方安排</a>，2026 年 12 月 1 日下架，计划 12 月 14 日关闭服务。</li>
+<li><strong>《皇室战争》把一款被取消的游戏留了下来。</strong> 团队把放弃独立发行的《Clash Mini》演化成已有游戏里的 Merge Tactics 模式，还简化系统、调整成长节奏。叠加创作者和社区传播，2025 年回流玩家翻倍。管理层也承认，热度后来从高点回落。没有证据能把回流全部归给一个模式。</li>
+</ul>
+<p>两款都不能用来测 AI 的因果效果。它们说明，强发行可以把一款没验证完的产品迅速送到数千万人手中，老社区也可以让一个独立立项失败的好点子重新找到受众。这就是腾讯最有可能扩大优势的地方。</p>
+<p>把它和<a href="https://github.com/Tencent/Game-Creation-Agents">腾讯开源的游戏生成系统</a>对照看。<a href="https://arxiv.org/html/2610.16776v2#S5.SS3">论文第 5.3 节表 7</a>中，10 人分别盲评 20 对游戏，200 次选择里，腾讯系统获得 86 票，另一套 AI 系统 OpenGame 获得 55 票，59 次无偏好。这个实验回答了两套系统生成的作品谁更讨喜。若想知道谁会赚更多钱，下一轮测试应该记录玩家在没有提醒和奖励的情况下，愿意回来几次、愿意叫谁来、愿意把钱花在哪里。</p>
+<h3 id="_5">哪些平台已经能把这个优势用起来？</h3>
+<p>据<a href="https://www.cqnews.net/app/content_1562056513883553792.html">《和平精英》绿洲启元开发者沙龙报道</a>，截至 2026 年 10 月，平台累计创意地图超过 100 万张，已有 150 多个商业化玩法，并上线了 AI 编辑器。地图和商业化玩法统计单位不同，不能相除得出成功率。网易更早在<a href="https://www.neteasegames.com/news/Corporate/20250312/37075_1218433.html">《蛋仔派对》的开发者分享</a>中披露了超过 2,600 万名创作者，还专门讨论如何在地图推荐中平衡体验与商业回报。</p>
+<p>在反复测试和分发新玩法上，腾讯相对单个工作室的优势有望扩大。和网易、Roblox 相比，这项优势就没那么确定。<strong>让创作者赚到钱、让用户找到好玩法、把身份和好友带到下一局，竞争对手也在做。</strong></p>
+<h2 id="_6">五、老游戏仍然强，头部却可以丢掉份额</h2>
+<p>先看离腾讯最近的证据。据 <a href="https://news.yesky.com/hotnews/178/365178.shtml">QuestMobile 半年报告第 3.2 节（天极网转载）</a>，2026 年 6 月，在中国月活百万以上的手机游戏 App 中，腾讯产品占总使用时长超过七成，同比增加 6.3 个百分点。按<a href="https://www.tencent.com/wp-content/uploads/2026/10/c700_Joshua-PS-Publication-Announcement.pdf#page=103">腾讯披露引述的 QuestMobile 数据</a>，二季度国内手游平均日活前五里，腾讯占四席，包括 2015 年上线的《王者荣耀》和 2019 年上线的《和平精英》。</p>
+<p>这是对“腾讯游戏已经失守”的有力反证。至少在大型手游 App 这个样本里，腾讯近期还在扩大领先。两个统计都来自 QuestMobile，前者的入样名单会随门槛改变，且没有覆盖小游戏和全部长尾。把当前领先归因于生成式 AI，证据还不够。</p>
+<p>再用<a href="https://www.diandian.com/zh/news/C0A885pdpuFCeypPmISF">点点数据对 2026 年上半年国内 App Store 的估算</a>，看两款老游戏在四款代表作里的分量。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>产品组</th>
+<th style="text-align: right;">第一款月均收入（万美元）</th>
+<th style="text-align: right;">第二款月均收入（万美元）</th>
+<th style="text-align: right;">合计（万美元）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>《王者荣耀》与《和平精英》</td>
+<td style="text-align: right;">13,794</td>
+<td style="text-align: right;">7,681</td>
+<td style="text-align: right;">21,475</td>
+</tr>
+<tr>
+<td>《三角洲行动》与《无畏契约：源能行动》</td>
+<td style="text-align: right;">4,790</td>
+<td style="text-align: right;">2,561</td>
+<td style="text-align: right;">7,351</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>两款老游戏合计月均收入是两款较新游戏的 2.92 倍。</strong> 做一次敏感性测试，如果前两款合计少收 10%，后两款就要多收约 29.2% 才能补齐（21,475 × 10% ÷ 7,351）。结合管理层对多数收入来自多人长青游戏的表述，这也是我判断短中期收窄幅度有限的原因。只要原有用户还愿意付钱，即使下一批新作的优势缩水，影响传到整个组合也需要时间。</p>
+<p>这个比较只覆盖四款游戏在一个商店的表现。安卓、PC 和其他支付渠道未计入，跨端新品的收入尤其容易被低估。样本也无法反推出腾讯的利润结构。</p>
+<p>另一面可以在海外 PC 市场看到。<a href="https://investgame.net/wp-content/uploads/2026/03/2026-03-12-newzoo_2026_pc_and_console_gaming_report_wp.pdf#page=38">Newzoo《2026 PC 与主机游戏报告》</a>第 38 和 47 页，用相同的 37 个市场统计，剔除了中国和印度。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>PC 游戏占全年总时长的比例</th>
+<th style="text-align: right;">2022 年</th>
+<th style="text-align: right;">2025 年</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>发行满六年的游戏</td>
+<td style="text-align: right;">57%</td>
+<td style="text-align: right;">66%</td>
+</tr>
+<tr>
+<td>当年发行的新游戏</td>
+<td style="text-align: right;">6%</td>
+<td style="text-align: right;">10%</td>
+</tr>
+<tr>
+<td>按时长排名前二十的游戏</td>
+<td style="text-align: right;">67%</td>
+<td style="text-align: right;">58%</td>
+</tr>
+</tbody>
+</table></div>
+<p>前两行按年龄分，最后一行按排名分，不能加总。每年都有产品跨过六年门槛，Roblox 这样的老平台里也可以装着昨天才发的新游戏。<a href="https://newzoo.com/articles/playtime-revenue-beyond-top-20">Newzoo 的补充分析</a>还显示，2023 至 2025 年 PC 时长前五名的成员没有变。</p>
+<p>这组数据最值得记住的地方是，<strong>龙头名字没换，老游戏整体更受欢迎，新游戏和前二十名以外的游戏也能分到更多时间。</strong> 海外 PC 的比例不能直接套进中国手游。它足以提醒我们，看到熟悉的游戏常年留在榜首，还需要看份额和每位玩家的付费变化。</p>
+<h2 id="_7">六、对腾讯威胁最大的对手，可能是替你决定下一局的人</h2>
+<p>字节跳动不必在正面竞争中重新做一款《王者荣耀》。它可以从一次更短的消费开始。你刷到一个热门梗，有人顺手把它做成可以玩的内容，你当场试一次。几天后，它又出现在你经常打开的位置。</p>
+<p>从抖音公布的产品和规则里，能看到它在争取玩家的三个时刻。</p>
+<ol>
+<li><strong>发现兴趣。</strong> <a href="https://developer.open-douyin.com/docs/resource/zh-CN/mini-game/operation1/user-ops/game-management/hot-topics">抖音的创意加速器</a>用平台内容消费数据聚类可游戏化的题材，并展示热度趋势。AI 缩短开发周期后，团队更可能赶在热点消失前交付。</li>
+<li><strong>马上试。</strong> <a href="https://developer.open-douyin.com/forum/bulletin/post/6b0fedaf450f296f40a78f02">12 月 2 日开放的兴趣卡</a>允许创作者用自然语言制作互动内容，用户在信息流里就能参与。兴趣卡是轻量互动产品，不能把它算成成熟多人游戏的成功案例。</li>
+<li><strong>争取第二次打开。</strong> 抖音小游戏已支持<a href="https://developer.open-douyin.com/docs/resource/zh-CN/mini-game/develop/guide/open-ability/social-interaction/share-team-access-guide">动态组队卡片</a>。按<a href="https://developer.open-douyin.com/docs/resource/zh-CN/mini-game/guide/business-guide/revenue/sharingclause/pay">11 月生效的内购规则</a>，一般政策下开发者获得内购结算基数的 60%，符合减免条件时，非投广场景为 80%，通过巨量引擎投放的场景为 90%。常规条件之一是上一半月结算周期内，首页侧边栏复访能力的平均日活渗透率至少 15%，另有关键词、支付能力等要求和豁免。平台愿意牺牲部分分成，换下一次直接复访。</li>
+</ol>
+<p>以上功能分属不同产品，尚无证据证明同一批用户已走完这条路径。不过，<a href="https://www.questmobile.cn/research/report/2117514373593399298/">QuestMobile 秋季报告第 2.12 节</a>已经观察到，《浪漫餐厅》在微信和抖音小游戏中都进了前三名。开发者可以同时服务两个平台，微信未必独享供给增长。</p>
+<p>海外同样值得跟踪。<a href="https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/">Google 在 10 月发布的 Playground 实验</a>已把自然语言改规则、即时试玩、好友链接、部分多人玩法、榜单和按活跃度推荐放到了一起。若以后玩家对助手说“给我们三个人安排一局，别太累，二十分钟结束”，助手能直接满足，就连比较应用商店里的几款游戏这一步都可以省掉。</p>
+<p>更激进的风险是，玩家逐渐把长期陪伴、成长记忆和展示身份的需求交给一个可跨游戏的 AI 角色。那时即使匹配和公平性仍重要，玩家也可能更愿意为随身角色付费。今天缺少跨年付费证据，我把它放在长期风险里。</p>
+<h2 id="_8">七、回到腾讯的利润表</h2>
+<p>腾讯在<a href="https://static.www.tencent.com/uploads/2026/03/18/559e5d480a4411165e6c7367d61fefbd.pdf#page=2">2025 年业绩公告</a>中披露，本土和国际游戏收入分别为 1,642 亿和 774 亿元，合计约 2,416 亿元，国际约占 32%。因此国内微信生态能提供的保护，不能直接外推到整个游戏组合。</p>
+<p><a href="https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf#page=6">2026 年三季度公告</a>提供了另一组提醒。本土游戏收入 476 亿元，同比增长 11%，国际游戏收入 189 亿元，同比下降 9%，按固定汇率下降 4%。海外对比期有 Supercell 游戏的社交媒体热潮和买断游戏发售，不能用一个季度的下降证明 AI 已经造成挤压。同期增值服务毛利率从 61% 升到 64%，公司主要归因于高毛利自研游戏收入占比提升。这个毛利率包含社交网络等业务，不能当成游戏的独立毛利率。</p>
+<p>《王者荣耀》卖的一件装扮有两种价值。玩家自己觉得好看，以及别人一眼能认出它属于哪个系列、哪次活动。AI 让第一种价值更容易替代。第二种价值可能随着可生成内容增加而更稀缺。如果朋友仍在同一处相聚，官方装扮依旧有展示价值。如果玩家频繁换场，或者身份可以跨游戏携带，这笔钱就可能付给更上层的平台。这是对付费动机的推断，腾讯没有披露两类需求各占多少。</p>
+<p><strong>同一个玩家的下一笔消费落在哪里，会直接改变腾讯能留下多少钱。</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>玩家接下来的选择</th>
+<th>腾讯可能获得什么</th>
+<th>需要扣掉或查清什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>在原作里玩新模式，继续买原有装扮</td>
+<td>续费、道具收入，或延长付费寿命</td>
+<td>有多少消费本来就会发生，额外制作和推理成本多大</td>
+</tr>
+<tr>
+<td>在原作里改玩第三方地图</td>
+<td>延长社区寿命，可能分享内容收益</td>
+<td>创作者分成、激励、审核和被挤掉的原有付费</td>
+</tr>
+<tr>
+<td>转去微信里的第三方小游戏</td>
+<td>平台服务费和可能的广告收入</td>
+<td>开发者优惠、广告激励，避免重复计入内部交易</td>
+</tr>
+<tr>
+<td>在外部平台玩腾讯授权的轻量版本</td>
+<td>授权或合作收益，向原版导流的机会</td>
+<td>合同条款、回流率、下一局由谁推荐</td>
+</tr>
+<tr>
+<td>在其他平台玩无关游戏</td>
+<td>未必获得任何直接收益</td>
+<td>玩家是否只转走闲暇时间，还是连下次消费也转走</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://www.tencent.com/wp-content/uploads/2026/10/c700_Joshua-PS-Publication-Announcement.pdf#page=65">腾讯发债文件内页 50、94</a>说明，游戏收入主要来自虚拟道具，微信小游戏同时涉及社交网络和营销服务。把第三方小游戏全部流水加回腾讯本土游戏收入会高估腾讯得到的经济利益。微信也要争夺开发者，<a href="https://static.nfnews.com/content/202605/28/c12473796.html">2026 年开发者大会公布的政策</a>中，符合条件的内购首发新游最高可享受 5,000 万元流水不分成的扶持。</p>
+<p>可以把这个问题换算成一条很简单的盈亏线。假如某批玩家转到第三方玩法，每转走一元消费，腾讯在新渠道留下的净贡献只有原来的四分之一，那么新渠道要承接原来四倍的消费额才能补平。这里的四分之一是压力测试假设，腾讯没有披露实际比例。反过来，若这些玩家原本就要流失，留下哪怕一小部分也有价值。<strong>同样的新增时长，挽回即将流失的人和分流原有付费者，经济价值截然不同。</strong></p>
+<p>腾讯还有一条路，可以通过投资和合作分享外部工作室的成功。<a href="https://www.tencent.com/wp-content/uploads/2026/10/c700_Joshua-PS-Publication-Announcement.pdf#page=103">腾讯对海外业务的说明</a>将自有工作室和外部合作并列。若小团队不再依赖大额制作资金，腾讯得靠发行、技术和运营服务赢得合作。即使投资本身赚钱，也要单独评估腾讯能否继续拿到优先发行权和玩家关系。</p>
+<p><a href="https://stockanalysis.com/quote/hkg/0700/transcripts/609405-q1-2026/">腾讯一季度电话会</a>里，管理层把更快生产内容和增加收入放在前面，利润率能否提高还取决于人员等成本。Roblox 也提供了现实参照。其<a href="https://www.sec.gov/Archives/edgar/data/1315098/000162828026068235/ex991-q32026earningsshar.htm">三季度股东信第 12 页</a>披露，特定基础设施及信任与安全费用同比增长 24%，公司指向 AI 训练和推理等投入。离线制作可以一次投入、多次使用，实时陪伴则可能每多玩一小时就多一笔开支。</p>
+<h2 id="_9">八、什么证据会让我改判？</h2>
+<p>未来三到五年，我最关注独立团队能否在腾讯之外留住同一批人。再往后看五到十年，决定性变量会变成有没有一个平台，可以让玩家保留队友、声誉和已付费的身份，同时随意更换底层游戏。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>未来出现的局面</th>
+<th>对腾讯的判断</th>
+<th>最有区分度的证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>玩家常换地图，很少换社区，腾讯吸收好创意的速度快于对手</td>
+<td>转向变宽</td>
+<td>多款老作相对同类竞品的跨季付费留存与每名玩家净贡献同时提升</td>
+</tr>
+<tr>
+<td>玩家保留主游戏，独处时间和部分付费转到更多小作品</td>
+<td>基准情形，小幅变窄</td>
+<td>头部排名稳定，但份额、付费强度或新品投资回报相对下降</td>
+</tr>
+<tr>
+<td>组局者把固定队带到外部平台，队伍持续在不同作品间切换</td>
+<td>明显变窄</td>
+<td>多款核心产品同时丢失固定队复玩，外部平台跨作品复访、付费一起上升</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="_10">可以怎样验证</h3>
+<p><strong>从公开资料先看三件事。</strong> 每半年固定中国手游 App 的样本门槛，另外单列小游戏，结合相同商店和相同地区的收入估算，跟踪腾讯相对同类竞品的时长和付费方向。再看上线满一年、两年的新作有多少还能留在前列，把失败和关停的项目也保留在分母里。最后对照本土与国际游戏收入、固定汇率增速和增值服务毛利率，逐项排除汇率、基数、递延确认与产品组合变化。这些指标只能提供线索。</p>
+<p><strong>最值得向管理层要的一张表</strong>，是按首次进入的季度和入组时是否有固定队分组，列出全体新玩家第 90 天、第 180 天的复玩、付费和累计净贡献，再和上年同季及同类产品比较。只看玩过新模式的人可能高估效果，因为原本最活跃的玩家也最愿意尝试。</p>
+<p>如果可以做实验，我会把经常一起玩的好友群随机分组，让部分群先看到 AI 辅助创作的新模式入口，另一部分保持原体验。按初始分组统计全体受邀者，记录跨组干扰，同时计入原模式消费减少、其他自家产品被分流、创作者分成和推理成本。<strong>主指标是半年内每名受邀玩家为整个游戏组合增加的净贡献。</strong> 同时观察好友复玩和公平感投诉。实验能回答新模式是否创造增量，是否扩大领先还要和外部对手比较。</p>
+<p>如果几款主力游戏连续多个赛季既让更多固定队回来，又在扣完新增成本后比对手多赚，我会把判断改成变宽。反过来，即便《王者荣耀》依然排第一，只要新一代玩家开始习惯到别处组局、付费和建立声誉，我会把判断下调为明显变窄。</p>
+<p>回到周五晚上。<strong>如果朋友们每周换一个新玩法，但都在《和平精英》里见面，腾讯的护城河就有机会变宽。如果大家只在微信群里发链接，点开以后去别处玩、去别处花钱，微信的关系链依然牢固，腾讯游戏的护城河却已经变窄了。</strong></p>
+<hr />
+<h3 id="_11">数据口径与复核</h3>
+<ul>
+<li>全年和单季游戏合计由公告中四舍五入后的分项相加。<a href="https://www1.xinhuanet.com/tech/20260318/f8dd0672c8554770b9d3bffdf783c7c1/c.html">新华网对全年财报的报道</a>与<a href="https://www.nbd.com.cn/articles/2026-11-20/4653552.html">每日经济新闻对三季报的报道</a>分别列示 2,416 亿元和 665 亿元，与分项加总一致。媒体同源于公司公告，只能核对转录和单位。电话会内容来自第三方文字记录，属于管理层判断。</li>
+<li>点点数据是单一机构的商店估算，QuestMobile 和 Newzoo 统计的是不同地区、不同终端的使用行为。它们可以帮助检验竞争机制，无法互相换算，也不能识别生成式 AI 的独立财务贡献。成本模型和消费分流情景均为研究设定，结果只用于检验条件。</li>
+<li>本文聚焦腾讯游戏的长期竞争优势，仅供学习研究，不构成投资建议。相关研究可参阅<a href="../r/358d7b6f798c.html">腾讯游戏业务深度研究</a>和<a href="../r/ae110bb8c263.html">腾讯十年后的注意力、算力与入口</a>。</li>
+</ul></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20AI%20%E4%BC%9A%E8%AE%BE%E8%AE%A1%E5%A5%BD%E6%B8%B8%E6%88%8F%E4%B9%8B%E5%90%8E%EF%BC%8C%E8%85%BE%E8%AE%AF%E7%9A%84%E6%B8%B8%E6%88%8F%E6%8A%A4%E5%9F%8E%E6%B2%B3%E4%BC%9A%E5%8F%98%E5%AE%BD%E8%BF%98%E6%98%AF%E5%8F%98%E7%AA%84%EF%BC%9F&amp;ticker=%E8%85%BE%E8%AE%AF&amp;source=reports%2F%E8%85%BE%E8%AE%AF%2F%E8%85%BE%E8%AE%AF%E6%B8%B8%E6%88%8F%E6%8A%A4%E5%9F%8E%E6%B2%B3%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6-AI%E4%BC%9A%E8%AE%BE%E8%AE%A1%E6%B8%B8%E6%88%8F%E4%B9%8B%E5%90%8E-20261212.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2Ffe1678c4581d.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/146743c9d211.html">腾讯还值多少？让微信的利润先付完算力账单</a><div class="meta">2026-12-12 · 研究</div></li><li><a href="../r/ae110bb8c263.html">腾讯十年后：注意力只多两成，算力开支决定自由现金流</a><div class="meta">2026-12-04 · 研究</div></li><li><a href="../r/e12a2e74426a.html">腾讯控股（0700.HK）费雪寻找普通股15条原则深度研究</a><div class="meta">2026-12-02 · 研究</div></li><li><a href="../r/139a7daed2c4.html">腾讯三季报：AI投入正在改写股东回报</a><div class="meta">2026-11-18 · 公众号</div></li><li><a href="../r/ed6f2a9160fa.html">腾讯控股（0700.HK）2026Q3 财报研究报告</a><div class="meta">2026-11-18 · 财报</div></li><li><a href="../r/00a04c13ec9a.html">腾讯控股（00700.HK）投资研究报告</a><div class="meta">2026-10-27 · 研究</div></li><li><a href="../r/a53f610ec809.html">腾讯控股（0700.HK）研究报告</a><div class="meta">2026-10-20 · 研究</div></li><li><a href="../r/2652e82726f6.html">腾讯控股（0700.HK）投资研究报告</a><div class="meta">2026-10-02 · 研究</div></li><li><a href="../r/92482cf26772.html">腾讯（0700.HK）研究报告</a><div class="meta">2026-10-02 · 研究</div></li><li><a href="../r/5e62bf980379.html">腾讯：AI如何影响未来三年利润，2036年能赚多少钱？</a><div class="meta">2026-09-24 · 研究</div></li><li><a href="../r/2aa1ed0db663.html">08｜腾讯值多少，取决于你愿意为哪一条现金路径付钱</a><div class="meta">2026-09-06 · 深度系列</div></li><li><a href="../r/0614b9b3b761.html">07｜买腾讯，也是在判断谁有权决定下一笔钱的去向</a><div class="meta">2026-09-06 · 深度系列</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">一、能不能持续做好下一版，为什么重要？</a></li>
+<li><a href="#_2">二、同一家公司，两种相反的结果</a></li>
+<li><a href="#ai">三、AI 能替代多少网络效应？</a><ul>
+<li><a href="#1">1. 凑齐一局的人，最容易被替代</a></li>
+<li><a href="#2">2. 能找到对手，也要有人认可成绩</a></li>
+</ul>
+</li>
+<li><a href="#_3">四、腾讯能否用全行业的创意延长老游戏的寿命？</a><ul>
+<li><a href="#_4">同一家公司的两次选择</a></li>
+<li><a href="#_5">哪些平台已经能把这个优势用起来？</a></li>
+</ul>
+</li>
+<li><a href="#_6">五、老游戏仍然强，头部却可以丢掉份额</a></li>
+<li><a href="#_7">六、对腾讯威胁最大的对手，可能是替你决定下一局的人</a></li>
+<li><a href="#_8">七、回到腾讯的利润表</a></li>
+<li><a href="#_9">八、什么证据会让我改判？</a><ul>
+<li><a href="#_10">可以怎样验证</a></li>
+<li><a href="#_11">数据口径与复核</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-12 15:47 UTC</footer></body></html>

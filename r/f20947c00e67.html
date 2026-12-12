@@ -1,0 +1,396 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>十家公司重估｜腾讯的折价，能否扛住算力开支？ · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/f20947c00e67.html" data-title="十家公司重估｜腾讯的折价，能否扛住算力开支？"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><aside class="memorial" id="buffett-memorial" aria-label="悼念沃伦·巴菲特" hidden><strong>悼念沃伦·巴菲特</strong><p>感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。</p><span>AI Berkshire 因你的理念而受益，谨致哀思与谢意。 · 悼念周：2026年12月2日至12月8日</span></aside><script>
+(function(){var n=document.getElementById('buffett-memorial');if(!n)return;
+var now=Date.now(),start=Date.parse('2026-12-02T00:00:00+08:00'),end=Date.parse('2026-12-09T00:00:00+08:00');
+if(now>=start&&now<end)n.hidden=false;else n.remove()})();
+</script><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../topics/综合与横评/index.html">综合与横评</a></div><div class="layout"><div><h1>十家公司重估｜腾讯的折价，能否扛住算力开支？</h1><div class="meta"><a href="../topics/综合与横评/index.html">综合与横评</a> ｜ 2026-12-12 · 横评对比 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E9%87%8D%E7%82%B9%E5%85%AC%E5%8F%B8%E5%8D%81%E5%AE%B6%E6%A8%AA%E8%AF%84-investment-team-20261212.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">哪些公司值得先读</a></li>
+<li><a href="#_2">同样买五年，今天愿付多少</a><ul>
+<li><a href="#_3">三组容易误读的低倍数</a></li>
+</ul>
+</li>
+<li><a href="#_4">反过来算股价需要多少利润</a></li>
+<li><a href="#_5">怎么读这些数字</a></li>
+</ul>
+</div>
+</details><article><blockquote>
+<p>研究截至 2026 年 12 月 12 日，价格取 12 月 11 日当地收盘。公司名可打开本轮全文，每篇都链接了前次判断与关键来源。<a href="../files/reports/%E5%8D%81%E5%AE%B6%E5%85%AC%E5%8F%B8%E9%87%8D%E4%BC%B0-%E6%83%85%E6%99%AF%E5%8F%82%E6%95%B0-20261212.csv">下载九家上市公司 27 组情景参数和结果</a></p>
+</blockquote>
+<p><strong>优先跟踪腾讯，但先等现金流。</strong> 在九家上市公司中，只有<a href="../r/146743c9d211.html">腾讯</a>同时满足两项条件，基准价值比买入价有至少两成安全边际，且期末市盈率下调两倍、股数再增一成后，折现值仍高于收盘价。风险恰好藏在这两项检验都没碰到的地方。设备和预付款可能把账面利润长期留在算力供应链。</p>
+<p><strong>换一个假设，结论就会反转。</strong> 基准假设腾讯五年后赚 3,360 亿元，用 16 倍市盈率折现，含股息为 451.98 港元。若届时只能把 75% 的利润转成自由现金流，市场愿以 16 倍自由现金流定价，同一组经营预测只值 343.72 港元，已低于<a href="https://stockanalysis.com/quote/hkg/0700/history/">收盘价 347.20 港元</a>。<a href="https://www.tencent.com/wp-content/uploads/2026/11/C700_3Qresults.pdf#page=17">腾讯三季报第 17 页</a>披露的自由现金流为负 691 亿元，剔除算力预付后为正 169 亿元。下一步看旧预付能否抵扣新付款、实际资本付款能否随之下降。</p>
+<h2 id="_1">哪些公司值得先读</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>公司</th>
+<th style="text-align: right;">成品篇数</th>
+<th style="text-align: right;">研究日数</th>
+<th style="text-align: right;">约万字符</th>
+<th>资料</th>
+<th style="text-align: right;">四项均分</th>
+<th>这次追问</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../r/65db0db8015e.html">拼多多</a></td>
+<td style="text-align: right;">85</td>
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">82.7</td>
+<td>A</td>
+<td style="text-align: right;">3.75</td>
+<td>交易服务回升是否还要靠加大补贴</td>
+</tr>
+<tr>
+<td><a href="../r/146743c9d211.html">腾讯</a></td>
+<td style="text-align: right;">73</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">87.6</td>
+<td>A</td>
+<td style="text-align: right;">4.20</td>
+<td>预付抵扣后，自由现金流能否反弹</td>
+</tr>
+<tr>
+<td><a href="../r/751b3a835520.html">美团</a></td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">45.4</td>
+<td>A</td>
+<td style="text-align: right;">3.38</td>
+<td>剔除重估后的经营利润能否转正</td>
+</tr>
+<tr>
+<td><a href="../r/76f953080551.html">快手</a></td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">61.4</td>
+<td>A</td>
+<td style="text-align: right;">2.62</td>
+<td>广告回报能否先于可灵分拆修复</td>
+</tr>
+<tr>
+<td><a href="../r/635a6944ff45.html">泡泡玛特</a></td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">49.6</td>
+<td>A</td>
+<td style="text-align: right;">3.30</td>
+<td>全价售罄能否同时带动去库和回款</td>
+</tr>
+<tr>
+<td><a href="../r/dc61046a1053.html">阿里巴巴</a></td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">42.7</td>
+<td>A</td>
+<td style="text-align: right;">3.50</td>
+<td>云客户续费能否覆盖下一轮设备投入</td>
+</tr>
+<tr>
+<td><a href="../r/1c56afb91922.html">MiniMax</a></td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">48.8</td>
+<td>B</td>
+<td style="text-align: right;">2.32</td>
+<td>新增毛利能否追上新增研发及融资成本</td>
+</tr>
+<tr>
+<td><a href="../r/7492e7257427.html">贵州茅台</a></td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">65.1</td>
+<td>A</td>
+<td style="text-align: right;">4.42</td>
+<td>渠道补货和卖酒回款能否同步改善</td>
+</tr>
+<tr>
+<td><a href="../r/c73cc82159d7.html">英伟达</a></td>
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">44.3</td>
+<td>A</td>
+<td style="text-align: right;">3.92</td>
+<td>客户能否独立筹资并及时支付设备款</td>
+</tr>
+<tr>
+<td><a href="../r/861042c91062.html">蚂蚁数科</a></td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">26.2</td>
+<td>C</td>
+<td style="text-align: right;">2.32</td>
+<td>关联方以外的客户能否按期回款续约</td>
+</tr>
+</tbody>
+</table></div>
+<p>按<a href="https://github.com/xbtlin/ai-berkshire/blob/d2951e986a9eb28f5c34a025455557ae3ad38f52/reports/README.md">研究前的报告索引</a>选样，只计公司分类中未标为底稿的文章，合并目录别名，按篇数降序，再核对独立日期和 Markdown 字符量。拆成多篇的系列会增加计数，研究日数能部分弥补这个偏差。第十名蚂蚁数科与下一位五粮液同为八个研究日，前者 27 篇，后者 20 篇，正文总量也以前者较多。这里没有按持仓或涨跌筛选。</p>
+<p>资料评级 A 代表公开信息多，B 代表可比历史短，C 代表独立披露不足。均分按商业模式、财务质量、竞争地位和治理风险四项等权计算，满分五分。研究篇数回答覆盖深度，评分回答生意质量，买入条件另看折价与反证。</p>
+<h2 id="_2">同样买五年，今天愿付多少</h2>
+<p>表内都是每股或每份 ADS 的<strong>今日折现值</strong>，仅收盘列为市场报价。双压力指在基准上把退出市盈率减少两倍、期末股本再增加 10%，保持每股股息不变。安全边际用 1 减去收盘价与基准现值的比值。负值表示模型要求的回报高于当前价格能提供的回报。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>公司</th>
+<th>单位</th>
+<th style="text-align: right;">收盘</th>
+<th style="text-align: right;">悲观</th>
+<th style="text-align: right;">基准</th>
+<th style="text-align: right;">乐观</th>
+<th style="text-align: right;">双压力</th>
+<th style="text-align: right;">安全边际</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../r/65db0db8015e.html">拼多多</a></td>
+<td>美元/ADS</td>
+<td style="text-align: right;">91.52</td>
+<td style="text-align: right;">26.11</td>
+<td style="text-align: right;"><strong>94.79</strong></td>
+<td style="text-align: right;">186.96</td>
+<td style="text-align: right;">72.92</td>
+<td style="text-align: right;">3.5%</td>
+</tr>
+<tr>
+<td><a href="../r/146743c9d211.html">腾讯</a></td>
+<td>港元/股</td>
+<td style="text-align: right;">347.20</td>
+<td style="text-align: right;">188.27</td>
+<td style="text-align: right;"><strong>451.98</strong></td>
+<td style="text-align: right;">779.28</td>
+<td style="text-align: right;">363.40</td>
+<td style="text-align: right;">23.2%</td>
+</tr>
+<tr>
+<td><a href="../r/751b3a835520.html">美团</a></td>
+<td>港元/股</td>
+<td style="text-align: right;">71.90</td>
+<td style="text-align: right;">4.84</td>
+<td style="text-align: right;"><strong>55.42</strong></td>
+<td style="text-align: right;">136.03</td>
+<td style="text-align: right;">44.45</td>
+<td style="text-align: right;">-29.7%</td>
+</tr>
+<tr>
+<td><a href="../r/76f953080551.html">快手</a></td>
+<td>港元/股</td>
+<td style="text-align: right;">21.34</td>
+<td style="text-align: right;">2.06</td>
+<td style="text-align: right;"><strong>20.51</strong></td>
+<td style="text-align: right;">61.88</td>
+<td style="text-align: right;">15.54</td>
+<td style="text-align: right;">-4.0%</td>
+</tr>
+<tr>
+<td><a href="../r/635a6944ff45.html">泡泡玛特</a></td>
+<td>港元/股</td>
+<td style="text-align: right;">134.50</td>
+<td style="text-align: right;">19.79</td>
+<td style="text-align: right;"><strong>101.56</strong></td>
+<td style="text-align: right;">274.01</td>
+<td style="text-align: right;">82.76</td>
+<td style="text-align: right;">-32.4%</td>
+</tr>
+<tr>
+<td><a href="../r/dc61046a1053.html">阿里巴巴</a></td>
+<td>港元/股</td>
+<td style="text-align: right;">84.40</td>
+<td style="text-align: right;">18.73</td>
+<td style="text-align: right;"><strong>86.84</strong></td>
+<td style="text-align: right;">197.97</td>
+<td style="text-align: right;">69.83</td>
+<td style="text-align: right;">2.8%</td>
+</tr>
+<tr>
+<td><a href="../r/1c56afb91922.html">MiniMax</a></td>
+<td>港元/股</td>
+<td style="text-align: right;">227.60</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;"><strong>139.84</strong></td>
+<td style="text-align: right;">535.05</td>
+<td style="text-align: right;">116.08</td>
+<td style="text-align: right;">-62.8%</td>
+</tr>
+<tr>
+<td><a href="../r/7492e7257427.html">贵州茅台</a></td>
+<td>人民币元/股</td>
+<td style="text-align: right;">1,542.00</td>
+<td style="text-align: right;">702.18</td>
+<td style="text-align: right;"><strong>1,313.15</strong></td>
+<td style="text-align: right;">1,903.39</td>
+<td style="text-align: right;">1,114.60</td>
+<td style="text-align: right;">-17.4%</td>
+</tr>
+<tr>
+<td><a href="../r/c73cc82159d7.html">英伟达</a></td>
+<td>美元/股</td>
+<td style="text-align: right;">127.53</td>
+<td style="text-align: right;">31.69</td>
+<td style="text-align: right;"><strong>129.16</strong></td>
+<td style="text-align: right;">278.52</td>
+<td style="text-align: right;">105.73</td>
+<td style="text-align: right;">1.3%</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="../r/861042c91062.html">蚂蚁数科</a>没有可靠的公开股价、独立三表和完整优先权条款。单篇用三种交付方式测算成熟期经营价值，并反推一笔假设交易要实现多少利润。经营价值无法直接分配到普通股，因此不参加这张表的价格比较。</p>
+<h3 id="_3">三组容易误读的低倍数</h3>
+<p><strong>拼多多、阿里巴巴和英伟达都接近基准值，含义不同。</strong> <a href="../r/65db0db8015e.html">拼多多</a>要证明留在账上的资金能为普通股东赚到足够回报。<a href="../r/dc61046a1053.html">阿里巴巴</a>要证明新增云毛利能赶上折旧和配股带来的稀释。<a href="../r/c73cc82159d7.html">英伟达</a>要证明客户可以靠自己的业务支付下一批设备款。三者若单独把退出市盈率下调两倍，折现值都会低于报价。</p>
+<p><strong>美团与快手的当季盈利需要拆开看。</strong> <a href="../r/751b3a835520.html">美团</a>三季度报告经营利润 27.41 亿元，剔除金融投资重估和其他收益后约亏 6.23 亿元。后一口径是压力测试，不能等同于公司调整后净利。<a href="../r/76f953080551.html">快手</a>第三季转亏，滚动盈利里还留着去年旺季。两者都要看补贴、履约或算力付款后的真实现金。</p>
+<p><strong>茅台与泡泡玛特都要查渠道。</strong> <a href="../r/7492e7257427.html">贵州茅台</a>的综合得分最高，财务公司存款变动却解释了前三季经营现金流增量的大部分。<a href="../r/635a6944ff45.html">泡泡玛特</a>的上半年归母净利增长，现金回收先走弱，随后第三季度收入大幅回落。前者看节后主动补货，后者看不靠打折的新品复购。</p>
+<h2 id="_4">反过来算股价需要多少利润</h2>
+<p>收入和归母净利用<strong>亿元人民币</strong>，仅英伟达和 MiniMax 用<strong>亿美元</strong>。2031 年指五年后的代表性年度，不要求不同公司财年末相同。固定收入、退出倍数、股本、分红与折现率，反求让现值恰等于收盘价的净利率。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>公司</th>
+<th style="text-align: right;">要求回报</th>
+<th style="text-align: right;">基准收入</th>
+<th style="text-align: right;">基准归母净利</th>
+<th style="text-align: right;">基准净利率</th>
+<th style="text-align: right;">期末市盈率</th>
+<th style="text-align: right;">报价所需净利率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../r/65db0db8015e.html">拼多多</a></td>
+<td style="text-align: right;">11%</td>
+<td style="text-align: right;">6,100</td>
+<td style="text-align: right;">1,220.00</td>
+<td style="text-align: right;">20%</td>
+<td style="text-align: right;">13 倍</td>
+<td style="text-align: right;">19.31%</td>
+</tr>
+<tr>
+<td><a href="../r/146743c9d211.html">腾讯</a></td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">12,000</td>
+<td style="text-align: right;">3,360.00</td>
+<td style="text-align: right;">28%</td>
+<td style="text-align: right;">16 倍</td>
+<td style="text-align: right;">21.22%</td>
+</tr>
+<tr>
+<td><a href="../r/751b3a835520.html">美团</a></td>
+<td style="text-align: right;">12%</td>
+<td style="text-align: right;">6,200</td>
+<td style="text-align: right;">310.00</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">17 倍</td>
+<td style="text-align: right;">6.49%</td>
+</tr>
+<tr>
+<td><a href="../r/76f953080551.html">快手</a></td>
+<td style="text-align: right;">13%</td>
+<td style="text-align: right;">1,450</td>
+<td style="text-align: right;">116.00</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">12 倍</td>
+<td style="text-align: right;">8.32%</td>
+</tr>
+<tr>
+<td><a href="../r/635a6944ff45.html">泡泡玛特</a></td>
+<td style="text-align: right;">12%</td>
+<td style="text-align: right;">475</td>
+<td style="text-align: right;">109.25</td>
+<td style="text-align: right;">23%</td>
+<td style="text-align: right;">18 倍</td>
+<td style="text-align: right;">30.74%</td>
+</tr>
+<tr>
+<td><a href="../r/dc61046a1053.html">阿里巴巴</a></td>
+<td style="text-align: right;">11%</td>
+<td style="text-align: right;">17,000</td>
+<td style="text-align: right;">1,530.00</td>
+<td style="text-align: right;">9%</td>
+<td style="text-align: right;">16 倍</td>
+<td style="text-align: right;">8.74%</td>
+</tr>
+<tr>
+<td><a href="../r/1c56afb91922.html">MiniMax</a></td>
+<td style="text-align: right;">16%</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">7.50</td>
+<td style="text-align: right;">15%</td>
+<td style="text-align: right;">23 倍</td>
+<td style="text-align: right;">24.41%</td>
+</tr>
+<tr>
+<td><a href="../r/7492e7257427.html">贵州茅台</a></td>
+<td style="text-align: right;">9%</td>
+<td style="text-align: right;">2,180</td>
+<td style="text-align: right;">1,024.60</td>
+<td style="text-align: right;">47%</td>
+<td style="text-align: right;">21 倍</td>
+<td style="text-align: right;">56.61%</td>
+</tr>
+<tr>
+<td><a href="../r/c73cc82159d7.html">英伟达</a></td>
+<td style="text-align: right;">12%</td>
+<td style="text-align: right;">6,500</td>
+<td style="text-align: right;">2,795.00</td>
+<td style="text-align: right;">43%</td>
+<td style="text-align: right;">19 倍</td>
+<td style="text-align: right;">42.44%</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="../r/1c56afb91922.html">MiniMax</a>最能说明反推的用处。即使先假定五年后年收入达到 50 亿美元，期末可获 23 倍市盈率，股本增至 4.6 亿股，仍需约 24.41% 的净利率。最新半年的毛利率只有 17.9%。两个数字对应不同时期和利润层级，差距说明模型必须同时假设推理降本、客户续费和研发费用率下降。股价上涨能改变融资条件，无法替代经营数据。</p>
+<h2 id="_5">怎么读这些数字</h2>
+<ul>
+<li><strong>先估经营，再算每股。</strong> 期末收入乘归母净利率得到正常化利润，再乘退出市盈率、除期末股本，换成交易币种。折现五年，加期间每年末假设派发的现金股息现值。收盘价和汇率按当地交易日与<a href="https://www.chinamoney.com.cn/chinese/bkccpr/index.html?tab=2">外汇交易中心中间价</a>固定。未单独加回剩余现金或未并表投资。</li>
+<li><strong>要求回报率体现判断。</strong> 对现金分配稳定的茅台用 9%，腾讯用 10%。对资金使用或业务恢复有疑问的平台、消费和芯片公司用 11% 至 13%，对仍在融资和亏损阶段的 MiniMax 用 16%。这些是主观门槛，不能解读为资本成本测算或收益承诺。</li>
+<li><strong>不把悲观当底价。</strong> 极端情景同时压低利润和倍数，可能放大风险。反过来，固定分红、汇率及期末股数又可能低估尾部损失。MiniMax 的零值只表示普通股可能没有剩余索取权。没有为各情景分配概率。</li>
+<li><strong>检查数据边界。</strong> 九家上市公司的三年财务及表内期间数值另行回查，经营利润若与标准化数据库分类不同，以原报为主并在单篇解释。时间较短或未上市的企业，媒体转述和公司自述保留来源属性。每篇均附复算记录。</li>
+</ul>
+<p>最值得等的证据是现金去向的变化。若腾讯的预付能抵扣后续采购、美团不靠重估也赚钱、快手主业重新产生现金，这三件事会直接改变估值。若只有活跃度、订单或调用量增长，维持当前判断。</p>
+<p>本文用于公开研究交流，模型不考虑个人税负、交易成本或仓位，不构成投资建议。</p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E5%8D%81%E5%AE%B6%E5%85%AC%E5%8F%B8%E9%87%8D%E4%BC%B0%EF%BD%9C%E8%85%BE%E8%AE%AF%E7%9A%84%E6%8A%98%E4%BB%B7%EF%BC%8C%E8%83%BD%E5%90%A6%E6%89%9B%E4%BD%8F%E7%AE%97%E5%8A%9B%E5%BC%80%E6%94%AF%EF%BC%9F&amp;ticker=&amp;source=reports%2F%E9%87%8D%E7%82%B9%E5%85%AC%E5%8F%B8%E5%8D%81%E5%AE%B6%E6%A8%AA%E8%AF%84-investment-team-20261212.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2Ff20947c00e67.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/f4502968a604.html">国常会资本市场表态与居民财富中的股票占比：国际对比与中国未来</a><div class="meta">2026-11-27 · 研究</div></li><li><a href="../r/05d9b0332f04.html">快手与 MiniMax：护城河与五年盈利推演</a><div class="meta">2026-09-22 · 研究</div></li><li><a href="../r/9afae466678c.html">六家公司研究与持仓判断</a><div class="meta">2026-09-06 · 研究</div></li><li><a href="../r/692147003320.html">技术分析冲力系统实证检验：三万次事件的证伪记录</a><div class="meta">2026-09-04 · 研究</div></li><li><a href="../r/3fffde9e8894.html">九公司凯利赔率横评：上行、下行与仓位框架</a><div class="meta">2026-09-03 · 横评对比</div></li><li><a href="../r/13793d9c42cd.html">12 家公司 10 年后利润结局推演（2036 年视角）</a><div class="meta">2026-08-27 · 研究</div></li><li><a href="../r/6a076e0af7bb.html">破净与净现金股全球筛选：美股、港股、A股</a><div class="meta">2026-08-27 · 筛选</div></li><li><a href="../r/be601dae083d.html">七公司十年横评：谁值得重仓，谁应该规避</a><div class="meta">2026-08-14 · 横评对比</div></li><li><a href="../r/8395b6213382.html">BNP Paribas — Income Investment</a><div class="meta">2026-07-15 · 研究</div></li><li><a href="../r/33abba7475bb.html">九方智投控股（9636.HK）研究报告</a><div class="meta">2026-06-30 · 研究</div></li><li><a href="../r/07a07e9c09fd.html">全球AI赛道10家核心标的筛选-20260628</a><div class="meta">2026-06-28 · 筛选</div></li><li><a href="../r/abcc410a7ac5.html">美光与SK海力士护城河利润预测对比-20260628</a><div class="meta">2026-06-28 · 横评对比</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">哪些公司值得先读</a></li>
+<li><a href="#_2">同样买五年，今天愿付多少</a><ul>
+<li><a href="#_3">三组容易误读的低倍数</a></li>
+</ul>
+</li>
+<li><a href="#_4">反过来算股价需要多少利润</a></li>
+<li><a href="#_5">怎么读这些数字</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-12 15:43 UTC</footer></body></html>

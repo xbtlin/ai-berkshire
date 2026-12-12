@@ -1,0 +1,405 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>拼多多留存的现金，何时变成股东回报？ · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/65db0db8015e.html" data-title="拼多多留存的现金，何时变成股东回报？"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><aside class="memorial" id="buffett-memorial" aria-label="悼念沃伦·巴菲特" hidden><strong>悼念沃伦·巴菲特</strong><p>感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。</p><span>AI Berkshire 因你的理念而受益，谨致哀思与谢意。 · 悼念周：2026年12月2日至12月8日</span></aside><script>
+(function(){var n=document.getElementById('buffett-memorial');if(!n)return;
+var now=Date.now(),start=Date.parse('2026-12-02T00:00:00+08:00'),end=Date.parse('2026-12-09T00:00:00+08:00');
+if(now>=start&&now<end)n.hidden=false;else n.remove()})();
+</script><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/拼多多/index.html">拼多多</a></div><div class="layout"><div><h1>拼多多留存的现金，何时变成股东回报？</h1><div class="meta"><a href="../companies/拼多多/index.html">拼多多</a> ｜ 2026-12-12 · 研究 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E6%8B%BC%E5%A4%9A%E5%A4%9A/%E6%8B%BC%E5%A4%9A%E5%A4%9A-investment-team-20261212.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">结论</a></li>
+<li><a href="#_2">四个视角的判断</a></li>
+<li><a href="#_3">谁愿意持续付钱</a></li>
+<li><a href="#_4">利润和现金的差距</a><ul>
+<li><a href="#_5">行情与口径</a></li>
+</ul>
+</li>
+<li><a href="#_6">对手会拿走哪部分利润</a></li>
+<li><a href="#_7">管理层、资本配置与十年风险</a></li>
+<li><a href="#_8">估值与反证</a><ul>
+<li><a href="#_9">现价要求的经营结果</a></li>
+</ul>
+</li>
+<li><a href="#_10">看多与看空的五组理由</a></li>
+<li><a href="#_11">巴菲特买入前十项检查</a></li>
+<li><a href="#_12">下一次决策</a><ul>
+<li><a href="#_13">最终判断</a></li>
+</ul>
+</li>
+<li><a href="#_14">复算记录</a></li>
+</ul>
+</div>
+</details><article><blockquote>
+<p><strong>拼多多 · PDD</strong> ｜ 四视角投研 ｜ 资料截至 2026-12-12（北京时间）。交易价取 2026-12-11 当地收盘。</p>
+<p><a href="../r/f20947c00e67.html">返回十家公司横评</a> · <a href="../r/a09063cd3359.html">回看上篇研究</a></p>
+</blockquote>
+<h2 id="_1">结论</h2>
+<p><strong>观察现金去向。</strong> 集团营销收入仍在增长，但交易服务下滑，降费推动的利润增量难以复制。若留存资金长期不能转成股东回报，当前价格给出的容错空间很小。</p>
+<p>收盘 <strong>91.52</strong>，基准现值 <strong>94.79</strong>，退出市盈率减少两倍、期末股数再增一成后 <strong>72.92</strong>，单位为美元/ADS。</p>
+<p><strong>与前次研究相比。</strong> 上篇给主业现金流估值后，另加折价可动用资金。这里换一条路径，把利息收益留在归母利润内，不另加现金。两个结果相差的关键，是闲置资金未来能否在赚取利息之外再创造价值。</p>
+<h2 id="_2">四个视角的判断</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>参考框架</th>
+<th style="text-align: right;">五分制</th>
+<th>核心判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>商业模式与护城河</td>
+<td>段永平</td>
+<td style="text-align: right;">4</td>
+<td>低价能否持续，取决于工厂扣掉推广费后还有没有钱赚。</td>
+</tr>
+<tr>
+<td>财务质量</td>
+<td>巴菲特</td>
+<td style="text-align: right;">4</td>
+<td>经营性现金充足，三季度新增营业利润约八成来自营销节省，净利几乎没增长。</td>
+</tr>
+<tr>
+<td>竞争地位</td>
+<td>芒格</td>
+<td style="text-align: right;">4</td>
+<td>国内日用品增量有限，欧盟按税目征税削弱了跨境低客单混装的成本优势。</td>
+</tr>
+<tr>
+<td>治理与风险承受力</td>
+<td>李录</td>
+<td style="text-align: right;">3</td>
+<td>留存利润能否转成每股现金，取决于供应链投资回收和海外合规成本。</td>
+</tr>
+</tbody>
+</table></div>
+<p>四项等权 <strong>3.75 / 5</strong>。评分描述经营与证据质量，不能替代价格判断。各视角借鉴表中投资人的分析方法，判断均为本次研究所作。</p>
+<p><strong>信息丰富度 A 级。</strong> 公开材料充分，重点检查市场共识可能遗漏的反证。AI 研究仍有限制，缺少国内与海外独立损益、各类存款期限及商家分层回报。</p>
+<h2 id="_3">谁愿意持续付钱</h2>
+<p><strong>拼多多把分散的需求交给同一批工厂。</strong> 消费者用更少的钱买到功能相近的商品，厂家拿到密集订单，少做无效款式、减少库存和中间流通成本。如果节省的成本能转化为更低到手价，买家才有理由回来。订单集中、供货响应和履约数据需要时间积累，低价标签和推荐算法本身更容易模仿。</p>
+<p><strong>商家给平台付两笔钱。</strong> 一笔换曝光，一笔换交易相关服务。按<a href="https://investor.pddholdings.com/news-releases/news-release-details/pdd-holdings-announces-third-quarter-2026-unaudited-financial/">集团三季报</a>和<a href="https://www.fxw.com.cn/chanye/202611/276690.html">业绩会报道</a>，2026 年第三季度在线营销及其他收入约 598 亿元，同比增长 12%，交易服务收入约 485 亿元，同比下降 12%。两项几乎抵消。集团没有逐项列示国内站与 Temu 的贡献，不能把两条收入线分别当成两个平台的成绩单。</p>
+<p><strong>最值得警惕的是商家为原来的订单付出更高代价。</strong> 同款常见于多家平台，买家比价和工厂迁单的成本都低。若更多广告带来更多净新增订单，商家会继续出价。若自然流量转为付费流量，商家可能缩减选品或提高售价。下一步要看交易服务能否在营销费用受控时恢复增长，并用同类商家扣除推广、售后和物流后的单件利润验证，后者仍缺公开样本。</p>
+<h2 id="_4">利润和现金的差距</h2>
+<p>金额为人民币亿元，按美国会计准则列报。年度据<a href="https://investor.pddholdings.com/static-files/e15edea4-5e6d-4740-808a-63a3dd1b2ce4">公司 20-F</a>和 <a href="https://stockanalysis.com/stocks/pdd/financials/">Stock Analysis 年表</a>，季度据<a href="https://investor.pddholdings.com/news-releases/news-release-details/pdd-holdings-announces-third-quarter-2026-unaudited-financial/">三季度公告</a>及<a href="https://stockanalysis.com/stocks/pdd/financials/?p=quarterly">季度数据</a>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期间</th>
+<th style="text-align: right;">收入</th>
+<th style="text-align: right;">经营利润</th>
+<th style="text-align: right;">归母净利</th>
+<th style="text-align: right;">经营现金流</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2023</td>
+<td style="text-align: right;">2,476.39</td>
+<td style="text-align: right;">586.99</td>
+<td style="text-align: right;">600.27</td>
+<td style="text-align: right;">941.63</td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align: right;">3,938.36</td>
+<td style="text-align: right;">1,084.23</td>
+<td style="text-align: right;">1,124.35</td>
+<td style="text-align: right;">1,219.29</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align: right;">4,318.46</td>
+<td style="text-align: right;">931.02</td>
+<td style="text-align: right;">978.43</td>
+<td style="text-align: right;">1,069.39</td>
+</tr>
+<tr>
+<td>2025 年第三季</td>
+<td style="text-align: right;">1,082.77</td>
+<td style="text-align: right;">250.26</td>
+<td style="text-align: right;">293.27</td>
+<td style="text-align: right;">456.60</td>
+</tr>
+<tr>
+<td>2026 年第三季</td>
+<td style="text-align: right;">1,083.41</td>
+<td style="text-align: right;">311.64</td>
+<td style="text-align: right;">295.41</td>
+<td style="text-align: right;">430.19</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>利润多了，股东拿到的增量很小。</strong> 三季度收入同比仅增 0.06%，毛利率 58.24%，经营利润率 28.76%。销售与营销支出少了 50.27 亿，相当于经营利润增量 61.38 亿的 81.9%。营业利润增长 24.5%，税费增加及营业外收益减少后，归母净利仅增 0.7%，前三季累计还下滑 7.4%。要让当前利润率持续，少投营销后的交易服务收入需要企稳。</p>
+<p><strong>钱去了哪里。</strong> 三季度经营净流入 430.19 亿，同比降 5.8%，投资净流出 377.74 亿。季报只列现金流汇总，无法把后者逐笔归为购置设备或某项投资。9 月末现金及短投 4,553.80 亿，另有受限现金 821.97 亿。总负债 2,123.07 亿，含应付商家款 1,119.66 亿。受限资金、商家结算义务与长期存款应分别看待。2025 年<a href="https://stockanalysis.com/stocks/pdd/financials/cash-flow-statement/">资本支出约 11.45 亿</a>，经营现金流减资本支出约 1,057.94 亿，季度汇总表不足以核实最新单季自由现金流。</p>
+<p><strong>低倍数有历史先例。</strong> <a href="https://stockanalysis.com/stocks/pdd/financials/ratios/">同一数据商</a>的滚动 ROE 和 ROA 各为 21.29%、14.18%，均低于 2025 年的 26.93%、17.24%。其滚动市盈率 9.82 倍，介于 2024 年末 8.74 倍与 2025 年末 11.51 倍之间，换算汇率会影响与下方复算的差额。现金继续留在公司且资本回报走低，足以让估值折价延续。</p>
+<p><strong>校核。</strong> <a href="https://investor.pddholdings.com/news-releases/news-release-details/pdd-holdings-announces-fourth-quarter-2025-and-fiscal-year-2025/">3 月发布的初步年报</a>报 2025 净利 993.65 亿，较审计数高约 1.56%，经营利润同样相差 15.22 亿。这里取 4 月 20-F，与年表一致。2026 年第三季两处收入和归母净利均相符。历史比率采用数据商口径，未经独立逐项复核。</p>
+<h3 id="_5">行情与口径</h3>
+<p>估值代入每份 ADS收益 62.51，每份 ADS净资产 334.17（人民币），复算区统一为交易币种。</p>
+<p><a href="https://stockanalysis.com/stocks/pdd/history/">12 月 11 日日线</a>收盘 <strong>91.52 美元/ADS</strong>。按 14.23396462 亿份 ADS 计算，股权市值 1,302.69 亿美元。市盈率 9.82 倍，市净率 1.84 倍。</p>
+<p><a href="https://finance.yahoo.com/quote/PDD/">Yahoo Finance</a> 和 <a href="https://stockanalysis.com/stocks/pdd/market-cap/">Stock Analysis</a> 均报 91.52 美元，前者市值 1,302.69 亿美元。用 <a href="https://investor.pddholdings.com/static-files/e15edea4-5e6d-4740-808a-63a3dd1b2ce4">20-F</a> 3 月 18 日的 5,693,585,848 股、<a href="https://investor.pddholdings.com/information-investors/">每 ADS 对应 4 股</a>换算，约 14.234 亿 ADS，与<a href="https://cn.investing.com/equities/pinduoduo-ownership">英为财情</a>列示的 14.23 亿相符。股本沿用年报并与行情交核，和季度加权摊薄股数有别。</p>
+<p>截至 2026 年 9 月的滚动稀释每 ADS 收益（数据商口径）和 9 月末权益按下述股本估算的每 ADS 净资产，均为人民币。2026 年第三季营收的两处记录为 1083.41 与 1083.41 亿元，以首项为分母相差 0.000%。 <a href="https://www.chinamoney.com.cn/chinese/bkccpr/index.html?tab=2">中国外汇交易中心中间价</a>及<a href="https://news.smm.cn/news/2TULJYXXCZTHPE6I2IBATE6CMGXANRRJDUMPYUY">汇率公告</a>取 12 月 11 日 1 美元兑 6.7088 元、1 港元兑 0.85653 元人民币，预测期汇率固定。 <a href="https://investor.pddholdings.com/news-releases/news-release-details/pdd-holdings-announces-third-quarter-2026-unaudited-financial/">存托比例</a>为每份 ADS 对应四股 A 类普通股。</p>
+<h2 id="_6">对手会拿走哪部分利润</h2>
+<p><strong>国内看商家愿意出多少钱。</strong> <a href="https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965839.html">国家统计局</a>披露，2026 年前十个月网上商品零售额增长 2.9%，其中吃类增长 15.3%，用类仅增 0.1%。对日用百货商家，平台能否降低每个成交客户的获客成本，直接决定下一笔广告预算流向。淘宝闪购靠高频消费带流量，京东用履约和售后争夺同款商品的价格敏感买家。</p>
+<p><strong>国内的对手也到了欧洲。</strong> <a href="https://ir.jd.com/zh-hant/node/12441/pdf#page=2">京东三季报</a>披露，Joybuy 的限时达服务已覆盖欧洲超过 80 个城镇。它对 Temu 的威胁来自有明确收货时限的订单。跨境直发省去部分仓储费用，本地仓则能让买家更快收货、更方便退换。两者争夺的品类越重合，消费者越会把等待时间折进比价。</p>
+<p><strong>欧洲要看购物篮。</strong> 据<a href="https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en">欧委会征税示例</a>，适用新规的低值包裹中，五件同类 T 恤税款合计 3 欧元，一件 T 恤加一块手表却要 6 欧元。低价杂货跨品类凑单尤其吃亏。改成本地备货能分摊物流成本，也把滞销和退货风险带回仓库。若交易服务恢复增长且履约费用率没有同步抬升，才支持海外竞争力修复。</p>
+<h2 id="_7">管理层、资本配置与十年风险</h2>
+<p><strong>先给留存收益设一道检验。</strong> 赵佳臻在<a href="https://www.sec.gov/Archives/edgar/data/1737806/000110465926130116/tm2630261d1_ex99-1.htm">三季报</a>强调扶持商家，陈磊则强调继续向供应链投入。两人都把长期增长放在优先位置。<a href="https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm">上份年报</a>称当时没有可预见的现金分红计划，境内利润上划还受法定留存等限制。持有存托股的股东要看同一批商家在扶持结束后能否留存，平台又能否收回服务成本。只有两者同时成立，留钱才有充分理由。</p>
+<p><strong>欧洲有两条进度不同的监管事项。</strong> 欧委会在 <a href="https://digital-strategy.ec.europa.eu/en/news/commission-accepts-temus-action-plan-remedy-breach-digital-services-act">10 月 26 日</a>接受 Temu 关于系统性风险评估的整改计划。到 <a href="https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2463/IP_26_2463_EN.pdf">11 月 17 日</a>，欧委会又对商品检查、内容审核及处罚是否有效提出初步认定，后者仍待最终裁决。前一项进展不能说明售前合规成本已经见顶。</p>
+<p><strong>十年内，最难察觉的变化可能发生在上架之前。</strong> 若每款新品都需要更多测试与本地追溯，小批量试销的固定费用会挤掉长尾商品，低价平台便失去一部分选品优势。反过来，若集中验货能让同一供应商的合格商品跨市场复用，合规可能成为规模优势。观察海外复购、退货损失和扣除补贴后的履约贡献，未分拆时保留折价。</p>
+<h2 id="_8">估值与反证</h2>
+<h3 id="_9">现价要求的经营结果</h3>
+<p>固定基准的收入、退出倍数、股本与股息，按年化 11% 的要求回报率倒推，<strong>2031 年要赚 1,177.86 亿元人民币，净利率要达到 19.31%</strong>。基准假设为 20%，相差 0.69 个百分点。这是让买入价成立的一组条件，无法凭股价唯一反推出市场预期。</p>
+<p>国内商家持续购买流量、跨境订单能承担本地履约成本，才支持五年后收入约 6,100 亿、净利率 20%。这相当于在 2025 年利润率之下留出一部分合规成本。若让利只换来存量交易，收入停在四千亿附近，盈利与市场给的倍数会一起下降。反过来，跨境业务既有本地周转又有广告收入，才考虑上调到 17 倍。期末按 14.8 亿份 ADS 预留激励稀释。</p>
+<p>表内收入及利润单位为亿元人民币，价格单位为美元/ADS。估计期末股本 14.8 亿份 ADS，期间不计现金分红。以下都是研究假设，三种情景没有赋予概率。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>五年后</th>
+<th style="text-align: right;">收入</th>
+<th style="text-align: right;">归母净利率</th>
+<th style="text-align: right;">归母净利</th>
+<th style="text-align: right;">期末市盈率</th>
+<th style="text-align: right;">期末价格</th>
+<th style="text-align: right;">今日折现值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>悲观</td>
+<td style="text-align: right;">3,900</td>
+<td style="text-align: right;">14%</td>
+<td style="text-align: right;">546.00</td>
+<td style="text-align: right;">8 倍</td>
+<td style="text-align: right;">43.99</td>
+<td style="text-align: right;"><strong>26.11</strong></td>
+</tr>
+<tr>
+<td>基准</td>
+<td style="text-align: right;">6,100</td>
+<td style="text-align: right;">20%</td>
+<td style="text-align: right;">1,220.00</td>
+<td style="text-align: right;">13 倍</td>
+<td style="text-align: right;">159.73</td>
+<td style="text-align: right;"><strong>94.79</strong></td>
+</tr>
+<tr>
+<td>乐观</td>
+<td style="text-align: right;">8,000</td>
+<td style="text-align: right;">23%</td>
+<td style="text-align: right;">1,840.00</td>
+<td style="text-align: right;">17 倍</td>
+<td style="text-align: right;">315.04</td>
+<td style="text-align: right;"><strong>186.96</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>期末价格按归母净利乘市盈率、除期末股本、再换成交易币种。折现值为期末价格除以 (1 + 11%) 的五次方，加五次期末股息现值合计 0.00。未单列富余现金或未并表持股，也未另加回购收益。基准安全边际按 1 减收盘价除以折现值计算，为 <strong>3.5%</strong>。负值表示报价高于模型。</p>
+<p><strong>反方检验。</strong> 即使第五年收入达到 6,100 亿元，净利率守住 20%，基准仍要求市场给 13 倍市盈率。若现金迟迟未回到股东手上，退出时只给 2025 年末的 11.51 倍，其他条件不变，每份 ADS 现值就从 94.79 美元降至 83.93 美元。利润达标也可能赚不到要求的回报。</p>
+<p>在同一基准下，退出市盈率少给两倍，现值为 80.21。期末股数比假设多一成，现值为 86.18。两者同时发生则为 <strong>72.92 美元/ADS</strong>。这里保持每股股息不变，只对期末权益做稀释。</p>
+<h2 id="_10">看多与看空的五组理由</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>支持</th>
+<th>反对</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>集中订单可缩短工厂排产和去库存周期，低价有机会来自实际降本。</td>
+<td>同款商品跨平台分销，商家一旦发现投放后无利可图，迁单会侵蚀低价优势。</td>
+</tr>
+<tr>
+<td>营销需求仍在增长，为平台改善交易服务保留了资金来源。</td>
+<td>低价、跨品类的欧洲订单受按税目计征的固定关税冲击更大。</td>
+</tr>
+<tr>
+<td>同类商品拼单和集中备货有望降低跨境订单的单位履约成本。</td>
+<td>淘宝和京东若能用配送与售后抵消价差，平台吸引同款商品订单的成本会上升。</td>
+</tr>
+<tr>
+<td>把同一商家的质检与履约能力复用于多个市场，可能摊薄新增合规支出。</td>
+<td>合并现金可见，股东分配节奏和各项长期投入的增量回报仍难验证。</td>
+</tr>
+<tr>
+<td>即使跨境暂时不赚钱，国内业务的低资本开支仍有机会支持自有资金扩张。</td>
+<td>逐款审核和本地追溯若抬高试销成本，长尾低价供给可能率先退出。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_11">巴菲特买入前十项检查</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>买入前的问题</th>
+<th>结论</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>能否理解利润来源</td>
+<td>是</td>
+<td>交易和广告收费清晰</td>
+</tr>
+<tr>
+<td>护城河能否延续</td>
+<td>有条件</td>
+<td>商家切换容易</td>
+</tr>
+<tr>
+<td>能否保持定价权</td>
+<td>有条件</td>
+<td>商家投放回报是约束</td>
+</tr>
+<tr>
+<td>利润能否变成现金</td>
+<td>是</td>
+<td>资本开支较轻</td>
+</tr>
+<tr>
+<td>偿债资源是否足够</td>
+<td>是</td>
+<td>有大额现金及短投</td>
+</tr>
+<tr>
+<td>盈利口径能否外推</td>
+<td>有条件</td>
+<td>近季利润靠降费</td>
+</tr>
+<tr>
+<td>再投资回报是否清楚</td>
+<td>待证</td>
+<td>缺分业务再投资回报</td>
+</tr>
+<tr>
+<td>普通股东利益有保障吗</td>
+<td>待证</td>
+<td>留存资金的股东回报</td>
+</tr>
+<tr>
+<td>基准折价至少两成吗</td>
+<td>否</td>
+<td>按当前价和基准现值为 3.5%</td>
+</tr>
+<tr>
+<td>双重压力下仍覆盖报价吗</td>
+<td>否</td>
+<td>压力现值 72.92，收盘 91.52</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_12">下一次决策</h2>
+<p><strong>观察现金去向。</strong> 低价能否持续，取决于工厂扣掉推广费后还有没有钱赚。留存利润能否转成每股现金，取决于供应链投资回收和海外合规成本。</p>
+<p>以基准现值打九折、八折和七折设置三个观察上限。折价是研究规则，价格和经营条件需同时满足。若下列反证出现，先重估再考虑行动。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>风险偏好</th>
+<th style="text-align: right;">进入复核区间（美元/ADS）</th>
+<th>还需看到的证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>较高</td>
+<td style="text-align: right;">≤ 85.31</td>
+<td>交易服务收入连续两季恢复同比正增长</td>
+</tr>
+<tr>
+<td>中等</td>
+<td style="text-align: right;">≤ 75.84</td>
+<td>营销费率不反弹且经营现金流与利润同步</td>
+</tr>
+<tr>
+<td>较低</td>
+<td style="text-align: right;">≤ 66.36</td>
+<td>披露回购、分配或存量资金的可核实回报</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>下调判断的信号</strong></p>
+<ul>
+<li>营销收入上升而交易服务再降两季。</li>
+<li>应付商家款下降后现金流显著弱于利润。</li>
+<li>合规成本令海外低价商品持续退场。</li>
+</ul>
+<h3 id="_13">最终判断</h3>
+<p>最容易犯的错，是用包含利息的盈利估出股权价值后，又把账上现金全额加回。更有用的跟踪表只需三行，分别记交易服务增量、营销费用节省、结算义务变化后的经营现金。若第一项持续转正、后两项不再贡献大部分增量，再为增长和现金释放分别定价。</p>
+<h2 id="_14">复算记录</h2>
+<p>三情景工具从期末每股盈利倒算年增速再复核终值。输出中的目标股价为五年末未折现价格，涨跌幅不含股息。工具显示的增速取整。以下摘录自仓库的 <code>financial_rigor.py</code>。交叉验证工具显示相对中位数的偏差，正文用第一来源作分母。</p>
+<pre><code class="language-text">股价 (Price):       91.52 USD
+总股本 (Shares):    1.42B
+计算市值:           130.27B USD
+报告市值:           130.27B USD
+偏差:               0.00%
+PE (TTM):  91.52 / 9.317612688 = 9.82x
+PB:        91.52 / 49.8106964 = 1.84x
+交叉验证: 2026 年第三季营收 (Cross-Validation)
+✅ PDD公告               : 1,083.41 亿元  (偏差 0.00%)
+✅ Stock Analysis      : 1,083.41 亿元  (偏差 0.00%)
+当前EPS:  9.3176126878
+情景                年增速     目标PE      目标EPS       目标股价      涨跌幅
+乐观 (Bull)         15%      17x      18.53     315.0  +244.2%
+中性 (Base)          6%      13x      12.29     159.7   +74.5%
+悲观 (Bear)        -10%       8x       5.50      44.0   -51.9%
+</code></pre>
+<p><a href="../r/f20947c00e67.html">回到横评与统一假设</a> · 本文供研究交流，不构成投资建议。</p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E6%8B%BC%E5%A4%9A%E5%A4%9A%E7%95%99%E5%AD%98%E7%9A%84%E7%8E%B0%E9%87%91%EF%BC%8C%E4%BD%95%E6%97%B6%E5%8F%98%E6%88%90%E8%82%A1%E4%B8%9C%E5%9B%9E%E6%8A%A5%EF%BC%9F&amp;ticker=%E6%8B%BC%E5%A4%9A%E5%A4%9A&amp;source=reports%2F%E6%8B%BC%E5%A4%9A%E5%A4%9A%2F%E6%8B%BC%E5%A4%9A%E5%A4%9A-investment-team-20261212.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2F65db0db8015e.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/a09063cd3359.html">拼多多（PDD.US）费雪寻找普通股15条原则深度研究</a><div class="meta">2026-12-03 · 研究</div></li><li><a href="../r/359f9092e150.html">拼多多2026Q3财报精读：利润超预期来自降费，收入零增长才是核心问题</a><div class="meta">2026-11-20 · 财报</div></li><li><a href="../r/f6adf8399374.html">拼多多：便宜来自真实利润，也来自股东拿不到现金的疑问</a><div class="meta">2026-10-20 · 研究</div></li><li><a href="../r/add3b8034f65.html">拼多多控股（PDD Holdings，PDD.US）投资研究报告</a><div class="meta">2026-10-02 · 研究</div></li><li><a href="../r/31305353fd50.html">拼多多（PDD）研究报告</a><div class="meta">2026-10-02 · 研究</div></li><li><a href="../r/581cb36c9940.html">拼多多2036：活下来没有悬念，多赚要看两个变量</a><div class="meta">2026-09-26 · 研究</div></li><li><a href="../r/a4afe86cabe3.html">黄峥与拼多多控制权：谁在掌舵、他还能不能回来</a><div class="meta">2026-09-25 · 研究</div></li><li><a href="../r/2ef823d3a551.html">拼多多（PDD Holdings）投资研究 — 2026.04.07</a><div class="meta">2026-09-25 · 导读</div></li><li><a href="../r/9da20c690247.html">拼多多（PDD）研究报告</a><div class="meta">2026-09-24 · 研究</div></li><li><a href="../r/b870b0a0d5b4.html">拼多多2026年中报解读</a><div class="meta">2026-08-25 · 公众号</div></li><li><a href="../r/7a2822470350.html">拼多多三大报表解析：从交易所原件到逐项含义</a><div class="meta">2026-08-24 · 财报</div></li><li><a href="../r/7b0e339dcb86.html">拼多多（PDD Holdings, NASDAQ: PDD）投资研究报告</a><div class="meta">2026-07-04 · 研究</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">结论</a></li>
+<li><a href="#_2">四个视角的判断</a></li>
+<li><a href="#_3">谁愿意持续付钱</a></li>
+<li><a href="#_4">利润和现金的差距</a><ul>
+<li><a href="#_5">行情与口径</a></li>
+</ul>
+</li>
+<li><a href="#_6">对手会拿走哪部分利润</a></li>
+<li><a href="#_7">管理层、资本配置与十年风险</a></li>
+<li><a href="#_8">估值与反证</a><ul>
+<li><a href="#_9">现价要求的经营结果</a></li>
+</ul>
+</li>
+<li><a href="#_10">看多与看空的五组理由</a></li>
+<li><a href="#_11">巴菲特买入前十项检查</a></li>
+<li><a href="#_12">下一次决策</a><ul>
+<li><a href="#_13">最终判断</a></li>
+</ul>
+</li>
+<li><a href="#_14">复算记录</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-12 15:43 UTC</footer></body></html>
