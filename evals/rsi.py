@@ -13,7 +13,7 @@ import reliability as rel
 import runner
 from adapters import infer_model_family
 from checks_l1 import run_l1_checks
-from judge_l2 import (active_rubrics_for_profile, compute_score, load_profiles_config,
+from judge_l2 import (MAX_REPORT_CHARS, active_rubrics_for_profile, compute_score, load_profiles_config,
                       load_rubric_config, verify_quote)
 
 POLICY = {"min_rounds": 2, "min_mean_gain": 2.0, "max_task_drop": 5.0}
@@ -73,7 +73,7 @@ def _score(task, record, raw):
         raise ValueError(f"{tid} 数字附页与记录不一致")
     if not body.strip():
         raise ValueError(f"{tid} 缺少可比较的报告正文")
-    if record["judge_clipped"] or len(body) > 48000:
+    if record["judge_clipped"] or len(body) > MAX_REPORT_CHARS:
         raise ValueError(f"{tid} 正文超出裁判完整阅读范围，不能用于正式比较")
     if type(ev["total_score"]) not in (int, float) or not 0 <= ev["total_score"] <= 100:
         raise ValueError(f"{tid} 无效总分")
@@ -107,6 +107,8 @@ def _score(task, record, raw):
     if any(actual[k] != ev[k] for k in ("total_score", "verdict", "p0_fail_count", "p1_fail_count")):
         raise ValueError(f"{tid} 复算评分不一致")
     actual["judge"] = ev["judge"]
+    # The judge sees only the article. A different metrics footer is not a new article.
+    actual["body_sha256"] = rel.sha(body)
     return actual, numbers
 
 
@@ -134,6 +136,7 @@ def _load_run(folder, tasks, protocol, config):
         if ev["judge"]["panel"] != expected_panel:
             raise ValueError(f"{tid} 实际裁判与记录不一致")
         result[tid] = {
+            "body_sha256": ev["body_sha256"],
             "depth": {k: vote["score"] for k, vote in ev["items"].items() if vote["tier"] == "S"},
             "score": ev["total_score"], "verdict": ev["verdict"],
             "p0": [r["id"] for r in ev["p0_fails"]], "p1": [r["id"] for r in ev["p1_fails"]],
@@ -146,6 +149,20 @@ def _load_run(folder, tasks, protocol, config):
     identity = {"skill_sha256": next(iter(rows.values()))["skill_sha256"],
                 "prompts": {tid: row["prompt_sha256"] for tid, row in rows.items()}}
     return summary["run_id"], settings, identity, result
+
+
+def _score_conflicts(baseline, candidate):
+    """Compare all rounds of the same task, including repeats in a different order."""
+    observations = {}
+    for side, rows in (("baseline", baseline), ("candidate", candidate)):
+        for i, row in enumerate(rows, 1):
+            digest = row.get("body_sha256")
+            if digest:
+                observations.setdefault(digest, []).append({
+                    "side": side, "round": i, "score": row["score"], "verdict": row["verdict"],
+                })
+    return {digest: rows for digest, rows in observations.items()
+            if len({(r["score"], r["verdict"]) for r in rows}) > 1}
 
 
 def decide(tasks, pairs):
@@ -162,9 +179,12 @@ def decide(tasks, pairs):
                  for k in a[0].get("depth", {})}
         old = {key for r in a for key in r["p0"] + r.get("p1", [])}
         new = {key for r in b for key in r["p0"] + r.get("p1", [])}
+        conflicts = _score_conflicts(a, b)
         details[tid] = {"split": task["split"], "baseline": a, "candidate": b, "delta": change,
                         "new_failures": sorted(new - old), "resolved": sorted(old - new),
-                        "depth_delta": depth}
+                        "depth_delta": depth, "score_conflicts": conflicts}
+        if conflicts:
+            hold.append(f"{tid} 相同正文的评分或裁决不一致")
         if any(r["p0"] or r["verdict"] == "REJECT" for r in b):
             block.append(f"{tid} 候选出现硬伤或被拒")
         if any(r["numeric_errors"] for r in b):
@@ -180,8 +200,13 @@ def decide(tasks, pairs):
     gains = {s: round(mean(d["delta"] for d in details.values() if d["split"] == s), 6)
              for s in ("dev", "validation")}
     delta = round(mean(d["delta"] for d in details.values()), 6)
-    rounds = [round(mean(y[t]["score"] - x[t]["score"] for t in tasks), 6) for x, y in pairs]
-    # Diagnose improvements that disappear if one particularly favorable task is removed.
+
+    def round_deltas(ids):
+        return [round(mean(y[t]["score"] - x[t]["score"] for t in ids), 6) for x, y in pairs]
+
+    rounds = round_deltas(tasks)
+    validation_rounds = round_deltas([t for t in tasks if tasks[t]["split"] == "validation"])
+    # A single unusually large improvement must not mask losses on the remaining tasks.
     without_best = round(mean(sorted(d["delta"] for d in details.values())[:-1]), 6)
     if delta < POLICY["min_mean_gain"]:
         hold.append("平均增益不足")
@@ -189,9 +214,14 @@ def decide(tasks, pairs):
         hold.append("公开验证题无正增益")
     if sum(r > 0 for r in rounds) * 2 <= len(rounds):
         hold.append("正增益轮次未过半")
+    if sum(r > 0 for r in validation_rounds) * 2 <= len(validation_rounds):
+        hold.append("公开验证题正增益轮次未过半")
+    if without_best < 0:
+        hold.append("去掉增益最大的一题后平均分下降")
     return {"decision": "BLOCK" if block else ("HOLD" if hold else "REVIEW"),
             "reasons": block + hold, "policy": POLICY, "delta": delta, "split_delta": gains,
-            "round_deltas": rounds, "delta_without_best_task": without_best, "tasks": details}
+            "round_deltas": rounds, "validation_round_deltas": validation_rounds,
+            "delta_without_best_task": without_best, "tasks": details}
 
 
 def evaluate(skill, dirs, calibration):
@@ -297,6 +327,7 @@ def _execute(args, action):
             print(f"{tid} {info['split']}  Δ {info['delta']:+.2f}  新增 {info['new_failures']}  消除 {info['resolved']}")
         print(f"去掉增益最大的一题后平均 Δ {result['delta_without_best_task']:+.2f}")
         print(f"平均 Δ {result['delta']:+.2f}  分组 {result['split_delta']}  逐轮 {result['round_deltas']}")
+        print(f"验证题逐轮平均 Δ {result['validation_round_deltas']}")
     print(result["decision"], " / ".join(result.get("reasons", [])))
     return 0 if result["decision"] == "PLAN" else EXIT[result["decision"]]
 

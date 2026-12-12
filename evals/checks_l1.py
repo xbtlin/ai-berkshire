@@ -4,7 +4,7 @@
 覆盖确定性可抓死的硬伤与格式缺陷：
 - R-S01: 隐私与本机绝对路径、file://、私钥/令牌、公开稿职业信号句
 - R-S02: 空链接 ]()、仓库内相对死链、关联 report_audit 抽检失败/待复核
-- R-D01 (L1 子检查): 文内显式 `股价 × 股本 = 市值` 明显算术/数量级偏差
+- R-D01 (L1 子检查): 单步显式等式的正负号、比例和数量级核验
 - R-S03 (L1 子检查): 输出过短、未闭合代码块、明显截断
 - R-W04: CommonMark 中文标点紧贴 ** 导致加粗失效、Markdown 表格列数错位
 - R-W05: 缺少研究基准日期或必要信源标识
@@ -18,7 +18,7 @@ import json
 import os
 from pathlib import Path
 import re
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, NamedTuple, Optional, Tuple
 
 FENCE_RE = re.compile(r"^[ \t]*(`{3,}|~{3,})[^\n]*\n.*?\n[ \t]*\1[ \t]*$", re.M | re.S)
 FENCE_LINE_RE = re.compile(r"^[ \t]*(`{3,}|~{3,})")
@@ -346,71 +346,253 @@ def check_r_w05_metadata(text: str, profile: str) -> Dict[str, Any]:
     }
 
 
+# Scan single-line, single-operation equations only. Units are explicit, or
+# matching on both sides. Never infer an exchange rate or run model-supplied code.
+_CURRENCY = {"人民币": "CNY", "元": "CNY", "¥": "CNY", "RMB": "CNY", "CNY": "CNY",
+             "美元": "USD", "美金": "USD", "US$": "USD", "$": "USD", "USD": "USD",
+             "港元": "HKD", "港币": "HKD", "HK$": "HKD", "HKD": "HKD"}
+_SIZE = {"": 1, "千": 10**3, "万": 10**4, "百万": 10**6, "千万": 10**7, "亿": 10**8, "万亿": 10**12}
+_RATES = {"%": 100, "百分点": 100, "个百分点": 100, "PCT": 100, "BP": 10000, "BPS": 10000, "基点": 10000, "个基点": 10000}
+_CCY = "|".join(map(re.escape, _CURRENCY))
+_ITEMS = frozenset("吨台家辆件户套个张笔座部箱单间桶人只片瓶") | {"平方米"}
+_COUNT = "(?:" + "|".join(sorted(_ITEMS | {"股"})) + ")"
+_LITERAL = (
+    rf"([+-]?) ?(?:({_CCY}) ?)?"
+    r"([0-9]{1,3}(?:,[0-9]{3}){1,6}|[0-9]{1,20})(?:\.([0-9]{1,14}))?"
+    r"(?: ?(万亿|百万|千万|亿|万|千))?"
+    rf"(?: ?({_CCY}|倍|次|%|个?百分点|PCT|BPS?|个?基点|x(?! ?[0-9(])|{_COUNT}))?(?: ?/ ?({_COUNT}))?"
+)
+_TERM = re.compile(_LITERAL, re.I)
+_EQUATION = re.compile(
+    rf"(?<![\d.,+\-])(?P<a>{_LITERAL}) ?(?P<op>[*/×÷+x-]) ?(?P<b>{_LITERAL})"
+    rf" ?(?P<eq>[=≈]) ?(?P<c>{_LITERAL})(?![0-9a-z%]|\.\d|,\d)", re.I,
+)
+_CORRECTION = re.compile(
+    r"[ ”’\"'，,；;。]{0,4}"
+    rf"(?:现已|现|已)?(?:更正|修正|改正)(?:为|成|至) ?(?P<revised>{_LITERAL})"
+    r"(?=$| ?[。！？?!，,；;]|\.(?!\d))", re.I,
+)
+_RETRACTED = re.compile(r"(?<!未)(?<!不)(?<!没有)(?:撤回|撤销|废止|作废|弃用)")
+_ADOPTED = re.compile(r"采用|采纳|沿用|改为|改用|更正为|修订为|修正为")
+_RETAINED = re.compile(r"(?:仍然?|继续)(?:使用|计入|用于|按|沿用|采纳|采用)")
+_DISOWNED = re.compile(
+    r"(?:(?:未|不|不予|不再|拒绝|没有)(?:采纳|采用|沿用|使用|纳入|计入)|(?:明确|已经?)(?:撤回|撤销|作废|弃用))"
+    r"(?:(?:该|此|这|上述|前述)个?(?:式子?|等式|算式|数值|数据|结果|数字|结论|口径))?$"
+)
+_OPERATOR = str.maketrans("xX*/", "×××÷")
+_SENTENCE_END = re.compile(r"[。！？!?；;]|\.(?!\d)")
+_FX_CONTEXT = re.compile(r"汇率|折合|换算")
+_DECLARED_SIZE = re.compile(rf"(?:单位[：:]? *|[（(])(万亿|百万|千万|亿|万|千)(?:{_CCY})", re.I)
+_PER_POINT = re.compile(r"每 *\d* *个? *百分点")
+_SIGNS = str.maketrans("−－＋／＊＝％￥", "--+/*=%¥")
+
+
+class _Amount(NamedTuple):
+    value: Decimal
+    step: Decimal  # One unit of the last printed decimal place.
+    currency: Optional[str]
+    kind: str
+    scale: int
+    per: Optional[str]
+    explicit_unit: bool  # Suffix, e.g. 元 or 股. A currency prefix may precede a shorthand amount.
+
+
+def _read_amount(token: str) -> Optional[_Amount]:
+    sign, prefix, whole, fraction, size, suffix, per = _TERM.fullmatch(token).groups()
+    prefix, suffix = (prefix or "").upper(), (suffix or "").upper()
+    if (prefix and suffix and _CURRENCY[prefix] != _CURRENCY.get(suffix)) or (size and suffix in _RATES):
+        return None
+    currency = _CURRENCY.get(prefix or suffix)
+    kind = "price" if per else "money" if currency else suffix
+    if suffix in _RATES or suffix in ("倍", "次", "X"):
+        kind = "ratio"
+    scale = _SIZE[size or ""]
+    step = Decimal(scale).scaleb(-len(fraction or "")) / _RATES.get(suffix, 1)
+    value = Decimal(sign + whole.replace(",", "") + (fraction or "")) * step
+    return _Amount(value, step, currency, kind, scale, per, bool(suffix or per))
+
+
+def _calculate(a: _Amount, op: str, b: _Amount, c: _Amount, scales: set) -> Optional[Decimal]:
+    if len({t.currency for t in (a, b, c) if t.currency}) > 1:
+        return None
+    x, y = a.value, b.value
+    u, v, w = a.kind, b.kind, c.kind
+    # Non-financial quantities require a complete, matching price denominator.
+    if any(t.kind in _ITEMS or t.per in _ITEMS for t in (a, b, c)):
+        if op in "+-" and u == v == w and u in _ITEMS:
+            return x + y if op == "+" else x - y
+        if op in "×*xX" and w in _ITEMS:
+            qty, count = (a, b) if u == w else (b, a)
+            if qty.kind == w and count.kind in ("", "ratio") and count.scale == 1:
+                return x * y
+        if op in "×*xX" and w == "money":
+            qty, price = (a, b) if u in _ITEMS else (b, a)
+            if qty.kind in _ITEMS and price.currency and price.per == qty.kind:
+                return x * y
+        if op in "/÷" and y and u == "money" and v in _ITEMS and c.currency and c.per == v:
+            return x / y
+        return None
+    result_scale_only = c.scale != 1 and a.scale == b.scale == 1
+    if op in "+-":
+        if len({t for t in (u, v, w) if t}) > 1:
+            return None
+        if "ratio" in (u, v, w) and not all((u, v, w)):
+            return None
+        result = x + y if op == "+" else x - y
+        # 12 + 3 = 15 亿元. A common scale on the sum applies to both inputs.
+        if result_scale_only:
+            # 5,000 元 + 5,000 元 = 1 万元. An explicit input unit takes precedence.
+            if a.explicit_unit and b.explicit_unit:
+                return result
+            if a.explicit_unit != b.explicit_unit:
+                return None
+            # Bare numbers can also be base units, or e.g. millions in a statement.
+            if any(abs(result * scale - c.value) <= c.step / 2 for scale in scales | {1}):
+                return None
+            return result * c.scale
+        if any(t.scale != 1 for t in (a, b, c)) and any(t.scale == 1 and not t.kind for t in (a, b, c)):
+            return None
+        return result
+    # A scale printed only on the result of a product/quotient is ambiguous.
+    if result_scale_only and "股" not in (u, v):
+        return None
+    if op in "×*xX":
+        if (a.scale != 1 or b.scale != 1) and not (w or c.scale != 1):
+            return None
+        tangible = {t for t in (u, v) if t and t != "ratio"}
+        if u == v and u in tangible:
+            return None
+        if w == "ratio" and tangible:
+            return None
+        if len(tangible) == 2 and ("股" not in tangible or w not in ("money", "")):
+            return None
+        return x * y
+    if not y:
+        return None
+    if a.scale != b.scale and c.scale == 1 and any(not t.kind and t.scale == 1 for t in (a, b)):
+        return None
+    if v == "股" and u != "股" and w not in ("money", "price", ""):
+        return None
+    if u and u == v and w not in ("ratio", ""):
+        return None
+    if not u and not v and w in ("price", "money"):
+        if any(abs(x / y * scale - c.value) <= c.step / 2 for scale in scales):
+            return None
+    return x / y
+
+
+def _is_fragment(line: str, match: re.Match) -> bool:
+    left = line[max(0, match.start() - 18):match.start()].rstrip()
+    right = line[match.end():match.end() + 8].lstrip()
+    operators = "+-–—*/÷×xX^~～·➕"
+    if left and left[-1] in operators + "[$¥_":
+        return True
+    if left.endswith(("(", "（")) and not right.startswith(")" if left[-1] == "(" else "）"):
+        return True
+    if right and right[0] in operators + "%十百千万亿天周月年":
+        return True
+    if right and (right[0].isdigit() or re.match(r"[(（] ?[0-9]", right)):
+        return True
+    # Avoid scientific notation, FY24/25 and labelled terms of weighted sums.
+    if re.search(r"\d[eE]$|[Ff][Yy]$|[+*/÷×-] ?[\u4e00-\u9fff]{1,6}$", left):
+        return True
+    if match["a"].strip().startswith(("+", "-")) and left and left[-1] not in ":：;；，。|=≈":
+        if match["a"][1] == " " or left[-1].isdigit() or left[-1] in "%万亿股元倍":
+            return True
+    return False
+
+
+def _equations(line: str):
+    # FX caveats in a neighbouring sentence do not invalidate independent arithmetic.
+    if "PEG" in line:
+        return
+    segments = _SENTENCE_END.split(line) if _FX_CONTEXT.search(line) else (line,)
+    for segment in segments:
+        if _FX_CONTEXT.search(segment):
+            continue
+        for match in _EQUATION.finditer(segment):
+            if not _is_fragment(segment, match):
+                yield match
+
+
+def _corrected_result(m: re.Match, a: _Amount, b: _Amount) -> Optional[_Amount]:
+    adjacent = _CORRECTION.match(m.string, m.end())
+    if adjacent:
+        return _read_amount(adjacent["revised"])
+    # A substitution must concern the same calculation, not an unrelated equation.
+    prefix = _SENTENCE_END.split(m.string[max(0, m.start() - 24):m.start()])[-1]
+    if not _RETRACTED.search(prefix + m.string[m.end():m.end() + 48]):
+        return None
+    new = _EQUATION.search(m.string, m.end(), m.end() + 192)
+    if not new or _is_fragment(m.string, new):
+        return None
+    bridge = m.string[m.end():new.start()]
+    if _RETAINED.search(bridge) or not _RETRACTED.search(prefix + bridge):
+        return None
+    if new["op"].translate(_OPERATOR) != m["op"].translate(_OPERATOR):
+        return None
+    if _read_amount(new["a"]) == a and _read_amount(new["b"]) == b:
+        return _read_amount(new["c"])
+    return None
+
+
+def _explicitly_disowned(m: re.Match) -> bool:
+    # The rejection must attach to this expression, not another figure in the line.
+    prefix = m.string[max(0, m.start() - 24):m.start()].rstrip(' “"‘：:')
+    tail = m.string[m.end():m.end() + 72].lstrip(' ”"’。，,；;')
+    sentence = _SENTENCE_END.split(tail, maxsplit=1)[0]
+    if _RETAINED.search(sentence):
+        return False
+    clause = re.split(r"[，,]", sentence, maxsplit=1)[0]
+    if _DISOWNED.search(clause):
+        return not _ADOPTED.search(sentence[len(clause):])
+    if _ADOPTED.search(sentence):
+        return False
+    if _DISOWNED.search(prefix):
+        return True
+    return bool(re.search(r"(?:有误|错误|不正确).{0,16}已经?(?:剔除|排除)", sentence))
+
+
 def check_r_d01_explicit_math(text: str) -> Dict[str, Any]:
-    """L1 快检仅处理独立、单位明确且偏差至少 15% 的乘法与每股除法。"""
-    stripped = strip_fenced_blocks(text)
-    findings: List[Dict[str, Any]] = []
-    # 仅匹配明确显式的等式，如 `510 × 91.1 = 46,461` 或 `3.4924亿 × 100 = 3492亿`
-    expr_re = re.compile(
-        r"(?<![+\-−–/÷×\*(])\s*(?P<a>\d[\d,]*(?:\.\d+)?)\s*(?P<ua>万亿|亿|万)?\s*[×\*]\s*"
-        r"(?P<b>\d[\d,]*(?:\.\d+)?)\s*(?P<ub>万亿|亿|万)?\s*[=＝≈]\s*"
-        r"(?P<c>\d[\d,]*(?:\.\d+)?)\s*(?P<uc>万亿|亿|万)?"
-    )
-    unit_scale = {None: 1.0, "万": 1e4, "亿": 1e8, "万亿": 1e12}
-    for m in expr_re.finditer(stripped):
-        prefix = stripped[max(0, m.start() - 3):m.start()]
-        suffix = stripped[m.end():m.end() + 4]
-        if any(op in prefix for op in ("+", "-", "−", "–", "/", "÷", "×", "*")):
+    """Flag independently checkable one-step equations with >=15% error after rounding."""
+    findings = []
+    lines = strip_fenced_blocks(text).splitlines()
+    scales = None
+    for lineno, original in enumerate(lines, 1):
+        if not any(ch in original for ch in "=＝≈"):
             continue
-        if any(op in suffix for op in ("+", "-", "−", "–", "/", "÷", "×", "*")):
-            continue
-        try:
-            a = float(m.group("a").replace(",", "")) * unit_scale[m.group("ua")]
-            b = float(m.group("b").replace(",", "")) * unit_scale[m.group("ub")]
-            c = float(m.group("c").replace(",", "")) * unit_scale[m.group("uc")]
-        except ValueError:
-            continue
-        if a <= 0 or b <= 0 or c <= 0:
-            continue
-        # 若等式前后带有 % 或汇率，跳过避免误伤
-        ctx = _snippet(stripped, m.start())
-        if "%" in m.group(0) or "汇率" in ctx or "折合" in ctx or "美元" in ctx and "港元" in ctx:
-            continue
-        # 跳过纯无单位时右侧带“亿”而左侧隐含“亿”的省略写法（如 10 × 20 = 200亿）
-        if m.group("ua") is None and m.group("ub") is None and m.group("uc") is not None:
-            continue
-        calc = a * b
-        rel = abs(calc - c) / max(calc, c)
-        if rel >= 0.15:
-            findings.append({
-                "line": _line_of(stripped, m.start()),
-                "quote": ctx,
-                "reason": f"显式乘法算式偏差 {rel*100:.1f}%（计算值与等号右侧相差至少15%，疑似心算或数量级错误）",
-            })
-    # Examples: 50 亿美元 / 2 亿股 = 250 美元/股. Never assume an exchange rate.
-    per_share = re.compile(
-        r"(?<![\d.,%+\-−*/×÷])(?P<a>\d+(?:\.\d+)?)\s*(?P<ua>万亿|亿|万)\s*"
-        r"(?P<currency>美元|港元|元)?\s*[/÷]\s*(?P<b>\d+(?:\.\d+)?)\s*(?P<ub>万亿|亿|万)股"
-        r"\s*[=＝≈]\s*(?P<c>\d+(?:\.\d+)?)\s*(?P<unit>美元|港元|元)(?:/股)?"
-    )
-    for m in per_share.finditer(stripped):
-        if m["currency"] and m["currency"] != m["unit"]:
-            continue
-        left = stripped[:m.start()].rstrip()
-        right = stripped[m.end():].lstrip()
-        if left.endswith(("+", "-", "−", "*", "/", "×", "÷")) or right.startswith(("+", "-", "−", "*", "/", "×", "÷")):
-            continue
-        a = Decimal(m["a"]) * Decimal(unit_scale[m["ua"]])
-        b = Decimal(m["b"]) * Decimal(unit_scale[m["ub"]])
-        rhs = Decimal(m["c"]) * b
-        if b and abs(a - rhs) > 0 and abs(a - rhs) >= max(a, rhs) * Decimal("0.15"):
-            findings.append({"line": _line_of(stripped, m.start()), "quote": _snippet(stripped, m.start()),
-                             "reason": f"每股除法结果应为 {a / b:.4f}，与原式相差至少 15%"})
-    return {
-        "id": "R-D01",
-        "status": "FAIL" if findings else "PASS",
-        "findings": findings[:3],
-    }
+        line = _strip_inline_code(original).translate(_SIGNS).replace("**", "")
+        line = re.sub(r"^[-*+] +", "", " ".join(line.split()))
+        for m in _equations(line):
+            a, b, c = (_read_amount(m[key]) for key in "abc")
+            if not (a and b and c):
+                continue
+            if "%" in m.group() and lineno > 1 and _PER_POINT.search(lines[lineno - 2]):
+                continue
+            if scales is None:
+                scales = {_SIZE[magnitude] for magnitude in _DECLARED_SIZE.findall(text)}
+            expected = _calculate(a, m["op"], b, c, scales)
+            if expected is None:
+                continue
+            diff = abs(expected - c.value)
+            scale = max(abs(expected), abs(c.value))
+            if diff <= c.step / 2 or diff < scale * Decimal("0.15"):
+                continue
+            # The replacement must still recompute correctly, to its printed precision.
+            revised = _corrected_result(m, a, b)
+            if revised:
+                value = _calculate(a, m["op"], b, revised, scales)
+                if value is not None and abs(value - revised.value) <= revised.step / 2:
+                    continue
+            elif _explicitly_disowned(m):
+                continue
+            findings.append({"line": lineno, "quote": m.group().strip(),
+                             "reason": f"显式算式偏差 {100 * diff / scale:.1f}%，请核对正负号、单位和数量级"})
+            if len(findings) == 3:
+                break
+        if len(findings) == 3:
+            break
+    return {"id": "R-D01", "status": "FAIL" if findings else "PASS", "findings": findings}
 
 
 def collect_style_signals(text: str) -> Dict[str, Any]:

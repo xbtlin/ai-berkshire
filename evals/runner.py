@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""临时工作区与 Benchmark 执行引擎（v3.2）。
+"""临时工作区与 Benchmark 执行引擎（v3.3）。
 
 核心保障：
 - 每次评测自动构建隔离临时工作区，只挂载 skills/、tools/、CLAUDE.md、AGENTS.md，
@@ -23,7 +23,7 @@ from typing import Any, Dict, List, Optional, Tuple
 import numeric
 from reliability import benchmark_hash, judge_config, sha
 from adapters import AdapterError, TimeoutAdapterError, call_llm, infer_model_family
-from judge_l2 import evaluate_report, load_rubric_config
+from judge_l2 import MAX_REPORT_CHARS, evaluate_report, load_rubric_config
 
 EVALS_DIR = Path(__file__).resolve().parent
 REPO_ROOT = EVALS_DIR.parent
@@ -330,7 +330,7 @@ def run_benchmark(
             "prompt_sha256": sha(prompt),
             "answer_sha256": answer_sha,
             "numeric": checks,
-            "judge_clipped": len(report_text) > 48000,
+            "judge_clipped": len(report_text) > MAX_REPORT_CHARS,
             "track": task["track"],
             "skill": task["skill"],
             "profile": task["profile"],

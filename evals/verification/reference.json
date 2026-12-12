@@ -1,0 +1,123 @@
+{
+  "base": "4b825ff2b48268ebb996397ecba0248fd3de6487",
+  "first_use": [
+    {
+      "engine": "math",
+      "split": "validation",
+      "git_blob": "67205e08ab711c9a3c7de92c1f9bf18fb3f01606",
+      "tp": 21,
+      "tn": 23,
+      "missed": [
+        "MATH-046",
+        "MATH-069",
+        "MATH-076"
+      ],
+      "false_positives": [
+        "MATH-070"
+      ]
+    },
+    {
+      "engine": "quotes",
+      "split": "validation",
+      "git_blob": "597ac8dd5109371327d862866995f8bf3f1f0473",
+      "tp": 5,
+      "tn": 5,
+      "missed": [],
+      "false_positives": []
+    },
+    {
+      "engine": "math",
+      "split": "challenge",
+      "git_blob": "ee05253c670e1f680c5901b2e57e3930ff48d4b0",
+      "tp": 15,
+      "tn": 18,
+      "missed": [
+        "FRESH-003",
+        "FRESH-005",
+        "FRESH-026",
+        "FRESH-032",
+        "FRESH-033"
+      ],
+      "false_positives": [
+        "FRESH-025",
+        "FRESH-029"
+      ]
+    },
+    {
+      "engine": "math",
+      "split": "audit",
+      "git_blob": "a3ee35c3e4a11fd57d6dd9a14378772c65260d16",
+      "tp": 11,
+      "tn": 13,
+      "missed": [
+        "SEALED-M14",
+        "SEALED-M15",
+        "SEALED-M18",
+        "SEALED-M26",
+        "SEALED-M28"
+      ],
+      "false_positives": [
+        "SEALED-M25",
+        "SEALED-M27",
+        "SEALED-M32"
+      ]
+    },
+    {
+      "engine": "quotes",
+      "split": "audit",
+      "git_blob": "51615d5fc1cca2eb52fc4d643e589158ce7f5e9a",
+      "tp": 8,
+      "tn": 8,
+      "missed": [],
+      "false_positives": []
+    },
+    {
+      "engine": "math",
+      "split": "acceptance",
+      "git_blob": "72f72cca1e7c9f629ae97c398028d9acc156e446",
+      "tp": 10,
+      "tn": 19,
+      "missed": [
+        "FINAL-04",
+        "FINAL-08",
+        "FINAL-09",
+        "FINAL-15",
+        "FINAL-22",
+        "FINAL-23",
+        "FINAL-26",
+        "FINAL-30",
+        "FINAL-34",
+        "FINAL-36"
+      ],
+      "false_positives": [
+        "FINAL-29"
+      ]
+    }
+  ],
+  "sha256": {
+    "math": "63adaf7c242a5c1d3f15dd1d6484c3f084c23f30a17e1972d1f58f3419c57c4d",
+    "quotes": "026d7945eb00e7327e5f01d27d4457c8c6dee3c6d42e93b00eed91d8fe994b14",
+    "challenge": "a3bbfb060717313e91e7d3c1bbfc19ca5603cc96b6b232578e272bb8215a01fe",
+    "audit": "238a6f6db910192285736ccb5fd1f79b8b91cdf32ed31728f0be3a804ce744d7",
+    "acceptance": "ab01a5c3083c77b6364620c83676f4b3d25b8a2db7308fb417e6eb5c81c848bc"
+  },
+  "known_errors": {
+    "missed": [
+      "FRESH-005",
+      "SEALED-M15",
+      "FINAL-04",
+      "FINAL-08",
+      "FINAL-09",
+      "FINAL-15",
+      "FINAL-22",
+      "FINAL-23",
+      "FINAL-26",
+      "FINAL-30",
+      "FINAL-34",
+      "FINAL-36"
+    ],
+    "false_positives": [
+      "FINAL-29"
+    ]
+  }
+}

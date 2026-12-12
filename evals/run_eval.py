@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AI Berkshire 自动化评测统一 CLI（v3.2）。
+"""AI Berkshire 自动化评测统一 CLI（v3.3）。
 
 子命令：
   check <report.md>        单篇报告质检（L1 确定性检查 + L2 三组并行大模型裁判，支持跨家族面板）
@@ -30,7 +30,7 @@ import reliability
 import rsi
 from adapters import AdapterError
 from checks_l1 import load_privacy_terms
-from judge_l2 import compare_reports_pairwise, evaluate_report
+from judge_l2 import compare_reports_pairwise, evaluate_report, full_report
 from runner import RUNS_DIR, run_benchmark
 
 
@@ -56,7 +56,9 @@ def _parse_judge_panel(panel_str: Optional[str]) -> Optional[List[Tuple[str, Opt
             specs.append((b.strip(), m_clean))
         else:
             specs.append((token, None))
-    return specs or None
+    if not specs or len(specs) != len(set(specs)) or any(not b for b, _ in specs):
+        raise ValueError("裁判面板不得为空或含重复成员")
+    return specs
 
 
 def _print_check_report(res: Dict[str, Any]) -> None:
@@ -74,6 +76,13 @@ def _print_check_report(res: Dict[str, Any]) -> None:
         )
     print(f"硬伤统计：P0 命中 {res['p0_fail_count']} 条，P1 缺陷 {res['p1_fail_count']} 条")
     print("=" * 72)
+    judge = res.get("judge", {})
+    if judge.get("skipped"):
+        print(judge["skipped"])
+    for rid, votes in judge.get("p0_disputes", {}).items():
+        print(f"[P0 分歧，需人工复核] {rid}")
+        for vote in votes:
+            print(f"  {vote['judge']} {vote['reason']} 原句「{vote['quote'][:160]}」")
     if res["p0_fails"]:
         print("\n[P0 致命硬伤 — 一票否决]")
         for item in res["p0_fails"]:
@@ -117,6 +126,7 @@ def cmd_check(args: argparse.Namespace) -> int:
         privacy_terms=terms,
         fact_anchors=anchors,
         l1_only=args.l1_only,
+        fast=args.fast or not text.strip(),
         judge_backend=args.judge_backend,
         judge_model=_resolve_judge_model(args.judge_backend, args.judge_model),
         judge_effort=args.judge_effort,
@@ -126,7 +136,7 @@ def cmd_check(args: argparse.Namespace) -> int:
     if args.output_json:
         Path(args.output_json).write_text(json.dumps(res, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     _print_check_report(res)
-    if args.strict and res["verdict"] == "REJECT":
+    if args.strict and (res["verdict"] == "REJECT" or res["judge"].get("p0_disputes")):
         return 1
     return 0
 
@@ -135,12 +145,18 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
     manifest_path = Path(args.manifest) if args.manifest else (EVALS_DIR / "calibration" / "manifest.json")
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     cases = manifest["cases"]
-    if args.limit:
+    if args.limit is not None:
+        if args.limit < 1:
+            raise ValueError("limit 须为正整数")
         cases = cases[:args.limit]
     panel = _parse_judge_panel(args.judge_panel)
     model = _resolve_judge_model(args.judge_backend, args.judge_model)
     config = reliability.judge_config(args.judge_backend, model, panel, args.judge_effort, args.timeout)
     texts = {c["id"]: reliability.calibration_text(c) for c in cases}
+    reliability.validate_cases(cases, texts)
+    if not args.l1_only:
+        for text in texts.values():
+            full_report(text)
     digest = reliability.calibration_hash(manifest, texts.values())
 
     def _eval_case(case: Dict[str, Any]) -> Dict[str, Any]:
@@ -230,6 +246,7 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
                 "total_score": r["result"].get("total_score"),
                 "depth_score": r["result"].get("depth_score"),
                 "depth_raw": r["result"].get("depth_raw"),
+                "table_broken": r["result"].get("table_broken", False),
                 "p0_fails": [x["id"] for x in r["result"]["p0_fails"]],
                 "p1_fails": [x["id"] for x in r["result"]["p1_fails"]],
             }
@@ -250,6 +267,9 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
 
     status = reliability.calibration_status(manifest, summary)
     summary["acceptance"] = status
+    counts = status["label_counts"]
+    print(f"好坏样本裁决分布 {status['matrix']}")
+    print(f"逐项命中 {counts['matched']}/{counts['annotated']}，坏样本共报 {counts['reported_on_bad']} 项")
     print(f"预标缺陷至少命中一项：{status['targeted_hits']}/{status['bad_count']}，漏检 {status['missed_cases']}")
     scope = "离线回归（仅 L1，不代表裁判合格）" if args.l1_only else "裁判校准"
     print(f"{scope}：" + ("通过" if status["passed"] else " / ".join(status["errors"])))
@@ -446,7 +466,8 @@ def build_parser() -> argparse.ArgumentParser:
     p_chk.add_argument("--judge-effort", default="medium")
     p_chk.add_argument("--judge-panel", default=None, help="可选跨家族多裁判面板，如 agy:gemini-4-neon-medium,claude-mm:default")
     p_chk.add_argument("--timeout", type=int, default=240)
-    p_chk.add_argument("--strict", action="store_true", help="裁决为 REJECT 时返回非零退出码")
+    p_chk.add_argument("--fast", action="store_true", help="L1 已发现 P0 时跳过模型评阅")
+    p_chk.add_argument("--strict", action="store_true", help="裁决为 REJECT 或有 P0 分歧时返回非零退出码")
     p_chk.add_argument("--output-json", default=None)
 
     p_cal = sub.add_parser("calibrate", help="在真实历史正反校准集上盲测检验裁判准度")

@@ -163,8 +163,8 @@ class TestSandboxAndSchemas(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
 
         tasks = runner.load_benchmark_tasks("all")
-        self.assertEqual(len(tasks), 16)
-        self.assertEqual(len([t for t in tasks if t["track"] == "pack"]), 12)
+        self.assertEqual(len(tasks), 20)
+        self.assertEqual(len([t for t in tasks if t["track"] == "pack"]), 16)
         self.assertEqual(len([t for t in tasks if t["track"] == "live"]), 4)
         for t in tasks:
             self.assertTrue(t.get("deep_checkpoints"), f"{t['id']} 缺少隐藏 deep_checkpoints")

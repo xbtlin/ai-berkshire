@@ -14,6 +14,7 @@ from typing import Any, Dict, List, Optional, Tuple
 
 from adapters import AdapterError, call_llm, extract_json_object
 from checks_l1 import run_l1_checks
+from reliability import verdict_for
 
 EVALS_DIR = Path(__file__).resolve().parent
 RUBRICS_PATH = EVALS_DIR / "rubrics" / "core.json"
@@ -51,37 +52,60 @@ def detect_profile(report_path: Optional[Path], text: str) -> str:
     return cfg.get("default_profile", "deep-research")
 
 
+MAX_REPORT_CHARS = 80_000
+
+
 def _normalize_for_quote(s: str) -> str:
-    s = s.replace("\r\n", "\n")
-    # 去掉 markdown 装饰符与空白差异，保留核心字符序列
-    s = re.sub(r"[`*_~>|#]", "", s)
+    # A fragment may start inside bold text. Preserve operators and cell boundaries.
+    # Keep line prefixes in both strings. A fragment may omit a Markdown list or quote prefix.
+    s = re.sub(r"(?m)^ {0,3}([-*>])[ \t]+", r"\1│", s)
     s = s.replace("“", '"').replace("”", '"').replace("‘", "'").replace("’", "'")
-    s = re.sub(r"\s+", "", s)
-    return s.lower()
+    s = re.sub(r"(?<=\d)\s+(?=\d)", "│", s)
+    compact = "".join(s.lower().split())
+    return re.sub(r"(?<!\d)\*\*|\*\*(?!\d)|__|\x60", "", compact)
 
 
-def verify_quote(quote: str, report_text: str) -> bool:
-    """核验裁判引用的原句是否真实存在于报告正文中，防止裁判幻觉捏造证据。"""
-    if not quote or not quote.strip():
-        return False
-    norm_report = _normalize_for_quote(report_text)
-    # Require every fragment to match in order, including short numeric fragments.
+def _whole_number(text: str, start: int, end: int) -> bool:
+    """Disallow substrings of a signed amount, percentage or decimal."""
+    currency = "$¥￥€£"
+    if start and (text[start].isdigit() or
+                  (text[start] in currency and start + 1 < end and text[start + 1].isdigit())):
+        if text[start - 1] in currency and start > 1:
+            start -= 1
+        prev = text[start - 1]
+        if prev.isdigit() or prev in "-−﹣－+＋±~～≈<>＜＞﹥﹤≤≥" or (
+                prev in ".," and start > 1 and text[start - 2].isdigit()):
+            return False
+    if text[end - 1].isdigit() and end < len(text):
+        nxt = text[end]
+        if nxt.isdigit() or nxt in "%％‰" or text.startswith("bp", end) or (
+                nxt in ".," and end + 1 < len(text) and text[end + 1].isdigit()):
+            return False
+    return True
+
+
+def _matches_quote(quote: str, norm_report: str) -> bool:
     parts = [part for part in re.split(r"\.{3,}|…+", _normalize_for_quote(quote)) if part]
     pos = 0
     for part in parts:
         start = norm_report.find(part, pos)
+        while start >= 0 and not _whole_number(norm_report, start, start + len(part)):
+            start = norm_report.find(part, start + 1)
         if start < 0:
             return False
         pos = start + len(part)
     return sum(map(len, parts)) >= 4
 
 
-def clip_report_for_judge(text: str, max_chars: int = 48000) -> str:
-    if len(text) <= max_chars:
-        return text
-    head = int(max_chars * 0.72)
-    tail = max_chars - head - 120
-    return text[:head] + f"\n\n... [中间省略 {len(text) - head - tail} 字符] ...\n\n" + text[-tail:]
+def verify_quote(quote: str, report_text: str) -> bool:
+    """All fragments must occur in order, including short numeric fragments."""
+    return bool(quote) and _matches_quote(quote, _normalize_for_quote(report_text))
+
+
+def full_report(text: str, limit: int = MAX_REPORT_CHARS) -> str:
+    if len(text) > limit:
+        raise AdapterError(f"正文 {len(text)} 字符超过上限 {limit}，无法完整评阅")
+    return text
 
 
 def active_rubrics_for_profile(
@@ -179,7 +203,7 @@ def _build_group_prompt(
         "}\n"
         "```"
     )
-    parts.append("## 待评测报告全文\n" + clip_report_for_judge(report_text))
+    parts.append("## 待评测报告全文\n" + full_report(report_text))
     return system_prompt, "\n\n".join(parts)
 
 
@@ -271,6 +295,7 @@ def _validate_group(items, rubrics, report, max_score, quote_bar):
         missing = sorted(expected - set(items if isinstance(items, dict) else {}))
         raise AdapterError(f"条目不匹配，缺少 {missing} 或有额外条目")
     cleaned = {}
+    norm_report = _normalize_for_quote(report)
     for r in rubrics:
         rid = r["id"]
         raw = items[rid]
@@ -280,7 +305,7 @@ def _validate_group(items, rubrics, report, max_score, quote_bar):
         if not isinstance(quote, str):
             raise AdapterError(f"{rid} 引文格式无效")
         entry = {"reason": raw["reason"].strip(), "quote": quote.strip(),
-                 "quote_verified": verify_quote(quote, report)}
+                 "quote_verified": _matches_quote(quote, norm_report)}
         if r["tier"] == "S":
             score = raw.get("score")
             if type(score) not in (int, float) or score not in range(max_score + 1):
@@ -436,27 +461,20 @@ def compute_score(
     depth_score = (s_sum / s_max * depth_pts_max) if s_max > 0 else 0.0
     raw_total = base_score + depth_score
 
-    if len(p0_fails) == 0:
-        final_total = round(raw_total, 1)
-        table_broken = any(
-            x["id"] == "R-W04" and "表格分隔行列数" in x.get("reason", "")
-            for x in p1_fails
-        )
-        if final_total >= float(scoring_cfg["pass_min_score"]) and len(p1_fails) <= int(scoring_cfg["pass_max_p1_fails"]) and not table_broken:
-            verdict = "PASS"
-        elif len(p1_fails) >= 3:
-            verdict = "REJECT"
-        else:
-            verdict = "REVISE"
-    elif len(p0_fails) == 1:
-        final_total = round(max(0.0, min(raw_total - float(scoring_cfg["p0_one_penalty"]), float(scoring_cfg["p0_one_cap"]))), 1)
-        verdict = "REJECT"
-    else:
-        final_total = round(max(0.0, min(raw_total - float(scoring_cfg["p0_multi_penalty"]), float(scoring_cfg["p0_multi_cap"]))), 1)
-        verdict = "REJECT"
+    table_broken = any(
+        x["id"] == "R-W04" and "表格分隔行列数" in x.get("reason", "") for x in p1_fails
+    )
+    final_total = round(raw_total, 1)
+    if p0_fails:
+        severity = "p0_one" if len(p0_fails) == 1 else "p0_multi"
+        cap = float(scoring_cfg[severity + "_cap"])
+        penalty = float(scoring_cfg[severity + "_penalty"])
+        final_total = round(max(0.0, min(raw_total - penalty, cap)), 1)
+    verdict = verdict_for(scoring_cfg, final_total, len(p0_fails), len(p1_fails), table_broken)
 
     return {
         "mode": "l1+l2",
+        "table_broken": table_broken,
         "verdict": verdict,
         "total_score": final_total,
         "raw_total_before_cap": round(raw_total, 1),
@@ -491,6 +509,7 @@ def evaluate_report(
     judge_effort: str = "medium",
     judge_panel: Optional[List[Tuple[str, Optional[str]]]] = None,
     timeout: int = 180,
+    fast: bool = False,
 ) -> Dict[str, Any]:
     rubric_cfg = load_rubric_config()
     profiles_cfg = load_profiles_config()
@@ -525,7 +544,13 @@ def evaluate_report(
         "groups": {},
     }
 
+    if not l1_only and fast and any(
+            r["tier"] == "P0" and l1_out["checks"].get(r["id"], {}).get("status") == "FAIL"
+            for r in active):
+        l1_only = True
+        judge_meta["skipped"] = "L1 已发现 P0，跳过模型评阅"
     if not l1_only:
+        full_report(report_text)
         groups: Dict[str, List[Dict[str, Any]]] = {"fact": [], "logic": [], "style": []}
         for r in active:
             if "l2" in r["engine"] and r["group"] in groups:
@@ -608,6 +633,10 @@ def evaluate_report(
                         st = "FAIL" if len(fail_entries) * 2 > n_j else "PASS"
                     if 0 < len(fail_entries) < n_j:
                         disagreements.append(f"{rid}({len(fail_entries)}/{n_j} FAIL)")
+                        if r["tier"] == "P0":
+                            judge_meta.setdefault("p0_disputes", {})[rid] = [
+                                {"judge": tag, "reason": e["reason"], "quote": e["quote"]}
+                                for tag, e in fail_entries]
                     pick = fail_entries[0][1] if fail_entries else entries[0][1]
                     l2_items[rid] = {
                         "status": st,
@@ -643,6 +672,12 @@ def compare_reports_pairwise(
     timeout: int = 180,
 ) -> Dict[str, Any]:
     """位置随机交换的双轮成对盲测（消除大模型优先选第一个的位置偏见）。"""
+    if not text_a.strip() or not text_b.strip():
+        raise AdapterError("成对盲测正文不能为空")
+    if text_a.strip() == text_b.strip():
+        tie = {"winner_mapped": "TIE", "margin": "无", "reason": "两份正文相同，未调用裁判"}
+        return {"winner": "TIE", "position_consistent": True, "skipped": "identical",
+                "pass_ab": tie.copy(), "pass_ba": tie.copy()}
     sys_p = (
         "你是资深价值投资研究主编。现在给你两份匿名研报（报告甲与报告乙），请从四个维度比较哪一份对真实投资决策更有价值：\n"
         "1. 事实严谨度与一手证据深度\n"
@@ -656,8 +691,8 @@ def compare_reports_pairwise(
     def _run_one(first_text: str, second_text: str) -> Dict[str, Any]:
         usr_p = (
             (f"## 任务背景\n{task_context}\n\n" if task_context else "")
-            + "## 报告甲\n" + clip_report_for_judge(first_text, 22000)
-            + "\n\n---\n\n## 报告乙\n" + clip_report_for_judge(second_text, 22000)
+            + "## 报告甲\n" + full_report(first_text, MAX_REPORT_CHARS // 2)
+            + "\n\n---\n\n## 报告乙\n" + full_report(second_text, MAX_REPORT_CHARS // 2)
         )
         for attempt in range(2):
             try:
@@ -672,7 +707,10 @@ def compare_reports_pairwise(
                     expect_json=True,
                 )
                 ballot = extract_json_object(res["text"])
-                if ballot.get("winner") not in ("甲", "乙", "平局"):
+                winner, margin = ballot.get("winner"), ballot.get("margin")
+                if (winner not in ("甲", "乙", "平局")
+                        or margin not in (("无",) if winner == "平局" else ("明显", "微弱"))
+                        or not isinstance(ballot.get("reason"), str) or not ballot["reason"].strip()):
                     raise AdapterError("非法盲测选票")
                 return ballot
             except AdapterError:

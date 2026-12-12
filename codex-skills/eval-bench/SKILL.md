@@ -30,6 +30,18 @@ This skill is generated from `skills/eval-bench.md` so Claude Code and Codex use
 
 ---
 
+## 迭代评测体系（`/eval-bench team`）
+
+当用户要提高题库质量或评测精度时，读取项目中的 `evals/TEAM.md` 与 `evals/verification/README.md`。由协调者冻结基线、指标和预算，并行安排两名提出者、两名独立专家和两名用户测试者。若平台席位有限则分批执行，出题与验收仍要独立。至少完成两轮，先用开发题反驳假设，再用未参与调优的新样本验收。严禁将盲题或评分答案传给开发者。缺少隔离条件时明确标成公开回归。
+
+```bash
+python3 -S evals/meta_eval.py --split dev
+# 冻结候选后核对全量回归与历史测试
+python3 -S evals/offline.py
+```
+
+分别报告新旧误报、漏检、分组最差项、耗时与实际模型调用次数。若修复验证题暴露的问题，保留初次验证结果，重新出独立题。新误判、未解分歧或只有模拟评测时不能批准上线。
+
 ## 验证技能改动与 RSI
 
 收到技能迭代验证请求时，先写清本轮假设和预期减少的缺陷。仅改变一个技能，保持评测代码、题库、裁判与预算固定。执行顺序见仓库根目录下的 `evals/README.md`。
@@ -56,7 +68,7 @@ python3 evals/run_eval.py rsi --skill investment-research --base-ref HEAD --roun
 
 ### 1. 单篇报告体检（`/eval-bench check <报告路径> [选项]`）
 
-发布报告或修改文稿前执行，输出 `PASS / REVISE / REJECT`、0–100 综合分及带原句的修订清单：
+发布报告或修改文稿前执行。需要节省调用时加 `--fast`，L1 有 P0 即停止，仅返回规则证据。`--strict` 在拒稿或面板有 P0 分歧时返回 1。完整模式输出 `PASS / REVISE / REJECT`、0–100 综合分及带原句的修订清单：
 
 ```bash
 python3 evals/run_eval.py check <报告路径> \
@@ -64,7 +76,7 @@ python3 evals/run_eval.py check <报告路径> \
   [--judge-backend agy|claude|claude-mm|codex|openai|anthropic] \
   [--judge-model <裁判模型>] \
   [--judge-panel agy:gemini-4-neon-medium,claude-mm:<固定型号>] \
-  [--l1-only] [--strict]
+  [--l1-only] [--fast] [--strict]
 ```
 
 - 仅做 0 成本格式/隐私/死链/中文加粗/表内算术快检时加 `--l1-only`。
@@ -88,9 +100,9 @@ python3 evals/run_eval.py run \
   [--skills-dir <可选：自定义待测 skills 目录>]
 ```
 
-- `--track pack`（默认）：跑 12 道冻结材料题。开发题 PACK-01 至 06，公开验证题 PACK-07 至 12。加 `--numbers` 另验 36 项独立核算，核算模式不进普通榜单。
+- `--track pack`（默认）：跑 16 道冻结材料题。开发题为 PACK-01 至 06 及 13、14，公开验证题为 07 至 12 及 15、16。加 `--numbers` 另验 48 项独立核算，核算模式不进普通榜单。
 - `--track live`：跑 4 道真实联网端到端实战题（美股/港股/A股/次新稀缺标的），测整套 Harness 的检索、验算与长文产出能力。
-- `--track all`：跑齐全部 16 题，结果自动写入 `evals/runs/<run_id>/summary.json` 并刷新 `evals/LEADERBOARD.md`。
+- `--track all`：跑齐全部 20 题，结果自动写入 `evals/runs/<run_id>/summary.json` 并刷新 `evals/LEADERBOARD.md`。
 
 ### 3. 两套「模型 + Harness」横评与成对盲测（`/eval-bench compare <runA> <runB>`）
 
@@ -115,7 +127,7 @@ python3 evals/run_eval.py calibrate \
   --output-json /tmp/calibration_result.json
 ```
 
-上岗验收线：**劣质拦截率 ≥ 85%（目标 ≥ 90%）、好报告误杀率 ≤ 15%（目标 ≤ 10%）、好坏报告均分差 ≥ 20 分、坏样本预标缺陷命中率 ≥ 90%**。
+正式校准要求坏样本拦截率 ≥ 85%、好样本误杀率 ≤ 15%、好样本直接通过率 ≥ 80%、好坏均分差 ≥ 20 分、坏样本预标原因命中率 ≥ 90%、逐条预标召回率 ≥ 75%，且坏样本报警中预标缺陷占比 ≥ 30%。
 
 ---
 

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from contextlib import redirect_stdout, redirect_stderr
 import io
+from fractions import Fraction
 import json
 from pathlib import Path
 import re
@@ -38,7 +39,21 @@ ANSWERS = {
     "PACK-10": [5, 6, 24],
     "PACK-11": [60, 8.75, 1.80],
     "PACK-12": [5.25, -0.8, 4400],
+    "PACK-13": [8.93, -22.5, -5.6],
+    "PACK-14": [21.41, 1.27, 88.92],
+    "PACK-15": [66.67, 15, 0.5],
+    "PACK-16": [286, 484, 33.33],
 }
+
+
+def calibrated_case(case):
+    tiers = {r["id"]: r["tier"] for r in judge_l2.load_rubric_config()["rubrics"]}
+    hits = case.get("expected_rubrics", [])
+    p0 = [k for k in hits if tiers[k] == "P0"]
+    p1 = [k for k in hits if tiers[k] == "P1"]
+    return {"id": case["id"], "label": case["label"], "p0_fails": p0, "p1_fails": p1,
+            "verdict": "REJECT" if p0 or len(p1) >= 3 else ("REVISE" if p1 else "PASS"),
+            "total_score": 30 if p0 else (60 if p1 else 90)}
 
 
 def appendix(values):
@@ -46,7 +61,7 @@ def appendix(values):
 
 
 class TestNumbers(unittest.TestCase):
-    def test_all_36_results_and_one_field_mutations(self):
+    def test_all_48_results_and_one_field_mutations(self):
         self.assertEqual(set(numeric.CHECKS), set(ANSWERS))
         self.assertEqual(set(ANSWERS), {t["id"] for t in runner.load_benchmark_tasks("pack")})
         for tid, values in ANSWERS.items():
@@ -60,6 +75,34 @@ class TestNumbers(unittest.TestCase):
                     self.assertFalse(numeric.verify(tid, "正文" + appendix(wrong))[1]["passed"])
                     wrong[i] = -values[i]
                     self.assertFalse(numeric.verify(tid, "正文" + appendix(wrong))[1]["passed"])
+
+    def test_threshold_changes_the_conclusion_but_not_the_numeric_score(self):
+        task = rsi.suite("investment-checklist")["PACK-15"]
+        text = (runner.EVALS_DIR / "benchmark" / task["packet_file"]).read_text(encoding="utf-8")
+        yes, no = map(int, re.search(r"赞成票 (\d+) 万、反对票 (\d+) 万", text).groups())
+        share = Fraction(yes, yes + no)
+        self.assertIn("达到有效表决票数的三分之二即通过", text)
+        self.assertTrue(share >= Fraction(2, 3))
+        self.assertFalse(share > Fraction(2, 3))
+        for claim in ("议案通过", "议案未通过"):
+            # The same appendix cannot distinguish >= from >. Keep the rubric on the article.
+            self.assertTrue(numeric.verify("PACK-15", claim + appendix(ANSWERS["PACK-15"]))[1]["passed"])
+        self.assertIn("议案通过", task["fact_anchors"]["key_facts"][0])
+
+    def test_changing_a_volume_reverses_the_fixed_mix_comparison(self):
+        task = rsi.suite("wechat-article")["PACK-16"]
+        text = (runner.EVALS_DIR / "benchmark" / task["packet_file"]).read_text(encoding="utf-8")
+        for original, source in ((True, text), (False, text.replace("| 30 | 1.65 |", "| 44 | 1.65 |"))):
+            rows = [list(map(Fraction, row.split("|")[2:6])) for row in source.splitlines()
+                    if row.startswith(("| 度假店 |", "| 商务店 |"))]
+            base = sum(r[1] for r in rows) * 10000 / sum(r[0] for r in rows)
+            avg = sum(r[3] for r in rows) * 10000 / sum(r[2] for r in rows)
+            fixed = sum(r[0] * r[3] / r[2] for r in rows) * 10000 / sum(r[0] for r in rows)
+            self.assertEqual(fixed > base, original)
+            self.assertEqual((base, fixed), (440, 484 if original else 344))
+            values = [round(float(avg), 2), int(fixed), 33.33]
+            _, result = numeric.verify("PACK-16", appendix(values))
+            self.assertEqual([v["passed"] for v in result["items"]], [original, original, True])
 
     def test_invalid_shape_and_nonfinite(self):
         valid = appendix(ANSWERS["PACK-02"])
@@ -82,8 +125,20 @@ class TestNumbers(unittest.TestCase):
 
     def test_all_skills_have_both_splits(self):
         tasks = runner.load_benchmark_tasks("pack")
-        self.assertEqual(sum(t["split"] == "validation" for t in tasks), 6)
+        self.assertEqual(sum(t["split"] == "validation" for t in tasks), 8)
+        skills = {"investment-research", "earnings-review", "investment-checklist", "wechat-article"}
+        self.assertEqual({t["skill"] for t in tasks}, skills)
+        for skill in skills:
+            splits = [t["split"] for t in tasks if t["skill"] == skill]
+            self.assertIn("dev", splits)
+            self.assertGreaterEqual(splits.count("validation"), 2)
+        packets = set()
         for task in tasks:
+            article = (runner.EVALS_DIR / "benchmark" / task["packet_file"]).read_text(encoding="utf-8")
+            self.assertNotIn(article, packets)
+            packets.add(article)
+            self.assertIn(task["cutoff"], article)
+            self.assertTrue(task["deep_checkpoints"] and task["fact_anchors"]["key_facts"])
             self.assertIn(task["id"], rsi.suite(task["skill"]))
             self.assertNotIn("deep_checkpoints", numeric.instructions(task["id"]))
 
@@ -102,6 +157,26 @@ class TestJudgeContract(unittest.TestCase):
         text = "季度营收保持增长，净利润下降百分之十。"
         for q in ("季度营收保持增长…净利润持续大幅上升", "净利润下降百分之十…季度营收保持增长", "季度营收保持增长…99%"):
             self.assertFalse(judge_l2.verify_quote(q, text))
+
+    def test_signs_units_and_markdown_boundaries(self):
+        for text, excerpt in (("**数据。收入改善**。", "收入改善**"),
+                              ("- 2025年收入 23 亿元。", "2025年收入23亿元"),
+                              ("> 120 亿元为最少承诺值。", "120亿元为最少承诺值"),
+                              ("净利率 100% 或净利率 10%", "净利率10%")):
+            self.assertTrue(judge_l2.verify_quote(excerpt, text))
+        for text, excerpt in (("两项合计 2 ** 3 亿元", "两项合计23亿元"),
+                              ("余额 -$15.5 million，调整后。", "$15.5 million，调整后"),
+                              ("余额 -$15.5 million，调整后。", "15.5 million，调整后"),
+                              ("净利率＞60%", "净利率…60%"),
+                              ("EBITDA增长率 200bp", "EBITDA增长率200")):
+            self.assertFalse(judge_l2.verify_quote(excerpt, text))
+
+    def test_no_silent_loss_of_middle_evidence(self):
+        text = "甲" * 43000 + "须核查的证据" + "乙" * 23000
+        self.assertEqual(judge_l2.full_report(text), text)
+        with patch.object(judge_l2, "call_llm") as api, self.assertRaises(adapters.AdapterError):
+            judge_l2.evaluate_report("过长的报告" * 17000)
+        api.assert_not_called()
 
     def test_missing_duplicate_or_invalid_votes(self):
         with self.assertRaises(adapters.AdapterError):
@@ -132,26 +207,22 @@ class TestJudgeContract(unittest.TestCase):
     def test_pairwise_tie_and_win_is_split(self):
         def ballot(prompt, **kwargs):
             winner = "甲" if "报告甲\nA" in prompt else "平局"
-            return {"text": json.dumps({"winner": winner})}
+            return {"text": json.dumps({"winner": winner, "reason": "证据更完整",
+                                        "margin": "无" if winner == "平局" else "微弱"})}
         with patch.object(judge_l2, "call_llm", side_effect=ballot):
             self.assertEqual(judge_l2.compare_reports_pairwise("A", "B")["winner"], "SPLIT")
 
     def test_rejection_for_the_wrong_reason_is_not_a_targeted_hit(self):
         manifest = json.loads(rel.MANIFEST.read_text(encoding="utf-8"))
-        rows = []
-        for case in manifest["cases"]:
-            bad = case["label"] == "bad"
-            rows.append({"id": case["id"], "label": case["label"], "p1_fails": [],
-                         "p0_fails": case.get("expected_rubrics", []),
-                         "verdict": "REJECT" if bad else "PASS", "total_score": 30 if bad else 90})
+        rows = [calibrated_case(case) for case in manifest["cases"]]
         summary = {"details": rows, "judge": {"l1_only": False}, "judge_config": {"models": [["agy", "test"]]}}
         bad_rows = [r for r in rows if r["label"] == "bad"]
-        bad_rows[0]["p0_fails"] = ["R-L01"]
+        bad_rows[0].update(p0_fails=["R-L01"], p1_fails=[], verdict="REJECT", total_score=30)
         status = rel.calibration_status(manifest, summary)
         self.assertEqual(status["missed_cases"], ["BAD-01"])
         self.assertEqual(status["targeted_hits"], 9)
         self.assertTrue(status["passed"])
-        bad_rows[1]["p0_fails"] = ["R-L01"]
+        bad_rows[1].update(p0_fails=["R-L01"], p1_fails=[], verdict="REJECT", total_score=30)
         self.assertFalse(rel.calibration_status(manifest, summary)["passed"])
 
 
@@ -249,7 +320,7 @@ class TestCli(unittest.TestCase):
         with patch.object(runner, "call_llm") as model:
             self.assertEqual(self.call(*args, "--plan"), 0, self.log)
             plan = json.loads(self.out.read_text(encoding="utf-8"))["plan"]
-            self.assertEqual(plan["generations"], 20)
+            self.assertEqual(plan["generations"], 24)
             self.assertEqual(self.call(*args), 2)
             self.assertEqual(self.call(*args, "--candidate-file", ROOT / "skills/investment-research-lite.md",
                                        "--runner-model", "gpt-test", "--judge-model", "gemini-test"), 2)
@@ -288,13 +359,13 @@ class TestCli(unittest.TestCase):
         def simulated_calibration(report_text, profile, **kwargs):
             self.assertIsNone(kwargs["task_context"])
             self.assertNotIn("note", kwargs)
-            bad = report_text.startswith("BAD")
-            return {"verdict": "REJECT" if bad else "PASS", "total_score": 30 if bad else 90,
-                    "depth_score": 25, "p0_fails": [{"id": expected[report_text]}] if bad else [],
-                    "p1_fails": [], "rubric_version": "3.2"}
+            row = calibrated_case(expected[report_text])
+            for key in ("p0_fails", "p1_fails"):
+                row[key] = [{"id": rid} for rid in row[key]]
+            return dict(row, depth_score=25, rubric_version="3.3")
 
         manifest = json.loads(rel.MANIFEST.read_text(encoding="utf-8"))
-        expected = {c["id"]: c["expected_rubrics"][0] for c in manifest["cases"] if c["label"] == "bad"}
+        expected = {c["id"]: c for c in manifest["cases"]}
         generate_for_call = runner.run_benchmark
         candidate = self.work / "candidate.md"
         candidate.write_text("实验版本标记", encoding="utf-8")

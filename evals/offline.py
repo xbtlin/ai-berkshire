@@ -9,10 +9,18 @@ import subprocess
 import sys
 import unittest
 
+import meta_eval
 import numeric
 import runner
 import run_eval
 from reliability import ROOT, benchmark_hash
+
+
+def regressions(scores, known):
+    """Keep each correct prediction. Do not let aggregate gains hide a new error."""
+    return {bad for engine in scores.values() for split in engine.values()
+            for kind in ("missed", "false_positives") for bad in split[kind]
+            if bad not in known[kind]}
 
 
 def main():
@@ -25,6 +33,11 @@ def main():
         return 1
     out = runner.RUNS_DIR / "offline"
     out.mkdir(parents=True, exist_ok=True)
+    metrics = meta_eval.evaluate()
+    (out / "verification.json").write_text(
+        json.dumps(metrics, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    reference = json.loads((meta_eval.DATA / "reference.json").read_text(encoding="utf-8"))
+    failures = regressions(metrics, reference["known_errors"])
     record = out / "calibration.json"
     if run_eval.main(["calibrate", "--l1-only", "--strict", "--output-json", str(record)]):
         return 1
@@ -47,6 +60,7 @@ def main():
         "bad_flagged": cal["bad_flagged_reject_or_revise"], "bad_total": cal["bad_total"],
     }
     data = dict(counts, mode="offline", protocol_sha256=benchmark_hash(),
+                new_errors=sorted(failures),
                 commit=subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip())
     (out / "summary.json").write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
     report = """## 离线投研回归
@@ -62,12 +76,25 @@ def main():
 
 本次只验证确定性规则和评测流程。未运行真实模型，不能据此批准技能版本。
 """.format(**counts)
+    report += "\n### 评测器回归（阳性为报错）\n\n| 引擎 | 集合 | TP | TN | FP | FN | 精确率 | 召回率 | F1 |\n"
+    report += "|---|---|---:|---:|---:|---:|---:|---:|---:|\n"
+    for name, engine in metrics.items():
+        for split, row in engine.items():
+            scores = ["—" if row[key] is None else f"{row[key]:.1%}" for key in ("precision", "recall", "f1")]
+            fields = [name, split] + [str(row[key]) for key in ("tp", "tn", "fp", "fn")] + scores
+            report += "| " + " | ".join(fields) + " |\n"
+    all_errors = [eid for engine in metrics.values() for split in engine.values()
+                  for kind in ("missed", "false_positives") for eid in split[kind]]
+    report += "\n现存误判 ID " + (", ".join(sorted(all_errors)) or "无") + "。\n"
+    if all_errors:
+        report += "\n仍有已知漏检或误报，需人工复核。离线通过不能批准自动放行或否决。\n"
+    report += "\n新误判 ID " + (", ".join(sorted(failures)) or "无") + "。分组及全部误判见 verification.json。\n"
     (out / "summary.md").write_text(report, encoding="utf-8")
     print(report)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as fh:
             fh.write(report)
-    return 0
+    return int(bool(failures))
 
 
 if __name__ == "__main__":
