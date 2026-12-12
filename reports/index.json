@@ -1,8 +1,140 @@
 {
-  "count": 2526,
-  "published": 2315,
+  "count": 2538,
+  "published": 2327,
   "drafts": 211,
   "reports": [
+    {
+      "title": "阿里巴巴的云业务越卖越多，每股能留下多少钱？",
+      "path": "reports/阿里巴巴/阿里巴巴-investment-team-20261212.md",
+      "bucket": "公司",
+      "group": "阿里巴巴",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-12",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "十家公司重估｜腾讯的折价，能否扛住算力开支？",
+      "path": "reports/重点公司十家横评-investment-team-20261212.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "横评对比",
+      "date": "2026-12-12",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "蚂蚁数科披露了客户留存，离股权估值还差什么？",
+      "path": "reports/蚂蚁数科/蚂蚁数科-investment-team-20261212.md",
+      "bucket": "公司",
+      "group": "蚂蚁数科",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-12",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "茅台分红已定，现金流翻倍为何仍要看卖酒回款？",
+      "path": "reports/茅台/贵州茅台-investment-team-20261212.md",
+      "bucket": "公司",
+      "group": "茅台",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-12",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "英伟达补交季报之后，谁在为下一批 GPU 付款？",
+      "path": "reports/英伟达/英伟达-investment-team-20261212.md",
+      "bucket": "公司",
+      "group": "英伟达",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-12",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯还值多少？让微信的利润先付完算力账单",
+      "path": "reports/腾讯/腾讯-investment-team-20261212.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-12",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "美团扭亏之后，哪一部分利润能留下？",
+      "path": "reports/美团/美团-investment-team-20261212.md",
+      "bucket": "公司",
+      "group": "美团",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-12",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "泡泡玛特去库存后，还需要多高的净利率？",
+      "path": "reports/泡泡玛特/泡泡玛特-investment-team-20261212.md",
+      "bucket": "公司",
+      "group": "泡泡玛特",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-12",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "拼多多留存的现金，何时变成股东回报？",
+      "path": "reports/拼多多/拼多多-investment-team-20261212.md",
+      "bucket": "公司",
+      "group": "拼多多",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-12",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "快手每名日活用户贡献的广告收入下降，低市盈率还可信吗？",
+      "path": "reports/快手/快手-investment-team-20261212.md",
+      "bucket": "公司",
+      "group": "快手",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-12",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "MiniMax 从 M4 到偿债日，多少收入才能支撑股价？",
+      "path": "reports/MINIMAX/MiniMax-investment-team-20261212.md",
+      "bucket": "公司",
+      "group": "MiniMax",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-12",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "AI 会设计好游戏之后，腾讯的游戏护城河会变宽还是变窄？",
+      "path": "reports/腾讯/腾讯游戏护城河深度研究-AI会设计游戏之后-20261212.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "深度系列",
+      "date": "2026-12-12",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "腾讯十年后：注意力只多两成，算力开支决定自由现金流",
       "path": "reports/腾讯/腾讯十年后-注意力算力与入口-20261204.md",
