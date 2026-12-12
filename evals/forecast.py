@@ -579,16 +579,17 @@ def cli(args):
     elif args.action == "pilot":
         result = pilot()
     else:
-        def record(submitted):
-            if "tier" in submitted and "record" not in submitted:
-                raise ValueError("只能配对两份完整实测记录")
-            return submitted.get("record", submitted)
         a, b = read(args.base), read(args.candidate)
-        if "daily" in (a.get("tier"), b.get("tier")):
+        if not isinstance(a, dict) or not isinstance(b, dict):
+            raise ValueError("配对记录必须是 JSON 对象")
+        if "tier" in a or "tier" in b:
             import forecast_tiers
-            result = forecast_tiers.compare_daily(a, b)
+            if a.get("tier") == "daily":
+                result = forecast_tiers.compare_daily(a, b)
+            else:
+                result = forecast_tiers.compare_full(a, b)
         else:
-            result = compare(record(a), record(b))
+            result = compare(a, b)
     if args.output_json:
         path = Path(args.output_json)
         path.parent.mkdir(parents=True, exist_ok=True)

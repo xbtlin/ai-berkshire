@@ -7,6 +7,7 @@ from pathlib import Path
 from statistics import mean
 import subprocess
 import tempfile
+import uuid
 
 import numeric
 import reliability as rel
@@ -112,8 +113,10 @@ def _score(task, record, raw):
     return actual, numbers
 
 
-def _load_run(folder, tasks, protocol, config):
+def _load_run(folder, tasks, protocol, config, expected_pair):
     summary = json.loads((folder / "summary.json").read_text(encoding="utf-8"))
+    if summary.get("rsi_pair") != expected_pair:
+        raise ValueError(f"{folder.name} 实验计划、轮次或基线/候选身份不匹配")
     rows = {r["task_id"]: r for r in summary["tasks"]}
     if (summary["protocol_sha256"] != protocol or summary["judge_config"] != config
             or summary["track"] != "pack" or summary["is_mock"] or not summary["numbers"]):
@@ -125,6 +128,8 @@ def _load_run(folder, tasks, protocol, config):
     require_models(model["backend"], model["model"], config)
     if len({r["skill_sha256"] for r in rows.values()}) != 1:
         raise ValueError("同一轮内技能发生变动")
+    expected_panel = [f"{b}:{m}" for b, m in config["models"]]
+    p0 = {r["id"] for r in load_rubric_config()["rubrics"] if r["tier"] == "P0"}
     result = {}
     for tid, task in tasks.items():
         row = rows[tid]
@@ -132,15 +137,19 @@ def _load_run(folder, tasks, protocol, config):
             raise ValueError(f"{tid} 技能或分组不匹配")
         raw = (folder / "answers" / (tid + ".md")).read_text(encoding="utf-8")
         ev, numbers = _score(task, row, raw)
-        expected_panel = [f"{b}:{m}" for b, m in config["models"]]
-        if ev["judge"]["panel"] != expected_panel:
+        judge = ev["judge"]
+        if judge["panel"] != expected_panel:
             raise ValueError(f"{tid} 实际裁判与记录不一致")
+        disputes = judge.get("panel_disagreements", [] if len(expected_panel) == 1 else None)
+        if (not isinstance(disputes, list) or any(not isinstance(d, str) for d in disputes)
+                or {d.split("(")[0] for d in disputes} & p0 != set(judge.get("p0_disputes", {}))):
+            raise ValueError(f"{tid} 裁判分歧记录缺失或不一致")
         result[tid] = {
             "body_sha256": ev["body_sha256"],
             "depth": {k: vote["score"] for k, vote in ev["items"].items() if vote["tier"] == "S"},
             "score": ev["total_score"], "verdict": ev["verdict"],
             "p0": [r["id"] for r in ev["p0_fails"]], "p1": [r["id"] for r in ev["p1_fails"]],
-            "disputes": ev.get("judge", {}).get("panel_disagreements", []),
+            "disputes": disputes,
             "numeric_errors": [numbers["error"]] if "error" in numbers else
                               [r["field"] for r in numbers["items"] if not r["passed"]],
             "seconds": row["duration_s"],
@@ -230,16 +239,25 @@ def evaluate(skill, dirs, calibration):
         raise ValueError("至少需要两轮基线与候选")
     protocol = rel.benchmark_hash()
     first = json.loads((dirs[0][0] / "summary.json").read_text(encoding="utf-8"))
+    if "rsi_pair" not in first:
+        raise ValueError("缺少配对记录，请使用本版 rsi 生成的完整实验")
+    plan = first["rsi_pair"]["plan"]
+    if (not plan["experiment_id"] or plan["skill"] != skill or plan["rounds"] != len(dirs)
+            or plan["tasks"] != {tid: t["split"] for tid, t in tasks.items()}):
+        raise ValueError("须按原实验计划提供完整轮次和题目")
     config = first["judge_config"]
     if config["sha256"] != rel.judge_hash():
         raise ValueError("裁判版本不匹配")
     status = rel.require_calibration(calibration, config)
     ids, pairs, identities = [], [], {}
     settings = None
-    for row in dirs:
+    for i, row in enumerate(dirs, 1):
         scores = []
         for side, folder in zip(("baseline", "candidate"), row):
-            uid, setup, identity, results = _load_run(folder, tasks, protocol, config)
+            expected = {"plan": plan, "round": i, "side": side}
+            uid, setup, identity, results = _load_run(folder, tasks, protocol, config, expected)
+            if identity["skill_sha256"] != plan[side + "_sha256"]:
+                raise ValueError("实测技能与计划不匹配")
             if uid in ids or (settings is not None and settings != setup):
                 raise ValueError("重复运行记录或模型、推理参数、超时不同")
             if identities.setdefault(side, identity) != identity:
@@ -250,7 +268,7 @@ def evaluate(skill, dirs, calibration):
         pairs.append(tuple(scores))
     if identities["baseline"]["skill_sha256"] == identities["candidate"]["skill_sha256"]:
         raise ValueError("待测技能内容无变化，不能将采样噪声当作改进")
-    return dict(decide(tasks, pairs), skill=skill, protocol_sha256=protocol, judge_config=config,
+    return dict(decide(tasks, pairs), skill=skill, plan=plan, protocol_sha256=protocol, judge_config=config,
                 calibration=status, settings=settings, identities=identities,
                 baseline_runs=ids[0::2], candidate_runs=ids[1::2])
 
@@ -270,10 +288,12 @@ def _experiment(args, panel):
         raise ValueError("技能文件为空")
     config = rel.judge_config(args.judge_backend, args.judge_model, panel, args.judge_effort, args.judge_timeout)
     n = len(tasks) * 2 * args.rounds
-    plan = dict(skill=args.skill, base_commit=commit, baseline_sha256=rel.sha(base),
+    plan = dict(skill=args.skill, rounds=args.rounds, base_commit=commit, baseline_sha256=rel.sha(base),
                 candidate_sha256=rel.sha(candidate), changed=base != candidate,
                 tasks={tid: t["split"] for tid, t in tasks.items()},
                 generations=n, judge_calls_before_retries=n * 3 * len(config["models"]))
+    if not args.plan:
+        plan["experiment_id"] = uuid.uuid4().hex
     print(json.dumps(plan, ensure_ascii=False, indent=2), flush=True)
     if args.plan:
         return {"decision": "PLAN", "plan": plan}
@@ -295,6 +315,7 @@ def _experiment(args, panel):
             for side in ("AB" if i % 2 == 0 else "BA"):
                 result = runner.run_benchmark(
                     label=f"rsi-{args.skill}-{i+1}-{side}", track="pack", task_ids=list(tasks),
+                    rsi_pair={"plan": plan, "round": i+1, "side": "baseline" if side == "A" else "candidate"},
                     skill_override_dir=Path(tmp) / side, numbers=True, update_leaderboard=False,
                     runner_backend=args.runner_backend, runner_model=args.runner_model,
                     runner_effort=args.runner_effort, runner_timeout=args.runner_timeout,
@@ -305,10 +326,9 @@ def _experiment(args, panel):
                 dirs[side] = runner.RUNS_DIR / result["run_id"]
             pairs.append((dirs["A"], dirs["B"]))
     result = evaluate(args.skill, pairs, args.calibration)
-    for side in ("baseline", "candidate"):
-        if result["identities"][side]["skill_sha256"] != plan[side + "_sha256"]:
-            raise ValueError("实测技能与计划不匹配")
-    return dict(result, plan=plan)
+    if result["plan"] != plan:
+        raise ValueError("实测计划与原始计划不匹配")
+    return result
 
 
 def _execute(args, action):

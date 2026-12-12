@@ -78,7 +78,7 @@ python3 evals/run_eval.py rsi --skill investment-research \
 
 ### 如何复核
 
-决策 JSON 的 `baseline_runs` 和 `candidate_runs` 按轮次排列。下例中的 A1、A2、B1、B2 各替换为相应 run ID 或目录。每次实验保存 `evals/runs/<run_id>/answers/` 和 `summary.json`。保留失败轮次，不挑选高分重组实验。
+决策 JSON 的 `baseline_runs` 和 `candidate_runs` 按轮次排列。下例中的 A1、A2、B1、B2 各替换为相应 run ID 或目录。每次运行保存 `evals/runs/<run_id>/answers/` 和 `summary.json`。复核必须使用同一实验的所有轮次，按原始顺序和基线、候选侧别配对。缺轮、反序、跨实验拼接或缺少配对记录时返回 `INVALID`。
 
 ```bash
 python3 evals/run_eval.py gate --skill investment-research \
@@ -145,4 +145,4 @@ python3 evals/run_eval.py compare A1 B1 --pairwise \
   --judge-backend anthropic --judge-model "$JUDGE_MODEL"
 ```
 
-`run` 未完赛返回 2，加 `--strict` 后不合格返回 1。`compare` 要求相同题目集合，位置交换后两次意见不一致记作 `SPLIT`。一般跑分默认从本机记录重建榜单，临时试跑可用 `--no-leaderboard`。旧版测量见 [v3.1 报告](EVAL_REPORT-20261206.md)和[历史榜单](LEADERBOARD.md)，新旧协议的分数不直接比较。
+`run` 未完赛返回 2，加 `--strict` 后有未通过题目或 P0 裁判分歧时返回 1。`compare` 要求相同题目集合，位置交换后两次意见不一致记作 `SPLIT`。一般跑分默认从本机记录重建榜单，临时试跑可用 `--no-leaderboard`。旧版测量见 [v3.1 报告](EVAL_REPORT-20261206.md)和[历史榜单](LEADERBOARD.md)，新旧协议的分数不直接比较。

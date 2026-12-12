@@ -2,6 +2,8 @@
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 import json
+import os
+import shutil
 from pathlib import Path
 import tempfile
 from threading import Lock
@@ -71,7 +73,19 @@ def short_prompt(packet, method):
     return json.dumps({"method": method, "packet": packet}, ensure_ascii=False, separators=(",", ":"))
 
 
-def _live(args, rows, rich, meter):
+def _preflight(backend):
+    """Fail locally before generation if the second-stage judge cannot even start."""
+    if backend == "openai":
+        if not (os.getenv("OPENAI_API_KEY") or os.getenv("OPENROUTER_API_KEY")):
+            raise ValueError("未设置 OPENAI_API_KEY 或 OPENROUTER_API_KEY")
+    elif backend == "anthropic":
+        if not os.getenv("ANTHROPIC_API_KEY"):
+            raise ValueError("未设置 ANTHROPIC_API_KEY")
+    elif not shutil.which(backend):
+        raise ValueError(f"找不到模型命令 {backend}")
+
+
+def _live(args, rows, rich, meter, progress):
     runner = f._model_config(args.runner_backend, args.runner_model, args.timeout)
     grading = f._model_config(args.judge_backend, args.judge_model, args.timeout)
     method = Path(args.method_file or f.DATA / "method.md").read_text(encoding="utf-8").strip()
@@ -80,6 +94,9 @@ def _live(args, rows, rich, meter):
     f._anonymous(method, panel.inputs().values())
     config = dict(type="generated", runner=runner, judge=grading, method_sha256=f.digest(method))
     f._check_method(config, {})
+    _preflight(runner["backend"])
+    _preflight(grading["backend"])
+    progress.update(method=config, answers={}, ballots={})
 
     def generate(k):
         packet = f.packet(rows[k])
@@ -97,9 +114,8 @@ def _live(args, rows, rich, meter):
     def vote(k):
         return judge.evaluate(f.packet(rows[k]), answers[k], call=meter.call, **grading)
 
-    def parallel(fn, keys):
+    def parallel(fn, keys, result):
         # Submitting one batch at a time bounds wasted requests if a response is invalid.
-        result = {}
         keys = list(keys)
         with ThreadPoolExecutor(max_workers=args.jobs) as pool:
             for start in range(0, len(keys), args.jobs):
@@ -107,10 +123,10 @@ def _live(args, rows, rich, meter):
                 result.update(zip(batch, pool.map(fn, batch)))
         return result
 
-    answers = parallel(generate, rows)
+    answers = parallel(generate, rows, progress["answers"])
     long_answers = {k: answers[k] for k in rich}
     f._check_rows(rich, long_answers)
-    ballots = parallel(vote, rich)  # All predictions locked before the first vote.
+    ballots = parallel(vote, rich, progress["ballots"])  # All predictions locked before the first vote.
     if args.action == "full":
         record = f.evaluate("all", answers, method=config, ballots=ballots, suite="panel50")
         baseline = f.baseline("growth5", suite="panel50")
@@ -154,15 +170,23 @@ def run(args):
     meter = Meter(limit)
     result = dict(tier=args.action, round=round_id, questions=list(rows), review_questions=list(rich),
                   live_budget=dict(generation=len(rows), judge=len(rich), expected=expected,
-                                   max_with_retries=maximum, limit=limit, jobs=args.jobs),
+                                   max_with_retries=maximum, limit=limit, jobs=args.jobs, timeout=args.timeout),
                   automatic_promotion=False)
     if args.live:
         if not args.output_json:
             raise ValueError("实际运行须保存 --output-json")
+        progress = {}
         try:
-            result.update(mode="live", **_live(args, rows, rich, meter))
+            result.update(mode="live", **_live(args, rows, rich, meter, progress))
         except (f.adapters.AdapterError, ValueError, OSError, KeyError, TypeError):
-            print("本次未完成，已发起请求与用量", meter.report())
+            print("本次未完成，模型调用尝试与用量", meter.report())
+            if progress.get("answers"):
+                path = Path(args.output_json)
+                with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent,
+                                                 prefix=path.stem + "-", suffix=".partial.json", delete=False) as tmp:
+                    json.dump(dict(result, **progress, mode="incomplete", decision="INVALID",
+                                   usage=meter.report()), tmp, ensure_ascii=False, allow_nan=False)
+                print("已保存未完成答卷，仅供排查", tmp.name)
             raise
     elif args.plan:
         result.update(mode="plan")
@@ -175,16 +199,36 @@ def run(args):
         result.update(mode="frozen-numeric", comparison=panel.diagnose(
             rows, candidate, "panel50", "dev" if daily else "all", "growth5", "frozen-trial"))
     result.update(usage=meter.report(), elapsed_s=round(monotonic() - start, 4))
+    if args.live:
+        # Bind the budget and the complete submission, including the daily essay and votes.
+        result["run_sha256"] = f.digest(result)
     return result
+
+
+def _check_pair(a, b, tier):
+    for run in (a, b):
+        if not isinstance(run, dict) or run.get("tier") != tier or run.get("mode") != "live":
+            raise ValueError("配对需要两份同档位的完整实测记录")
+        if run.get("run_sha256") != f.digest({k: v for k, v in run.items() if k != "run_sha256"}):
+            raise ValueError("实测记录与存档摘要不一致")
+    if a["round"] != b["round"] or a["live_budget"] != b["live_budget"]:
+        raise ValueError("配对的轮次和预算必须相同")
+
+
+def compare_full(a, b):
+    """Check tier metadata before replaying both records under the current protocol."""
+    _check_pair(a, b, "full")
+    for run in (a, b):
+        record = run["record"]
+        if (record["suite"] != "panel50" or record["split"] != "all"
+                or record["method"]["type"] != "generated" or record["ballots"] is None):
+            raise ValueError("全面测试需要两份全组实测与盲评记录")
+    return f.compare(a["record"], b["record"])
 
 
 def compare_daily(a, b):
     """Diagnostic only. Recheck the six submissions, without extrapolating to validation."""
-    for run in (a, b):
-        if run.get("tier") != "daily" or run.get("mode") != "live":
-            raise ValueError("快测配对需要两份同轮正式快测")
-    if a["round"] != b["round"] or a["live_budget"] != b["live_budget"]:
-        raise ValueError("快测的轮次和预算必须相同")
+    _check_pair(a, b, "daily")
     rows = sampling.select(panel.inputs(), a["round"])
     rich = review_id(rows, a["round"])
     configs, submissions = [], []
@@ -214,17 +258,37 @@ def compare_daily(a, b):
     report = panel.paired(rows, labels, *submissions)
     report["reviewed"] = [f.score(rows[rich], labels[rich]["profit"], r["comparison"]["answers"][rich],
                                   ballot=r["comparison"]["ballots"][rich]) for r in (a, b)]
+    for run, reviewed in zip((a, b), report["reviewed"]):
+        if f.canonical(run["comparison"]["reviewed"]) != f.canonical({rich: reviewed}):
+            raise ValueError("快测细查题复算不符")
     report["decision"] = "BLOCK" if report["reviewed"][1]["errors"] else "HOLD"
     report["reason"] = "仅诊断开发题，出现退步时复核原文，禁止据此升级"
     return report
 
 
 def cli(args):
-    result = run(args)
     if args.output_json:
         path = Path(args.output_json)
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(result, indent=2, ensure_ascii=False, allow_nan=False) + "\n", encoding="utf-8")
+        if path.exists():
+            if not path.is_file():
+                raise ValueError("输出路径须指向文件")
+            if path.stat().st_size:
+                prior = f.read(path)
+                if args.live or not isinstance(prior, dict) or prior.get("mode") in ("live", "incomplete"):
+                    raise ValueError("请另选输出文件，避免覆盖已有记录")
+        # Reserve a writable file in the destination directory before starting paid work.
+        with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as tmp:
+            pending = Path(tmp.name)
+        try:
+            result = run(args)
+            pending.write_text(json.dumps(result, indent=2, ensure_ascii=False, allow_nan=False) + "\n",
+                               encoding="utf-8")
+            pending.replace(path)
+        finally:
+            pending.unlink(missing_ok=True)
+    else:
+        result = run(args)
     budget = result["live_budget"]
     print(f"{args.action} {result['mode']}  轮次 {result['round'] or '全组'}，"
           f"本次 {result['usage']['calls']} 次请求，{result['elapsed_s']:.3f} 秒")

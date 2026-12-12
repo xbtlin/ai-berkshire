@@ -14,7 +14,8 @@
 from __future__ import annotations
 
 import argparse
-from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
+from itertools import islice
 import json
 from pathlib import Path
 import subprocess
@@ -154,6 +155,13 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
     panel = _parse_judge_panel(args.judge_panel)
     model = _resolve_judge_model(args.judge_backend, args.judge_model)
     config = reliability.judge_config(args.judge_backend, model, panel, args.judge_effort, args.timeout)
+    models = config["models"]
+    # Partial L1 and mock diagnostics must still produce their reports.
+    if args.strict and not args.l1_only and any(b != "mock" for b, _ in models):
+        if any(b == "mock" or m == "default" for b, m in models):
+            raise ValueError("正式校准需要为每位裁判明确指定真实型号")
+        if len(cases) != len(manifest["cases"]) or {c["label"] for c in cases} != {"good", "bad"}:
+            raise ValueError("正式校准需要完整的正反样本，部分试跑请去掉 --strict")
     texts = {c["id"]: reliability.calibration_text(c) for c in cases}
     reliability.validate_cases(cases, texts)
     if not args.l1_only:
@@ -182,19 +190,24 @@ def cmd_calibrate(args: argparse.Namespace) -> int:
 
     rows: List[Dict[str, Any]] = []
     workers = 1 if args.l1_only else max(1, int(args.concurrency))
+    remaining = iter(cases)
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        futs = {pool.submit(_eval_case, c): c["id"] for c in cases}
-        for fut in as_completed(futs):
-            row = fut.result()
-            rows.append(row)
-            c = row["case"]
-            r = row["result"]
-            hit_ids = [x["id"] for x in r["p0_fails"]] + [x["id"] for x in r["p1_fails"]]
-            print(
-                f"  [{c['id']}] label={c['label']:4s} verdict={r['verdict']:6s} "
-                f"score={str(r.get('total_score')):>5s} depth={str(r.get('depth_score')):>5s} hits={hit_ids}",
-                flush=True,
-            )
+        # A failed case invalidates the whole calibration. Never queue the rest up front.
+        pending = {pool.submit(_eval_case, c) for c in islice(remaining, workers)}
+        while pending:
+            done, pending = wait(pending, return_when=FIRST_COMPLETED)
+            for fut in done:
+                row = fut.result()
+                rows.append(row)
+                c = row["case"]
+                r = row["result"]
+                hit_ids = [x["id"] for x in r["p0_fails"]] + [x["id"] for x in r["p1_fails"]]
+                print(
+                    f"  [{c['id']}] label={c['label']:4s} verdict={r['verdict']:6s} "
+                    f"score={str(r.get('total_score')):>5s} depth={str(r.get('depth_score')):>5s} hits={hit_ids}",
+                    flush=True,
+                )
+            pending.update(pool.submit(_eval_case, c) for c in islice(remaining, len(done)))
 
     rows.sort(key=lambda x: x["case"]["id"])
     bad_rows = [r for r in rows if r["case"]["label"] == "bad"]
@@ -315,9 +328,15 @@ def cmd_run(args: argparse.Namespace) -> int:
     print(f"运行记录 {summary['run_id']}" + ("（模拟运行，不能用于质量结论）" if summary["is_mock"] else ""))
     if args.numbers:
         print(f"核算全对 {summary['numeric_pass_count']}/{summary['task_count']}")
+    has_disputes = False
+    for task in summary["tasks"]:
+        disputes = task["eval"].get("judge", {}).get("p0_disputes")
+        if disputes:
+            has_disputes = True
+            print(f"[P0 分歧，需人工复核] {task['task_id']} {', '.join(sorted(disputes))}")
     if summary["completed_count"] != summary["task_count"]:
         return 2
-    return int(args.strict and (summary["pass_count"] != summary["task_count"] or
+    return int(args.strict and (has_disputes or summary["pass_count"] != summary["task_count"] or
                                (args.numbers and summary["numeric_pass_count"] != summary["task_count"])))
 
 
@@ -502,7 +521,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_run.add_argument("--keep-sandbox", action="store_true")
     p_run.add_argument("--no-leaderboard", action="store_true")
     p_run.add_argument("--numbers", action="store_true", help="闭卷另交数字附页，不混入普通榜单")
-    p_run.add_argument("--strict", action="store_true", help="任一报告或核算未通过时返回 1")
+    p_run.add_argument("--strict", action="store_true", help="任一报告或核算未通过，或有 P0 分歧时返回 1")
 
     p_cmp = sub.add_parser("compare", help="横向对比两套 run 结果，支持位置交换盲测")
     p_cmp.add_argument("run_a")

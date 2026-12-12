@@ -561,8 +561,9 @@ def check_r_d01_explicit_math(text: str) -> Dict[str, Any]:
     for lineno, original in enumerate(lines, 1):
         if not any(ch in original for ch in "=＝≈"):
             continue
-        line = _strip_inline_code(original).translate(_SIGNS).replace("**", "")
-        line = re.sub(r"^[-*+] +", "", " ".join(line.split()))
+        line = _strip_inline_code(original).replace("**", "")
+        # Strip only Markdown list markers before normalizing mathematical signs.
+        line = re.sub(r"^[-*+] +", "", " ".join(line.split())).translate(_SIGNS)
         for m in _equations(line):
             a, b, c = (_read_amount(m[key]) for key in "abc")
             if not (a and b and c):

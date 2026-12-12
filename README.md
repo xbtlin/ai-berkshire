@@ -747,7 +747,13 @@ REM 可选：安装 Codex slash prompts
 
 ### 自动化评测体系（`evals/`）
 
-[十年归母利润预测评测](evals/long_horizon/README.md) 用 12 家公司当时披露的材料回放十年后的结果。程序验证占 75 分，语言模型盲评占 25 分。运行 `python3 -S evals/run_eval.py forecast pilot` 可离线复算预测区间、亏损概率、逐家公司误差和基线差异。
+[十年归母利润预测评测](evals/long_horizon/panel/README.md) 覆盖 [50 家公司](evals/long_horizon/panel/companies.md)、11 个行业。调整提示词、单位或局部推演后，用 `forecast daily` 排错，2 家固定、4 家轮换。更换模型、修改评分或准备发布前，用 `forecast full` 检查开发组与公开验证组各 25 家。两档默认只复算既有数值答卷，不调用模型。实际测试新方法时加 `--live` 并配置预测模型、独立裁判和输出路径。
+
+```bash
+# 日常快测和全面测试的调用预算
+python3 -S evals/run_eval.py forecast daily --round 1 --plan
+python3 -S evals/run_eval.py forecast full --plan
+```
 
 修改投研技能后，可以用 [评测指南](evals/README.md) 中的配对实验验证收益。16 道闭卷题分为开发和公开验证两组，另有 48 项独立数值核算、26 条评分规则和 4 道联网观察题。改题库或裁判时，用[评测团队流程](evals/TEAM.md)复核覆盖范围和误判，CI 自动检查 228 条算式与引文样例。
 

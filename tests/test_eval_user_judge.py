@@ -19,6 +19,7 @@ import judge_l2
 import reliability as rel
 import rsi
 import run_eval
+import runner
 
 
 class TestCalibrationIntegrity(unittest.TestCase):
@@ -142,6 +143,35 @@ class TestCalibrationIntegrity(unittest.TestCase):
         self.assertFalse(self.accepted())
 
 
+class TestCalibrationCalls(unittest.TestCase):
+    def calibrate(self, *args, failure=None):
+        def judge(prompt, **kwargs):
+            return adapters._call_mock(prompt, expect_json=True)
+
+        with patch.object(rel, "calibration_text", side_effect=lambda c: c["id"]), \
+                patch.object(judge_l2, "call_llm", side_effect=failure or judge) as api, \
+                redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
+            code = run_eval.main(["calibrate", *args])
+        return code, api.call_count
+
+    def test_impossible_strict_calibration_never_calls_a_real_judge(self):
+        for args in (("--judge-backend", "anthropic"),
+                     ("--judge-panel", "agy:gemini-test,anthropic:default"),
+                     ("--judge-panel", "agy:gemini-test,mock:two"),
+                     ("--limit", "19")):
+            with self.subTest(args=args):
+                self.assertEqual(self.calibrate("--strict", *args), (2, 0))
+
+    def test_partial_diagnostics_remain_available(self):
+        self.assertEqual(self.calibrate("--limit", "1", "--judge-backend", "anthropic"), (0, 3))
+        self.assertEqual(self.calibrate("--limit", "1", "--strict", "--judge-backend", "mock"), (1, 3))
+        self.assertEqual(self.calibrate("--limit", "1", "--strict", "--l1-only"), (1, 0))
+
+    def test_failed_first_case_stops_serial_calibration_after_group_retries(self):
+        self.assertEqual(self.calibrate("--strict", "--concurrency", "1",
+                                        failure=adapters.AdapterError("不可用")), (2, 6))
+
+
 class TestFinancialQuotes(unittest.TestCase):
     def test_sign_supplied_by_judge_is_not_markdown(self):
         self.assertTrue(judge_l2.verify_quote("> 12.5亿元", "> 12.5亿元"))
@@ -237,25 +267,26 @@ class TestJudgeUserWorkflow(unittest.TestCase):
 
 
 class TestJudgePanel(unittest.TestCase):
+    quote = "转股必然触发，无需再融资。"
+    article = "2026-11-30 来源为公司年报。" + quote + "财务报表列明管理层假设。" * 120
+
+    @classmethod
+    def cast_vote(cls, prompt, model, **kwargs):
+        response = adapters._call_mock(prompt, expect_json=True)
+        items = json.loads(response["text"])["items"]
+        if model == "one" and "R-L01" in items:
+            items["R-L01"].update(status="FAIL", quote=cls.quote,
+                                  reason="转股仍取决于股价和持有人选择。")
+        response["text"] = json.dumps({"items": items})
+        return response
+
     @classmethod
     def setUpClass(cls):
-        cls.quote = "转股必然触发，无需再融资。"
-        article = "2026-11-30 来源为公司年报。" + cls.quote + "财务报表列明管理层假设。" * 120
-
-        def cast_vote(prompt, model, **kwargs):
-            response = adapters._call_mock(prompt, expect_json=True)
-            items = json.loads(response["text"])["items"]
-            if model == "one" and "R-L01" in items:
-                items["R-L01"].update(status="FAIL", quote=cls.quote,
-                                      reason="转股仍取决于股价和持有人选择。")
-            response["text"] = json.dumps({"items": items})
-            return response
-
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "report.md"
             output = path.with_suffix(".json")
-            path.write_text(article, encoding="utf-8")
-            with patch.object(judge_l2, "call_llm", side_effect=cast_vote), redirect_stdout(io.StringIO()) as out:
+            path.write_text(cls.article, encoding="utf-8")
+            with patch.object(judge_l2, "call_llm", side_effect=cls.cast_vote), redirect_stdout(io.StringIO()) as out:
                 cls.exit_code = run_eval.main(["check", str(path), "--profile", "deep-research", "--strict",
                                                "--judge-panel", "mock:one,mock:two", "--output-json", str(output)])
             cls.report = json.loads(output.read_text(encoding="utf-8"))
@@ -267,6 +298,19 @@ class TestJudgePanel(unittest.TestCase):
 
     def test_strict_mode_blocks_disputed_fatal_finding(self):
         self.assertEqual(self.exit_code, 1)
+
+    def test_batch_reports_dispute_even_when_aggregate_is_pass(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(runner, "RUNS_DIR", Path(tmp)), \
+                patch.object(runner, "call_llm", return_value={"text": self.article}), \
+                patch.object(judge_l2, "call_llm", side_effect=self.cast_vote):
+            for flags, expected in (([], 0), (["--strict"], 1)):
+                with self.subTest(flags=flags), redirect_stdout(io.StringIO()) as out:
+                    code = run_eval.main(["run", "--label", "panel", "--runner-backend", "mock",
+                                          "--tasks", "PACK-03", "--judge-panel", "mock:one,mock:two",
+                                          "--no-leaderboard", *flags])
+                    self.assertEqual(code, expected)
+                    self.assertIn("PASS=1/1", out.getvalue())
+                    self.assertIn("PACK-03 R-L01", out.getvalue())
 
     def test_one_panelist_raising_fatal_contradiction_prevents_promotion(self):
         disputes = self.report["judge"]["panel_disagreements"]

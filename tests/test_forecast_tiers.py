@@ -1,5 +1,6 @@
 """Run both budgets end to end with a local adapter double and guarded outcome files."""
 from contextlib import redirect_stderr, redirect_stdout
+from copy import deepcopy
 from io import StringIO
 from pathlib import Path
 import sys
@@ -39,6 +40,12 @@ class TestForecastTiers(unittest.TestCase):
         self.assertEqual(status, code, log.getvalue())
         self.assertEqual(self.path.exists(), code != 2)
         return f.read(self.path) if self.path.exists() else None
+
+    def compare(self, base, candidate, *, code):
+        a, b = (self.path.with_name(name) for name in ("base.json", "candidate.json"))
+        a.write_text(f.canonical(base), encoding="utf-8")
+        b.write_text(f.canonical(candidate), encoding="utf-8")
+        return self.cli("compare", "--base", str(a), "--candidate", str(b), code=code)
 
     def test_plans_and_offline_never_call_models(self):
         with patch.object(f.adapters, "call_llm", side_effect=AssertionError):
@@ -120,7 +127,8 @@ class TestForecastTiers(unittest.TestCase):
                                                           "cache_read_input_tokens": 3}}
 
         opts = ("--round", "4") if daily else ()
-        with patch.object(f.adapters, "call_llm", side_effect=respond) as model, patch.object(Path, "open", guard):
+        with patch.object(f.adapters, "call_llm", side_effect=respond) as model, \
+                patch.object(tiers.shutil, "which", return_value="/stub"), patch.object(Path, "open", guard):
             result = self.cli(tier, *opts, *LIVE, *args, code=code)
         if code != 2:
             self.assertTrue(labels)
@@ -163,6 +171,72 @@ class TestForecastTiers(unittest.TestCase):
         b["comparison"]["answers"][b["questions"][0]]["p90"] += 1
         with self.assertRaises(ValueError):
             tiers.compare_daily(a, b)
+
+    def test_daily_compare_checks_complete_submission_and_recomputed_score(self):
+        a, _ = self.live("daily")
+        key, = a["review_questions"]
+        self.assertEqual(self.compare(a, a, code=1)["decision"], "HOLD")
+        b = deepcopy(a)
+        ballot = b["comparison"]["ballots"][key]
+        for item in ballot["items"].values():
+            item["score"] = 5
+        ballot.update(depth=15, logic=10)
+        self.compare(a, b, code=2)
+        # Even if the enclosing digest is refreshed, the stored score must replay.
+        del b["run_sha256"]
+        b["run_sha256"] = f.digest(b)
+        self.compare(a, b, code=2)
+        b = deepcopy(a)
+        b["comparison"]["answers"][key]["facts"]["prior_margin_pct"] += 2
+        self.compare(a, b, code=2)
+        b = deepcopy(a)
+        b["comparison"]["method"]["method_sha256"] = f.digest("different method")
+        self.compare(a, b, code=2)
+
+    def test_full_compare_checks_tier_budget_and_protocol(self):
+        a, _ = self.live("full")
+        self.assertEqual(self.compare(a, a, code=1)["decision"], "HOLD")
+        for option, value in (("--max-calls", "100"), ("--jobs", "1"), ("--timeout", "60")):
+            with self.subTest(option=option):
+                b, _ = self.live("full", option, value)
+                self.compare(a, b, code=2)
+        b = deepcopy(a)
+        b["record"]["sha256"] = f.digest("different protocol")
+        del b["run_sha256"]
+        b["run_sha256"] = f.digest(b)
+        self.compare(a, b, code=2)
+        self.compare(a, a["record"], code=2)
+        self.compare(a, self.cli("full"), code=2)
+        self.assertEqual(self.compare(a["record"], a["record"], code=1)["decision"], "HOLD")
+
+    def test_compare_rejects_non_object_json_as_invalid(self):
+        self.compare([], {}, code=2)
+        self.compare({}, None, code=2)
+
+    def test_unusable_backend_or_output_fails_before_generation(self):
+        with patch.object(f.adapters, "call_llm", side_effect=AssertionError), \
+                patch.dict(tiers.os.environ, {}, clear=True), redirect_stderr(StringIO()):
+            with patch.object(tiers.shutil, "which", return_value=None):
+                self.cli("full", *LIVE, code=2)
+            with patch.object(tiers.shutil, "which", return_value="/stub"):
+                self.cli("full", *LIVE, "--judge-backend", "anthropic", code=2)
+                self.cli("full", *LIVE, "--runner-backend", "openai", code=2)
+                self.assertEqual(run_eval.main(["forecast", "full", *LIVE, "--output-json",
+                                                str(self.path.parent)]), 2)
+                self.path.write_text('{"mode":"live"}')
+                for option in (["--plan"], [], LIVE):
+                    self.assertEqual(run_eval.main(["forecast", "full", *option,
+                                                    "--output-json", str(self.path)]), 2)
+                    self.assertEqual(self.path.read_text(), '{"mode":"live"}')
+
+    def test_failed_judge_preserves_unscored_predictions(self):
+        self.live("daily", bad_votes=2, code=2)
+        partial, = self.path.parent.glob("*.partial.json")
+        saved = f.read(partial)
+        self.assertEqual(saved["decision"], "INVALID")
+        self.assertEqual(set(saved["answers"]), set(self.daily))
+        self.assertNotIn("comparison", saved)
+        self.compare(saved, saved, code=2)
 
     def test_vote_retry_charges_budget_and_fails_closed(self):
         self.assertEqual(self.live("daily", bad_votes=1)[1], 8)

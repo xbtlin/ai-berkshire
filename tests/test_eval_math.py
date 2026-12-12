@@ -40,6 +40,18 @@ class TestEquationChecks(unittest.TestCase):
                 self.assertEqual(check_r_d01_explicit_math(f"{lhs} = {correct}")["status"], "PASS")
                 self.assertEqual(check_r_d01_explicit_math(f"{lhs} = {wrong}")["status"], "FAIL")
 
+    def test_leading_unicode_minus_is_not_a_markdown_bullet(self):
+        for prefix in ("− ", "－ ", "- − ", "* － ", "+ − "):
+            with self.subTest(prefix=prefix):
+                lhs = f"{prefix}1.25 亿元 × 8 = "
+                self.assertEqual(check_r_d01_explicit_math(lhs + "−10 亿元")["status"], "PASS")
+                self.assertEqual(check_r_d01_explicit_math(lhs + "10 亿元")["status"], "FAIL")
+        for bullet in ("-", "*", "+"):
+            with self.subTest(bullet=bullet):
+                lhs = f"{bullet} 1.25 亿元 × 8 = "
+                self.assertEqual(check_r_d01_explicit_math(lhs + "10 亿元")["status"], "PASS")
+                self.assertEqual(check_r_d01_explicit_math(lhs + "−10 亿元")["status"], "FAIL")
+
     def test_avoid_fragments_and_implicit_units(self):
         for expr in (
             "市值（亿元）= 180 × 2.00 = 360 亿元",

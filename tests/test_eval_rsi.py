@@ -332,7 +332,7 @@ class TestCli(unittest.TestCase):
         data = json.loads(self.cal.read_text(encoding="utf-8"))
         self.assertFalse(data["acceptance"]["passed"])
 
-    def simulate_experiment(self):
+    def simulate_experiment(self, rounds=2, dispute=False):
         # Exercise production CLI, AB/BA order, parsing, scoring, snapshots and disk replay.
         # Only the model boundaries and calibration documents are synthetic and local.
         def generate(prompt, **kwargs):
@@ -348,6 +348,11 @@ class TestCli(unittest.TestCase):
             records = adapters._call_mock(meta, expect_json=True)
             if report.startswith("基线"):
                 records["text"] = records["text"].replace('"score": 3', '"score": 2')
+            elif dispute and kwargs["model"] == "gemini-test":
+                data = json.loads(records["text"])
+                if "R-D01" in data["items"]:
+                    data["items"]["R-D01"].update(status="FAIL", reason="口径矛盾", quote=report[:20])
+                    records["text"] = json.dumps(data)
             return records
 
         order = []
@@ -370,21 +375,64 @@ class TestCli(unittest.TestCase):
         candidate = self.work / "candidate.md"
         candidate.write_text("实验版本标记", encoding="utf-8")
         flags = ["--judge-backend", "agy", "--judge-model", "gemini-test"]
+        if dispute:
+            flags = ["--judge-panel", "agy:gemini-test,anthropic:claude-test"]
         with patch.object(run_eval, "evaluate_report", side_effect=simulated_calibration):
             self.assertEqual(self.call("calibrate", *flags, "--strict", "--output-json", self.cal), 0, self.log)
         with patch.object(runner, "call_llm", side_effect=generate), patch.object(
                 judge_l2, "call_llm", side_effect=judge), patch.object(runner, "run_benchmark", side_effect=wrapped):
             rc = self.call("rsi", "--skill", "wechat-article", "--candidate-file", candidate,
+                           "--rounds", rounds,
                            "--runner-backend", "openai", "--runner-model", "gpt-test",
                            "--calibration", self.cal, "--output-json", self.out, *flags)
-        self.assertEqual(rc, 0, self.log)
-        self.assertEqual(order, list("ABBA"))
+        self.assertEqual(rc, 1 if dispute else 0, self.log)
+        self.assertEqual(order, list("ABBA" * (rounds // 2) + "AB" * (rounds % 2)))
         result = json.loads(self.out.read_text(encoding="utf-8"))
-        self.assertEqual(result["decision"], "REVIEW")
+        self.assertEqual(result["decision"], "HOLD" if dispute else "REVIEW")
         self.assertEqual(result["delta"], 11)
         self.assertEqual(result["delta_without_best_task"], 11)
         self.assertEqual(result["tasks"]["PACK-04"]["depth_delta"]["S-01"], 1)
         return result
+
+    def test_gate_binds_all_rounds_order_and_sides_to_one_experiment(self):
+        with patch.object(rel, "calibration_text", side_effect=lambda c: c["id"]):
+            first = self.simulate_experiment(rounds=3)
+            second = self.simulate_experiment(rounds=3)
+            a, b = first["baseline_runs"], first["candidate_runs"]
+            other = second["candidate_runs"]
+            command = ["gate", "--skill", "wechat-article", "--calibration", self.cal,
+                       "--output-json", self.out, "--baseline"]
+            self.assertEqual(self.call(*command, *a, "--candidate", *b), 0, self.log)
+            self.assertEqual(json.loads(self.out.read_text(encoding="utf-8")), first)
+            for left, right in ((a, b[::-1]), (a[::-1], b[::-1]), (b, a), (a[:2], b[:2]),
+                                (a, other), (a, [b[0], other[1], b[2]])):
+                with self.subTest(baseline=left, candidate=right):
+                    self.assertEqual(self.call(*command, *left, "--candidate", *right), 2, self.log)
+                    self.assertEqual(json.loads(self.out.read_text(encoding="utf-8"))["decision"], "INVALID")
+            path = self.work / a[0] / "summary.json"
+            summary = json.loads(path.read_text(encoding="utf-8"))
+            del summary["rsi_pair"]
+            path.write_text(json.dumps(summary), encoding="utf-8")
+            self.assertEqual(self.call(*command, *a, "--candidate", *b), 2, self.log)
+            self.assertIn("缺少配对记录", self.log)
+
+    def test_gate_rejects_missing_or_inconsistent_panel_disagreements(self):
+        with patch.object(rel, "calibration_text", side_effect=lambda c: c["id"]):
+            result = self.simulate_experiment(dispute=True)
+            trial = result["candidate_runs"]
+            command = ["gate", "--skill", "wechat-article", "--calibration", self.cal,
+                       "--output-json", self.out, "--baseline", *result["baseline_runs"], "--candidate", *trial]
+            self.assertEqual(self.call(*command), 1, self.log)
+            path = self.work / trial[0] / "summary.json"
+            summary = json.loads(path.read_text(encoding="utf-8"))
+            judge = summary["tasks"][0]["eval"]["judge"]
+            self.assertIn("R-D01", judge["p0_disputes"])
+            del judge["panel_disagreements"]
+            path.write_text(json.dumps(summary), encoding="utf-8")
+            self.assertEqual(self.call(*command), 2, self.log)
+            judge["panel_disagreements"] = []
+            path.write_text(json.dumps(summary), encoding="utf-8")
+            self.assertEqual(self.call(*command), 2, self.log)
 
     def test_paired_experiment_and_gate_reject_tampering(self):
         with patch.object(rel, "calibration_text", side_effect=lambda c: c["id"]):

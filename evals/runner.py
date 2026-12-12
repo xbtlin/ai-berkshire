@@ -165,6 +165,7 @@ def run_benchmark(
     keep_sandbox: bool = False,
     update_leaderboard: bool = True,
     numbers: bool = False,
+    rsi_pair: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     bench_meta = load_benchmark_meta()
     rubric_meta = load_rubric_config()
@@ -379,6 +380,8 @@ def run_benchmark(
         "is_mock": runner_backend == "mock" or any(b == "mock" for b, _ in config["models"]),
         "full_track": len(tasks) == len(load_benchmark_tasks(track)),
     })
+    if rsi_pair is not None:
+        summary["rsi_pair"] = rsi_pair
     (run_dir / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     if update_leaderboard and not (summary["is_mock"] or numbers):
