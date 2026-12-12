@@ -10,9 +10,9 @@ English | [中文](README.md) | [日本語](README_JA.md)
 
 > 📖 **Reading site:** [xbtlin.github.io/ai-berkshire](https://xbtlin.github.io/ai-berkshire/) — all finished reports (in Chinese), organized by company, topic and date; works well on desktop and mobile.
 
-**AI Berkshire** is a collection of investment research skills compatible with both Claude Code and Codex. It systematizes the methodologies of four value investing masters — Buffett, Munger, Duan Yongping, and Li Lu — and delivers professional-grade research through AI Agents.
+**AI Berkshire** is a collection of investment research skills you can use with Claude Code, Codex, and WorkBuddy. It systematizes the methodologies of four value investing masters — Buffett, Munger, Duan Yongping, and Li Lu — and delivers professional-grade research through AI Agents.
 
-One person + Claude Code / Codex = an entire investment research team.
+One person + an AI agent = an entire investment research team.
 
 > 🎓 **Interactive financial-statement course: [Financial Academy — Understand a Company](apps/financial-academy/)**. A Chinese-language course with 12 chapters, 72 concepts, 48 chapter exercises and a 24-question final, plus interactive labs, mistake review and graduation gates. Source code, question bank and local setup instructions are included.
 
@@ -217,6 +217,16 @@ Ask AI directly, and you have one context window. Four parallel Agents means 4×
 ---
 
 ## Quick Start
+
+### Ask Your Agent to Install the Skills
+
+Open WorkBuddy and send the agent the repository's GitHub URL with a request to install its skills. You can copy this prompt.
+
+```text
+Please install the skills from the https://github.com/xbtlin/ai-berkshire repository.
+```
+
+You can try the same approach in other agent harnesses that support skills. The maintainer hasn't tested them yet.
 
 ### Cost & Model Selection
 
