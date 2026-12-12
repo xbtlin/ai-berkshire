@@ -218,6 +218,43 @@ class TestZeroValueExtraction(unittest.TestCase):
              ('Net income', 0.0), ('Gross profit', -1.0)])
 
 
+class TestNarrativeTableColumns(unittest.TestCase):
+    """Issue #79：来源等叙述性列中的数字不应成为待核验数据点。"""
+
+    MD = (
+        "| Metric | Value | Source | Verified |\n"
+        "|---|---|---|---|\n"
+        "| FY2026E non-GAAP EPS guidance | $1.85–$2.25 | "
+        "company guidance (raised twice in 2026) | — |\n\n"
+        "| Strategy | Recommendation |\n"
+        "|---|---|\n"
+        "| If you already hold | Check the RPO gap against the 10-K. |\n"
+    )
+
+    def setUp(self):
+        self.points = R.extract_data_points(self.MD)
+        self.labels = {point['label'] for point in self.points}
+
+    def test_keeps_the_actual_value_column(self):
+        self.assertIn('FY2026E non-GAAP EPS guidance · Value', self.labels)
+
+    def test_skips_source_narrative_years(self):
+        self.assertNotIn('FY2026E non-GAAP EPS guidance · Source', self.labels)
+
+    def test_skips_recommendation_identifiers(self):
+        self.assertNotIn('If you already hold · Recommendation', self.labels)
+
+    def test_skips_chinese_sources_but_keeps_quantitative_claims(self):
+        report = (
+            "| 指标 | 数值 | 来源 | 数据来源 | 出处 | 信源 | 依据 | 结论 |\n"
+            "|---|---|---|---|---|---|---|---|\n"
+            "| 营收 | 352亿元 | 2025年报第45页 | 2025年报 | 10-K | Q3财报 | 上期351亿元 | 预计353亿元 |\n"
+        )
+        self.assertEqual(
+            [(p['label'], p['reported_value']) for p in R.extract_data_points(report)],
+            [('营收 · 数值', 352), ('营收 · 依据', 351), ('营收 · 结论', 353)])
+
+
 class TestGbkStdoutSurvival(unittest.TestCase):
     """BUG-2：Windows GBK 控制台下含 € 的报告必须能正常 extract 而不崩溃。"""
 
