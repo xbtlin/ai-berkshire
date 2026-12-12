@@ -74,20 +74,21 @@
   2. 盈利能力指标：ROE、ROA、毛利率、经营利润率
   3. 现金流分析：经营性现金流、自由现金流、资本开支
   4. 资产负债表健康度：现金储备、负债率、流动性
-  5. 估值分析：PE/PS/PB/EV等，与历史及同业对比
-  6. 安全边际评估：内在价值 vs 当前股价
-  7. **金融严谨性验证（必须使用Bash调用工具，禁止心算）**：
+  5. 分行业关键经营与财务指标（按所属行业补充）：制造业看存货周转、产能利用率、在建工程/扩产节奏与 ROIC；金融看净息差、不良率、拨备覆盖率与资本充足率；消费看渠道库存、动销与提价权；互联网/软件看用户留存、获客成本与单位经济效益
+  6. 估值分析：PE/PS/PB/EV等，与历史及同业对比
+  7. 安全边际评估：内在价值 vs 当前股价
+  8. **金融严谨性验证（必须使用Bash调用工具，禁止心算）**：
      - 市值验算：`python3 tools/financial_rigor.py verify-market-cap --price {价格} --shares {股本} --reported {报告市值} --currency {币种}`
      - 估值验算：`python3 tools/financial_rigor.py verify-valuation --price {价格} --eps {EPS} --bvps {每股净资产}`
      - 关键数据交叉验证：`python3 tools/financial_rigor.py cross-validate --field {字段} --values '{JSON}' --unit {单位}`
-     - 三情景估值：`python3 tools/financial_rigor.py three-scenario --price {价格} --eps {EPS} --shares {股本亿} --growth {乐观} {中性} {悲观} --pe {乐观PE} {中性PE} {悲观PE}`
+     - 三情景估值：`python3 tools/financial_rigor.py three-scenario --price {价格} --eps {EPS} --shares {股本亿} --growth {乐观} {中性} {悲观} --pe {乐观PE} {中性PE} {悲观PE}`（悲观须锚定绝对基本面与同口径历史大底倍数、不随现价漂移；乐观 3 年后隐含收入须核验不超过行业环节 TAM × 合理份额上限的 80%）
      - 将工具输出结果直接嵌入报告中作为验证记录
 
 #### 任务3：行业与竞争分析
 - subject: `分析{行业}行业格局与{公司名}竞争态势`
 - description 包含：
   1. 行业规模与增长：市场规模、增速、渗透率
-  2. 竞争格局：主要对手市场份额、竞争策略对比
+  2. 竞争格局：对多产品线公司按核心产品与细分品类列出主要竞品及市场份额对比表，分析竞争策略对比
   3. 核心竞争者威胁评估：逐个分析主要竞争对手
   4. 各细分赛道格局
   5. 行业趋势：技术变革、政策影响、新进入者

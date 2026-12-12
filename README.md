@@ -4,16 +4,6 @@
 
 # AI Berkshire - AI 时代的价值投资研究框架
 
-<!-- BUFFETT-MEMORIAL:START 展示期：2026-12-02 至 2026-12-08；12 月 9 日删除本段 -->
-> **悼念沃伦·巴菲特**
->
-> 感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。
->
-> AI Berkshire 因你的理念而受益，谨致哀思与谢意。
->
-> <sub>悼念周：2026年12月2日至12月8日</sub>
-<!-- BUFFETT-MEMORIAL:END -->
-
 > "Price is what you pay, value is what you get." — Warren Buffett
 >
 > 用 AI 重新定义投资研究的深度与效率。
@@ -253,9 +243,29 @@ AI Berkshire 确保：**同样的输入 → 结构一致、深度一致的输出
 
 适合在运行本仓库的个股/行业 skill 之前，先对一个关键事实判断做独立核查。实战示例：[存储涨价周期研究](reports/存储行业/存储涨价周期研究-还能维持几年高价-20260727.md)（106 个检索/验证 Agent，23 条论断三票制交叉验证）、[diffusion LLM 技术路线综述](reports/大模型技术/diffusion-LLM技术路线综述-与AR对比-20260706.md)（25 条论断验证，22 条确认、3 条被证伪）。
 
+### 🧭 按场景串联 Skill
+
+不确定先用哪个 skill 时，按下表从左到右依次运行。前一步结论不值得继续时就停下，不必跑完全程。
+
+| 你的场景 | 推荐顺序 |
+|------|------|
+| 从零了解一个行业 | `/industry-research` → `/industry-funnel` → 对入围公司跑 `/investment-checklist` |
+| 找超级趋势里的产业链瓶颈 | `/bottleneck-hunter` → `/investment-checklist` → `/investment-research` |
+| 从一组公司里快速排除 | `/quality-screen` → `/investment-checklist` |
+| 已有一只股票，想深入研究 | `/investment-checklist`（10 分钟初筛）→ `/investment-research` 或 `/investment-team` → 需要时加 `/management-deep-dive` |
+| 未上市公司 | `/private-company-research` |
+| 决定买入前 | `/thesis-tracker {公司名} 建立论文`，写下核心假设和红线 |
+| 持有期间出财报 | `/earnings-review` → `/thesis-tracker {公司名} 季度检查` |
+| 持仓股价大涨大跌 | `/news-pulse` → 若判断为价值事件，再跑 `/thesis-tracker` |
+| 对比两份投资论文的变化 | `/thesis-drift` |
+| 每季度审视整个组合 | `/portfolio-review`（没有买入论文的持仓会被列为「待建论文」） |
+
 ---
 
 ## 快速开始
+
+> [!IMPORTANT]
+> **请先 `cd` 到本仓库根目录，再启动 Claude Code / Codex。** skill 会调用 `tools/` 下的验算脚本并写入 `reports/`，这些都是相对仓库根目录的路径。在其他目录运行会出现“脚本找不到”。安装时请用下方的安装脚本，不要让 AI 自行猜测安装目录。
 
 ### 让 Agent 安装 Skills
 
@@ -417,6 +427,11 @@ REM 可选：安装 Codex slash prompts
 ```text
 /prompts:investment-research 腾讯
 ```
+
+> [!NOTE]
+> **联网权限**：投研 skill 需要联网获取最新行情和财报。Claude Code 用户请把 `WebSearch` 加入 `permissions.allow`（或运行 `/permissions` 勾选）；Codex 用户如果看到“外部网络受限”，请在 Codex 的沙箱/审批设置中开启网络访问与网页搜索。未联网时模型只能按训练知识作答，数据会停留在训练截止日。
+>
+> **其他客户端**：维护者只测试 Claude Code 与 Codex。`codex-skills/*/SKILL.md` 采用通用 SKILL.md 格式，OpenCode、WorkBuddy、GitHub Copilot CLI 等客户端可以直接导入。不支持团队编排 API 的客户端，会把各角色改为独立并行子任务执行。主仓库不单独维护第三方客户端的安装脚本。
 
 ---
 

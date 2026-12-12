@@ -214,9 +214,29 @@ Ask AI directly, and you have one context window. Four parallel Agents means 4×
 | [`/financial-data`](skills/financial-data.md) | Financial data retrieval & cross-validation | Ensure key data comes from 2+ independent sources; alerts on >1% deviation |
 | [`/wechat-article`](skills/wechat-article.md) | WeChat article workflow | Author, editor, and reader Agents collaborate to produce a publishable article |
 
+### 🧭 Chaining Skills by Scenario
+
+If you're not sure which skill to start with, run them left to right as shown below. Stop as soon as an earlier step says the company isn't worth more work; you don't need to run the full chain.
+
+| Scenario | Recommended order |
+|------|------|
+| Learn an industry from scratch | `/industry-research` → `/industry-funnel` → `/investment-checklist` on the shortlist |
+| Find supply-chain bottlenecks in a megatrend | `/bottleneck-hunter` → `/investment-checklist` → `/investment-research` |
+| Quickly rule out companies from a list | `/quality-screen` → `/investment-checklist` |
+| Dig into one stock you already have in mind | `/investment-checklist` (10-minute triage) → `/investment-research` or `/investment-team` → `/management-deep-dive` if needed |
+| Private company | `/private-company-research` |
+| Before buying | `/thesis-tracker {company} 建立论文` to write down core assumptions and red lines |
+| A holding reports earnings | `/earnings-review` → `/thesis-tracker {company} 季度检查` |
+| A holding makes a big price move | `/news-pulse` → `/thesis-tracker` if it looks like a fundamental event |
+| Compare two versions of a thesis | `/thesis-drift` |
+| Quarterly portfolio review | `/portfolio-review` (holdings without a thesis are flagged as "thesis to be written") |
+
 ---
 
 ## Quick Start
+
+> [!IMPORTANT]
+> **`cd` into the repository root before starting Claude Code / Codex.** Skills call the validation scripts under `tools/` and write to `reports/`, both relative to the repository root. Running from another directory causes "script not found" errors. Install with the scripts below rather than letting the AI guess the install location.
 
 ### Ask Your Agent to Install the Skills
 
@@ -378,6 +398,11 @@ If you install Codex slash prompts, restart Codex and search for them in the `/`
 ```text
 /prompts:investment-research Tencent
 ```
+
+> [!NOTE]
+> **Network access**: the research skills need the web for current prices and filings. Claude Code users should add `WebSearch` to `permissions.allow` (or tick it via `/permissions`). Codex users who see "external network restricted" should enable network access and web search in Codex's sandbox/approval settings. Without network access the model can only answer from training data, which stops at its training cutoff.
+>
+> **Other clients**: the maintainer only tests Claude Code and Codex. `codex-skills/*/SKILL.md` uses the generic SKILL.md format and can be imported directly into OpenCode, WorkBuddy, GitHub Copilot CLI and similar clients. Clients without team-orchestration APIs run each role as an independent parallel subtask. The main repository does not maintain install scripts for third-party clients.
 
 ---
 

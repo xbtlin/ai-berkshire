@@ -9,6 +9,7 @@ This skill is generated from `skills/earnings-review.md` so Claude Code and Code
 
 - Treat `$ARGUMENTS` as the user's request in the current Codex thread.
 - When the source mentions Claude-only surfaces such as Task, Agent, WebSearch, Bash, Read, or Write, use the closest Codex capability available in this session: subagents when available, web search when needed, shell commands for local tools, and normal file edits for workspace files.
+- If the source uses Claude Code team orchestration (TeamCreate, TaskCreate, TaskUpdate, SendMessage, TeamDelete) and this client has no equivalent, run each role as an independent parallel subagent (or sequentially if subagents are unavailable), collect each role's full report directly, and skip team creation, messaging, shutdown and cleanup steps. Keep every role's research requirements unchanged.
 - Use shared project tools from `tools/` in this repository. Prefer running commands from the repository root with paths like `python3 tools/financial_rigor.py ...`; if the current thread starts outside the repo, locate the actual checkout path first instead of assuming a fixed home-directory path.
 - Before starting research, run the `date` command to confirm today's date; treat it as the baseline for "latest" data and state the data cutoff date in the report header. Never assume the current date from training data.
 - Preserve the research quality rules from `AGENTS.md`: cross-check financial data, use exact arithmetic tools for valuation/math, and clearly label uncertainty and source gaps.
@@ -17,7 +18,9 @@ This skill is generated from `skills/earnings-review.md` so Claude Code and Code
 
 对 $ARGUMENTS 进行财报精读分析。
 
-**支持输入格式**：`公司名 季度`，例如：`腾讯 2025Q4`、`PDD 2025年报`、`美团 最新`（默认读取最近一期）
+**支持输入格式**：`公司名 季度`，例如：`腾讯 {YYYY}Q{N}`、`PDD {YYYY}年报`、`美团 最新`（默认读取最近一期）
+
+**确定"最近一期"**：先运行 `date` 确认当日日期，按 `skills/financial-data.md`「最新财报期数与业绩预告规范」推算最新应已披露的财季；A 股同步检索业绩预告/快报，数据源未更新时标注「数据源尚未更新至 {期数}」。
 
 > "我从不看卖方研报，只读原始财报。" —— 李录
 >
@@ -203,7 +206,7 @@ python3 tools/financial_rigor.py verify-valuation \
 
 ### 第七步：保存报告
 
-创建公司目录（如不存在），将精读报告写入 `reports/{公司名}/{公司名}-earnings-{期间}-精读.md`，例如 `reports/腾讯/腾讯-earnings-2025Q4-精读.md`。不带 `-精读` 后缀的文件名留给 `/earnings-team` 的公众号定稿。
+创建公司目录（如不存在），将精读报告写入 `reports/{公司名}/{公司名}-earnings-{期间}-精读.md`，例如 `reports/腾讯/腾讯-earnings-{YYYY}Q{N}-精读.md`。不带 `-精读` 后缀的文件名留给 `/earnings-team` 的公众号定稿。
 
 ### 第八步：数据抽检（准出流程）
 

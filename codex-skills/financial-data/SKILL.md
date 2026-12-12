@@ -9,6 +9,7 @@ This skill is generated from `skills/financial-data.md` so Claude Code and Codex
 
 - Treat `$ARGUMENTS` as the user's request in the current Codex thread.
 - When the source mentions Claude-only surfaces such as Task, Agent, WebSearch, Bash, Read, or Write, use the closest Codex capability available in this session: subagents when available, web search when needed, shell commands for local tools, and normal file edits for workspace files.
+- If the source uses Claude Code team orchestration (TeamCreate, TaskCreate, TaskUpdate, SendMessage, TeamDelete) and this client has no equivalent, run each role as an independent parallel subagent (or sequentially if subagents are unavailable), collect each role's full report directly, and skip team creation, messaging, shutdown and cleanup steps. Keep every role's research requirements unchanged.
 - Use shared project tools from `tools/` in this repository. Prefer running commands from the repository root with paths like `python3 tools/financial_rigor.py ...`; if the current thread starts outside the repo, locate the actual checkout path first instead of assuming a fixed home-directory path.
 - Before starting research, run the `date` command to confirm today's date; treat it as the baseline for "latest" data and state the data cutoff date in the report header. Never assume the current date from training data.
 - Preserve the research quality rules from `AGENTS.md`: cross-check financial data, use exact arithmetic tools for valuation/math, and clearly label uncertainty and source gaps.
@@ -129,6 +130,22 @@ python3 tools/twstock_data.py search 台積        # 搜索股票代码（注意
 1. **未上市公司**（米哈游、莉莉丝等）：只有一手数据来源时，数据前标记 `[估计]`，不执行交叉验证
 2. **季度数据 vs 年度数据**：优先使用年度数据做交叉验证，季度数据部分来源可能有滞后
 3. **原始财报优先**：若两个来源均与原始财报（10-K/年报PDF）不符，以原始财报为准，标记来源错误
+
+---
+
+## 最新财报期数与业绩预告规范
+
+1. **动态确认日期基准**：每次取数前先运行 `date` 确认当日日期，结合对应市场披露节奏推算最新应已披露的完整财季或年报，禁止凭模型训练记忆假设“最新”期数，并在报告开头标明数据截止日。
+2. **同步检查业绩预告与快报**：A 股标的除正式定期报告外，必须同步检索最新的**业绩预告**与**业绩快报**（通常早于正式财报披露）；港美股同步检索公司已发布的初步业绩公告或管理层最新指引。
+3. **滞后数据源标注**：若第三方数据网站尚未更新至最新已披露财季，优先查阅交易所或公司 IR 原始公告；若确实无法获取，统一标注「数据源尚未更新至 {期数}」，禁止用推测或旧期数冒充最新。
+
+---
+
+## 币种一致性与换算规范
+
+1. **保留原生披露币种**：默认沿用公司财报与交易市场的原生币种（人民币/港币/美元/新台币/日元等），不强行将所有非人民币金额统一换算为美元，避免引入额外汇率失真。
+2. **同域单一币种**：**同一张表、同一段估值分析、同一组价格区间内只能使用一种币种口径**，严禁多种货币混排。
+3. **跨币种换算必注口径**：凡涉及换算值（如港股人民币财报对应港币股价、ADR 与本土原股对照），必须在表头或脚注写明汇率基准日、采用汇率及 ADR 换算比例。
 
 ---
 

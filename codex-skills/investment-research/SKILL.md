@@ -9,6 +9,7 @@ This skill is generated from `skills/investment-research.md` so Claude Code and 
 
 - Treat `$ARGUMENTS` as the user's request in the current Codex thread.
 - When the source mentions Claude-only surfaces such as Task, Agent, WebSearch, Bash, Read, or Write, use the closest Codex capability available in this session: subagents when available, web search when needed, shell commands for local tools, and normal file edits for workspace files.
+- If the source uses Claude Code team orchestration (TeamCreate, TaskCreate, TaskUpdate, SendMessage, TeamDelete) and this client has no equivalent, run each role as an independent parallel subagent (or sequentially if subagents are unavailable), collect each role's full report directly, and skip team creation, messaging, shutdown and cleanup steps. Keep every role's research requirements unchanged.
 - Use shared project tools from `tools/` in this repository. Prefer running commands from the repository root with paths like `python3 tools/financial_rigor.py ...`; if the current thread starts outside the repo, locate the actual checkout path first instead of assuming a fixed home-directory path.
 - Before starting research, run the `date` command to confirm today's date; treat it as the baseline for "latest" data and state the data cutoff date in the report header. Never assume the current date from training data.
 - Preserve the research quality rules from `AGENTS.md`: cross-check financial data, use exact arithmetic tools for valuation/math, and clearly label uncertainty and source gaps.
@@ -58,7 +59,7 @@ This skill is generated from `skills/investment-research.md` so Claude Code and 
 
 1. 收入结构：最近财年及近4季度分部收入、增速、毛利率
 2. 财务指标：近5年收入、净利润、毛利率、经营利润率、自由现金流、现金储备
-3. 竞争格局：市场份额、主要竞争对手对比
+3. 竞争格局：对多产品线公司按核心产品/细分品类列出主要竞品与市场份额对比表
 4. 商业模式与护城河：核心竞争优势来源
 5. 技术能力：核心技术栈、研发投入
 6. 管理层：创始人/CEO履历、持股比例、关键决策记录
@@ -182,130 +183,54 @@ python3 tools/financial_rigor.py three-scenario \
   --growth {乐观增速} {中性增速} {悲观增速} \
   --pe {乐观PE} {中性PE} {悲观PE} --years 3 --currency {币种}
 ```
+  - **悲观锚定纪律（防随现价漂移）**：悲观情景必须锚定**绝对基本面数量**——盈利公司先写明“3 年后悲观情形下的（经调整）净利润约 X 亿”及从收入/利润率出发的推导链，再由 X 倒推增速；悲观退出 PE 须附**绝对依据**（同口径历史大底倍数考证或可比公司悲观样本）。未盈利公司改锚收入路径、现金消耗与再融资稀释。禁止使用“PE 杀至恐慌区”“比当前低 N 档”等锚定当前市况的相对表述；三情景参数须注明属于推演假设而非事实数据点。
+  - **乐观上限核验（TAM 天花板约束）**：设定乐观增速前，必须核验「当前收入 × (1 + 乐观增速)^3」对应的 3 年后隐含收入，对照第六步估算的「环节 TAM × 合理份额上限」。若 3 年后隐含收入超过天花板的 80%，必须下调乐观增速或相应压缩乐观退出 PE，禁止脱离行业天花板空拍高增速。
 - 与自身历史估值对比
 - 与同行估值对比
 
-#### 长期折现估值（十年尺度，必须执行）
+#### 长期折现估值（十年尺度；凡是给出十年 IRR 或终值倍数，都必须执行）
 
-**角色分工（硬约束，禁止混用）：**
+**分工**：三年情景判断"贵不贵"，十年折现只是仓位压力测试。十年 IRR 低于 r，只能收紧仓位上限，不能单独把结论改成回避或观望。禁止为了想买，把 r 调出币种区间。
 
-| 工具 | 回答的问题 | **不是**什么 |
-|---|---|---|
-| **三年三情景**（`financial_rigor.py three-scenario`） | **"贵不贵"**——相对内在价值/历史/同行，当前价有没有安全边际 | 重仓裁决、一票否决 |
-| **十年折现**（`terminal_value.py`） | **仓位压力测试**——在声明的 r 下，十年期望 IRR 能否覆盖资本成本；用于**组合仓位上限/是否值得加大仓位**的压力测试 | **买入/持有/回避的唯一否决票** |
+**终值倍数**只用 `PE = (1 − g/ROIC) / (r − g)`，不用同业倍数类比。
 
-三年三情景回答"贵不贵"；十年折现回答"在声明的折现率下，仓位能不能加到多重"。**十年基准 IRR 低于 r，只能收紧仓位建议，不得单独把最终决策改成回避/观望。** 最终买/持/回避必须由生意质量、护城河、管理层、风险、文明趋势与估值**六个维度并列**得出，十年模型只是估值维度里的压力测试输入。
+**三个输入**（报告里逐项写理由）：
+- **r**：和现金流同币种。人民币 6%–9%，主用 8%；美元或港元 9%–11.5%，主用 10%。
+- **ROIC**：稳态增量回报，取值夹在存量 ROIC 和派息反解出的隐含值之间。
+- **g**：终值年之后的永续增速。人民币不超过 2%，美元不超过 4%。g 不随 r 变。
 
-> 方法论一致性优先于"调低 r 去买"：敏感性和翻转检查是为了暴露"结论买的是公司还是折现率"，**禁止**为了迎合 thesis 或主观买入冲动而把 r 调出币种合理区间。
-
-**凡是给出十年期 IRR 或终值倍数的研究，必须走这套流程**，用 `tools/terminal_value.py`。
-
-终值倍数只有一个合法来源——永续增长模型，**不许用同业类比**：
-
-$$PE_{终值} = \frac{1 - g/ROIC}{r - g}$$
-
-> "帝亚吉欧 13 倍所以茅台给 16 倍"是循环论证：用别人今天的价格，证明我假设的价格合理。市场今天整体贵，类比法就把这份贵原封不动搬到十年后。
-
-**Step 1 — 定三个输入，逐个写出理由（这一步全是判断，不是计算，必须在报告里交代）：**
-
-| 输入 | 怎么定 | 常见错误 |
-|---|---|---|
-| **r** 资本成本 | 无风险利率 + β × ERP。**币种必须与现金流一致**：人民币口径 6%–9%（主用 8%），美元/港元口径 9%–11.5%（主用 10%） | 跟着国债利率跑。中国国债 1.70% 折出来的 PE 会到 50 倍以上，那不是估值是放大偏见 |
-| **ROIC** 稳态增量资本回报 | 夹在存量 ROIC（含不上表的无形护城河，偏高）与派息反解的隐含增量 ROIC（假设 capex 回报为零，偏低）之间 | 直接用存量 ROIC。等于假设新投的每块钱都能复制建立微信时的回报 |
-| **g** 永续增速 | **不是未来十年增速**（那已在终值利润里），是终值年之后到永远。硬天花板是长期名义 GDP：人民币口径基准档 ≤2%，美元口径 ≤4% | 用美元的 g 配人民币的 r。3% 名义增长在美国是 0.5% 实际（保守），在中国是 2% 实际（激进） |
-
-**g 不随 r 变**——g 是对终值年之后经济的判断，r 是你要求的回报，两件独立的事。做敏感性时只动 r。
-
-**Step 2 — 三条硬约束准出检查（不通过不许把估值写进报告）：**
-
+**命令**：先 audit，准出后才能出数。打回原因工具会直接给出。
 ```bash
-python3 tools/terminal_value.py audit \
-  --currency {CNY|USD|HKD} --r {资本成本} --roic {稳态ROIC} \
-  --g {悲观g},{基准g},{乐观g} --rf {无风险利率} --beta 1.0 \
-  --discrete-risks "{风险名}:{情景|尾部档|概率|未建模},..."
-```
-
-三条检查的内容与打回条件：
-
-| # | 检查 | 打回条件 |
-|---|---|---|
-| **C1** | **r 与 g 必须同币种** | r 落在别的币种区间、或基准档 g 超过本币上限。工具会直接指出"这是 USD 的量级——r 用了本币而 g 用了外币" |
-| **C2** | **分母 r−g ≥ 5 个百分点** | 任一档不足 5pct。分母越窄 g 动一点点估值就翻天；分母 ≤0 直接判模型失效。确实要做上行/下行情景时加 `--upside-only` 显式声明，但报告里必须写明"这是情景不是估值" |
-| **C3** | **离散风险不得进 r 或 β** | 任一风险归属写成 `折现率`/`r`/`beta` 一律打回。退市、VIE 失效、地缘断供、监管重击必须归 `情景` 或 `尾部档`。β 偏离 1.0 必须给 `--beta-justification` |
-
-**C3 为什么是硬的**：抬 r 三个百分点，对第 10 年现金流的惩罚是第 1 年的 2.6 倍；而退市风险是大致均匀甚至前置的年度危害率。**用折现率处理离散风险，会系统性地把风险的时间分布搞反。** 正确做法是单列一个尾部情景档并给它一个概率。
-
-**C1/C2/C3 的完整论证见** `reports/7公司10年投资价值横评-确定性调整后回报-20260814.md` 第 3.4–3.6 节——三条都是那份报告实际踩过的坑。
-
-**Step 3 — 出数（准出后才能跑）：**
-
-```bash
-# 单点退出 PE，打印完整算式（留存率/分子/分母全部展开，便于报告引用）
+python3 tools/terminal_value.py audit --currency {币种} --r {r} --roic {ROIC} --g {悲},{基},{乐} --rf {无风险利率} \
+  --beta 1.0 --discrete-risks "{风险}:{情景|尾部档|概率|未建模},..."
 python3 tools/terminal_value.py pe --roic {ROIC} --g {g} --r {r}
-
-# 从零算 IRR
-python3 tools/terminal_value.py irr \
-  --profit {终值年利润} --mcap {今日市值} --pe {退出PE} \
-  --years 10 --payout {股息率-稀释率}
+python3 tools/terminal_value.py irr --profit {终值年利润} --mcap {市值} --pe {退出PE} --years 10 --payout {股息率-稀释率}
+python3 tools/terminal_value.py flip --name {公司} --r {r} --delta 0.02 --currency {币种} --g-shift {平移} --rf {无风险利率} \
+  [--roic .. --g 悲,基,乐 --p 悲,基,乐 --irr10=悲,基,乐 --k ..]
 ```
 
-多公司横评时把参数写成 JSON 传 `--config`，再用 `table` / `sweep` / `check`。
+audit 的三条检查：
+- **C1**：r 和 g 同币种。
+- **C2**：每档 r − g 至少 5 个百分点。只做情景时加 `--upside-only`。
+- **C3**：退市、断供、监管这类离散风险，只能放进情景或尾部档，不能放进 r 或 β。
 
-**Step 4 — 报告里必须写出的五件事：**
+flip 的用法：
+- 内置 7 家预设公司，只传 `--name`；新公司用内联参数，或者 `--config`。
+- `irr10` 是 r=10% 时三档的十年 IRR，用 `pe` 加 `irr` 先算出来。
+- 多公司横评时，用 `sweep` 看排序稳不稳。
 
-1. **r 取值、币种、以及配对的 g 上限**。不写明 r 就报 IRR，报的是自己的偏好。
-2. **r±2pp 敏感性与结论是否翻转（硬约束，写买入/持有/回避之前必须跑）**：
-   ```bash
-   # 内置预设公司（腾讯/阿里巴巴/拼多多/贵州茅台/泡泡玛特/美团/MiniMax）
-   python3 tools/terminal_value.py flip \
-     --name {预设公司名} --r {基准r} --delta 0.02 \
-     --currency {CNY|USD|HKD} --g-shift {币种平移} --rf {无风险利率}
+完整论证见 `reports/7公司10年投资价值横评-确定性调整后回报-20260814.md` 第 3.4–3.6 节。
 
-   # 新公司：内联参数（字段含义同下方 --config）
-   python3 tools/terminal_value.py flip \
-     --name {公司名} --roic {稳态ROIC} --g {悲观g},{基准g},{乐观g} \
-     --p {悲观概率},{基准概率},{乐观概率} --irr10={悲观},{基准},{乐观} --k {股息率-稀释率} \
-     --r {基准r} --delta 0.02 --currency {CNY|USD|HKD} --g-shift {币种平移} --rf {无风险利率}
+**报告必写**：
+1. r、币种、g 的上限，以及每档 r − g 的宽度。宽度不到 5 个百分点的，标"仅作情景参考"。
+2. r ± 2 个百分点时的期望 IRR，以及结论是否翻转。
+   - 区间外的档位不能用来论证买入。
+   - 两侧都落在区间外时，用 `--delta 0.01` 复核。
+   - 结论会翻转的，标"对折现率敏感，仓位降级"。
+3. 标为"未建模"的风险，写进"限制"一节。
+4. 十年结论和三年结论、或和前六步的倾向方向相反时，单开一节「估值分歧对账」：哪一方是定价判断，哪一方是压力测试，结论怎样由六个维度综合得出，仓位怎样收紧。
 
-   # 新公司：或写成 JSON 传 --config（多家公司可写在同一文件，--name 取其中的键）
-   python3 tools/terminal_value.py flip --config {配置.json} --name {公司名} \
-     --r {基准r} --delta 0.02 --currency {CNY|USD|HKD} --g-shift {币种平移} --rf {无风险利率}
-   ```
-   `--config` 文件格式（与内置预设字段一致，`k` 可省略，默认 0）：
-   ```json
-   {
-     "某公司": {
-       "roic": 0.18,
-       "g": [0.015, 0.030, 0.040],
-       "p": [0.35, 0.50, 0.15],
-       "irr10": [-2.0, 8.0, 14.0],
-       "k": 0.01
-     }
-   }
-   ```
-   | 字段 | 含义 |
-   |---|---|
-   | `roic` | 2036 稳态增量 ROIC（Step 1 的判断值），小数 |
-   | `g` | 悲观/基准/乐观三档永续增速（平移前的原始口径），小数；币种换算用 `--g-shift` 显式表达 |
-   | `p` | 三档概率，和为 1 |
-   | `irr10` | 在 r=10%、原始 g 下三档的十年 IRR（百分数，如 8.0 表示 8%），是换算其他 r 的锚点；用 Step 3 的 `pe` + `irr` 按 r=10% 逐档算出。内联时用等号写法 `--irr10=-2,8,14`（首项为负时必须） |
-   | `k` | 股息率 − 稀释率，年化小数 |
-
-   - **`--currency` 必填**，与 Step 2 audit 用同一币种。工具按 `CURRENCY_BANDS`（人民币 6%–9%，美元/港元 9%–11.5%，同 audit C1）判定每一档：**区间外的档位标"区间外，仅供参考"，不参与翻转判定**；基准 r 本身在区间外直接【打回】。
-   - 必须同时报告 `r−2pp` / `r` / `r+2pp` 三档的期望 IRR，以及每一档相对"期望 IRR ≥ r"（覆盖资本成本）是否通过压力测试；区间外档位照抄"仅供参考"标注，**不得**用区间外档位的"通过"论证买入。
-   - **必须显式写出：结论是否在币种合理区间内随 Δr 翻转。** 若 ±2pp 两侧都落在区间外（工具会提示"区间内只有基准一档参与判定"），再用 `--delta 0.01` 在区间内复核一次，两次结果都写进报告。若翻转，报告须标明"本结论对折现率敏感，仓位建议须降级；不得把单一基准 r 下的未通过当作买入否决"。
-   - 多公司横评时，另用 `sweep` 检验排序稳定性；绝对数字受 r 支配，排序才是稳健结论。
-3. **每一档的 r−g 分母宽度**，凡低于 5pct 的必须标注"仅作情景参考"。
-4. **未建模的离散风险清单**（audit 里标 `未建模` 的），写进"限制"章节。
-5. **分歧对账块（Reconciliation，条件强制）**：当十年压力测试结论（期望 IRR 相对 r）与三年三情景的"贵不贵"、或与仓库内既有 thesis / 本报告前六步综合倾向**方向不一致**时，报告**必须**单独开一节「估值分歧对账」，写清：
-   - 分歧双方各依据什么（三年安全边际 vs 十年 r 下 IRR）；
-   - 哪一边是**定价判断**、哪一边是**仓位压力测试**；
-   - 最终买/持/回避如何综合六个维度得出，**禁止**用十年未覆盖 r 一票否决其他维度与 thesis 证据；
-   - 若选择维持买入/持有，须说明仓位上限如何被十年压力测试收紧（而非假装十年模型不存在）。
-
-**巴菲特式追问**：这个 r 如果错 2 个百分点，我的结论会翻转吗？如果会，我的结论买的是公司还是折现率？（用 `flip` 的输出直接回答，禁止口头带过。）
-
-**段永平式追问**：如果股市明天关闭5年，你愿意以这个价格持有吗？
+巴菲特式追问：r 错 2 个百分点，结论会翻转吗？这个结论买的是公司，还是折现率？
 
 ### 第八步：综合决策备忘录
 
