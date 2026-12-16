@@ -1,8 +1,19 @@
 {
-  "count": 2538,
-  "published": 2327,
+  "count": 2539,
+  "published": 2328,
   "drafts": 211,
   "reports": [
+    {
+      "title": "伯里再谈港股｜为什么同时持有京东和美团，却对快手格外谨慎？",
+      "path": "reports/恒生科技/迈克尔伯里港股第三篇-摘译与解读-20261216.md",
+      "bucket": "专题",
+      "group": "恒生科技",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-16",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "阿里巴巴的云业务越卖越多，每股能留下多少钱？",
       "path": "reports/阿里巴巴/阿里巴巴-investment-team-20261212.md",
