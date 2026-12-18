@@ -16,6 +16,7 @@
 import argparse
 import json
 import os
+import shutil
 import subprocess
 import sys
 from decimal import Decimal, ROUND_HALF_EVEN
@@ -32,10 +33,28 @@ def _force_utf8_stdio():
             pass
 
 
+def _curl_bin():
+    """定位 curl 可执行文件。
+
+    原实现硬编码 /usr/bin/curl，在 Windows 上必然 FileNotFoundError：
+    Windows 10+ 自带的是 C:\\Windows\\System32\\curl.exe，Git Bash 则在
+    /mingw64/bin/curl，都不在 /usr/bin。同目录的 morningstar_fair_value.py
+    与 stock_screener.py 本就用 PATH 解析，这里对齐它们的做法，并在确实缺失
+    时抛出可读的 ConnectionError 而不是裸 FileNotFoundError。
+    """
+    exe = shutil.which("curl")
+    if not exe:
+        raise ConnectionError(
+            "未找到 curl 可执行文件，请确认已安装且在 PATH 中"
+            "（Windows 10+ 自带 C:\\Windows\\System32\\curl.exe）"
+        )
+    return exe
+
+
 def _curl(url):
     """用 curl --noproxy 直连，绕过系统代理。"""
     result = subprocess.run(
-        ["/usr/bin/curl", "-s", "--noproxy", "*",
+        [_curl_bin(), "-s", "--noproxy", "*",
          "-H", "User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",
          url],
         capture_output=True, timeout=_TIMEOUT,
