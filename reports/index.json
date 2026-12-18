@@ -1,8 +1,19 @@
 {
-  "count": 2541,
-  "published": 2330,
+  "count": 2542,
+  "published": 2331,
   "drafts": 211,
   "reports": [
+    {
+      "title": "紫金矿业投资研究报告：高盈利低倍数下的周期博弈、产能成长与治理考验",
+      "path": "reports/紫金矿业/紫金矿业-investment-research-20261219.md",
+      "bucket": "公司",
+      "group": "紫金矿业",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-19",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
     {
       "title": "京东市销率不足0.20倍，百度总现金比市值高约25%",
       "path": "reports/恒生科技/恒生科技-公众号-20261219.md",
