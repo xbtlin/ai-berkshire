@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" role="img">
+<title>42 家银行中，盈利能力强的往往也更贵</title>
+<rect width="1000" height="620" fill="#fafcfb"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="36.00" y="51.00" fill="#173450" font-size="32" text-anchor="start" font-weight="700">42 家银行中，盈利能力强的往往也更贵</text>
+<text x="37.00" y="87.00" fill="#556776" font-size="19" text-anchor="start" font-weight="400">纵轴为 12 月 18 日收盘价 ÷ 三季末每股净资产，横轴为 2026 年前三季度简单年化 ROE</text>
+<line x1="90.00" y1="515.00" x2="940.00" y2="515.00" stroke="#d9e1e6" stroke-width="1.2" />
+<text x="76.00" y="522.00" fill="#556776" font-size="18" text-anchor="end" font-weight="400">0.2×</text>
+<line x1="90.00" y1="420.20" x2="940.00" y2="420.20" stroke="#d9e1e6" stroke-width="1.2" />
+<text x="76.00" y="427.20" fill="#556776" font-size="18" text-anchor="end" font-weight="400">0.4×</text>
+<line x1="90.00" y1="325.40" x2="940.00" y2="325.40" stroke="#d9e1e6" stroke-width="1.2" />
+<text x="76.00" y="332.40" fill="#556776" font-size="18" text-anchor="end" font-weight="400">0.6×</text>
+<line x1="90.00" y1="230.60" x2="940.00" y2="230.60" stroke="#d9e1e6" stroke-width="1.2" />
+<text x="76.00" y="237.60" fill="#556776" font-size="18" text-anchor="end" font-weight="400">0.8×</text>
+<line x1="90.00" y1="135.80" x2="940.00" y2="135.80" stroke="#d9e1e6" stroke-width="1.2" />
+<text x="76.00" y="142.80" fill="#556776" font-size="18" text-anchor="end" font-weight="400">1.0×</text>
+<text x="90.00" y="550.00" fill="#556776" font-size="18" text-anchor="middle" font-weight="400">4%</text>
+<text x="220.77" y="550.00" fill="#556776" font-size="18" text-anchor="middle" font-weight="400">6%</text>
+<text x="351.54" y="550.00" fill="#556776" font-size="18" text-anchor="middle" font-weight="400">8%</text>
+<text x="482.31" y="550.00" fill="#556776" font-size="18" text-anchor="middle" font-weight="400">10%</text>
+<text x="613.08" y="550.00" fill="#556776" font-size="18" text-anchor="middle" font-weight="400">12%</text>
+<text x="743.85" y="550.00" fill="#556776" font-size="18" text-anchor="middle" font-weight="400">14%</text>
+<text x="874.62" y="550.00" fill="#556776" font-size="18" text-anchor="middle" font-weight="400">16%</text>
+<line x1="90.00" y1="372.80" x2="940.00" y2="372.80" stroke="#C75322" stroke-width="1.4" stroke-dasharray="5 6"/>
+<text x="76.00" y="377.80" fill="#C75322" font-size="18" text-anchor="end" font-weight="400">0.5×</text>
+<circle cx="167.00" cy="587.00" r="7.5" fill="#173450" stroke="white" stroke-width="1.4"/>
+<text x="183.00" y="594.00" fill="#173450" font-size="19" text-anchor="start" font-weight="600">国有大行</text>
+<circle cx="412.00" cy="587.00" r="7.5" fill="#C75322" stroke="white" stroke-width="1.4"/>
+<text x="428.00" y="594.00" fill="#C75322" font-size="19" text-anchor="start" font-weight="600">股份行</text>
+<circle cx="628.00" cy="587.00" r="7.5" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<text x="644.00" y="594.00" fill="#02766D" font-size="19" text-anchor="start" font-weight="600">城商行</text>
+<circle cx="827.00" cy="587.00" r="7.5" fill="#8A6AA9" stroke="white" stroke-width="1.4"/>
+<text x="843.00" y="594.00" fill="#8A6AA9" font-size="19" text-anchor="start" font-weight="600">农商行</text>
+<circle cx="438.50" cy="241.63" r="8.8" fill="#173450" stroke="white" stroke-width="1.4"/>
+<circle cx="486.23" cy="220.17" r="8.8" fill="#173450" stroke="white" stroke-width="1.4"/>
+<circle cx="526.77" cy="187.14" r="6.6" fill="#173450" stroke="white" stroke-width="1.4"/>
+<circle cx="397.31" cy="235.48" r="6.6" fill="#173450" stroke="white" stroke-width="1.4"/>
+<circle cx="358.08" cy="306.11" r="6.6" fill="#173450" stroke="white" stroke-width="1.4"/>
+<circle cx="473.15" cy="313.95" r="6.6" fill="#173450" stroke="white" stroke-width="1.4"/>
+<circle cx="710.50" cy="177.16" r="8.8" fill="#C75322" stroke="white" stroke-width="1.4"/>
+<circle cx="281.79" cy="393.38" r="6.6" fill="#C75322" stroke="white" stroke-width="1.4"/>
+<circle cx="144.92" cy="485.88" r="8.8" fill="#C75322" stroke="white" stroke-width="1.4"/>
+<circle cx="444.82" cy="382.73" r="8.8" fill="#C75322" stroke="white" stroke-width="1.4"/>
+<circle cx="435.23" cy="287.77" r="6.6" fill="#C75322" stroke="white" stroke-width="1.4"/>
+<circle cx="255.42" cy="436.94" r="6.6" fill="#C75322" stroke="white" stroke-width="1.4"/>
+<circle cx="190.25" cy="452.26" r="6.6" fill="#C75322" stroke="white" stroke-width="1.4"/>
+<circle cx="532.00" cy="383.99" r="8.8" fill="#C75322" stroke="white" stroke-width="1.4"/>
+<circle cx="394.69" cy="399.37" r="6.6" fill="#C75322" stroke="white" stroke-width="1.4"/>
+<circle cx="479.69" cy="398.10" r="6.6" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<circle cx="299.23" cy="385.32" r="6.6" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<circle cx="863.50" cy="195.75" r="6.6" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<circle cx="743.19" cy="173.09" r="6.6" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<circle cx="712.46" cy="224.92" r="6.6" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<circle cx="885.08" cy="185.87" r="8.8" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<circle cx="742.10" cy="161.46" r="6.6" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<circle cx="622.67" cy="360.11" r="6.6" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<circle cx="278.96" cy="455.41" r="6.6" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<circle cx="327.13" cy="406.09" r="6.6" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<circle cx="736.65" cy="196.68" r="6.6" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<circle cx="595.64" cy="241.77" r="6.6" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<circle cx="624.85" cy="326.33" r="6.6" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<circle cx="565.35" cy="233.64" r="6.6" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<circle cx="175.44" cy="434.40" r="6.6" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<circle cx="293.13" cy="458.58" r="6.6" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<circle cx="545.73" cy="346.26" r="8.8" fill="#8A6AA9" stroke="white" stroke-width="1.4"/>
+<circle cx="532.65" cy="271.57" r="6.6" fill="#8A6AA9" stroke="white" stroke-width="1.4"/>
+<circle cx="784.38" cy="300.30" r="8.8" fill="#8A6AA9" stroke="white" stroke-width="1.4"/>
+<circle cx="305.33" cy="408.56" r="6.6" fill="#8A6AA9" stroke="white" stroke-width="1.4"/>
+<circle cx="488.19" cy="369.24" r="6.6" fill="#8A6AA9" stroke="white" stroke-width="1.4"/>
+<circle cx="520.88" cy="362.56" r="6.6" fill="#8A6AA9" stroke="white" stroke-width="1.4"/>
+<circle cx="399.49" cy="345.49" r="6.6" fill="#8A6AA9" stroke="white" stroke-width="1.4"/>
+<circle cx="603.49" cy="379.56" r="6.6" fill="#8A6AA9" stroke="white" stroke-width="1.4"/>
+<circle cx="514.56" cy="361.14" r="6.6" fill="#8A6AA9" stroke="white" stroke-width="1.4"/>
+<circle cx="535.27" cy="415.59" r="6.6" fill="#8A6AA9" stroke="white" stroke-width="1.4"/>
+<circle cx="402.98" cy="330.92" r="6.6" fill="#02766D" stroke="white" stroke-width="1.4"/>
+<text x="421.50" y="225.63" fill="#173450" font-size="19" text-anchor="end" font-weight="650" stroke="#fafcfb" stroke-width="6" paint-order="stroke">工商银行</text>
+<text x="476.23" y="197.17" fill="#173450" font-size="19" text-anchor="end" font-weight="650" stroke="#fafcfb" stroke-width="6" paint-order="stroke">建设银行</text>
+<text x="690.50" y="157.16" fill="#C75322" font-size="19" text-anchor="end" font-weight="650" stroke="#fafcfb" stroke-width="6" paint-order="stroke">招商银行</text>
+<text x="160.92" y="495.88" fill="#C75322" font-size="19" text-anchor="start" font-weight="650" stroke="#fafcfb" stroke-width="6" paint-order="stroke">民生银行</text>
+<line x1="444.82" y1="392.73" x2="438.82" y2="403.73" stroke="#C75322" stroke-width="1.3" />
+<text x="438.82" y="423.73" fill="#C75322" font-size="19" text-anchor="end" font-weight="650" stroke="#fafcfb" stroke-width="6" paint-order="stroke">兴业银行</text>
+<line x1="532.00" y1="393.99" x2="560.00" y2="425.99" stroke="#C75322" stroke-width="1.3" />
+<text x="560.00" y="445.99" fill="#C75322" font-size="19" text-anchor="start" font-weight="650" stroke="#fafcfb" stroke-width="6" paint-order="stroke">平安银行</text>
+<text x="885.08" y="162.87" fill="#02766D" font-size="19" text-anchor="middle" font-weight="650" stroke="#fafcfb" stroke-width="6" paint-order="stroke">杭州银行</text>
+<text x="573.73" y="334.26" fill="#8A6AA9" font-size="19" text-anchor="start" font-weight="650" stroke="#fafcfb" stroke-width="6" paint-order="stroke">渝农商行</text>
+<line x1="784.38" y1="310.30" x2="784.38" y2="320.30" stroke="#8A6AA9" stroke-width="1.3" />
+<text x="784.38" y="340.30" fill="#8A6AA9" font-size="19" text-anchor="middle" font-weight="650" stroke="#fafcfb" stroke-width="6" paint-order="stroke">常熟银行</text>
+</g></svg>

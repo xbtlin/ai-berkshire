@@ -1,0 +1,12 @@
+{
+  "verdict": "PASS",
+  "pass_count": 30,
+  "warn_count": 0,
+  "fail_count": 0,
+  "total": 30,
+  "submitted_count": 30,
+  "pending_count": 0,
+  "pending_items": [],
+  "fail_items": [],
+  "warn_items": []
+}
