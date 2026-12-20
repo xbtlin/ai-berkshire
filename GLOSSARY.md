@@ -1,0 +1,9 @@
+# Glossary
+
+Domain terms used in code, skills and reports. Keep entries short; link to the module that owns the concept.
+
+**Checklist result**: the structured outcome of one `/investment-checklist` run for one company: verdict (PASS / GREY / FAIL), veto (none, or a named rule that *fired* or is *contested*), five star scores, current PE with its basis, entry price with its basis, a one-line reason, the report path, data issues, and an optional independent audit. Owned by `tools/checklist_result.py` (schema, validation, loading); stored one file per company in `local/stage2_results/{SYMBOL}.json`. _Avoid_: "stage-2 JSON", "agent output".
+
+**Entry price**: the price at which the base case returns about 12% a year over three years (an estimate). Always paired with an **entry basis**: `price-only` or `incl-dividends`. Comparisons between companies use the same basis.
+
+**Contested veto**: a veto rule that fires as written but whose application is disputed on substance (e.g. a non-disposal undertaking counted as encumbrance). The verdict stays GREY until the user decides; a *fired* veto always means FAIL.
