@@ -1,8 +1,19 @@
 {
-  "count": 2543,
-  "published": 2332,
+  "count": 2544,
+  "published": 2333,
   "drafts": 211,
   "reports": [
+    {
+      "title": "重读《AI 2027》｜当 AI 开始替人选实验，谁还知道它改了什么？",
+      "path": "reports/AI产业研究/AI-2027-中文摘译与解读-20261221.md",
+      "bucket": "专题",
+      "group": "AI产业研究",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "大空头：京东市销率不足0.20倍，百度总现金比市值高约25%",
       "path": "reports/恒生科技/恒生科技-公众号-纯文字版-20261219.md",
