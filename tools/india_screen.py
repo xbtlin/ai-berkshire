@@ -3,7 +3,7 @@
 
     python3 tools/india_screen.py --index nifty500 [--out reports/India-screens/nifty500-screen-YYYYMMDD]
 
-Reads cached Yahoo fundamentals (tools/india_fundamentals.py) and NSE prices (tools/india_data.py). Writes
+Reads company fundamentals (tools/india_fundamentals.py, cached Yahoo data) and price history (tools/india_prices.py). Writes
 <out>.csv (every metric for every stock) and <out>.md (summary, pass list, manual-review list, data gaps).
 
 What it applies (skills/quality-screen.md, adapted to the ~4 fiscal years Yahoo serves instead of 5-10):
@@ -50,73 +50,29 @@ FIN_INDUSTRY = ("Banks", "Credit Services", "Mortgage Finance", "Insurance",
 PARENT_WITH_LENDER = {"BAJAJ-AUTO": "Bajaj Auto Credit", "M&M": "Mahindra Finance", "TVSMOTOR": "TVS Credit"}
 # R7 allows dilution from M&A. Known mergers in the window (verify before relying on the exemption):
 KNOWN_MERGERS = {"HDFCBANK": "HDFC Ltd merger, Jul 2023", "COHANCE": "Suven-Cohance merger, 2025"}
-_FX: dict[str, float] = {}
-
-
-def fx_to_inr(cur: str | None) -> float:
-    """Current rate to convert a non-INR reporting currency (Yahoo serves e.g. INFY, HCLTECH in USD)."""
-    if not cur or cur == "INR":
-        return 1.0
-    if cur not in _FX:
-        import yfinance as yf
-        _FX[cur] = float(yf.Ticker(f"{cur}INR=X").fast_info["last_price"])
-    return _FX[cur]
-
-
-def row(df: pd.DataFrame, *names: str) -> pd.Series | None:
-    for n in names:
-        if df is not None and n in df.index:
-            s = df.loc[n]
-            if s.notna().any():
-                return s
-    return None
-
-
-def metrics(sym: str, nse_industry: str, px: pd.DataFrame | None = None) -> dict:
-    """px: the symbol's adjusted history from india_prices (None when the store has no rows for it)."""
-    d = F.load(sym)
-    out = {"symbol": sym, "nse_industry": nse_industry}
-    if d is None:
+def measure(c: "F.Company | None", nse_industry: str = "", px: pd.DataFrame | None = None, symbol: str = "") -> dict:
+    """The screen's figures for one company. c: company fundamentals (india_fundamentals.company; None = not
+    fetched). px: its adjusted price history (india_prices; None = not in the store). Pure: no files, no network."""
+    out = {"symbol": c.symbol if c is not None else symbol, "nse_industry": nse_industry}
+    if c is None:
         return out | {"data": "not fetched"}
-    inc, cf, bs, info = d["income"], d["cashflow"], d["balance"], d["info"]
+    a, info = c.annual, c.info
     out["yf_industry"] = info.get("industry")
-    cur = info.get("financialCurrency") or "INR"
-    if cur != "INR":
-        # Yahoo's currency label is not reliable (INFY: real USD; HCLTECH: labelled USD, numbers already INR).
-        # Convert only if it moves our PE closer to Yahoo's own trailing PE.
-        fx = fx_to_inr(cur)
-        ni_last = row(inc, "Net Income Common Stockholders", "Net Income")
-        mc, tpe = info.get("marketCap"), info.get("trailingPE")
-        if ni_last is not None and mc and tpe and ni_last.dropna().iloc[0] > 0:
-            raw_pe = mc / float(ni_last.dropna().iloc[0])
-            if abs(np.log(raw_pe / fx / tpe)) < abs(np.log(raw_pe / tpe)):
-                out["reported_currency"] = f"{cur} (converted at {fx:.2f}, today's rate)"
-                share_rows = [r for r in bs.index if ("Share" in r and "Number" in r) or r == "Share Issued"]
-                inc, cf = inc * fx, cf * fx
-                bs = bs.copy()
-                money = [r for r in bs.index if r not in share_rows]
-                bs.loc[money] = bs.loc[money] * fx
-    rev = row(inc, "Total Revenue", "Operating Revenue")
-    ni = row(inc, "Net Income Common Stockholders", "Net Income", "Net Income From Continuing Operation Net Minority Interest")
+    if c.currency_note:
+        out["reported_currency"] = c.currency_note
+    line = lambda k: None if a[k].isna().all() else a[k]  # noqa: E731
+    rev, ni = line("revenue"), line("net_income")
     if rev is None or ni is None:
         return out | {"data": "no revenue/net income"}
-    years = [c for c in inc.columns if pd.notna(rev.get(c)) and pd.notna(ni.get(c))]
-    years = sorted(years)[-5:]
+    years = sorted(y for y in a.index if pd.notna(rev[y]) and pd.notna(ni[y]))[-5:]
     if len(years) < 3:
         return out | {"data": f"only {len(years)} fiscal years"}
     out["years"] = len(years)
     out["fy_last"] = years[-1].year if hasattr(years[-1], "year") else str(years[-1])
-    rev, ni = rev[years].astype(float), ni[years].astype(float)
-    gp = row(inc, "Gross Profit")
-    ebit = row(inc, "EBIT", "Operating Income")
-    intr = row(inc, "Interest Expense", "Interest Expense Non Operating")
-    ocf = row(cf, "Operating Cash Flow", "Cash Flow From Continuing Operating Activities")
-    capex = row(cf, "Capital Expenditure")
-    eq = row(bs, "Stockholders Equity", "Common Stock Equity")
-    debt = row(bs, "Total Debt")
-    shares = row(bs, "Ordinary Shares Number", "Share Issued")
-    get = lambda s: None if s is None else s.reindex(years).astype(float)  # noqa: E731
-    gp, ebit, intr, ocf, capex, eq, debt, shares = map(get, (gp, ebit, intr, ocf, capex, eq, debt, shares))
+    rev, ni = rev[years], ni[years]
+    get = lambda k: None if line(k) is None else a[k].reindex(years)  # noqa: E731
+    gp, ebit, intr, ocf, capex, eq, debt, shares = map(get, ("gross_profit", "ebit", "interest", "ocf", "capex",
+                                                              "equity", "debt", "shares"))
 
     fin = any(k in (out["yf_industry"] or "") for k in FIN_INDUSTRY)
     out["track"] = "financial" if fin else "standard"
@@ -261,7 +217,11 @@ def main(argv=None) -> int:
     prices = india_prices.load_prices(members["Symbol"].tolist())       # one read of the price store
     rows = []
     for r in members.itertuples(index=False):
-        m = metrics(r.Symbol, r.Industry if isinstance(r.Industry, str) and r.Industry else "", prices.get(r.Symbol))
+        ind = r.Industry if isinstance(r.Industry, str) and r.Industry else ""
+        try:
+            m = measure(F.company(r.Symbol), ind, prices.get(r.Symbol), symbol=r.Symbol)
+        except F.FxMissing as e:
+            m = {"symbol": r.Symbol, "nse_industry": ind, "data": str(e)}
         m["company"] = r[0]
         rows.append(m | judge(m))
     t = pd.DataFrame(rows)
