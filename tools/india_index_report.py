@@ -22,6 +22,7 @@ REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "tools"))
 import checklist_result  # noqa: E402
 import india_data  # noqa: E402
+import india_prices  # noqa: E402
 
 TITLES = {"nifty50": "Nifty 50", "niftysmallcap100": "Nifty Smallcap 100", "nifty500": "Nifty 500",
           "niftynext50": "Nifty Next 50", "nseliquid": "NSE liquid market (≥ ₹1 Cr/day)", "niftymidcap150": "Nifty Midcap 150", "niftymidcap100": "Nifty Midcap 100",
@@ -58,6 +59,7 @@ def main(argv=None) -> int:
     t = pd.read_csv(screen).set_index("symbol")
     members = india_data.load_index(a.index, refresh=False)
     res, rejects = checklist_result.load_dir(REPO / "local" / "stage2_results", repo=REPO)
+    prices = india_prices.load_prices(res)                               # one read of the price store
     title = TITLES.get(a.index, a.index)
     rows = []
     for m in members.itertuples(index=False):
@@ -78,7 +80,7 @@ def main(argv=None) -> int:
     chk = df[df["chk"].notna()]
     v2 = chk["chk"].map(lambda c: c.get("verdict")).value_counts()
     today = date.today()
-    asof = india_data.load_eq("RELIANCE").iloc[-1]["date"]      # latest close in the price store
+    asof = prices.asof                                          # latest close in the price store
     head = (f"# {title}: full investment checklists on the screen survivors ({today:%d %b %Y})" if a.checked_only
             else f"# {title}: consolidated value screen ({today:%d %b %Y})")
     L = [head, "",
@@ -129,10 +131,7 @@ def main(argv=None) -> int:
             audited = " 🔍" if "audit" in c else ""
             tb = c["target_base"]
             tgt = f"₹{c['target_bear']:,.0f} / **₹{tb:,.0f}** / ₹{c['target_bull']:,.0f}" if tb else "n/a"
-            try:
-                px = float(india_data.load_eq(r["symbol"]).iloc[-1]["close"])
-            except SystemExit:
-                px = None
+            px = prices.last_close(r["symbol"]) if r["symbol"] in prices else None
             gap = f"{px / entry - 1:+.0%}" if px and entry else "n/a"
             moves = f"{tb / px - 1:+.0%} · {c['target_bear'] / px - 1:+.0%}" if tb and px else "n/a"
             L.append(f"| {r['symbol']} | {ICON[c['verdict']]}{audited} | {veto_txt} | "

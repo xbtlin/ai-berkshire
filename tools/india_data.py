@@ -28,7 +28,8 @@ Data location (first match wins):
 
 Notes:
     - Amounts in INR. Turnover reported in ₹ crore (1 Cr = 1e7).
-    - adj_* prices are adjusted for splits/bonuses only, NOT dividends.
+    - adj_* prices are adjusted for splits/bonuses/demergers only, NOT dividends. Adjustment happens in btag's store;
+      history comes from tools/india_prices.py (EQ series plus BE/BZ trade-for-trade days).
     - Fiscal year = April-March; "FY2026" = 1 Apr 2025 - 31 Mar 2026.
     - Requires pandas + pyarrow (unlike the stdlib-only twstock_data.py).
 """
@@ -37,7 +38,6 @@ from __future__ import annotations
 
 import argparse
 import io
-import os
 import sys
 import urllib.request
 from datetime import date, datetime
@@ -50,6 +50,9 @@ try:
 except ImportError as e:  # pragma: no cover
     sys.exit(f"india_data.py needs pandas and pyarrow: pip3 install pandas pyarrow ({e})")
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import india_prices  # noqa: E402  (adjusted price history; see tools/india_prices.py)
+
 getcontext().prec = 28
 
 REPO = Path(__file__).resolve().parents[1]
@@ -60,13 +63,7 @@ CR = 1e7
 # ---------------------------------------------------------------- data access
 
 def data_dir() -> Path:
-    env = os.environ.get("INDIA_NSE_DATA")
-    if env:
-        return Path(env).expanduser()
-    f = LOCAL / "india_nse_data_path.txt"
-    if f.exists():
-        return Path(f.read_text().strip()).expanduser()
-    return REPO.parent / "btag_app" / "data" / "nse"
+    return india_prices.data_dir()
 
 
 def _require(p: Path) -> Path:
@@ -78,65 +75,13 @@ def _require(p: Path) -> Path:
     return p
 
 
-# Split/bonus factors: the btag store's list (btag/data/nse_bhavcopy.py CA_FACTORS) plus 1/6 (5:1 bonus),
-# 1/8 and 1/3 x 1/2 combos seen in Nifty 500 history.
-CA_FACTORS = (1 / 2, 1 / 3, 2 / 3, 1 / 4, 1 / 5, 1 / 6, 1 / 8, 2 / 5, 3 / 5, 1 / 10, 1 / 20, 1 / 50, 2.0, 5.0, 10.0)
-RELAXED_OPEN_TOL = 0.12   # used only where the store already says "big move, no match" or the ISIN changed
-
-
-def fix_isin_splits(df: pd.DataFrame) -> pd.DataFrame:
-    """Repair corporate actions the store misses, then rebuild adj_* from one factor chain.
-
-    1. ISIN change (face-value split): the store adjusts per ISIN, so the first new-ISIN day is neither adjusted nor
-       flagged (seen: BAJFINANCE 2025-06-16, NESTLEIND 2024-01-05, DRREDDY, KOTAKBANK, SHRIRAMFIN, ADANIPOWER, ...).
-    2. Store-flagged ca_suspect days (big move, no factor match): often a combined split+bonus (360ONE 1/4), a 5:1
-       bonus (NYKAA 1/6) or a strong ex-date rally breaking the store's 15% close tolerance (COCHINSHIP).
-    On those days only, open/prev-close is snapped to a factor within 12%; a match clears ca_suspect and sets
-    isin_fix. Any remaining day where the adjusted close moves below 0.6x or above 1.5x is marked `jump` (a likely
-    data error or unhandled action) so callers can warn instead of trusting long-run returns.
-    """
-    df = df.copy()
-    df["isin_fix"] = ""
-    prev_close = df["close"].shift(1)
-    r_open = df["open"] / prev_close
-    boundary = (df["isin"] != df["isin"].shift(1)) & (df.index > 0)
-    # The store's adj_* is kept (it carries demerger/scheme factors that are not in ca_factor). Extra multiplier g on
-    # day j: the missed split factor F (if matched), and at an ISIN boundary also the store's own adj/raw ratio of the
-    # newer segment, which the older segment never received.
-    g = pd.Series(1.0, index=df.index)
-    store_ratio = df["adj_close"] / df["close"]
-    cand = (boundary | df["ca_suspect"]) & (df.index > 0) & (df["ca_factor"] == 1.0)
-    for i in df.index[cand]:
-        r_cl = df.at[i, "close"] / prev_close[i]
-        # Same rule as btag's second pass: deep factors (<= 0.4) open within 12%, shallow ones within 6%;
-        # close within 25% either way.
-        F = next((x for x in CA_FACTORS if abs(r_open[i] / x - 1) <= (RELAXED_OPEN_TOL if x <= 0.4 else 0.06)
-                  and abs(r_cl / x - 1) <= 0.25), None)
-        if F is None:
-            r_close = df.at[i, "close"] / prev_close[i]
-            if r_close < 0.70 or r_close > 1.40:
-                df.at[i, "ca_suspect"] = True
-        else:
-            g[i] = F
-            df.at[i, "ca_suspect"] = False
-            df.at[i, "isin_fix"] = f"{F:.4g}"
-    for i in df.index[boundary]:
-        g[i] *= float(store_ratio[i])
-    later = g[::-1].cumprod()[::-1] / g          # product of g over all later rows
-    for c in ("open", "high", "low", "close"):
-        df[f"adj_{c}"] = df[f"adj_{c}"] * later
-    r_adj = df["adj_close"] / df["adj_close"].shift(1)
-    df["jump"] = ((r_adj < 0.6) | (r_adj > 1.5)) & ~df["ca_suspect"]
-    return df
-
-
 def load_eq(symbol: str) -> pd.DataFrame:
-    p = _require(data_dir() / "bhavcopy" / "eq_daily.parquet")
-    df = pd.read_parquet(p, filters=[("symbol", "==", symbol.upper())])
-    df = df[df["series"] == "EQ"].sort_values("date").reset_index(drop=True)
-    if df.empty:
-        sys.exit(f"No EQ-series rows for {symbol.upper()} in {p}. Check the NSE symbol (e.g. TITAN, HDFCBANK).")
-    return fix_isin_splits(df)
+    """One symbol's adjusted history (see india_prices) for the command-line subcommands: exits with a message when
+    the symbol or the store is missing. Library code uses india_prices.load_prices, which raises instead."""
+    try:
+        return india_prices.load_prices([symbol])[symbol]
+    except (india_prices.UnknownSymbol, india_prices.StoreMissing) as e:
+        sys.exit(e.args[0])
 
 
 def load_optional(name: str, symbol: str) -> pd.DataFrame | None:
@@ -203,9 +148,10 @@ def cmd_quote(a) -> None:
         print(f"| In F&O segment | yes (futures OI ₹{oi.iloc[-1]['fut_oi_value'] / CR:,.0f} Cr on {oi.iloc[-1]['date']:%Y-%m-%d}) |")
     else:
         print("| In F&O segment | no current futures OI in store |")
-    fixed = df[df["isin_fix"] != ""]
-    for _, r in fixed.iterrows():
-        print(f"\nℹ️ Corporate action on {r['date']:%Y-%m-%d} (factor {r['isin_fix']}) was missing from the store's adjustment; corrected here.")
+    acts = df[(df["ca_factor"] != 1.0) & (df["date"] > ld - pd.Timedelta(days=5 * 365))]
+    if not acts.empty:
+        print("\nℹ️ Adjusted for corporate actions (5 yrs; factor = new price / old): "
+              + ", ".join(f"{r.date:%Y-%m-%d} x{r.ca_factor:.4g}" for r in acts.itertuples()))
     jumps = df[df["jump"]]
     if not jumps.empty:
         print(f"\n⚠️ {len(jumps)} unexplained one-day move(s) beyond 0.6x/1.5x (likely data error or unhandled action), latest "
@@ -318,7 +264,8 @@ def index_url(name: str) -> str:
 
 
 def market_universe(min_cr: float) -> pd.DataFrame:
-    """Every EQ-series stock averaging >= min_cr ₹ Cr/day over the last 63 sessions, in the NSE index-CSV layout.
+    """Every company (on NSE's equity list, EQ series) averaging >= min_cr ₹ Cr/day over the last 63 sessions, in the
+    NSE index-CSV layout.
     Names from NSE's equity list; industry from the Nifty 500 list where available, else blank (Yahoo fills it later)."""
     p = _require(data_dir() / "bhavcopy" / "eq_daily.parquet")
     last = pd.read_parquet(p, columns=["date"])["date"].drop_duplicates().nlargest(63).min()
@@ -331,6 +278,7 @@ def market_universe(min_cr: float) -> pd.DataFrame:
     names = pd.read_csv(io.BytesIO(urllib.request.urlopen(req, timeout=30).read()))
     names.columns = [c.strip() for c in names.columns]
     name = names.set_index("SYMBOL")["NAME OF COMPANY"]
+    t = t[t.index.isin(name.index)]        # NSE's equity list only: drops ETFs, index funds and other non-companies
     ind = load_index("nifty500", refresh=False).set_index("Symbol")["Industry"]
     return pd.DataFrame({"Company Name": [name.get(s, s) for s in t.index],
                          "Industry": [ind.get(s, "") for s in t.index], "Symbol": t.index, "Series": "EQ",
@@ -355,12 +303,7 @@ def load_index(name: str, refresh: bool) -> pd.DataFrame:
 
 def index_table(members: pd.DataFrame) -> pd.DataFrame:
     """One row per constituent: latest close, distance from 52w high, 1/3/5-yr adjusted returns, 20d turnover."""
-    p = _require(data_dir() / "bhavcopy" / "eq_daily.parquet")
-    eq = pd.read_parquet(p, filters=[("symbol", "in", members["Symbol"].tolist())],
-                         columns=["date", "symbol", "series", "isin", "open", "high", "low", "close", "turnover",
-                                  "ca_suspect", "ca_factor", "adj_open", "adj_high", "adj_low", "adj_close"])
-    eq = eq[eq["series"] == "EQ"].sort_values("date")
-    groups = {s: fix_isin_splits(g.reset_index(drop=True)) for s, g in eq.groupby("symbol")}
+    groups = india_prices.load_prices(members["Symbol"].tolist())
     rows = []
     for r in members.itertuples(index=False):
         d = groups.get(r.Symbol)

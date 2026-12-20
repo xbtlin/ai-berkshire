@@ -18,17 +18,16 @@ REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / "tools"))
 import checklist_result  # noqa: E402
 import india_data  # noqa: E402
+import india_prices  # noqa: E402
 
 
 def watch(near: float) -> tuple[list[dict], str | None]:
     results, _ = checklist_result.load_dir(REPO / "local" / "stage2_results", repo=REPO)
+    prices = india_prices.load_prices(results)                          # one read of the price store
     rows, last = [], None
     for r in results.values():
-        if not r["entry_price"]:
-            continue
-        try:
-            eq = india_data.load_eq(r["symbol"])
-        except SystemExit:
+        eq = prices.get(r["symbol"])
+        if not r["entry_price"] or eq is None:
             continue
         px, d = float(eq.iloc[-1]["close"]), eq.iloc[-1]["date"]
         last = max(last, d) if last is not None else d

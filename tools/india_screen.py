@@ -37,6 +37,7 @@ import pandas as pd
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "tools"))
 import india_data  # noqa: E402
+import india_prices  # noqa: E402
 import india_fundamentals as F  # noqa: E402
 
 CR = 1e7
@@ -71,7 +72,8 @@ def row(df: pd.DataFrame, *names: str) -> pd.Series | None:
     return None
 
 
-def metrics(sym: str, nse_industry: str) -> dict:
+def metrics(sym: str, nse_industry: str, px: pd.DataFrame | None = None) -> dict:
+    """px: the symbol's adjusted history from india_prices (None when the store has no rows for it)."""
     d = F.load(sym)
     out = {"symbol": sym, "nse_industry": nse_industry}
     if d is None:
@@ -141,13 +143,11 @@ def metrics(sym: str, nse_industry: str) -> dict:
     if debt is not None and debt.notna().any():
         out["debt_to_ni"] = debt.dropna().iloc[-1] / ni.iloc[-1] if ni.iloc[-1] > 0 else np.nan
     # listing age from the NSE price store (store starts 2016: "<10y" only when the first trade is after mid-2016)
-    try:
-        px = india_data.load_eq(sym)
+    if px is not None:
         out["close"] = float(px.iloc[-1]["close"])
         out["price_date"] = px.iloc[-1]["date"].date()
         out["listed_lt_10y"] = px["date"].iloc[0] > pd.Timestamp("2016-07-01")
-    except SystemExit:
-        px = None
+    else:
         out["listed_lt_10y"] = None
     if shares is not None and shares.notna().sum() >= 2:
         sh = shares.dropna()
@@ -255,12 +255,13 @@ def main(argv=None) -> int:
     ap.add_argument("--out", default=None)
     a = ap.parse_args(argv)
     today = date.today().strftime("%Y%m%d")
-    out = Path(a.out or REPO / "reports" / "India-screens" / f"{a.index}-screen-{today}")
+    out = Path(a.out).resolve() if a.out else REPO / "reports" / "India-screens" / f"{a.index}-screen-{today}"
     out.parent.mkdir(parents=True, exist_ok=True)
     members = india_data.load_index(a.index, refresh=False)
+    prices = india_prices.load_prices(members["Symbol"].tolist())       # one read of the price store
     rows = []
     for r in members.itertuples(index=False):
-        m = metrics(r.Symbol, r.Industry if isinstance(r.Industry, str) and r.Industry else "")
+        m = metrics(r.Symbol, r.Industry if isinstance(r.Industry, str) and r.Industry else "", prices.get(r.Symbol))
         m["company"] = r[0]
         rows.append(m | judge(m))
     t = pd.DataFrame(rows)

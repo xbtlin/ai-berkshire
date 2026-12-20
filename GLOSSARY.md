@@ -7,3 +7,5 @@ Domain terms used in code, skills and reports. Keep entries short; link to the m
 **Entry price**: the price at which the base case returns about 12% a year over three years (an estimate). Always paired with an **entry basis**: `price-only` or `incl-dividends`. Comparisons between companies use the same basis.
 
 **Contested veto**: a veto rule that fires as written but whose application is disputed on substance (e.g. a non-disposal undertaking counted as encumbrance). The verdict stays GREY until the user decides; a *fired* veto always means FAIL.
+
+**Price history**: one company's adjusted daily prices from btag's NSE price store, read through `tools/india_prices.py`: EQ series plus BE/BZ days, splits/bonuses/demergers adjusted in the store (across ISIN changes), `ca_suspect` and `jump` marking days whose long-run returns can't be trusted. _Avoid_: "repaired prices" (the repair step no longer exists in ai-berkshire).
