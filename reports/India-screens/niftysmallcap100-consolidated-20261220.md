@@ -7,7 +7,7 @@ Every Nifty Smallcap 100 member, in two stages:
 1. **Numbers screen (all members):** the repo's 7 `/quality-screen` rules plus the India cash-conversion veto on ~4 fiscal years of Yahoo Finance data (FY23–FY26). Lenders, insurers, brokers, AMCs and holding companies are judged only on ROE, net margin and dilution.
 2. **Full `/investment-checklist` (selected members):** run on screen-passers with ROE ≥ 20% (≥ 15% for financials), cash conversion ≥ 0.9 and profit growth ≥ 10%/yr. Each is a separate report with web-verified numbers, India governance checks and a margin-of-safety test.
 
-Source data: `reports/India-screens/nifty500-screen-20261220.csv` and `local/stage2_results/`. Prices: NSE close 18 Dec 2026.
+Source data: `reports/India-screens/nifty500-screen-20261220.csv` and `local/stage2_results/`. Live prices: NSE close 18 Dec 2026 (each checklist report uses the prices of its own date).
 
 ## Summary
 
@@ -22,18 +22,18 @@ Source data: `reports/India-screens/nifty500-screen-20261220.csv` and `local/sta
 
 ## Full checklist results
 
-Stars: competence · business · moat · management · margin of safety (★1–5). Entry = price for ~12%/yr in the base case (est.), with its basis (price-only or incl. dividends). Price vs entry: negative = trading below the estimated entry. 🔍 = verdict independently audited.
+Stars: competence · business · moat · management · margin of safety (★1–5). Entry = price for ~12%/yr in the base case (est.), with its basis (price-only or incl. dividends). Price vs entry: negative = trading below the estimated entry. 3-yr targets are the report's bear / base / bull share-price scenarios (est., ex-dividends); 'to base · to bear' = move from today's price. 🔍 = verdict independently audited.
 
-| Symbol | Verdict | Veto | Stars | PE used | Entry | Price 18 Dec | Price vs entry | Why | Report |
-|---|---|---|---|---|---|---|---|---|---|
-| KARURVYSYA | ❓ Grey | none | 4 4 3 4 3 | 12.7x underlying | ₹308 · price-only | ₹331.40 | +8% | ROA ~2%, GNPA 0.69%, but ~15% of profit is fading recoveries and NIM/ROA guided down; 12.7x underlying PE is fair, base ~10%/yr. | [report](../Karur-Vysya-Bank/Karur-Vysya-Bank-checklist-20261220.md) |
-| TENNIND | ❓ Grey | none | 4 4 4 3 3 | 31.6x reported | ₹502 · price-only | ₹488.65 | -3% | Debt-free 40%+ ROE market leader near fair price; royalty/related-party terms with US parent unverified and parent cut stake ~75%→59.8%. | [report](../Tenneco-Clean-Air-India/Tenneco-Clean-Air-India-checklist-20261220.md) |
-| CAMS | ❓ Grey | none | 4 5 4 3 3 | 36.2x reported | ₹703 · price-only | ₹745.90 | +6% | Debt-free 67%-share MF RTA, 41% ROE, 113% cash conversion, but yield erosion caps growth ~10%; price ≈ fair value, no margin of safety. | [report](../Computer-Age-Management-Services/Computer-Age-Management-Services-checklist-20261220.md) |
-| KPITTECH | ❓ Grey | none | 3 3 3 4 3 | 29.1x reported | ₹545 · price-only | ₹567.60 | +4% | Net-cash auto-software niche, OCF/PAT 165%, low multiple; but profit down 37% vs FY25, OEM cancellations, price only at fair entry. | [report](../KPIT-Technologies/KPIT-Technologies-checklist-20261220.md) |
-| CDSL | ❌ Fail | none | 4 4 4 3 2 | 58.6x reported | ₹993 · price-only | ₹1,416.30 | +43% | Debt-free depository duopoly with 97% cash conversion, but cyclical profits (FY26 -13%) priced at 58.6x; base case -1.5% over 3 years. | [report](../Central-Depository-Services-India/Central-Depository-Services-India-checklist-20261220.md) |
-| HBLENGINE | ❌ Fail | none | 3 3 2 3 2 | 34.3x reported | ₹418 · price-only | ₹724.30 | +73% | Clean balance sheet, 92% cash conversion, but Kavach-peak earnings already down 28% with FY29 cliff risk; base case −19% at 34x. | [report](../HBL-Engineering/HBL-Engineering-checklist-20261220.md) |
-| KFINTECH | ❌ Fail | none | 4 4 4 3 2 | 50.3x reported | ₹894 · price-only | ₹1,015.00 | +14% | Cash-rich MF-RTA duopolist (33% share, OCF/PAT 121%) at 50x; Ascent goodwill ≈ book equity, General Atlantic exiting; base case ~7%/yr. | [report](../Kfin-Technologies/Kfin-Technologies-checklist-20261220.md) |
-| CMPDI | ❌ Fail | none | 4 4 3 3 2 | 23.7x reported | ₹169 · price-only | ₹222.72 | +32% | Debt-free 30% ROE captive Coal India consultant, 94% cash conversion, but 23.7x gives ~2%/yr base case; 29% above IPO. | [report](../Central-Mine-Planning-and-Design-Institute/Central-Mine-Planning-and-Design-Institute-checklist-20261220.md) |
+| Symbol | Verdict | Veto | Stars | PE used | Entry | Price 18 Dec | Price vs entry | 3-yr target bear / base / bull | To base · to bear | Why | Report |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| KARURVYSYA | ❓ Grey | none | 4 4 3 4 3 | 12.7x underlying | ₹308 · price-only | ₹331.40 | +8% | ₹209 / **₹433** / ₹579 | +31% · -37% | ROA ~2%, GNPA 0.69%, but ~15% of profit is fading recoveries and NIM/ROA guided down; 12.7x underlying PE is fair, base ~10%/yr. | [report](../Karur-Vysya-Bank/Karur-Vysya-Bank-checklist-20261220.md) |
+| TENNIND | ❓ Grey | none | 4 4 4 3 3 | 31.6x reported | ₹502 · price-only | ₹488.65 | -3% | ₹405 / **₹705** / ₹934 | +44% · -17% | Debt-free 40%+ ROE market leader near fair price; royalty/related-party terms with US parent unverified and parent cut stake ~75%→59.8%. | [report](../Tenneco-Clean-Air-India/Tenneco-Clean-Air-India-checklist-20261220.md) |
+| CAMS | ❓ Grey | none | 4 5 4 3 3 | 36.2x reported | ₹703 · price-only | ₹745.90 | +6% | ₹660 / **₹988** / ₹1,448 | +32% · -12% | Debt-free 67%-share MF RTA, 41% ROE, 113% cash conversion, but yield erosion caps growth ~10%; price ≈ fair value, no margin of safety. | [report](../Computer-Age-Management-Services/Computer-Age-Management-Services-checklist-20261220.md) |
+| KPITTECH | ❓ Grey | none | 3 3 3 4 3 | 29.1x reported | ₹545 · price-only | ₹567.60 | +4% | ₹312 / **₹766** / ₹1,178 | +35% · -45% | Net-cash auto-software niche, OCF/PAT 165%, low multiple; but profit down 37% vs FY25, OEM cancellations, price only at fair entry. | [report](../KPIT-Technologies/KPIT-Technologies-checklist-20261220.md) |
+| CDSL | ❌ Fail | none | 4 4 4 3 2 | 58.6x reported | ₹993 · price-only | ₹1,416.30 | +43% | ₹677 / **₹1,394** / ₹2,296 | -2% · -52% | Debt-free depository duopoly with 97% cash conversion, but cyclical profits (FY26 -13%) priced at 58.6x; base case -1.5% over 3 years. | [report](../Central-Depository-Services-India/Central-Depository-Services-India-checklist-20261220.md) |
+| HBLENGINE | ❌ Fail | none | 3 3 2 3 2 | 34.3x reported | ₹418 · price-only | ₹724.30 | +73% | ₹216 / **₹587** / ₹1,029 | -19% · -70% | Clean balance sheet, 92% cash conversion, but Kavach-peak earnings already down 28% with FY29 cliff risk; base case −19% at 34x. | [report](../HBL-Engineering/HBL-Engineering-checklist-20261220.md) |
+| KFINTECH | ❌ Fail | none | 4 4 4 3 2 | 50.3x reported | ₹894 · price-only | ₹1,015.00 | +14% | ₹742 / **₹1,256** / ₹1,918 | +24% · -27% | Cash-rich MF-RTA duopolist (33% share, OCF/PAT 121%) at 50x; Ascent goodwill ≈ book equity, General Atlantic exiting; base case ~7%/yr. | [report](../Kfin-Technologies/Kfin-Technologies-checklist-20261220.md) |
+| CMPDI | ❌ Fail | none | 4 4 3 3 2 | 23.7x reported | ₹169 · price-only | ₹222.72 | +32% | ₹165 / **₹237** / ₹330 | +6% · -26% | Debt-free 30% ROE captive Coal India consultant, 94% cash conversion, but 23.7x gives ~2%/yr base case; 29% above IPO. | [report](../Central-Mine-Planning-and-Design-Institute/Central-Mine-Planning-and-Design-Institute-checklist-20261220.md) |
 
 ### Data issues the checklist agents flagged
 

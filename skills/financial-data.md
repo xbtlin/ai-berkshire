@@ -56,6 +56,46 @@ python3 tools/twstock_data.py search 台積        # 搜索股票代码（注意
 4. FinMind 未注册可直接用（有小时级限额）。注册后的 API token **只存本机、严禁提交到 git**，工具按优先级自动读取：①环境变量 `FINMIND_TOKEN`；②本地文件 `local/finmind_token.txt`（`local/` 已被 `.gitignore` 永久排除，把 token 单独一行写入该文件即可）。token 不得出现在报告、skill、commit 中
 5. 交叉验证：FinMind 数值与 Goodinfo（或 macrotrends 上的 ADR，如 TSM）对照，误差规则同下；台积电等有 ADR 的公司注意 ADR 与台股原股的汇率/存托比率差异（1 TSM ADR = 5 股 2330）
 
+### 印度股 / Indian stocks（NSE / BSE：Reliance、TCS、HDFC Bank、Titan 等）
+
+| Priority | Source | URL | Access |
+|----------|--------|-----|--------|
+| 1 (primary) | **Screener.in** | screener.in/company/{NSE_SYMBOL}/consolidated/ | Free, no login for the main page; 10-12 years of P&L, balance sheet, cash flow, ratios, shareholding |
+| 2 (secondary) | **Trendlyne** or **stockanalysis** | trendlyne.com (search by symbol) · stockanalysis.com/quote/nse/{SYMBOL}/financials/ | Free tier |
+| Primary filings | **NSE / BSE corporate filings** | nseindia.com → Corporate Filings (Announcements, Financial Results, Annual Reports, Shareholding Pattern) · bseindia.com → Corporates → Corp Announcements / Results | Official exchange filings; annual report PDFs are the final authority |
+| Regulatory record | **SEBI orders**, **MCA21** | sebi.gov.in → Enforcement → Orders · mca.gov.in (charges, director data) | Use for management-integrity and pledge/charge checks |
+
+**Local NSE price tool** (official NSE bhavcopy, read-only local store; prices only, not fundamentals):
+
+```bash
+python3 tools/india_data.py quote TITAN          # latest close, 52-week range, adjusted 1/3/5/10-yr CAGR, turnover, delivery %, F&O
+python3 tools/india_data.py history TITAN        # fiscal-year (Apr–Mar) adjusted close / high / low
+python3 tools/india_data.py pe-band TITAN --eps 2024:39.38 2025:37.59 2026:57.14 --current-eps 71.66   # historical PE band (EPS from Screener/filings)
+python3 tools/india_data.py marketcap TITAN --shares 8.8779e8 --reported 4.13939e12                    # price × shares check
+python3 tools/india_data.py nifty50 --prices     # official Nifty 50 list + latest prices/returns
+python3 tools/india_data.py nifty500 --prices --sort r3 --top 30 --industry Consumer --csv local/n500.csv   # Nifty 500 universe table
+python3 tools/india_data.py index niftymidcap150 --prices   # also niftynext50, nifty100, nifty200, niftysmallcap250
+```
+
+Use it for price, 52-week range, historical returns and the PE band; it is one independent source for price/market cap, Screener is the other. Check the "data current to" line: if the store is stale, say so instead of calling it the latest price. The tool repairs splits/bonuses the store misses (ISIN-changing splits such as BAJFINANCE 2025 and NESTLEIND 2024, split+bonus combos, 5:1 bonuses) and prints a note when it does. A "⚠️ check" note marks an unexplained one-day move (real crash, data error or missed action): verify before quoting long-run returns for that stock. **Bulk screening (many Indian stocks at once):** `python3 tools/india_fundamentals.py fetch --index nifty500` caches ~4 fiscal years of consolidated statements from Yahoo Finance; `python3 tools/india_screen.py --index nifty500` then applies the `/quality-screen` rules plus the India cash-conversion veto to every stock and writes `reports/India-screens/`. Yahoo is a screening source only: any company taken further must be re-verified against Screener.in and NSE/BSE filings. After full checklists, `python3 tools/india_index_report.py --index nifty50` (or `niftysmallcap100`, `niftymidcap100`, any index above) combines the screen with checklist verdicts from `local/stage2_results/{SYMBOL}.json` into one index report; `--checked-only` lists only the checklisted names.
+
+**Price-store caveat (NSE bhavcopy adjustment):** since 20 Dec 2026 the store applies NSE's own bonus/split list (`btag/refdata/nse_splits_bonuses.csv`, 2016–2026), so small bonuses (1:3, 1:4, 1:5, 1:10) are adjusted. Actions after the list's pull date, and 14 listed actions whose ex-date price did not match (flagged `ca_suspect`), still need a manual check before trusting a PE band or multi-year CAGR. Reports dated 20 Dec 2026 for PFC, REC and BLS were written before this fix.
+
+For `/industry-funnel` or `/quality-screen` on Indian stocks, start the universe from `nifty500 --prices` (filtered by `--industry`) instead of a web search for "most active" lists; the price table is not a value screen, fundamentals still come per company from Screener and filings.
+
+Rules specific to Indian stocks:
+
+1. **Currency is INR (₹).** Indian sources quote amounts in **crore and lakh**: 1 lakh = 1,00,000 = 10^5; 1 crore = 1,00,00,000 = 10^7; 1 lakh crore = 10^12 = ₹1 trillion. Screener shows "Rs. Cr." by default. Before using `financial_rigor.py`, convert everything to plain rupees (₹2,000 Cr = 2e10). State the unit in every table header, never mix crore/million/billion in one table, and don't convert to USD unless you are comparing companies across markets.
+2. **Always use consolidated numbers.** Indian companies report both **standalone** (parent only) and **consolidated** figures. Use consolidated by default (Screener's `/consolidated/` URL). The standalone page can look much better or worse when the subsidiaries carry the debt or the losses, so a gap between the two is itself something to investigate.
+3. **Fiscal year runs April–March.** "FY25" = 1 Apr 2024 – 31 Mar 2025. Q1 = Apr–Jun, Q4 = Jan–Mar. Never line FY25 up against a calendar-2025 period.
+4. **Results timing (SEBI LODR Reg. 33):** quarterly results are due within 45 days of quarter end; Q4 plus the audited annual results within 60 days of the year end. The full annual report (with notes, related-party transactions, contingent liabilities and the auditor's report) usually arrives months later, ahead of the AGM. Check which of these has actually been published as of today before saying "latest".
+5. **Shareholding pattern is filed every quarter** (within 21 days of quarter end). It is the primary source for promoter holding, **promoter shares pledged/encumbered**, FII/DII/public split. Track it over at least 8 quarters, not just the latest.
+6. **Accounting standard is Ind AS** (converged with IFRS). Older years (pre-FY17 for most companies) are under Indian GAAP; mark the break when using 10-year series.
+7. **Banks, NBFCs and insurers:** free cash flow and gross margin are meaningless. Use GNPA / NNPA %, provision coverage, CASA ratio (banks), NIM, credit cost, capital adequacy (CRAR/CET1), ROA, and for insurers VNB margin / embedded value.
+8. **Price adjustment:** bonus issues and splits are frequent in India. Use adjusted prices for any historical series (see the 复权 rules below); Screener and NSE "adjusted" data handle this, raw exchange bhavcopy prices do not.
+9. **ADR / GDR names** (Infosys INFY, Wipro WIT, HDFC Bank HDB, ICICI Bank IBN, Dr. Reddy's RDY, MakeMyTrip MMYT, etc.): the US listing reports under US GAAP or IFRS in USD while India reports Ind AS in INR. Check the current depositary ratio on the depositary bank's page before comparing prices; don't assume 1:1.
+10. **Cross-checking:** compare Screener against Trendlyne/stockanalysis using the error-rate rules below. If they disagree by more than 5%, the NSE/BSE results filing decides. The most common causes are standalone vs consolidated and a source that hasn't updated to the latest quarter yet.
+
 ---
 
 ## 执行规范
@@ -106,6 +146,9 @@ python3 tools/twstock_data.py search 台積        # 搜索股票代码（注意
 | 财年定义 | 自然年 vs 财年（如苹果财年10月结束） |
 | 合并口径 | 是否含少数股东权益 |
 | 数据更新滞后 | 某平台尚未更新最新一期财报 |
+| Standalone vs consolidated (India) | One source shows parent-only figures, the other consolidated |
+| Crore / lakh / million units (India) | ₹1 Cr = 10 million; a 10x or 100x gap usually means a unit mix-up |
+| Exceptional items (India) | Some sources report PAT before exceptional items, others after |
 
 ---
 
@@ -120,7 +163,7 @@ python3 tools/twstock_data.py search 台積        # 搜索股票代码（注意
 ## 最新财报期数与业绩预告规范
 
 1. **动态确认日期基准**：每次取数前先运行 `date` 确认当日日期，结合对应市场披露节奏推算最新应已披露的完整财季或年报，禁止凭模型训练记忆假设“最新”期数，并在报告开头标明数据截止日。
-2. **同步检查业绩预告与快报**：A 股标的除正式定期报告外，必须同步检索最新的**业绩预告**与**业绩快报**（通常早于正式财报披露）；港美股同步检索公司已发布的初步业绩公告或管理层最新指引。
+2. **同步检查业绩预告与快报**：A 股标的除正式定期报告外，必须同步检索最新的**业绩预告**与**业绩快报**（通常早于正式财报披露）；港美股同步检索公司已发布的初步业绩公告或管理层最新指引。Indian stocks: check the latest quarterly results filing on NSE/BSE, plus the investor presentation and earnings-call transcript that are filed alongside it (Indian companies seldom issue formal guidance, so the call transcript is the closest equivalent).
 3. **滞后数据源标注**：若第三方数据网站尚未更新至最新已披露财季，优先查阅交易所或公司 IR 原始公告；若确实无法获取，统一标注「数据源尚未更新至 {期数}」，禁止用推测或旧期数冒充最新。
 
 ---
@@ -166,3 +209,7 @@ python3 tools/twstock_data.py search 台積        # 搜索股票代码（注意
 | Capcom | macrotrends（CCOEY） | stockanalysis（CCOEY） |
 | 台积电 | tools/twstock_data.py（2330） | goodinfo.tw / macrotrends（TSM，注意1 ADR=5股） |
 | 联发科 | tools/twstock_data.py（2454） | goodinfo.tw |
+| Reliance Industries | screener.in/company/RELIANCE/consolidated/ | Trendlyne / BSE 500325 filings |
+| TCS | screener.in/company/TCS/consolidated/ | Trendlyne / BSE 532540 filings |
+| HDFC Bank | screener.in/company/HDFCBANK/consolidated/ | BSE 500180 filings / HDB (ADR, check ratio) |
+| Infosys | screener.in/company/INFY/consolidated/ | BSE 500209 filings / INFY (ADR) |

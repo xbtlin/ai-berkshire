@@ -36,9 +36,11 @@ AI Berkshire（`xbtlin/ai-berkshire`）汇集了基于巴菲特、芒格、段�
 
 ## 报告语言与风格
 
-- 所有报告使用**中文**
-- 风格：直接、犀利、不说废话
-- 估计值必须注明"估计"
+- **Report language: English by default.** Write every report, summary and chat reply in English unless the user explicitly asks for Chinese (or another language) in the current request. This overrides any "中文" / "纯中文" language line inside individual skills (except `/wechat-article`, which targets a Chinese WeChat audience and stays Chinese).
+  - The Chinese section headings, table headers and verdict labels in skill templates are structure, not wording to copy: translate them into English (e.g. 通过/未通过/灰色地带 → Pass / Fail / Grey zone; 否决 → Veto; 安全边际 → Margin of safety; 镜子测试 → Mirror test).
+  - Use English names for companies and file names in new reports, e.g. `reports/Titan/Titan-checklist-20261220.md`. Leave existing Chinese-named folders and reports as they are.
+- 风格：直接、犀利、不说废话 (direct, sharp, no filler)
+- 估计值必须注明"估计"（in English reports: mark estimates as "(est.)"）
 - 评分使用★符号（★1-5），不含半星
 - 穿插巴菲特/芒格/段永平/李录的语录点评
 

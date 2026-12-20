@@ -7,7 +7,7 @@ Every Nifty 50 member, in two stages:
 1. **Numbers screen (all members):** the repo's 7 `/quality-screen` rules plus the India cash-conversion veto on ~4 fiscal years of Yahoo Finance data (FY23–FY26). Lenders, insurers, brokers, AMCs and holding companies are judged only on ROE, net margin and dilution.
 2. **Full `/investment-checklist` (selected members):** run on screen-passers with ROE ≥ 20% (≥ 15% for financials), cash conversion ≥ 0.9 and profit growth ≥ 10%/yr. Each is a separate report with web-verified numbers, India governance checks and a margin-of-safety test.
 
-Source data: `reports/India-screens/nifty500-screen-20261220.csv` and `local/stage2_results/`. Prices: NSE close 18 Dec 2026.
+Source data: `reports/India-screens/nifty500-screen-20261220.csv` and `local/stage2_results/`. Live prices: NSE close 18 Dec 2026 (each checklist report uses the prices of its own date).
 
 ## Summary
 
@@ -23,19 +23,19 @@ Source data: `reports/India-screens/nifty500-screen-20261220.csv` and `local/sta
 
 ## Full checklist results
 
-Stars: competence · business · moat · management · margin of safety (★1–5). Entry = price for ~12%/yr in the base case (est.), with its basis (price-only or incl. dividends). Price vs entry: negative = trading below the estimated entry. 🔍 = verdict independently audited.
+Stars: competence · business · moat · management · margin of safety (★1–5). Entry = price for ~12%/yr in the base case (est.), with its basis (price-only or incl. dividends). Price vs entry: negative = trading below the estimated entry. 3-yr targets are the report's bear / base / bull share-price scenarios (est., ex-dividends); 'to base · to bear' = move from today's price. 🔍 = verdict independently audited.
 
-| Symbol | Verdict | Veto | Stars | PE used | Entry | Price 18 Dec | Price vs entry | Why | Report |
-|---|---|---|---|---|---|---|---|---|---|
-| BAJFINANCE | ✅ Pass 🔍 | none | 4 4 4 4 3 | 29.9x underlying | ₹1,162 · price-only | ₹1,088.00 | -6% | Top-tier NBFC: ~20% ROE, ~1% GNPA, CRAR 20%; base case ~14.5%/yr but thin cushion; succession and unsecured-credit cycle are the risks. | [report](../Bajaj-Finance/Bajaj-Finance-checklist-20261220.md) |
-| ICICIBANK | ❓ Grey | none | 4 4 4 4 3 | 19.9x reported | ₹1,523 · price-only | ₹1,636.30 | +7% | Strong lender at cycle-best asset quality (GNPA 1.20%, CET1 16%, ROA 2.1%), but ~20x/3x book gives ~9.4%/yr base case; no margin of safety. | [report](../ICICI-Bank/ICICI-Bank-checklist-20261220.md) |
-| HINDUNILVR | ❓ Grey | none | 5 4 4 4 3 | 46.3x underlying | ₹1,993 · price-only | ₹2,177.60 | +9% | Strong cash machine (OCF/PAT 104%) at 10-yr-low multiple, but underlying profit flat FY23–26; base case ~9%/yr, no discount. | [report](../Hindustan-Unilever/Hindustan-Unilever-checklist-20261220.md) |
-| SHRIRAMFIN | ❓ Grey | none | 4 3 4 4 3 | 16.5x reported | ₹817 · price-only | ₹889.00 | +9% | Dominant used-vehicle lender, CRAR 33%, ROA ~3.9%, but MUFG equity cuts ROE to ~13%, GS3 rising 4.65%; base case ~8.9%/yr, no margin. | [report](../Shriram-Finance/Shriram-Finance-checklist-20261220.md) |
-| SBIN | ❌ Fail | none | 4 3 4 3 2 | 12.1x underlying | ₹872 · price-only | ₹1,112.00 | +28% | Cycle-best asset quality (GNPA 1.39%, credit cost 0.22%) but ~1.1% ROA at record 1.7x book; base case ~3%/yr plus dividend. | [report](../State-Bank-of-India/State-Bank-of-India-checklist-20261220.md) |
-| NESTLEIND | ❌ Fail | none | 5 4 4 3 2 | 62.3x reported | ₹1,162 · price-only | ₹1,318.10 | +13% | Excellent cash-generative brand franchise (OCF/PAT 113%), but ~10%/yr grower at 62x with 4.5% parent royalty; base case ~7-8%/yr, below 12% hurdle. | [report](../Nestle-India/Nestle-India-checklist-20261220.md) |
-| BSE | ❌ Fail | none | 4 4 4 3 2 | 57.1x reported | ₹3,026 · price-only | ₹4,317.10 | +43% | Superb debt-free exchange economics, but a 3-year F&O-driven profit surge, SEBI-dependent, priced at 57x; base case -1.5% over 3 years. | [report](../BSE/BSE-checklist-20261220.md) |
-| TRENT | ❌ Fail | none | 4 3 3 4 2 | 89.9x reported | ₹2,287 · price-only | ₹3,195.90 | +40% | High-ROE Zudio growth machine, but lease-adjusted FCF ≈ zero, LFL growth low single digit, 90x TTM; base case ~0% over 3 years. | [report](../Trent/Trent-checklist-20261220.md) |
-| TMPV | ❌ Fail | none | 3 1 3 3 2 | 31.5x underlying | ₹127 · price-only | ₹257.10 | +102% | FY26 profit was a ₹82,616 Cr demerger gain; underlying earnings near zero, JLR EBIT 1.1% and burning cash, net debt rising to ₹50,800 Cr. | [report](../Tata-Motors-Passenger-Vehicles/Tata-Motors-Passenger-Vehicles-checklist-20261220.md) |
+| Symbol | Verdict | Veto | Stars | PE used | Entry | Price 18 Dec | Price vs entry | 3-yr target bear / base / bull | To base · to bear | Why | Report |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| BAJFINANCE | ✅ Pass 🔍 | none | 4 4 4 4 3 | 29.9x underlying | ₹1,162 · price-only | ₹1,088.00 | -6% | ₹835 / **₹1,632** / ₹2,379 | +50% · -23% | Top-tier NBFC: ~20% ROE, ~1% GNPA, CRAR 20%; base case ~14.5%/yr but thin cushion; succession and unsecured-credit cycle are the risks. | [report](../Bajaj-Finance/Bajaj-Finance-checklist-20261220.md) |
+| ICICIBANK | ❓ Grey | none | 4 4 4 4 3 | 19.9x reported | ₹1,523 · price-only | ₹1,636.30 | +7% | ₹1,336 / **₹2,140** / ₹2,701 | +31% · -18% | Strong lender at cycle-best asset quality (GNPA 1.20%, CET1 16%, ROA 2.1%), but ~20x/3x book gives ~9.4%/yr base case; no margin of safety. | [report](../ICICI-Bank/ICICI-Bank-checklist-20261220.md) |
+| HINDUNILVR | ❓ Grey | none | 5 4 4 4 3 | 46.3x underlying | ₹1,993 · price-only | ₹2,177.60 | +9% | ₹2,009 / **₹2,800** / ₹3,632 | +29% · -8% | Strong cash machine (OCF/PAT 104%) at 10-yr-low multiple, but underlying profit flat FY23–26; base case ~9%/yr, no discount. | [report](../Hindustan-Unilever/Hindustan-Unilever-checklist-20261220.md) |
+| SHRIRAMFIN | ❓ Grey | none | 4 3 4 4 3 | 16.5x reported | ₹817 · price-only | ₹889.00 | +9% | ₹539 / **₹1,148** / ₹1,677 | +29% · -39% | Dominant used-vehicle lender, CRAR 33%, ROA ~3.9%, but MUFG equity cuts ROE to ~13%, GS3 rising 4.65%; base case ~8.9%/yr, no margin. | [report](../Shriram-Finance/Shriram-Finance-checklist-20261220.md) |
+| SBIN | ❌ Fail | none | 4 3 4 3 2 | 12.1x underlying | ₹872 · price-only | ₹1,112.00 | +28% | ₹644 / **₹1,225** / ₹1,773 | +10% · -42% | Cycle-best asset quality (GNPA 1.39%, credit cost 0.22%) but ~1.1% ROA at record 1.7x book; base case ~3%/yr plus dividend. | [report](../State-Bank-of-India/State-Bank-of-India-checklist-20261220.md) |
+| NESTLEIND | ❌ Fail | none | 5 4 4 3 2 | 62.3x reported | ₹1,162 · price-only | ₹1,318.10 | +13% | ₹1,175 / **₹1,633** / ₹2,193 | +24% · -11% | Excellent cash-generative brand franchise (OCF/PAT 113%), but ~10%/yr grower at 62x with 4.5% parent royalty; base case ~7-8%/yr, below 12% hurdle. | [report](../Nestle-India/Nestle-India-checklist-20261220.md) |
+| BSE | ❌ Fail | none | 4 4 4 3 2 | 57.1x reported | ₹3,026 · price-only | ₹4,317.10 | +43% | ₹1,654 / **₹4,251** / ₹8,125 | -2% · -62% | Superb debt-free exchange economics, but a 3-year F&O-driven profit surge, SEBI-dependent, priced at 57x; base case -1.5% over 3 years. | [report](../BSE/BSE-checklist-20261220.md) |
+| TRENT | ❌ Fail | none | 4 3 3 4 2 | 89.9x reported | ₹2,287 · price-only | ₹3,195.90 | +40% | ₹1,657 / **₹3,213** / ₹4,862 | +1% · -48% | High-ROE Zudio growth machine, but lease-adjusted FCF ≈ zero, LFL growth low single digit, 90x TTM; base case ~0% over 3 years. | [report](../Trent/Trent-checklist-20261220.md) |
+| TMPV | ❌ Fail | none | 3 1 3 3 2 | 31.5x underlying | ₹127 · price-only | ₹257.10 | +102% | ₹82 / **₹179** / ₹361 | -30% · -68% | FY26 profit was a ₹82,616 Cr demerger gain; underlying earnings near zero, JLR EBIT 1.1% and burning cash, net debt rising to ₹50,800 Cr. | [report](../Tata-Motors-Passenger-Vehicles/Tata-Motors-Passenger-Vehicles-checklist-20261220.md) |
 
 ### Data issues the checklist agents flagged
 

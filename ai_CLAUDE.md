@@ -49,7 +49,7 @@
 
 ## 用户偏好与工作习惯
 
-- **报告语言**：中文
+- **报告语言**：English by default (Chinese only when explicitly requested; see AGENTS.md)
 - **推送到GitHub**：研究完成后通常会要求推送，主动询问
 - **git操作**：远程经常有新提交（用户可能在其他地方也在改），推送前必须 `git pull --rebase`
 - **对错误的态度**：直接指出，不需要委婉。用户会挑战AI的判断，这时应该认真重新评估而非辩护

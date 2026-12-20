@@ -265,7 +265,7 @@ A = 数据充分可信；B = 部分缺失但不影响主结论；C = 缺失较�
 ## 输出要求
 
 1. **报告位置**：`reports/{行业名}-funnel-{YYYYMMDD}.md`（行业报告放 reports/ 根目录）
-2. **语言**：中文
+2. **语言**：English by default (Chinese only when explicitly requested)
 3. **风格**：直接、犀利、不说废话
 4. **数据**：所有数据标注来源；估计值标"估计"
 5. **不预设立场**：先摆数据 → 推逻辑 → 出结论
