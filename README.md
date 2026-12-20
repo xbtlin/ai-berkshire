@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2332 份报告（含底稿）· 115 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-19。
+> 📊 全部 2393 份报告（含底稿）· 172 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-20。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -703,18 +703,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2332 份报告 · 115 家公司 · 29 个专题 · 更新至 2026-12-19
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2393 份报告 · 172 家公司 · 29 个专题 · 更新至 2026-12-20
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-12-19 | [大空头：京东市销率不足0.20倍，百度总现金比市值高约25%](reports/恒生科技/恒生科技-公众号-纯文字版-20261219.md) | 恒生科技 |
-| 2026-12-19 | [紫金矿业投资研究报告：高盈利低倍数下的周期博弈、产能成长与治理考验](reports/紫金矿业/紫金矿业-investment-research-20261219.md) | 紫金矿业 |
-| 2026-12-19 | [大空头：京东市销率不足0.20倍，百度总现金比市值高约25%](reports/恒生科技/恒生科技-公众号-20261219.md) | 恒生科技 |
-| 2026-12-19 | [中国银行股便宜吗？重读董宝珍，算清招行值多少钱](reports/银行股/中国银行业-20261219/银行业估值与护城河-20261219.md) | 银行股 |
-| 2026-12-12 | [阿里巴巴的云业务越卖越多，每股能留下多少钱？](reports/阿里巴巴/阿里巴巴-investment-team-20261212.md) | 阿里巴巴 |
-| 2026-12-12 | [十家公司重估｜腾讯的折价，能否扛住算力开支？](reports/重点公司十家横评-investment-team-20261212.md) | 综合与横评 |
+| 2026-12-20 | [eClerx Services — Buffett Pre-Purchase Checklist](reports/eClerx-Services/eClerx-Services-checklist-20261220.md) | eClerx-Services |
+| 2026-12-20 | [Vedanta Ltd — Buffett Pre-Purchase Checklist](reports/Vedanta/Vedanta-checklist-20261220.md) | Vedanta |
+| 2026-12-20 | [Trent — Buffett Pre-Purchase Checklist](reports/Trent/Trent-checklist-20261220.md) | Trent |
+| 2026-12-20 | [Torrent Pharmaceuticals — Buffett Pre-Purchase Checklist](reports/Torrent-Pharmaceuticals/Torrent-Pharmaceuticals-checklist-20261220.md) | Torrent-Pharmaceuticals |
+| 2026-12-20 | [Titan Company — Buffett Pre-Purchase Checklist](reports/Titan/Titan-checklist-20261220.md) | Titan |
+| 2026-12-20 | [Tenneco Clean Air India — Buffett Pre-Purchase Checklist](reports/Tenneco-Clean-Air-India/Tenneco-Clean-Air-India-checklist-20261220.md) | Tenneco-Clean-Air-India |
 
 <!-- REPORTS-INDEX:END -->
 
