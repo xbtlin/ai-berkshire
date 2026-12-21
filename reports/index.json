@@ -1,8 +1,19 @@
 {
-  "count": 2838,
-  "published": 2627,
+  "count": 2839,
+  "published": 2628,
   "drafts": 211,
   "reports": [
+    {
+      "title": "nseliquid numbers-only screen (21 Dec 2026)",
+      "path": "reports/India-screens/nseliquid-screen-20261221.md",
+      "bucket": "筛选池",
+      "group": "India-screens",
+      "series": "",
+      "type": "筛选",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Nifty Smallcap 100: consolidated value screen (21 Dec 2026)",
       "path": "reports/India-screens/niftysmallcap100-consolidated-20261221.md",
