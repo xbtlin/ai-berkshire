@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2429 份报告** · **208 家公司** · **29 个专题** · 最近更新 2026-12-20
+**2438 份报告** · **217 家公司** · **29 个专题** · 最近更新 2026-12-20
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-20 | [Welspun Corp — Buffett Pre-Purchase Checklist](Welspun-Corp/Welspun-Corp-checklist-20261220.md) | Welspun-Corp | 研究 |
+| 2026-12-20 | [Sai Life Sciences — Buffett Pre-Purchase Checklist](Sai-Life-Sciences/Sai-Life-Sciences-checklist-20261220.md) | Sai-Life-Sciences | 研究 |
+| 2026-12-20 | [Poonawalla Fincorp — Buffett Pre-Purchase Checklist](Poonawalla-Fincorp/Poonawalla-Fincorp-checklist-20261220.md) | Poonawalla-Fincorp | 研究 |
+| 2026-12-20 | [Gland Pharma — Buffett Pre-Purchase Checklist](Gland-Pharma/Gland-Pharma-checklist-20261220.md) | Gland-Pharma | 研究 |
+| 2026-12-20 | [Force Motors — Buffett Pre-Purchase Checklist](Force-Motors/Force-Motors-checklist-20261220.md) | Force-Motors | 研究 |
+| 2026-12-20 | [Angel One (ANGELONE) — Buffett Pre-Purchase Checklist](Angel-One/Angel-One-checklist-20261220.md) | Angel-One | 研究 |
+| 2026-12-20 | [Anand Rathi Wealth — Buffett Pre-Purchase Checklist](Anand-Rathi-Wealth/Anand-Rathi-Wealth-checklist-20261220.md) | Anand-Rathi-Wealth | 研究 |
+| 2026-12-20 | [Aegis Logistics — Buffett Pre-Purchase Checklist](Aegis-Logistics/Aegis-Logistics-checklist-20261220.md) | Aegis-Logistics | 研究 |
+| 2026-12-20 | [360 ONE WAM — Buffett Pre-Purchase Checklist](360-ONE-WAM/360-ONE-WAM-checklist-20261220.md) | 360-ONE-WAM | 研究 |
 | 2026-12-20 | [Tata Consumer Products — Buffett Pre-Purchase Checklist](Tata-Consumer-Products/Tata-Consumer-Products-checklist-20261220.md) | Tata-Consumer-Products | 研究 |
 | 2026-12-20 | [Sona BLW Precision Forgings (Sona Comstar): Buffett Pre-Purchase Checklist](Sona-BLW-Precision-Forgings/Sona-BLW-Precision-Forgings-checklist-20261220.md) | Sona-BLW-Precision-Forgings | 研究 |
 | 2026-12-20 | [Nippon Life India Asset Management — Buffett Pre-Purchase Checklist](Nippon-Life-India-Asset-Management/Nippon-Life-India-Asset-Management-checklist-20261220.md) | Nippon-Life-India-Asset-Management | 组织管理 |
@@ -45,15 +54,6 @@
 | 2026-12-20 | [Sun Pharmaceutical Industries — Buffett Pre-Purchase Checklist](Sun-Pharmaceutical-Industries/Sun-Pharmaceutical-Industries-checklist-20261220.md) | Sun-Pharmaceutical-Industries | 研究 |
 | 2026-12-20 | [Reliance Industries — Buffett Pre-Purchase Checklist](Reliance-Industries/Reliance-Industries-checklist-20261220.md) | Reliance-Industries | 研究 |
 | 2026-12-20 | [Larsen & Toubro — Buffett Pre-Purchase Checklist](Larsen-and-Toubro/Larsen-and-Toubro-checklist-20261220.md) | Larsen-and-Toubro | 研究 |
-| 2026-12-20 | [Kotak Mahindra Bank — Buffett Pre-Purchase Checklist](Kotak-Mahindra-Bank/Kotak-Mahindra-Bank-checklist-20261220.md) | Kotak-Mahindra-Bank | 研究 |
-| 2026-12-20 | [Infosys — Buffett Pre-Purchase Checklist](Infosys/Infosys-checklist-20261220.md) | Infosys | 研究 |
-| 2026-12-20 | [HDFC Bank — Buffett Pre-Purchase Checklist](HDFC-Bank/HDFC-Bank-checklist-20261220.md) | HDFC-Bank | 研究 |
-| 2026-12-20 | [Bharti Airtel — Buffett Pre-Purchase Checklist](Bharti-Airtel/Bharti-Airtel-checklist-20261220.md) | Bharti-Airtel | 研究 |
-| 2026-12-20 | [Axis Bank — Buffett Pre-Purchase Checklist](Axis-Bank/Axis-Bank-checklist-20261220.md) | Axis-Bank | 研究 |
-| 2026-12-20 | [eClerx Services — Buffett Pre-Purchase Checklist](eClerx-Services/eClerx-Services-checklist-20261220.md) | eClerx-Services | 研究 |
-| 2026-12-20 | [Vedanta Ltd — Buffett Pre-Purchase Checklist](Vedanta/Vedanta-checklist-20261220.md) | Vedanta | 研究 |
-| 2026-12-20 | [Trent — Buffett Pre-Purchase Checklist](Trent/Trent-checklist-20261220.md) | Trent | 研究 |
-| 2026-12-20 | [Torrent Pharmaceuticals — Buffett Pre-Purchase Checklist](Torrent-Pharmaceuticals/Torrent-Pharmaceuticals-checklist-20261220.md) | Torrent-Pharmaceuticals | 研究 |
 
 ---
 
@@ -1779,6 +1779,13 @@
 </details>
 
 <details>
+<summary><b>360-ONE-WAM</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [360 ONE WAM — Buffett Pre-Purchase Checklist](360-ONE-WAM/360-ONE-WAM-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Aadhar-Housing-Finance</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Aadhar Housing Finance — Buffett Pre-Purchase Checklist](Aadhar-Housing-Finance/Aadhar-Housing-Finance-checklist-20261220.md) — 研究
@@ -1807,9 +1814,30 @@
 </details>
 
 <details>
+<summary><b>Aegis-Logistics</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Aegis Logistics — Buffett Pre-Purchase Checklist](Aegis-Logistics/Aegis-Logistics-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Ajanta-Pharmaceuticals</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Ajanta Pharma — Buffett Pre-Purchase Checklist](Ajanta-Pharmaceuticals/Ajanta-Pharmaceuticals-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Anand-Rathi-Wealth</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Anand Rathi Wealth — Buffett Pre-Purchase Checklist](Anand-Rathi-Wealth/Anand-Rathi-Wealth-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Angel-One</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Angel One (ANGELONE) — Buffett Pre-Purchase Checklist](Angel-One/Angel-One-checklist-20261220.md) — 研究
 
 </details>
 
@@ -1996,6 +2024,13 @@
 </details>
 
 <details>
+<summary><b>Force-Motors</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Force Motors — Buffett Pre-Purchase Checklist](Force-Motors/Force-Motors-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>GE Vernova</b> · 1 份 · 最近 2026-06-23</summary>
 
 - `2026-06-23` [GE Vernova（GEV）投资研究报告](GE%20Vernova/GEV-research-20260623.md) — 研究
@@ -2006,6 +2041,13 @@
 <summary><b>Gillette-India</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Gillette India — Buffett Pre-Purchase Checklist](Gillette-India/Gillette-India-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Gland-Pharma</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Gland Pharma — Buffett Pre-Purchase Checklist](Gland-Pharma/Gland-Pharma-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2332,6 +2374,13 @@
 </details>
 
 <details>
+<summary><b>Poonawalla-Fincorp</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Poonawalla Fincorp — Buffett Pre-Purchase Checklist](Poonawalla-Fincorp/Poonawalla-Fincorp-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Power-Finance-Corporation</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Power Finance Corporation — Buffett Pre-Purchase Checklist](Power-Finance-Corporation/Power-Finance-Corporation-checklist-20261220.md) — 研究
@@ -2370,6 +2419,13 @@
 <summary><b>SPR-Auto-Technologies</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [SPR Auto Technologies (formerly Shriram Pistons & Rings) — Buffett Pre-Purchase Checklist](SPR-Auto-Technologies/SPR-Auto-Technologies-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Sai-Life-Sciences</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Sai Life Sciences — Buffett Pre-Purchase Checklist](Sai-Life-Sciences/Sai-Life-Sciences-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2482,6 +2538,13 @@
 <summary><b>Vedanta</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Vedanta Ltd — Buffett Pre-Purchase Checklist](Vedanta/Vedanta-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Welspun-Corp</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Welspun Corp — Buffett Pre-Purchase Checklist](Welspun-Corp/Welspun-Corp-checklist-20261220.md) — 研究
 
 </details>
 

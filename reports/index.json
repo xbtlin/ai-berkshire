@@ -1,8 +1,107 @@
 {
-  "count": 2640,
-  "published": 2429,
+  "count": 2649,
+  "published": 2438,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Welspun Corp — Buffett Pre-Purchase Checklist",
+      "path": "reports/Welspun-Corp/Welspun-Corp-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Welspun-Corp",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Sai Life Sciences — Buffett Pre-Purchase Checklist",
+      "path": "reports/Sai-Life-Sciences/Sai-Life-Sciences-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Sai-Life-Sciences",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Poonawalla Fincorp — Buffett Pre-Purchase Checklist",
+      "path": "reports/Poonawalla-Fincorp/Poonawalla-Fincorp-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Poonawalla-Fincorp",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Gland Pharma — Buffett Pre-Purchase Checklist",
+      "path": "reports/Gland-Pharma/Gland-Pharma-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Gland-Pharma",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Force Motors — Buffett Pre-Purchase Checklist",
+      "path": "reports/Force-Motors/Force-Motors-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Force-Motors",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Angel One (ANGELONE) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Angel-One/Angel-One-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Angel-One",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Anand Rathi Wealth — Buffett Pre-Purchase Checklist",
+      "path": "reports/Anand-Rathi-Wealth/Anand-Rathi-Wealth-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Anand-Rathi-Wealth",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Aegis Logistics — Buffett Pre-Purchase Checklist",
+      "path": "reports/Aegis-Logistics/Aegis-Logistics-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Aegis-Logistics",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "360 ONE WAM — Buffett Pre-Purchase Checklist",
+      "path": "reports/360-ONE-WAM/360-ONE-WAM-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "360-ONE-WAM",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Tata Consumer Products — Buffett Pre-Purchase Checklist",
       "path": "reports/Tata-Consumer-Products/Tata-Consumer-Products-checklist-20261220.md",
