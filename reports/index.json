@@ -1,8 +1,107 @@
 {
-  "count": 2700,
-  "published": 2489,
+  "count": 2709,
+  "published": 2498,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Mankind Pharma — Buffett Pre-Purchase Checklist",
+      "path": "reports/Mankind-Pharma/Mankind-Pharma-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Mankind-Pharma",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Lodha Developers Ltd — Buffett Pre-Purchase Checklist",
+      "path": "reports/Lodha-Developers/Lodha-Developers-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Lodha-Developers",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "LTM Ltd (formerly LTIMindtree) — Buffett Pre-Purchase Checklist",
+      "path": "reports/LTM/LTM-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "LTM",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Indian Bank — Buffett Pre-Purchase Checklist",
+      "path": "reports/Indian-Bank/Indian-Bank-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Indian-Bank",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Cummins India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Cummins-India/Cummins-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Cummins-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "CG Power and Industrial Solutions — Buffett Pre-Purchase Checklist",
+      "path": "reports/CG-Power-and-Industrial-Solutions/CG-Power-and-Industrial-Solutions-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "CG-Power-and-Industrial-Solutions",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Britannia Industries — Buffett Pre-Purchase Checklist",
+      "path": "reports/Britannia-Industries/Britannia-Industries-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Britannia-Industries",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Aurobindo Pharma — Buffett Pre-Purchase Checklist",
+      "path": "reports/Aurobindo-Pharma/Aurobindo-Pharma-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Aurobindo-Pharma",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Aditya Birla Capital — Buffett Pre-Purchase Checklist",
+      "path": "reports/Aditya-Birla-Capital/Aditya-Birla-Capital-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Aditya-Birla-Capital",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Zydus Lifesciences — Buffett Pre-Purchase Checklist",
       "path": "reports/Zydus-Lifesciences/Zydus-Lifesciences-checklist-20261221.md",

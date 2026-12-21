@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2489 份报告（含底稿）· 268 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
+> 📊 全部 2498 份报告（含底稿）· 277 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -703,18 +703,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2489 份报告 · 268 家公司 · 29 个专题 · 更新至 2026-12-21
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2498 份报告 · 277 家公司 · 29 个专题 · 更新至 2026-12-21
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-12-21 | [Zydus Lifesciences — Buffett Pre-Purchase Checklist](reports/Zydus-Lifesciences/Zydus-Lifesciences-checklist-20261221.md) | Zydus-Lifesciences |
-| 2026-12-21 | [Tata Motors Ltd (commercial vehicles): Buffett Pre-Purchase Checklist](reports/Tata-Motors/Tata-Motors-checklist-20261221.md) | Tata-Motors |
-| 2026-12-21 | [Laurus Labs — Buffett Pre-Purchase Checklist](reports/Laurus-Labs/Laurus-Labs-checklist-20261221.md) | Laurus-Labs |
-| 2026-12-21 | [Indian Hotels Co. (IHCL / Taj) — Buffett Pre-Purchase Checklist](reports/Indian-Hotels/Indian-Hotels-checklist-20261221.md) | Indian-Hotels |
-| 2026-12-21 | [Hyundai Motor India — Buffett Pre-Purchase Checklist](reports/Hyundai-Motor-India/Hyundai-Motor-India-checklist-20261221.md) | Hyundai-Motor-India |
-| 2026-12-21 | [Hitachi Energy India — Buffett Pre-Purchase Checklist](reports/Hitachi-Energy-India/Hitachi-Energy-India-checklist-20261221.md) | Hitachi-Energy-India |
+| 2026-12-21 | [Mankind Pharma — Buffett Pre-Purchase Checklist](reports/Mankind-Pharma/Mankind-Pharma-checklist-20261221.md) | Mankind-Pharma |
+| 2026-12-21 | [Lodha Developers Ltd — Buffett Pre-Purchase Checklist](reports/Lodha-Developers/Lodha-Developers-checklist-20261221.md) | Lodha-Developers |
+| 2026-12-21 | [LTM Ltd (formerly LTIMindtree) — Buffett Pre-Purchase Checklist](reports/LTM/LTM-checklist-20261221.md) | LTM |
+| 2026-12-21 | [Indian Bank — Buffett Pre-Purchase Checklist](reports/Indian-Bank/Indian-Bank-checklist-20261221.md) | Indian-Bank |
+| 2026-12-21 | [Cummins India — Buffett Pre-Purchase Checklist](reports/Cummins-India/Cummins-India-checklist-20261221.md) | Cummins-India |
+| 2026-12-21 | [CG Power and Industrial Solutions — Buffett Pre-Purchase Checklist](reports/CG-Power-and-Industrial-Solutions/CG-Power-and-Industrial-Solutions-checklist-20261221.md) | CG-Power-and-Industrial-Solutions |
 
 <!-- REPORTS-INDEX:END -->
 
