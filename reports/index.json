@@ -1,8 +1,107 @@
 {
-  "count": 2709,
-  "published": 2498,
+  "count": 2718,
+  "published": 2507,
   "drafts": 211,
   "reports": [
+    {
+      "title": "United Spirits (Diageo India): Buffett Pre-Purchase Checklist",
+      "path": "reports/United-Spirits/United-Spirits-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "United-Spirits",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Lupin — Investment Checklist — 21 December 2026",
+      "path": "reports/Lupin/Lupin-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Lupin",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Indian Railway Finance Corporation (IRFC) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Indian-Railway-Finance-Corporation/Indian-Railway-Finance-Corporation-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Indian-Railway-Finance-Corporation",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Godrej Consumer Products — Buffett Pre-Purchase Checklist",
+      "path": "reports/Godrej-Consumer-Products/Godrej-Consumer-Products-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Godrej-Consumer-Products",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "GE Vernova T&D India — Buffett Pre-Purchase Checklist",
+      "path": "reports/GE-Vernova-T-and-D-India/GE-Vernova-T-and-D-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "GE-Vernova-T-and-D-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Federal Bank — Buffett Pre-Purchase Checklist",
+      "path": "reports/Federal-Bank/Federal-Bank-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Federal-Bank",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "FSN E-Commerce Ventures (Nykaa) — Buffett Pre-Purchase Checklist",
+      "path": "reports/FSN-E-Commerce-Ventures/FSN-E-Commerce-Ventures-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "FSN-E-Commerce-Ventures",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Coforge — Investment Checklist — 21 December 2026",
+      "path": "reports/Coforge/Coforge-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Coforge",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Bharat Forge — Buffett Pre-Purchase Checklist",
+      "path": "reports/Bharat-Forge/Bharat-Forge-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Bharat-Forge",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Mankind Pharma — Buffett Pre-Purchase Checklist",
       "path": "reports/Mankind-Pharma/Mankind-Pharma-checklist-20261221.md",

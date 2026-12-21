@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2498 份报告** · **277 家公司** · **29 个专题** · 最近更新 2026-12-21
+**2507 份报告** · **286 家公司** · **29 个专题** · 最近更新 2026-12-21
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-21 | [United Spirits (Diageo India): Buffett Pre-Purchase Checklist](United-Spirits/United-Spirits-checklist-20261221.md) | United-Spirits | 研究 |
+| 2026-12-21 | [Lupin — Investment Checklist — 21 December 2026](Lupin/Lupin-checklist-20261221.md) | Lupin | 研究 |
+| 2026-12-21 | [Indian Railway Finance Corporation (IRFC) — Buffett Pre-Purchase Checklist](Indian-Railway-Finance-Corporation/Indian-Railway-Finance-Corporation-checklist-20261221.md) | Indian-Railway-Finance-Corporation | 研究 |
+| 2026-12-21 | [Godrej Consumer Products — Buffett Pre-Purchase Checklist](Godrej-Consumer-Products/Godrej-Consumer-Products-checklist-20261221.md) | Godrej-Consumer-Products | 研究 |
+| 2026-12-21 | [GE Vernova T&D India — Buffett Pre-Purchase Checklist](GE-Vernova-T-and-D-India/GE-Vernova-T-and-D-India-checklist-20261221.md) | GE-Vernova-T-and-D-India | 研究 |
+| 2026-12-21 | [Federal Bank — Buffett Pre-Purchase Checklist](Federal-Bank/Federal-Bank-checklist-20261221.md) | Federal-Bank | 研究 |
+| 2026-12-21 | [FSN E-Commerce Ventures (Nykaa) — Buffett Pre-Purchase Checklist](FSN-E-Commerce-Ventures/FSN-E-Commerce-Ventures-checklist-20261221.md) | FSN-E-Commerce-Ventures | 研究 |
+| 2026-12-21 | [Coforge — Investment Checklist — 21 December 2026](Coforge/Coforge-checklist-20261221.md) | Coforge | 研究 |
+| 2026-12-21 | [Bharat Forge — Buffett Pre-Purchase Checklist](Bharat-Forge/Bharat-Forge-checklist-20261221.md) | Bharat-Forge | 研究 |
 | 2026-12-21 | [Mankind Pharma — Buffett Pre-Purchase Checklist](Mankind-Pharma/Mankind-Pharma-checklist-20261221.md) | Mankind-Pharma | 研究 |
 | 2026-12-21 | [Lodha Developers Ltd — Buffett Pre-Purchase Checklist](Lodha-Developers/Lodha-Developers-checklist-20261221.md) | Lodha-Developers | 研究 |
 | 2026-12-21 | [LTM Ltd (formerly LTIMindtree) — Buffett Pre-Purchase Checklist](LTM/LTM-checklist-20261221.md) | LTM | 研究 |
@@ -45,15 +54,6 @@
 | 2026-12-20 | [Gujarat Mineral Development Corporation (GMDC) — Buffett Pre-Purchase Checklist](Gujarat-Mineral-Development-Corporation/Gujarat-Mineral-Development-Corporation-checklist-20261220.md) | Gujarat-Mineral-Development-Corporation | 研究 |
 | 2026-12-20 | [Godawari Power & Ispat (GPIL) — Buffett Pre-Purchase Checklist](Godawari-Power-and-Ispat/Godawari-Power-and-Ispat-checklist-20261220.md) | Godawari-Power-and-Ispat | 研究 |
 | 2026-12-20 | [Gallantt Ispat — Buffett Pre-Purchase Checklist](Gallantt-Ispat/Gallantt-Ispat-checklist-20261220.md) | Gallantt-Ispat | 研究 |
-| 2026-12-20 | [Avanti Feeds — Buffett Pre-Purchase Checklist](Avanti-Feeds/Avanti-Feeds-checklist-20261220.md) | Avanti-Feeds | 研究 |
-| 2026-12-20 | [Amara Raja Energy & Mobility — Buffett Pre-Purchase Checklist](Amara-Raja-Energy-and-Mobility/Amara-Raja-Energy-and-Mobility-checklist-20261220.md) | Amara-Raja-Energy-and-Mobility | 研究 |
-| 2026-12-20 | [Syngene International — Buffett Pre-Purchase Checklist](Syngene-International/Syngene-International-checklist-20261220.md) | Syngene-International | 研究 |
-| 2026-12-20 | [Sagility Ltd — Buffett Pre-Purchase Checklist](Sagility/Sagility-checklist-20261220.md) | Sagility | 研究 |
-| 2026-12-20 | [NATCO Pharma — Buffett Pre-Purchase Checklist](NATCO-Pharma/NATCO-Pharma-checklist-20261220.md) | NATCO-Pharma | 研究 |
-| 2026-12-20 | [Indraprastha Gas (IGL) — Buffett Pre-Purchase Checklist](Indraprastha-Gas/Indraprastha-Gas-checklist-20261220.md) | Indraprastha-Gas | 研究 |
-| 2026-12-20 | [CreditAccess Grameen — Buffett Pre-Purchase Checklist](CreditAccess-Grameen/CreditAccess-Grameen-checklist-20261220.md) | CreditAccess-Grameen | 研究 |
-| 2026-12-20 | [Choice International (CHOICEIN) — Buffett Pre-Purchase Checklist](Choice-International/Choice-International-checklist-20261220.md) | Choice-International | 研究 |
-| 2026-12-20 | [Chennai Petroleum Corporation — Buffett Pre-Purchase Checklist](Chennai-Petroleum-Corporation/Chennai-Petroleum-Corporation-checklist-20261220.md) | Chennai-Petroleum-Corporation | 研究 |
 
 ---
 
@@ -2003,6 +2003,13 @@
 </details>
 
 <details>
+<summary><b>Bharat-Forge</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Bharat Forge — Buffett Pre-Purchase Checklist](Bharat-Forge/Bharat-Forge-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Bharat-Petroleum-Corporation</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Bharat Petroleum Corporation — Buffett Pre-Purchase Checklist](Bharat-Petroleum-Corporation/Bharat-Petroleum-Corporation-checklist-20261221.md) — 研究
@@ -2143,6 +2150,13 @@
 </details>
 
 <details>
+<summary><b>Coforge</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Coforge — Investment Checklist — 21 December 2026](Coforge/Coforge-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Cohance-Lifesciences</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Cohance Lifesciences — Buffett Pre-Purchase Checklist](Cohance-Lifesciences/Cohance-Lifesciences-checklist-20261220.md) — 研究
@@ -2213,6 +2227,20 @@
 </details>
 
 <details>
+<summary><b>FSN-E-Commerce-Ventures</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [FSN E-Commerce Ventures (Nykaa) — Buffett Pre-Purchase Checklist](FSN-E-Commerce-Ventures/FSN-E-Commerce-Ventures-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Federal-Bank</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Federal Bank — Buffett Pre-Purchase Checklist](Federal-Bank/Federal-Bank-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Firstsource-Solutions</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Firstsource Solutions — Buffett Pre-Purchase Checklist](Firstsource-Solutions/Firstsource-Solutions-checklist-20261220.md) — 研究
@@ -2237,6 +2265,13 @@
 <summary><b>GE Vernova</b> · 1 份 · 最近 2026-06-23</summary>
 
 - `2026-06-23` [GE Vernova（GEV）投资研究报告](GE%20Vernova/GEV-research-20260623.md) — 研究
+
+</details>
+
+<details>
+<summary><b>GE-Vernova-T-and-D-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [GE Vernova T&D India — Buffett Pre-Purchase Checklist](GE-Vernova-T-and-D-India/GE-Vernova-T-and-D-India-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2272,6 +2307,13 @@
 <summary><b>Godawari-Power-and-Ispat</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Godawari Power & Ispat (GPIL) — Buffett Pre-Purchase Checklist](Godawari-Power-and-Ispat/Godawari-Power-and-Ispat-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Godrej-Consumer-Products</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Godrej Consumer Products — Buffett Pre-Purchase Checklist](Godrej-Consumer-Products/Godrej-Consumer-Products-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2437,6 +2479,13 @@
 </details>
 
 <details>
+<summary><b>Indian-Railway-Finance-Corporation</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Indian Railway Finance Corporation (IRFC) — Buffett Pre-Purchase Checklist](Indian-Railway-Finance-Corporation/Indian-Railway-Finance-Corporation-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Indraprastha-Gas</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Indraprastha Gas (IGL) — Buffett Pre-Purchase Checklist](Indraprastha-Gas/Indraprastha-Gas-checklist-20261220.md) — 研究
@@ -2545,6 +2594,13 @@
 <summary><b>Lodha-Developers</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Lodha Developers Ltd — Buffett Pre-Purchase Checklist](Lodha-Developers/Lodha-Developers-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Lupin</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Lupin — Investment Checklist — 21 December 2026](Lupin/Lupin-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2937,6 +2993,13 @@
 <summary><b>Union-Bank-of-India</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Union Bank of India — Buffett Pre-Purchase Checklist](Union-Bank-of-India/Union-Bank-of-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>United-Spirits</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [United Spirits (Diageo India): Buffett Pre-Purchase Checklist](United-Spirits/United-Spirits-checklist-20261221.md) — 研究
 
 </details>
 

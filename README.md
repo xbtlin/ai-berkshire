@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2498 份报告（含底稿）· 277 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
+> 📊 全部 2507 份报告（含底稿）· 286 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -703,18 +703,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2498 份报告 · 277 家公司 · 29 个专题 · 更新至 2026-12-21
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2507 份报告 · 286 家公司 · 29 个专题 · 更新至 2026-12-21
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-12-21 | [Mankind Pharma — Buffett Pre-Purchase Checklist](reports/Mankind-Pharma/Mankind-Pharma-checklist-20261221.md) | Mankind-Pharma |
-| 2026-12-21 | [Lodha Developers Ltd — Buffett Pre-Purchase Checklist](reports/Lodha-Developers/Lodha-Developers-checklist-20261221.md) | Lodha-Developers |
-| 2026-12-21 | [LTM Ltd (formerly LTIMindtree) — Buffett Pre-Purchase Checklist](reports/LTM/LTM-checklist-20261221.md) | LTM |
-| 2026-12-21 | [Indian Bank — Buffett Pre-Purchase Checklist](reports/Indian-Bank/Indian-Bank-checklist-20261221.md) | Indian-Bank |
-| 2026-12-21 | [Cummins India — Buffett Pre-Purchase Checklist](reports/Cummins-India/Cummins-India-checklist-20261221.md) | Cummins-India |
-| 2026-12-21 | [CG Power and Industrial Solutions — Buffett Pre-Purchase Checklist](reports/CG-Power-and-Industrial-Solutions/CG-Power-and-Industrial-Solutions-checklist-20261221.md) | CG-Power-and-Industrial-Solutions |
+| 2026-12-21 | [United Spirits (Diageo India): Buffett Pre-Purchase Checklist](reports/United-Spirits/United-Spirits-checklist-20261221.md) | United-Spirits |
+| 2026-12-21 | [Lupin — Investment Checklist — 21 December 2026](reports/Lupin/Lupin-checklist-20261221.md) | Lupin |
+| 2026-12-21 | [Indian Railway Finance Corporation (IRFC) — Buffett Pre-Purchase Checklist](reports/Indian-Railway-Finance-Corporation/Indian-Railway-Finance-Corporation-checklist-20261221.md) | Indian-Railway-Finance-Corporation |
+| 2026-12-21 | [Godrej Consumer Products — Buffett Pre-Purchase Checklist](reports/Godrej-Consumer-Products/Godrej-Consumer-Products-checklist-20261221.md) | Godrej-Consumer-Products |
+| 2026-12-21 | [GE Vernova T&D India — Buffett Pre-Purchase Checklist](reports/GE-Vernova-T-and-D-India/GE-Vernova-T-and-D-India-checklist-20261221.md) | GE-Vernova-T-and-D-India |
+| 2026-12-21 | [Federal Bank — Buffett Pre-Purchase Checklist](reports/Federal-Bank/Federal-Bank-checklist-20261221.md) | Federal-Bank |
 
 <!-- REPORTS-INDEX:END -->
 
