@@ -1,8 +1,41 @@
 {
-  "count": 2835,
-  "published": 2624,
+  "count": 2838,
+  "published": 2627,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Nifty Smallcap 100: consolidated value screen (21 Dec 2026)",
+      "path": "reports/India-screens/niftysmallcap100-consolidated-20261221.md",
+      "bucket": "筛选池",
+      "group": "India-screens",
+      "series": "",
+      "type": "筛选",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Nifty 500: full investment checklists on the screen survivors (21 Dec 2026)",
+      "path": "reports/India-screens/nifty500-checklists-20261221.md",
+      "bucket": "筛选池",
+      "group": "India-screens",
+      "series": "",
+      "type": "筛选",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Nifty 50: consolidated value screen (21 Dec 2026)",
+      "path": "reports/India-screens/nifty50-consolidated-20261221.md",
+      "bucket": "筛选池",
+      "group": "India-screens",
+      "series": "",
+      "type": "筛选",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Shipping Corporation of India — Buffett Pre-Purchase Checklist",
       "path": "reports/Shipping-Corporation-of-India/Shipping-Corporation-of-India-checklist-20261221.md",
