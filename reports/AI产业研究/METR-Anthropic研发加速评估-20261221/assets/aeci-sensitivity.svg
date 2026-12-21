@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="530" viewBox="0 0 760 530" role="img" aria-labelledby="title description">
+<title id="title">六种评分曲线下的 AECI 进步速度之比</title>
+<desc id="description">点为斜率之比，横线为相应的 95% 置信区间。竖虚线表示没有提速。六种设定中，互补 log-log 的区间跨过 1 倍。下列各行来自同一份数据。</desc>
+<rect width="760" height="530" fill="#fbfbf8"/>
+<g font-family="Inter,Segoe UI,Arial,PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif" fill="#183335" style="font-variant-numeric:tabular-nums">
+<text x="22" y="41" font-size="29" fill="#183335" text-anchor="start" font-weight="700">同一批成绩，换算出的进步速度相差多大？</text>
+<text x="22" y="77" font-size="21" fill="#456061" text-anchor="start" font-weight="400">点是加速比，横线是 95% 置信区间。虚线处代表速度不变。</text>
+<text x="22" y="127" font-size="20" fill="#486566" text-anchor="start" font-weight="600">连接函数</text>
+<text x="563" y="127" font-size="19" fill="#486566" text-anchor="middle" font-weight="600">倍数及区间</text>
+<text x="735" y="127" font-size="19" fill="#486566" text-anchor="end" font-weight="600">样本外 R²</text>
+<path d="M22 142 H738" stroke="#d5dcd9" stroke-width="1" stroke-linecap="round"/>
+<rect x="10" y="253" width="740" height="54" fill="#dff1ea" rx="6"/>
+<text x="176" y="127" font-size="18" fill="#53696a" text-anchor="middle" font-weight="600">0×</text>
+<path d="M176 145 V472" stroke="#d4deda" stroke-width="1"/>
+<text x="237" y="127" font-size="18" fill="#b84923" text-anchor="middle" font-weight="600">1×</text>
+<path d="M237 145 V472" stroke="#b84923" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="298" y="127" font-size="18" fill="#53696a" text-anchor="middle" font-weight="600">2×</text>
+<path d="M298 145 V472" stroke="#d4deda" stroke-width="1"/>
+<text x="359" y="127" font-size="18" fill="#53696a" text-anchor="middle" font-weight="600">3×</text>
+<path d="M359 145 V472" stroke="#d4deda" stroke-width="1"/>
+<text x="420" y="127" font-size="18" fill="#53696a" text-anchor="middle" font-weight="600">4×</text>
+<path d="M420 145 V472" stroke="#d4deda" stroke-width="1"/>
+<text x="481" y="127" font-size="18" fill="#53696a" text-anchor="middle" font-weight="600">5×</text>
+<path d="M481 145 V472" stroke="#d4deda" stroke-width="1"/>
+<text x="22" y="177" font-size="22" fill="#203c45" text-anchor="start" font-weight="500">互补 log-log</text>
+<path d="M224.8 170 H267.5" stroke="#294c65" stroke-width="4" stroke-linecap="round"/>
+<path d="M224.8 163v14" stroke="#294c65" stroke-width="2"/>
+<path d="M267.5 163v14" stroke="#294c65" stroke-width="2"/>
+<circle cx="243.1" cy="170" r="8" fill="#294c65" stroke="#fff" stroke-width="2"/>
+<text x="504" y="177" font-size="22" fill="#203c45" text-anchor="start" font-weight="700">1.1×</text>
+<text x="560" y="177" font-size="21" fill="#203c45" text-anchor="start" font-weight="400">0.8–1.5</text>
+<text x="735" y="177" font-size="21" fill="#203c45" text-anchor="end" font-weight="400">87.1%</text>
+<text x="22" y="232" font-size="22" fill="#203c45" text-anchor="start" font-weight="500">Probit</text>
+<path d="M255.3 225 H340.7" stroke="#294c65" stroke-width="4" stroke-linecap="round"/>
+<path d="M255.3 218v14" stroke="#294c65" stroke-width="2"/>
+<path d="M340.7 218v14" stroke="#294c65" stroke-width="2"/>
+<circle cx="285.8" cy="225" r="8" fill="#294c65" stroke="#fff" stroke-width="2"/>
+<text x="504" y="232" font-size="22" fill="#203c45" text-anchor="start" font-weight="700">1.8×</text>
+<text x="560" y="232" font-size="21" fill="#203c45" text-anchor="start" font-weight="400">1.3–2.7</text>
+<text x="735" y="232" font-size="21" fill="#203c45" text-anchor="end" font-weight="400">87.1%</text>
+<text x="22" y="287" font-size="22" fill="#005b45" text-anchor="start" font-weight="700">Logistic</text>
+<path d="M267.5 280 H346.8" stroke="#00644d" stroke-width="4" stroke-linecap="round"/>
+<path d="M267.5 273v14" stroke="#00644d" stroke-width="2"/>
+<path d="M346.8 273v14" stroke="#00644d" stroke-width="2"/>
+<circle cx="291.9" cy="280" r="8" fill="#00644d" stroke="#fff" stroke-width="2"/>
+<text x="504" y="287" font-size="22" fill="#005b45" text-anchor="start" font-weight="700">1.9×</text>
+<text x="560" y="287" font-size="21" fill="#005b45" text-anchor="start" font-weight="400">1.5–2.8</text>
+<text x="735" y="287" font-size="21" fill="#005b45" text-anchor="end" font-weight="600">87.2%</text>
+<text x="22" y="342" font-size="22" fill="#203c45" text-anchor="start" font-weight="500">Stukel</text>
+<path d="M285.8 335 H426.1" stroke="#294c65" stroke-width="4" stroke-linecap="round"/>
+<path d="M285.8 328v14" stroke="#294c65" stroke-width="2"/>
+<path d="M426.1 328v14" stroke="#294c65" stroke-width="2"/>
+<circle cx="334.6" cy="335" r="8" fill="#294c65" stroke="#fff" stroke-width="2"/>
+<text x="504" y="342" font-size="22" fill="#203c45" text-anchor="start" font-weight="700">2.6×</text>
+<text x="560" y="342" font-size="21" fill="#203c45" text-anchor="start" font-weight="400">1.8–4.1</text>
+<text x="735" y="342" font-size="21" fill="#203c45" text-anchor="end" font-weight="400">87.0%</text>
+<text x="22" y="397" font-size="22" fill="#203c45" text-anchor="start" font-weight="500">Cauchit</text>
+<path d="M298.0 390 H426.1" stroke="#294c65" stroke-width="4" stroke-linecap="round"/>
+<path d="M298.0 383v14" stroke="#294c65" stroke-width="2"/>
+<path d="M426.1 383v14" stroke="#294c65" stroke-width="2"/>
+<circle cx="346.8" cy="390" r="8" fill="#294c65" stroke="#fff" stroke-width="2"/>
+<text x="504" y="397" font-size="22" fill="#203c45" text-anchor="start" font-weight="700">2.8×</text>
+<text x="560" y="397" font-size="21" fill="#203c45" text-anchor="start" font-weight="400">2.0–4.1</text>
+<text x="735" y="397" font-size="21" fill="#203c45" text-anchor="end" font-weight="400">86.1%</text>
+<text x="22" y="452" font-size="22" fill="#203c45" text-anchor="start" font-weight="500">Log-log</text>
+<path d="M304.1 445 H474.9" stroke="#294c65" stroke-width="4" stroke-linecap="round"/>
+<path d="M304.1 438v14" stroke="#294c65" stroke-width="2"/>
+<path d="M474.9 438v14" stroke="#294c65" stroke-width="2"/>
+<circle cx="352.9" cy="445" r="8" fill="#294c65" stroke="#fff" stroke-width="2"/>
+<text x="504" y="452" font-size="22" fill="#203c45" text-anchor="start" font-weight="700">2.9×</text>
+<text x="560" y="452" font-size="21" fill="#203c45" text-anchor="start" font-weight="400">2.1–4.9</text>
+<text x="735" y="452" font-size="21" fill="#203c45" text-anchor="end" font-weight="400">86.9%</text>
+<path d="M22 473 H738" stroke="#d5dcd9" stroke-width="1" stroke-linecap="round"/>
+<text x="22" y="508" font-size="19" fill="#456061" text-anchor="start" font-weight="400">浅绿色为 METR 主设定。数据取自 2026 年 11 月公开报告第 24 页。</text>
+</g>
+</svg>

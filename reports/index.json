@@ -1,8 +1,30 @@
 {
-  "count": 2544,
-  "published": 2333,
-  "drafts": 211,
+  "count": 2546,
+  "published": 2334,
+  "drafts": 212,
   "reports": [
+    {
+      "title": "METR 评估 Anthropic 研发加速｜中文原版与图表索引",
+      "path": "reports/AI产业研究/METR-Anthropic研发加速评估-20261221/sources/METR中文原版索引-20261221.md",
+      "bucket": "专题",
+      "group": "AI产业研究",
+      "series": "METR-Anthropic研发加速评估-20261221",
+      "type": "底稿",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "读 METR｜Anthropic 一年取得近两年进展，多少能归功于 AI？",
+      "path": "reports/AI产业研究/METR-Anthropic研发加速评估-20261221/METR评估Anthropic研发加速-解读与总结-20261221.md",
+      "bucket": "专题",
+      "group": "AI产业研究",
+      "series": "METR-Anthropic研发加速评估-20261221",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "重读《AI 2027》｜当 AI 开始替人选实验，谁还知道它改了什么？",
       "path": "reports/AI产业研究/AI-2027-中文摘译与解读-20261221.md",
