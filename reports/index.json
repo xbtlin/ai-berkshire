@@ -1,8 +1,107 @@
 {
-  "count": 2789,
-  "published": 2578,
+  "count": 2798,
+  "published": 2587,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Vijaya Diagnostic Centre — Buffett Pre-Purchase Checklist",
+      "path": "reports/Vijaya-Diagnostic-Centre/Vijaya-Diagnostic-Centre-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Vijaya-Diagnostic-Centre",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "TBO Tek — Buffett Pre-Purchase Checklist",
+      "path": "reports/TBO-Tek/TBO-Tek-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "TBO-Tek",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Sumitomo Chemical India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Sumitomo-Chemical-India/Sumitomo-Chemical-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Sumitomo-Chemical-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Sarda Energy & Minerals — Buffett Pre-Purchase Checklist",
+      "path": "reports/Sarda-Energy-and-Minerals/Sarda-Energy-and-Minerals-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Sarda-Energy-and-Minerals",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Privi Speciality Chemicals — Buffett Pre-Purchase Checklist",
+      "path": "reports/Privi-Speciality-Chemicals/Privi-Speciality-Chemicals-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Privi-Speciality-Chemicals",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Kajaria Ceramics — Buffett Pre-Purchase Checklist",
+      "path": "reports/Kajaria-Ceramics/Kajaria-Ceramics-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Kajaria-Ceramics",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Honasa Consumer (Mamaearth) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Honasa-Consumer/Honasa-Consumer-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Honasa-Consumer",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Emami — Buffett Pre-Purchase Checklist",
+      "path": "reports/Emami/Emami-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Emami",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Elgi Equipments — Buffett Pre-Purchase Checklist",
+      "path": "reports/Elgi-Equipments/Elgi-Equipments-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Elgi-Equipments",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "ZF Commercial Vehicle Control Systems India — Buffett Pre-Purchase Checklist",
       "path": "reports/ZF-Commercial-Vehicle-Control-Systems-India/ZF-Commercial-Vehicle-Control-Systems-India-checklist-20261221.md",

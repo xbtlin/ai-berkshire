@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2578 份报告** · **357 家公司** · **29 个专题** · 最近更新 2026-12-21
+**2587 份报告** · **366 家公司** · **29 个专题** · 最近更新 2026-12-21
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-21 | [Vijaya Diagnostic Centre — Buffett Pre-Purchase Checklist](Vijaya-Diagnostic-Centre/Vijaya-Diagnostic-Centre-checklist-20261221.md) | Vijaya-Diagnostic-Centre | 研究 |
+| 2026-12-21 | [TBO Tek — Buffett Pre-Purchase Checklist](TBO-Tek/TBO-Tek-checklist-20261221.md) | TBO-Tek | 研究 |
+| 2026-12-21 | [Sumitomo Chemical India — Buffett Pre-Purchase Checklist](Sumitomo-Chemical-India/Sumitomo-Chemical-India-checklist-20261221.md) | Sumitomo-Chemical-India | 研究 |
+| 2026-12-21 | [Sarda Energy & Minerals — Buffett Pre-Purchase Checklist](Sarda-Energy-and-Minerals/Sarda-Energy-and-Minerals-checklist-20261221.md) | Sarda-Energy-and-Minerals | 研究 |
+| 2026-12-21 | [Privi Speciality Chemicals — Buffett Pre-Purchase Checklist](Privi-Speciality-Chemicals/Privi-Speciality-Chemicals-checklist-20261221.md) | Privi-Speciality-Chemicals | 研究 |
+| 2026-12-21 | [Kajaria Ceramics — Buffett Pre-Purchase Checklist](Kajaria-Ceramics/Kajaria-Ceramics-checklist-20261221.md) | Kajaria-Ceramics | 研究 |
+| 2026-12-21 | [Honasa Consumer (Mamaearth) — Buffett Pre-Purchase Checklist](Honasa-Consumer/Honasa-Consumer-checklist-20261221.md) | Honasa-Consumer | 研究 |
+| 2026-12-21 | [Emami — Buffett Pre-Purchase Checklist](Emami/Emami-checklist-20261221.md) | Emami | 研究 |
+| 2026-12-21 | [Elgi Equipments — Buffett Pre-Purchase Checklist](Elgi-Equipments/Elgi-Equipments-checklist-20261221.md) | Elgi-Equipments | 研究 |
 | 2026-12-21 | [ZF Commercial Vehicle Control Systems India — Buffett Pre-Purchase Checklist](ZF-Commercial-Vehicle-Control-Systems-India/ZF-Commercial-Vehicle-Control-Systems-India-checklist-20261221.md) | ZF-Commercial-Vehicle-Control-Systems-India | 研究 |
 | 2026-12-21 | [Timken India — Buffett Pre-Purchase Checklist](Timken-India/Timken-India-checklist-20261221.md) | Timken-India | 研究 |
 | 2026-12-21 | [Sun TV Network — Buffett Pre-Purchase Checklist](Sun-TV-Network/Sun-TV-Network-checklist-20261221.md) | Sun-TV-Network | 研究 |
@@ -45,15 +54,6 @@
 | 2026-12-21 | [Narayana Hrudayalaya (Narayana Health) — Buffett Pre-Purchase Checklist](Narayana-Hrudayalaya/Narayana-Hrudayalaya-checklist-20261221.md) | Narayana-Hrudayalaya | 研究 |
 | 2026-12-21 | [K.P.R. Mill — Buffett Pre-Purchase Checklist](K-P-R-Mill/K-P-R-Mill-checklist-20261221.md) | K-P-R-Mill | 研究 |
 | 2026-12-21 | [HDB Financial Services — Buffett Pre-Purchase Checklist](HDB-Financial-Services/HDB-Financial-Services-checklist-20261221.md) | HDB-Financial-Services | 研究 |
-| 2026-12-21 | [Global Health (Medanta) — Buffett Pre-Purchase Checklist](Global-Health/Global-Health-checklist-20261221.md) | Global-Health | 研究 |
-| 2026-12-21 | [Endurance Technologies — Buffett Pre-Purchase Checklist](Endurance-Technologies/Endurance-Technologies-checklist-20261221.md) | Endurance-Technologies | 研究 |
-| 2026-12-21 | [Emcure Pharmaceuticals Ltd. — Buffett Pre-Purchase Checklist](Emcure-Pharmaceuticals/Emcure-Pharmaceuticals-checklist-20261221.md) | Emcure-Pharmaceuticals | 研究 |
-| 2026-12-21 | [Bharat Dynamics (BDL) — Buffett Pre-Purchase Checklist](Bharat-Dynamics/Bharat-Dynamics-checklist-20261221.md) | Bharat-Dynamics | 研究 |
-| 2026-12-21 | [Authum Investment & Infrastructure — Buffett Pre-Purchase Checklist](Authum-Investment-and-Infrastructure/Authum-Investment-and-Infrastructure-checklist-20261221.md) | Authum-Investment-and-Infrastructure | 研究 |
-| 2026-12-21 | [Sundaram Finance Ltd. — Buffett Pre-Purchase Checklist](Sundaram-Finance/Sundaram-Finance-checklist-20261221.md) | Sundaram-Finance | 研究 |
-| 2026-12-21 | [MphasiS — Buffett Pre-Purchase Checklist](MphasiS/MphasiS-checklist-20261221.md) | MphasiS | 研究 |
-| 2026-12-21 | [L&T Technology Services — Buffett Pre-Purchase Checklist](L-and-T-Technology-Services/L-and-T-Technology-Services-checklist-20261221.md) | L-and-T-Technology-Services | 研究 |
-| 2026-12-21 | [Krishna Defence and Allied Industries — Buffett Pre-Purchase Checklist](Krishna-Defence-and-Allied-Industries/Krishna-Defence-and-Allied-Industries-checklist-20261221.md) | Krishna-Defence-and-Allied-Industries | 研究 |
 
 ---
 
@@ -2388,6 +2388,20 @@
 </details>
 
 <details>
+<summary><b>Elgi-Equipments</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Elgi Equipments — Buffett Pre-Purchase Checklist](Elgi-Equipments/Elgi-Equipments-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Emami</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Emami — Buffett Pre-Purchase Checklist](Emami/Emami-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Emcure-Pharmaceuticals</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Emcure Pharmaceuticals Ltd. — Buffett Pre-Purchase Checklist](Emcure-Pharmaceuticals/Emcure-Pharmaceuticals-checklist-20261221.md) — 研究
@@ -2640,6 +2654,13 @@
 </details>
 
 <details>
+<summary><b>Honasa-Consumer</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Honasa Consumer (Mamaearth) — Buffett Pre-Purchase Checklist](Honasa-Consumer/Honasa-Consumer-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Honeywell-Automation-India</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Honeywell Automation India — Buffett Pre-Purchase Checklist](Honeywell-Automation-India/Honeywell-Automation-India-checklist-20261221.md) — 研究
@@ -2860,6 +2881,13 @@
 <summary><b>KPIT-Technologies</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [KPIT Technologies — Buffett Pre-Purchase Checklist](KPIT-Technologies/KPIT-Technologies-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Kajaria-Ceramics</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Kajaria Ceramics — Buffett Pre-Purchase Checklist](Kajaria-Ceramics/Kajaria-Ceramics-checklist-20261221.md) — 研究
 
 </details>
 
@@ -3214,6 +3242,13 @@
 </details>
 
 <details>
+<summary><b>Privi-Speciality-Chemicals</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Privi Speciality Chemicals — Buffett Pre-Purchase Checklist](Privi-Speciality-Chemicals/Privi-Speciality-Chemicals-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Punjab-National-Bank</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Punjab National Bank — Buffett Pre-Purchase Checklist](Punjab-National-Bank/Punjab-National-Bank-checklist-20261221.md) — 研究
@@ -3284,6 +3319,13 @@
 </details>
 
 <details>
+<summary><b>Sarda-Energy-and-Minerals</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Sarda Energy & Minerals — Buffett Pre-Purchase Checklist](Sarda-Energy-and-Minerals/Sarda-Energy-and-Minerals-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Schaeffler-India</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Schaeffler India — Buffett Pre-Purchase Checklist](Schaeffler-India/Schaeffler-India-checklist-20261221.md) — 研究
@@ -3326,6 +3368,13 @@
 </details>
 
 <details>
+<summary><b>Sumitomo-Chemical-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Sumitomo Chemical India — Buffett Pre-Purchase Checklist](Sumitomo-Chemical-India/Sumitomo-Chemical-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Sun-Pharmaceutical-Industries</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Sun Pharmaceutical Industries — Buffett Pre-Purchase Checklist](Sun-Pharmaceutical-Industries/Sun-Pharmaceutical-Industries-checklist-20261220.md) — 研究
@@ -3357,6 +3406,13 @@
 <summary><b>Syngene-International</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Syngene International — Buffett Pre-Purchase Checklist](Syngene-International/Syngene-International-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>TBO-Tek</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [TBO Tek — Buffett Pre-Purchase Checklist](TBO-Tek/TBO-Tek-checklist-20261221.md) — 研究
 
 </details>
 
@@ -3490,6 +3546,13 @@
 <summary><b>Vedanta</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Vedanta Ltd — Buffett Pre-Purchase Checklist](Vedanta/Vedanta-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Vijaya-Diagnostic-Centre</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Vijaya Diagnostic Centre — Buffett Pre-Purchase Checklist](Vijaya-Diagnostic-Centre/Vijaya-Diagnostic-Centre-checklist-20261221.md) — 研究
 
 </details>
 
