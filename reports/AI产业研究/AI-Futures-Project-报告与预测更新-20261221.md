@@ -138,6 +138,8 @@ AI 产业研究 · 资料截至 2026 年 12 月 21 日 · [原作中文摘译](A
 
 ### 《AI 2040》
 
+**[《AI 2040》深度研究已并入主报告第六节](AI-2027-预测时间线与证据复盘-20261221.md#十年从哪里来)**。从[作者原始概率表](https://docs.google.com/spreadsheets/d/1FDyYPky6VeIs81ujssgQKyv-yIZc8iOZQrZv6KlJCNk/edit?gid=1821022003)核对五人对方案可行性的分歧，复算[协议失效风险](AI-2027-预测时间线与证据复盘-20261221.md#协议越久越安全吗)、[公民分红预算](AI-2027-预测时间线与证据复盘-20261221.md#一个人每年分到一百万美元谁来付钱)和[交接条件](AI-2027-预测时间线与证据复盘-20261221.md#到了-2040-年为什么还可能应该再等一年)，再与 11 月的时间线修订对读。
+
 [Plan A 正文](https://ai-2040.com/) · [作者摘要](https://ai-2040.com/summary) · [附录目录](https://ai-2040.com/supplements) · [修订记录](https://ai-2040.com/about)
 
 这组材料共 17 项，含一个交互工具。若只读两项，建议先读“Plan A 假设清单”和“四种路径下的起飞预测”，看清哪些日期依赖协议生效，再读经济与治理推演。
@@ -160,7 +162,7 @@ AI 产业研究 · 资料截至 2026 年 12 月 21 日 · [原作中文摘译](A
 | [经济增长交互工具](https://ai-2040.com/supplements/econ-explorer) | 试验不同假设下的增长路径，页面展示的是模拟结果。 |
 | [太空治理](https://ai-2040.com/supplements/space-governance-plan) | 推演极高生产力下的资源分配和代表权问题。 |
 | [AI 与公共判断](https://ai-2040.com/supplements/ai-for-epistemics) | 分析 AI 如何帮助或妨碍人们核实信息、形成判断。 |
-| [对齐研究路线图](https://ai-2040.com/supplements/alignment-roadmap) | 梳理安全研究任务。原文特意标明属于尚在形成的内部研究草稿。 |
+| [对齐研究路线图](https://ai-2040.com/supplements/alignment-roadmap) | 主要讨论 Plan C 中只有几个月领先时间的研发团队。作者注明是草稿，读 Plan A 的交接逻辑还应看[正文附录 AA、AB](https://ai-2040.com/print/scenario?altplans=1&plan=A&supplements=0)。 |
 
 ## 算力与等待期
 
