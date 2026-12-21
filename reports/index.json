@@ -1,8 +1,118 @@
 {
-  "count": 2825,
-  "published": 2614,
+  "count": 2835,
+  "published": 2624,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Shipping Corporation of India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Shipping-Corporation-of-India/Shipping-Corporation-of-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Shipping-Corporation-of-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "RailTel Corporation of India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Railtel-Corporation-Of-India/Railtel-Corporation-Of-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Railtel-Corporation-Of-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "RITES Ltd — Buffett Pre-Purchase Checklist",
+      "path": "reports/RITES/RITES-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "RITES",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Jubilant Ingrevia — Buffett Pre-Purchase Checklist",
+      "path": "reports/Jubilant-Ingrevia/Jubilant-Ingrevia-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Jubilant-Ingrevia",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Intellect Design Arena — Buffett Pre-Purchase Checklist",
+      "path": "reports/Intellect-Design-Arena/Intellect-Design-Arena-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Intellect-Design-Arena",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "IndiaMART InterMESH — Buffett Pre-Purchase Checklist",
+      "path": "reports/Indiamart-Intermesh/Indiamart-Intermesh-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Indiamart-Intermesh",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Clean Science and Technology — Buffett Pre-Purchase Checklist",
+      "path": "reports/Clean-Science-and-Technology/Clean-Science-and-Technology-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Clean-Science-and-Technology",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Birlasoft — Buffett Pre-Purchase Checklist",
+      "path": "reports/Birlasoft/Birlasoft-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Birlasoft",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Bata India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Bata-India/Bata-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Bata-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Aavas Financiers — Buffett Pre-Purchase Checklist",
+      "path": "reports/Aavas-Financiers/Aavas-Financiers-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Aavas-Financiers",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "UTI Asset Management Company — Buffett Pre-Purchase Checklist",
       "path": "reports/UTI-Asset-Management/UTI-Asset-Management-checklist-20261221.md",
