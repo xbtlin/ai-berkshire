@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2402 份报告（含底稿）· 181 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-20。
+> 📊 全部 2411 份报告（含底稿）· 190 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-20。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -703,18 +703,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2402 份报告 · 181 家公司 · 29 个专题 · 更新至 2026-12-20
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2411 份报告 · 190 家公司 · 29 个专题 · 更新至 2026-12-20
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-12-20 | [Tata Consultancy Services — Buffett Pre-Purchase Checklist](reports/Tata-Consultancy-Services/Tata-Consultancy-Services-checklist-20261220.md) | Tata-Consultancy-Services |
-| 2026-12-20 | [Sun Pharmaceutical Industries — Buffett Pre-Purchase Checklist](reports/Sun-Pharmaceutical-Industries/Sun-Pharmaceutical-Industries-checklist-20261220.md) | Sun-Pharmaceutical-Industries |
-| 2026-12-20 | [Reliance Industries — Buffett Pre-Purchase Checklist](reports/Reliance-Industries/Reliance-Industries-checklist-20261220.md) | Reliance-Industries |
-| 2026-12-20 | [Larsen & Toubro — Buffett Pre-Purchase Checklist](reports/Larsen-and-Toubro/Larsen-and-Toubro-checklist-20261220.md) | Larsen-and-Toubro |
-| 2026-12-20 | [Kotak Mahindra Bank — Buffett Pre-Purchase Checklist](reports/Kotak-Mahindra-Bank/Kotak-Mahindra-Bank-checklist-20261220.md) | Kotak-Mahindra-Bank |
-| 2026-12-20 | [Infosys — Buffett Pre-Purchase Checklist](reports/Infosys/Infosys-checklist-20261220.md) | Infosys |
+| 2026-12-20 | [UltraTech Cement — Buffett Pre-Purchase Checklist](reports/UltraTech-Cement/UltraTech-Cement-checklist-20261220.md) | UltraTech-Cement |
+| 2026-12-20 | [NTPC — Buffett Pre-Purchase Checklist](reports/NTPC/NTPC-checklist-20261220.md) | NTPC |
+| 2026-12-20 | [Maruti Suzuki India — Buffett Pre-Purchase Checklist](reports/Maruti-Suzuki-India/Maruti-Suzuki-India-checklist-20261220.md) | Maruti-Suzuki-India |
+| 2026-12-20 | [Mahindra & Mahindra — Buffett Pre-Purchase Checklist](reports/Mahindra-and-Mahindra/Mahindra-and-Mahindra-checklist-20261220.md) | Mahindra-and-Mahindra |
+| 2026-12-20 | [JSW Steel — Buffett Pre-Purchase Checklist](reports/JSW-Steel/JSW-Steel-checklist-20261220.md) | JSW-Steel |
+| 2026-12-20 | [ITC — Buffett Pre-Purchase Checklist](reports/ITC/ITC-checklist-20261220.md) | ITC |
 
 <!-- REPORTS-INDEX:END -->
 

@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2402 份报告** · **181 家公司** · **29 个专题** · 最近更新 2026-12-20
+**2411 份报告** · **190 家公司** · **29 个专题** · 最近更新 2026-12-20
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-20 | [UltraTech Cement — Buffett Pre-Purchase Checklist](UltraTech-Cement/UltraTech-Cement-checklist-20261220.md) | UltraTech-Cement | 研究 |
+| 2026-12-20 | [NTPC — Buffett Pre-Purchase Checklist](NTPC/NTPC-checklist-20261220.md) | NTPC | 研究 |
+| 2026-12-20 | [Maruti Suzuki India — Buffett Pre-Purchase Checklist](Maruti-Suzuki-India/Maruti-Suzuki-India-checklist-20261220.md) | Maruti-Suzuki-India | 研究 |
+| 2026-12-20 | [Mahindra & Mahindra — Buffett Pre-Purchase Checklist](Mahindra-and-Mahindra/Mahindra-and-Mahindra-checklist-20261220.md) | Mahindra-and-Mahindra | 研究 |
+| 2026-12-20 | [JSW Steel — Buffett Pre-Purchase Checklist](JSW-Steel/JSW-Steel-checklist-20261220.md) | JSW-Steel | 研究 |
+| 2026-12-20 | [ITC — Buffett Pre-Purchase Checklist](ITC/ITC-checklist-20261220.md) | ITC | 研究 |
+| 2026-12-20 | [HCL Technologies — Buffett Pre-Purchase Checklist](HCL-Technologies/HCL-Technologies-checklist-20261220.md) | HCL-Technologies | 研究 |
+| 2026-12-20 | [Bajaj Finserv — Buffett Pre-Purchase Checklist](Bajaj-Finserv/Bajaj-Finserv-checklist-20261220.md) | Bajaj-Finserv | 研究 |
+| 2026-12-20 | [Adani Ports and Special Economic Zone — Buffett Pre-Purchase Checklist](Adani-Ports-and-Special-Economic-Zone/Adani-Ports-and-Special-Economic-Zone-checklist-20261220.md) | Adani-Ports-and-Special-Economic-Zone | 研究 |
 | 2026-12-20 | [Tata Consultancy Services — Buffett Pre-Purchase Checklist](Tata-Consultancy-Services/Tata-Consultancy-Services-checklist-20261220.md) | Tata-Consultancy-Services | 研究 |
 | 2026-12-20 | [Sun Pharmaceutical Industries — Buffett Pre-Purchase Checklist](Sun-Pharmaceutical-Industries/Sun-Pharmaceutical-Industries-checklist-20261220.md) | Sun-Pharmaceutical-Industries | 研究 |
 | 2026-12-20 | [Reliance Industries — Buffett Pre-Purchase Checklist](Reliance-Industries/Reliance-Industries-checklist-20261220.md) | Reliance-Industries | 研究 |
@@ -45,15 +54,6 @@
 | 2026-12-20 | [Nestle India — Buffett Pre-Purchase Checklist](Nestle-India/Nestle-India-checklist-20261220.md) | Nestle-India | 研究 |
 | 2026-12-20 | [National Aluminium (NALCO) — Buffett Pre-Purchase Checklist](National-Aluminium/National-Aluminium-checklist-20261220.md) | National-Aluminium | 研究 |
 | 2026-12-20 | [Muthoot Finance — Buffett Pre-Purchase Checklist](Muthoot-Finance/Muthoot-Finance-checklist-20261220.md) | Muthoot-Finance | 研究 |
-| 2026-12-20 | [Multi Commodity Exchange of India (MCX) — Buffett Pre-Purchase Checklist](Multi-Commodity-Exchange-of-India/Multi-Commodity-Exchange-of-India-checklist-20261220.md) | Multi-Commodity-Exchange-of-India | 研究 |
-| 2026-12-20 | [Marico — Buffett Pre-Purchase Checklist](Marico/Marico-checklist-20261220.md) | Marico | 研究 |
-| 2026-12-20 | [Life Insurance Corporation of India — Buffett Pre-Purchase Checklist](Life-Insurance-Corporation-of-India/Life-Insurance-Corporation-of-India-checklist-20261220.md) | Life-Insurance-Corporation-of-India | 研究 |
-| 2026-12-20 | [KFin Technologies — Buffett Pre-Purchase Checklist](Kfin-Technologies/Kfin-Technologies-checklist-20261220.md) | Kfin-Technologies | 研究 |
-| 2026-12-20 | [Karur Vysya Bank — Buffett Pre-Purchase Checklist](Karur-Vysya-Bank/Karur-Vysya-Bank-checklist-20261220.md) | Karur-Vysya-Bank | 研究 |
-| 2026-12-20 | [KPIT Technologies — Buffett Pre-Purchase Checklist](KPIT-Technologies/KPIT-Technologies-checklist-20261220.md) | KPIT-Technologies | 研究 |
-| 2026-12-20 | [International Gemological Institute (India) — Buffett Pre-Purchase Checklist](International-Gemological-Institute/International-Gemological-Institute-checklist-20261220.md) | International-Gemological-Institute | 研究 |
-| 2026-12-20 | [Indus Towers — Buffett Pre-Purchase Checklist](Indus-Towers/Indus-Towers-checklist-20261220.md) | Indus-Towers | 研究 |
-| 2026-12-20 | [ICICI Prudential Asset Management — Buffett Pre-Purchase Checklist](ICICI-Prudential-Asset-Management/ICICI-Prudential-Asset-Management-checklist-20261220.md) | ICICI-Prudential-Asset-Management | 组织管理 |
 
 ---
 
@@ -1793,6 +1793,13 @@
 </details>
 
 <details>
+<summary><b>Adani-Ports-and-Special-Economic-Zone</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Adani Ports and Special Economic Zone — Buffett Pre-Purchase Checklist](Adani-Ports-and-Special-Economic-Zone/Adani-Ports-and-Special-Economic-Zone-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Adani-Power</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Adani Power — Buffett Pre-Purchase Checklist](Adani-Power/Adani-Power-checklist-20261220.md) — 研究
@@ -1845,6 +1852,13 @@
 <summary><b>Bajaj-Finance</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Bajaj Finance — Buffett Pre-Purchase Checklist](Bajaj-Finance/Bajaj-Finance-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Bajaj-Finserv</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Bajaj Finserv — Buffett Pre-Purchase Checklist](Bajaj-Finserv/Bajaj-Finserv-checklist-20261220.md) — 研究
 
 </details>
 
@@ -1961,6 +1975,13 @@
 </details>
 
 <details>
+<summary><b>HCL-Technologies</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [HCL Technologies — Buffett Pre-Purchase Checklist](HCL-Technologies/HCL-Technologies-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>HDFC-Bank</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [HDFC Bank — Buffett Pre-Purchase Checklist](HDFC-Bank/HDFC-Bank-checklist-20261220.md) — 研究
@@ -2017,6 +2038,13 @@
 </details>
 
 <details>
+<summary><b>ITC</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [ITC — Buffett Pre-Purchase Checklist](ITC/ITC-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Indus-Towers</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Indus Towers — Buffett Pre-Purchase Checklist](Indus-Towers/Indus-Towers-checklist-20261220.md) — 研究
@@ -2041,6 +2069,13 @@
 <summary><b>International-Gemological-Institute</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [International Gemological Institute (India) — Buffett Pre-Purchase Checklist](International-Gemological-Institute/International-Gemological-Institute-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>JSW-Steel</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [JSW Steel — Buffett Pre-Purchase Checklist](JSW-Steel/JSW-Steel-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2087,9 +2122,23 @@
 </details>
 
 <details>
+<summary><b>Mahindra-and-Mahindra</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Mahindra & Mahindra — Buffett Pre-Purchase Checklist](Mahindra-and-Mahindra/Mahindra-and-Mahindra-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Marico</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Marico — Buffett Pre-Purchase Checklist](Marico/Marico-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Maruti-Suzuki-India</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Maruti Suzuki India — Buffett Pre-Purchase Checklist](Maruti-Suzuki-India/Maruti-Suzuki-India-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2104,6 +2153,13 @@
 <summary><b>Muthoot-Finance</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Muthoot Finance — Buffett Pre-Purchase Checklist](Muthoot-Finance/Muthoot-Finance-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>NTPC</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [NTPC — Buffett Pre-Purchase Checklist](NTPC/NTPC-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2286,6 +2342,13 @@
 <summary><b>Trent</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Trent — Buffett Pre-Purchase Checklist](Trent/Trent-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>UltraTech-Cement</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [UltraTech Cement — Buffett Pre-Purchase Checklist](UltraTech-Cement/UltraTech-Cement-checklist-20261220.md) — 研究
 
 </details>
 

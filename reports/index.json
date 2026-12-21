@@ -1,8 +1,107 @@
 {
-  "count": 2613,
-  "published": 2402,
+  "count": 2622,
+  "published": 2411,
   "drafts": 211,
   "reports": [
+    {
+      "title": "UltraTech Cement — Buffett Pre-Purchase Checklist",
+      "path": "reports/UltraTech-Cement/UltraTech-Cement-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "UltraTech-Cement",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "NTPC — Buffett Pre-Purchase Checklist",
+      "path": "reports/NTPC/NTPC-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "NTPC",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Maruti Suzuki India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Maruti-Suzuki-India/Maruti-Suzuki-India-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Maruti-Suzuki-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Mahindra & Mahindra — Buffett Pre-Purchase Checklist",
+      "path": "reports/Mahindra-and-Mahindra/Mahindra-and-Mahindra-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Mahindra-and-Mahindra",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "JSW Steel — Buffett Pre-Purchase Checklist",
+      "path": "reports/JSW-Steel/JSW-Steel-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "JSW-Steel",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "ITC — Buffett Pre-Purchase Checklist",
+      "path": "reports/ITC/ITC-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "ITC",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "HCL Technologies — Buffett Pre-Purchase Checklist",
+      "path": "reports/HCL-Technologies/HCL-Technologies-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "HCL-Technologies",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Bajaj Finserv — Buffett Pre-Purchase Checklist",
+      "path": "reports/Bajaj-Finserv/Bajaj-Finserv-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Bajaj-Finserv",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Adani Ports and Special Economic Zone — Buffett Pre-Purchase Checklist",
+      "path": "reports/Adani-Ports-and-Special-Economic-Zone/Adani-Ports-and-Special-Economic-Zone-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Adani-Ports-and-Special-Economic-Zone",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Tata Consultancy Services — Buffett Pre-Purchase Checklist",
       "path": "reports/Tata-Consultancy-Services/Tata-Consultancy-Services-checklist-20261220.md",
