@@ -4,6 +4,8 @@
 
 # AI Berkshire - AI 时代的价值投资研究框架
 
+AI Berkshire 是由 [@xbtlin](https://github.com/xbtlin) 个人发起并维护的开源项目。
+
 > "Price is what you pay, value is what you get." — Warren Buffett
 >
 > 用 AI 重新定义投资研究的深度与效率。

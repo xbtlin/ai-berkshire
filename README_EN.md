@@ -4,6 +4,8 @@ English | [中文](README.md) | [日本語](README_JA.md) | [Italiano](README_IT
 
 # AI Berkshire — Value Investing Research Framework for the AI Era
 
+AI Berkshire is a personal open-source project created and maintained by [@xbtlin](https://github.com/xbtlin).
+
 > "Price is what you pay, value is what you get." — Warren Buffett
 >
 > Redefining the depth and efficiency of investment research with AI.
