@@ -1,8 +1,107 @@
 {
-  "count": 2658,
-  "published": 2447,
+  "count": 2667,
+  "published": 2456,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Tata Elxsi — Buffett Pre-Purchase Checklist",
+      "path": "reports/Tata-Elxsi/Tata-Elxsi-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Tata-Elxsi",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Manappuram Finance — Buffett Pre-Purchase Checklist",
+      "path": "reports/Manappuram-Finance/Manappuram-Finance-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Manappuram-Finance",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "IIFL Finance — Buffett Pre-Purchase Checklist",
+      "path": "reports/IIFL-Finance/IIFL-Finance-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "IIFL-Finance",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Great Eastern Shipping — Buffett Pre-Purchase Checklist",
+      "path": "reports/Great-Eastern-Shipping/Great-Eastern-Shipping-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Great-Eastern-Shipping",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Firstsource Solutions — Buffett Pre-Purchase Checklist",
+      "path": "reports/Firstsource-Solutions/Firstsource-Solutions-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Firstsource-Solutions",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Cohance Lifesciences — Buffett Pre-Purchase Checklist",
+      "path": "reports/Cohance-Lifesciences/Cohance-Lifesciences-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Cohance-Lifesciences",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "City Union Bank — Buffett Pre-Purchase Checklist",
+      "path": "reports/City-Union-Bank/City-Union-Bank-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "City-Union-Bank",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Bandhan Bank — Buffett Pre-Purchase Checklist",
+      "path": "reports/Bandhan-Bank/Bandhan-Bank-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Bandhan-Bank",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Affle 3i — Buffett Pre-Purchase Checklist",
+      "path": "reports/Affle-3i/Affle-3i-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Affle-3i",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Tata Technologies — Buffett Pre-Purchase Checklist",
       "path": "reports/Tata-Technologies/Tata-Technologies-checklist-20261220.md",

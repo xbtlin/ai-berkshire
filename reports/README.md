@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2447 份报告** · **226 家公司** · **29 个专题** · 最近更新 2026-12-20
+**2456 份报告** · **235 家公司** · **29 个专题** · 最近更新 2026-12-20
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-20 | [Tata Elxsi — Buffett Pre-Purchase Checklist](Tata-Elxsi/Tata-Elxsi-checklist-20261220.md) | Tata-Elxsi | 研究 |
+| 2026-12-20 | [Manappuram Finance — Buffett Pre-Purchase Checklist](Manappuram-Finance/Manappuram-Finance-checklist-20261220.md) | Manappuram-Finance | 研究 |
+| 2026-12-20 | [IIFL Finance — Buffett Pre-Purchase Checklist](IIFL-Finance/IIFL-Finance-checklist-20261220.md) | IIFL-Finance | 研究 |
+| 2026-12-20 | [Great Eastern Shipping — Buffett Pre-Purchase Checklist](Great-Eastern-Shipping/Great-Eastern-Shipping-checklist-20261220.md) | Great-Eastern-Shipping | 研究 |
+| 2026-12-20 | [Firstsource Solutions — Buffett Pre-Purchase Checklist](Firstsource-Solutions/Firstsource-Solutions-checklist-20261220.md) | Firstsource-Solutions | 研究 |
+| 2026-12-20 | [Cohance Lifesciences — Buffett Pre-Purchase Checklist](Cohance-Lifesciences/Cohance-Lifesciences-checklist-20261220.md) | Cohance-Lifesciences | 研究 |
+| 2026-12-20 | [City Union Bank — Buffett Pre-Purchase Checklist](City-Union-Bank/City-Union-Bank-checklist-20261220.md) | City-Union-Bank | 研究 |
+| 2026-12-20 | [Bandhan Bank — Buffett Pre-Purchase Checklist](Bandhan-Bank/Bandhan-Bank-checklist-20261220.md) | Bandhan-Bank | 研究 |
+| 2026-12-20 | [Affle 3i — Buffett Pre-Purchase Checklist](Affle-3i/Affle-3i-checklist-20261220.md) | Affle-3i | 研究 |
 | 2026-12-20 | [Tata Technologies — Buffett Pre-Purchase Checklist](Tata-Technologies/Tata-Technologies-checklist-20261220.md) | Tata-Technologies | 研究 |
 | 2026-12-20 | [Nuvama Wealth Management — Buffett Pre-Purchase Checklist](Nuvama-Wealth-Management/Nuvama-Wealth-Management-checklist-20261220.md) | Nuvama-Wealth-Management | 组织管理 |
 | 2026-12-20 | [Neuland Laboratories — Buffett Pre-Purchase Checklist](Neuland-Laboratories/Neuland-Laboratories-checklist-20261220.md) | Neuland-Laboratories | 研究 |
@@ -45,15 +54,6 @@
 | 2026-12-20 | [Power Grid Corporation of India — Buffett Pre-Purchase Checklist](Power-Grid-Corporation-of-India/Power-Grid-Corporation-of-India-checklist-20261220.md) | Power-Grid-Corporation-of-India | 研究 |
 | 2026-12-20 | [Oil and Natural Gas Corporation (ONGC) — Buffett Pre-Purchase Checklist](Oil-and-Natural-Gas-Corporation/Oil-and-Natural-Gas-Corporation-checklist-20261220.md) | Oil-and-Natural-Gas-Corporation | 研究 |
 | 2026-12-20 | [Hindalco Industries — Buffett Pre-Purchase Checklist](Hindalco-Industries/Hindalco-Industries-checklist-20261220.md) | Hindalco-Industries | 研究 |
-| 2026-12-20 | [Eicher Motors — Buffett Pre-Purchase Checklist](Eicher-Motors/Eicher-Motors-checklist-20261220.md) | Eicher-Motors | 研究 |
-| 2026-12-20 | [Coal India — Buffett Pre-Purchase Checklist](Coal-India/Coal-India-checklist-20261220.md) | Coal-India | 研究 |
-| 2026-12-20 | [Bajaj Auto — Buffett Pre-Purchase Checklist](Bajaj-Auto/Bajaj-Auto-checklist-20261220.md) | Bajaj-Auto | 研究 |
-| 2026-12-20 | [Asian Paints — Buffett Pre-Purchase Checklist](Asian-Paints/Asian-Paints-checklist-20261220.md) | Asian-Paints | 研究 |
-| 2026-12-20 | [Apollo Hospitals Enterprise — Buffett Pre-Purchase Checklist](Apollo-Hospitals-Enterprise/Apollo-Hospitals-Enterprise-checklist-20261220.md) | Apollo-Hospitals-Enterprise | 研究 |
-| 2026-12-20 | [UltraTech Cement — Buffett Pre-Purchase Checklist](UltraTech-Cement/UltraTech-Cement-checklist-20261220.md) | UltraTech-Cement | 研究 |
-| 2026-12-20 | [NTPC — Buffett Pre-Purchase Checklist](NTPC/NTPC-checklist-20261220.md) | NTPC | 研究 |
-| 2026-12-20 | [Maruti Suzuki India — Buffett Pre-Purchase Checklist](Maruti-Suzuki-India/Maruti-Suzuki-India-checklist-20261220.md) | Maruti-Suzuki-India | 研究 |
-| 2026-12-20 | [Mahindra & Mahindra — Buffett Pre-Purchase Checklist](Mahindra-and-Mahindra/Mahindra-and-Mahindra-checklist-20261220.md) | Mahindra-and-Mahindra | 研究 |
 
 ---
 
@@ -1828,6 +1828,13 @@
 </details>
 
 <details>
+<summary><b>Affle-3i</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Affle 3i — Buffett Pre-Purchase Checklist](Affle-3i/Affle-3i-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Ajanta-Pharmaceuticals</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Ajanta Pharma — Buffett Pre-Purchase Checklist](Ajanta-Pharmaceuticals/Ajanta-Pharmaceuticals-checklist-20261220.md) — 研究
@@ -1926,6 +1933,13 @@
 </details>
 
 <details>
+<summary><b>Bandhan-Bank</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Bandhan Bank — Buffett Pre-Purchase Checklist](Bandhan-Bank/Bandhan-Bank-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Bank-of-Maharashtra</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Bank of Maharashtra — Buffett Pre-Purchase Checklist](Bank-of-Maharashtra/Bank-of-Maharashtra-checklist-20261220.md) — 研究
@@ -2010,9 +2024,23 @@
 </details>
 
 <details>
+<summary><b>City-Union-Bank</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [City Union Bank — Buffett Pre-Purchase Checklist](City-Union-Bank/City-Union-Bank-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Coal-India</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Coal India — Buffett Pre-Purchase Checklist](Coal-India/Coal-India-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Cohance-Lifesciences</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Cohance Lifesciences — Buffett Pre-Purchase Checklist](Cohance-Lifesciences/Cohance-Lifesciences-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2048,6 +2076,13 @@
 <summary><b>Elekta</b> · 1 份 · 最近 2026-08-17</summary>
 
 - `2026-08-17` [Elekta AB (STO: EKTA B) 投资研究报告](Elekta/Elekta-investment-research-20260817.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Firstsource-Solutions</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Firstsource Solutions — Buffett Pre-Purchase Checklist](Firstsource-Solutions/Firstsource-Solutions-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2090,6 +2125,13 @@
 <summary><b>Glaxosmithkline-Pharmaceuticals</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [GlaxoSmithKline Pharmaceuticals — Buffett Pre-Purchase Checklist](Glaxosmithkline-Pharmaceuticals/Glaxosmithkline-Pharmaceuticals-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Great-Eastern-Shipping</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Great Eastern Shipping — Buffett Pre-Purchase Checklist](Great-Eastern-Shipping/Great-Eastern-Shipping-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2181,6 +2223,13 @@
 <summary><b>IDBI-Bank</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [IDBI Bank — Buffett Pre-Purchase Checklist](IDBI-Bank/IDBI-Bank-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>IIFL-Finance</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [IIFL Finance — Buffett Pre-Purchase Checklist](IIFL-Finance/IIFL-Finance-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2279,6 +2328,13 @@
 <summary><b>Mahindra-and-Mahindra</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Mahindra & Mahindra — Buffett Pre-Purchase Checklist](Mahindra-and-Mahindra/Mahindra-and-Mahindra-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Manappuram-Finance</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Manappuram Finance — Buffett Pre-Purchase Checklist](Manappuram-Finance/Manappuram-Finance-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2538,6 +2594,13 @@
 <summary><b>Tata-Consumer-Products</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Tata Consumer Products — Buffett Pre-Purchase Checklist](Tata-Consumer-Products/Tata-Consumer-Products-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Tata-Elxsi</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Tata Elxsi — Buffett Pre-Purchase Checklist](Tata-Elxsi/Tata-Elxsi-checklist-20261220.md) — 研究
 
 </details>
 

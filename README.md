@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2447 份报告（含底稿）· 226 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-20。
+> 📊 全部 2456 份报告（含底稿）· 235 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-20。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -703,18 +703,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2447 份报告 · 226 家公司 · 29 个专题 · 更新至 2026-12-20
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2456 份报告 · 235 家公司 · 29 个专题 · 更新至 2026-12-20
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-12-20 | [Tata Technologies — Buffett Pre-Purchase Checklist](reports/Tata-Technologies/Tata-Technologies-checklist-20261220.md) | Tata-Technologies |
-| 2026-12-20 | [Nuvama Wealth Management — Buffett Pre-Purchase Checklist](reports/Nuvama-Wealth-Management/Nuvama-Wealth-Management-checklist-20261220.md) | Nuvama-Wealth-Management |
-| 2026-12-20 | [Neuland Laboratories — Buffett Pre-Purchase Checklist](reports/Neuland-Laboratories/Neuland-Laboratories-checklist-20261220.md) | Neuland-Laboratories |
-| 2026-12-20 | [Inventurus Knowledge Solutions (IKS Health) — Buffett Pre-Purchase Checklist](reports/Inventurus-Knowledge-Solutions/Inventurus-Knowledge-Solutions-checklist-20261220.md) | Inventurus-Knowledge-Solutions |
-| 2026-12-20 | [Dr. Lal PathLabs — Buffett Pre-Purchase Checklist](reports/Dr-Lal-Path-Labs/Dr-Lal-Path-Labs-checklist-20261220.md) | Dr-Lal-Path-Labs |
-| 2026-12-20 | [Cholamandalam Financial Holdings — Buffett Pre-Purchase Checklist](reports/Cholamandalam-Financial-Holdings/Cholamandalam-Financial-Holdings-checklist-20261220.md) | Cholamandalam-Financial-Holdings |
+| 2026-12-20 | [Tata Elxsi — Buffett Pre-Purchase Checklist](reports/Tata-Elxsi/Tata-Elxsi-checklist-20261220.md) | Tata-Elxsi |
+| 2026-12-20 | [Manappuram Finance — Buffett Pre-Purchase Checklist](reports/Manappuram-Finance/Manappuram-Finance-checklist-20261220.md) | Manappuram-Finance |
+| 2026-12-20 | [IIFL Finance — Buffett Pre-Purchase Checklist](reports/IIFL-Finance/IIFL-Finance-checklist-20261220.md) | IIFL-Finance |
+| 2026-12-20 | [Great Eastern Shipping — Buffett Pre-Purchase Checklist](reports/Great-Eastern-Shipping/Great-Eastern-Shipping-checklist-20261220.md) | Great-Eastern-Shipping |
+| 2026-12-20 | [Firstsource Solutions — Buffett Pre-Purchase Checklist](reports/Firstsource-Solutions/Firstsource-Solutions-checklist-20261220.md) | Firstsource-Solutions |
+| 2026-12-20 | [Cohance Lifesciences — Buffett Pre-Purchase Checklist](reports/Cohance-Lifesciences/Cohance-Lifesciences-checklist-20261220.md) | Cohance-Lifesciences |
 
 <!-- REPORTS-INDEX:END -->
 
