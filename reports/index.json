@@ -1,8 +1,107 @@
 {
-  "count": 2753,
-  "published": 2542,
+  "count": 2762,
+  "published": 2551,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Tube Investments of India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Tube-Investments-of-India/Tube-Investments-of-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Tube-Investments-of-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Narayana Hrudayalaya (Narayana Health) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Narayana-Hrudayalaya/Narayana-Hrudayalaya-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Narayana-Hrudayalaya",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "K.P.R. Mill — Buffett Pre-Purchase Checklist",
+      "path": "reports/K-P-R-Mill/K-P-R-Mill-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "K-P-R-Mill",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "HDB Financial Services — Buffett Pre-Purchase Checklist",
+      "path": "reports/HDB-Financial-Services/HDB-Financial-Services-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "HDB-Financial-Services",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Global Health (Medanta) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Global-Health/Global-Health-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Global-Health",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Endurance Technologies — Buffett Pre-Purchase Checklist",
+      "path": "reports/Endurance-Technologies/Endurance-Technologies-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Endurance-Technologies",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Emcure Pharmaceuticals Ltd. — Buffett Pre-Purchase Checklist",
+      "path": "reports/Emcure-Pharmaceuticals/Emcure-Pharmaceuticals-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Emcure-Pharmaceuticals",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Bharat Dynamics (BDL) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Bharat-Dynamics/Bharat-Dynamics-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Bharat-Dynamics",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Authum Investment & Infrastructure — Buffett Pre-Purchase Checklist",
+      "path": "reports/Authum-Investment-and-Infrastructure/Authum-Investment-and-Infrastructure-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Authum-Investment-and-Infrastructure",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Sundaram Finance Ltd. — Buffett Pre-Purchase Checklist",
       "path": "reports/Sundaram-Finance/Sundaram-Finance-checklist-20261221.md",
