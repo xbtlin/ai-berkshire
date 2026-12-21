@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2587 份报告** · **366 家公司** · **29 个专题** · 最近更新 2026-12-21
+**2596 份报告** · **375 家公司** · **29 个专题** · 最近更新 2026-12-21
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-21 | [Nava Ltd. — Buffett Pre-Purchase Checklist](Nava/Nava-checklist-20261221.md) | Nava | 研究 |
+| 2026-12-21 | [LT Foods — Buffett Pre-Purchase Checklist](LT-Foods/LT-Foods-checklist-20261221.md) | LT-Foods | 研究 |
+| 2026-12-21 | [Jindal Saw — Buffett Pre-Purchase Checklist](Jindal-Saw/Jindal-Saw-checklist-20261221.md) | Jindal-Saw | 研究 |
+| 2026-12-21 | [Jammu & Kashmir Bank — Buffett Pre-Purchase Checklist](Jammu-and-Kashmir-Bank/Jammu-and-Kashmir-Bank-checklist-20261221.md) | Jammu-and-Kashmir-Bank | 研究 |
+| 2026-12-21 | [Fractal Analytics — Buffett Pre-Purchase Checklist](Fractal-Analytics/Fractal-Analytics-checklist-20261221.md) | Fractal-Analytics | 研究 |
+| 2026-12-21 | [Cyient — Buffett Pre-Purchase Checklist](Cyient/Cyient-checklist-20261221.md) | Cyient | 研究 |
+| 2026-12-21 | [Caplin Point Laboratories — Buffett Pre-Purchase Checklist](Caplin-Point-Laboratories/Caplin-Point-Laboratories-checklist-20261221.md) | Caplin-Point-Laboratories | 研究 |
+| 2026-12-21 | [CIE Automotive India — Buffett Pre-Purchase Checklist](CIE-Automotive-India/CIE-Automotive-India-checklist-20261221.md) | CIE-Automotive-India | 研究 |
+| 2026-12-21 | [Atul Ltd — Buffett Pre-Purchase Checklist](Atul/Atul-checklist-20261221.md) | Atul | 研究 |
 | 2026-12-21 | [Vijaya Diagnostic Centre — Buffett Pre-Purchase Checklist](Vijaya-Diagnostic-Centre/Vijaya-Diagnostic-Centre-checklist-20261221.md) | Vijaya-Diagnostic-Centre | 研究 |
 | 2026-12-21 | [TBO Tek — Buffett Pre-Purchase Checklist](TBO-Tek/TBO-Tek-checklist-20261221.md) | TBO-Tek | 研究 |
 | 2026-12-21 | [Sumitomo Chemical India — Buffett Pre-Purchase Checklist](Sumitomo-Chemical-India/Sumitomo-Chemical-India-checklist-20261221.md) | Sumitomo-Chemical-India | 研究 |
@@ -45,15 +54,6 @@
 | 2026-12-21 | [Supreme Industries — Buffett Pre-Purchase Checklist](Supreme-Industries/Supreme-Industries-checklist-20261221.md) | Supreme-Industries | 研究 |
 | 2026-12-21 | [Mahindra & Mahindra Financial Services Ltd. — Buffett Pre-Purchase Checklist](Mahindra-and-Mahindra-Financial-Services/Mahindra-and-Mahindra-Financial-Services-checklist-20261221.md) | Mahindra-and-Mahindra-Financial-Services | 研究 |
 | 2026-12-21 | [J.K. Cement — Buffett Pre-Purchase Checklist](J-K-Cement/J-K-Cement-checklist-20261221.md) | J-K-Cement | 研究 |
-| 2026-12-21 | [Indian Renewable Energy Development Agency (IREDA) — Buffett Pre-Purchase Checklist](Indian-Renewable-Energy-Development-Agency/Indian-Renewable-Energy-Development-Agency-checklist-20261221.md) | Indian-Renewable-Energy-Development-Agency | 研究 |
-| 2026-12-21 | [Indian Railway Catering And Tourism Corporation (IRCTC) — Buffett Pre-Purchase Checklist](Indian-Railway-Catering-And-Tourism-Corporation/Indian-Railway-Catering-And-Tourism-Corporation-checklist-20261221.md) | Indian-Railway-Catering-And-Tourism-Corporation | 研究 |
-| 2026-12-21 | [Hindustan Copper (HCL) — Buffett Pre-Purchase Checklist](Hindustan-Copper/Hindustan-Copper-checklist-20261221.md) | Hindustan-Copper | 研究 |
-| 2026-12-21 | [Astral Ltd — Buffett Pre-Purchase Checklist](Astral/Astral-checklist-20261221.md) | Astral | 研究 |
-| 2026-12-21 | [Aegis Vopak Terminals — Buffett Pre-Purchase Checklist](Aegis-Vopak-Terminals/Aegis-Vopak-Terminals-checklist-20261221.md) | Aegis-Vopak-Terminals | 研究 |
-| 2026-12-21 | [Tube Investments of India — Buffett Pre-Purchase Checklist](Tube-Investments-of-India/Tube-Investments-of-India-checklist-20261221.md) | Tube-Investments-of-India | 研究 |
-| 2026-12-21 | [Narayana Hrudayalaya (Narayana Health) — Buffett Pre-Purchase Checklist](Narayana-Hrudayalaya/Narayana-Hrudayalaya-checklist-20261221.md) | Narayana-Hrudayalaya | 研究 |
-| 2026-12-21 | [K.P.R. Mill — Buffett Pre-Purchase Checklist](K-P-R-Mill/K-P-R-Mill-checklist-20261221.md) | K-P-R-Mill | 研究 |
-| 2026-12-21 | [HDB Financial Services — Buffett Pre-Purchase Checklist](HDB-Financial-Services/HDB-Financial-Services-checklist-20261221.md) | HDB-Financial-Services | 研究 |
 
 ---
 
@@ -1968,6 +1968,13 @@
 </details>
 
 <details>
+<summary><b>Atul</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Atul Ltd — Buffett Pre-Purchase Checklist](Atul/Atul-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Aurobindo-Pharma</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Aurobindo Pharma — Buffett Pre-Purchase Checklist](Aurobindo-Pharma/Aurobindo-Pharma-checklist-20261221.md) — 研究
@@ -2164,6 +2171,13 @@
 </details>
 
 <details>
+<summary><b>CIE-Automotive-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [CIE Automotive India — Buffett Pre-Purchase Checklist](CIE-Automotive-India/CIE-Automotive-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>CMOC</b> · 1 份 · 最近 2026-06-23</summary>
 
 - `2026-06-23` [洛阳钼业（CMOC）投资研究报告](CMOC/CMOC-research-20260623.md) — 研究
@@ -2188,6 +2202,13 @@
 <summary><b>Canara-Bank</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Canara Bank — Buffett Pre-Purchase Checklist](Canara-Bank/Canara-Bank-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Caplin-Point-Laboratories</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Caplin Point Laboratories — Buffett Pre-Purchase Checklist](Caplin-Point-Laboratories/Caplin-Point-Laboratories-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2325,6 +2346,13 @@
 </details>
 
 <details>
+<summary><b>Cyient</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Cyient — Buffett Pre-Purchase Checklist](Cyient/Cyient-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>DLF</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [DLF Ltd — Buffett Pre-Purchase Checklist](DLF/DLF-checklist-20261221.md) — 研究
@@ -2454,6 +2482,13 @@
 <summary><b>Fortis-Healthcare</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Fortis Healthcare — Buffett Pre-Purchase Checklist](Fortis-Healthcare/Fortis-Healthcare-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Fractal-Analytics</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Fractal Analytics — Buffett Pre-Purchase Checklist](Fractal-Analytics/Fractal-Analytics-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2857,6 +2892,20 @@
 </details>
 
 <details>
+<summary><b>Jammu-and-Kashmir-Bank</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Jammu & Kashmir Bank — Buffett Pre-Purchase Checklist](Jammu-and-Kashmir-Bank/Jammu-and-Kashmir-Bank-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Jindal-Saw</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Jindal Saw — Buffett Pre-Purchase Checklist](Jindal-Saw/Jindal-Saw-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Jindal-Stainless</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Jindal Stainless — Buffett Pre-Purchase Checklist](Jindal-Stainless/Jindal-Stainless-checklist-20261221.md) — 研究
@@ -2937,6 +2986,13 @@
 <summary><b>LIC-Housing-Finance</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [LIC Housing Finance — Buffett Pre-Purchase Checklist](LIC-Housing-Finance/LIC-Housing-Finance-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>LT-Foods</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [LT Foods — Buffett Pre-Purchase Checklist](LT-Foods/LT-Foods-checklist-20261221.md) — 研究
 
 </details>
 
@@ -3105,6 +3161,13 @@
 <summary><b>National-Aluminium</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [National Aluminium (NALCO) — Buffett Pre-Purchase Checklist](National-Aluminium/National-Aluminium-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Nava</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Nava Ltd. — Buffett Pre-Purchase Checklist](Nava/Nava-checklist-20261221.md) — 研究
 
 </details>
 

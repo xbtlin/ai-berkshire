@@ -1,8 +1,107 @@
 {
-  "count": 2798,
-  "published": 2587,
+  "count": 2807,
+  "published": 2596,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Nava Ltd. — Buffett Pre-Purchase Checklist",
+      "path": "reports/Nava/Nava-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Nava",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "LT Foods — Buffett Pre-Purchase Checklist",
+      "path": "reports/LT-Foods/LT-Foods-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "LT-Foods",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Jindal Saw — Buffett Pre-Purchase Checklist",
+      "path": "reports/Jindal-Saw/Jindal-Saw-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Jindal-Saw",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Jammu & Kashmir Bank — Buffett Pre-Purchase Checklist",
+      "path": "reports/Jammu-and-Kashmir-Bank/Jammu-and-Kashmir-Bank-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Jammu-and-Kashmir-Bank",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Fractal Analytics — Buffett Pre-Purchase Checklist",
+      "path": "reports/Fractal-Analytics/Fractal-Analytics-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Fractal-Analytics",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Cyient — Buffett Pre-Purchase Checklist",
+      "path": "reports/Cyient/Cyient-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Cyient",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Caplin Point Laboratories — Buffett Pre-Purchase Checklist",
+      "path": "reports/Caplin-Point-Laboratories/Caplin-Point-Laboratories-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Caplin-Point-Laboratories",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "CIE Automotive India — Buffett Pre-Purchase Checklist",
+      "path": "reports/CIE-Automotive-India/CIE-Automotive-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "CIE-Automotive-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Atul Ltd — Buffett Pre-Purchase Checklist",
+      "path": "reports/Atul/Atul-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Atul",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Vijaya Diagnostic Centre — Buffett Pre-Purchase Checklist",
       "path": "reports/Vijaya-Diagnostic-Centre/Vijaya-Diagnostic-Centre-checklist-20261221.md",

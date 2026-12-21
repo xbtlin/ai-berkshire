@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2587 份报告（含底稿）· 366 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
+> 📊 全部 2596 份报告（含底稿）· 375 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -703,18 +703,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2587 份报告 · 366 家公司 · 29 个专题 · 更新至 2026-12-21
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2596 份报告 · 375 家公司 · 29 个专题 · 更新至 2026-12-21
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-12-21 | [Vijaya Diagnostic Centre — Buffett Pre-Purchase Checklist](reports/Vijaya-Diagnostic-Centre/Vijaya-Diagnostic-Centre-checklist-20261221.md) | Vijaya-Diagnostic-Centre |
-| 2026-12-21 | [TBO Tek — Buffett Pre-Purchase Checklist](reports/TBO-Tek/TBO-Tek-checklist-20261221.md) | TBO-Tek |
-| 2026-12-21 | [Sumitomo Chemical India — Buffett Pre-Purchase Checklist](reports/Sumitomo-Chemical-India/Sumitomo-Chemical-India-checklist-20261221.md) | Sumitomo-Chemical-India |
-| 2026-12-21 | [Sarda Energy & Minerals — Buffett Pre-Purchase Checklist](reports/Sarda-Energy-and-Minerals/Sarda-Energy-and-Minerals-checklist-20261221.md) | Sarda-Energy-and-Minerals |
-| 2026-12-21 | [Privi Speciality Chemicals — Buffett Pre-Purchase Checklist](reports/Privi-Speciality-Chemicals/Privi-Speciality-Chemicals-checklist-20261221.md) | Privi-Speciality-Chemicals |
-| 2026-12-21 | [Kajaria Ceramics — Buffett Pre-Purchase Checklist](reports/Kajaria-Ceramics/Kajaria-Ceramics-checklist-20261221.md) | Kajaria-Ceramics |
+| 2026-12-21 | [Nava Ltd. — Buffett Pre-Purchase Checklist](reports/Nava/Nava-checklist-20261221.md) | Nava |
+| 2026-12-21 | [LT Foods — Buffett Pre-Purchase Checklist](reports/LT-Foods/LT-Foods-checklist-20261221.md) | LT-Foods |
+| 2026-12-21 | [Jindal Saw — Buffett Pre-Purchase Checklist](reports/Jindal-Saw/Jindal-Saw-checklist-20261221.md) | Jindal-Saw |
+| 2026-12-21 | [Jammu & Kashmir Bank — Buffett Pre-Purchase Checklist](reports/Jammu-and-Kashmir-Bank/Jammu-and-Kashmir-Bank-checklist-20261221.md) | Jammu-and-Kashmir-Bank |
+| 2026-12-21 | [Fractal Analytics — Buffett Pre-Purchase Checklist](reports/Fractal-Analytics/Fractal-Analytics-checklist-20261221.md) | Fractal-Analytics |
+| 2026-12-21 | [Cyient — Buffett Pre-Purchase Checklist](reports/Cyient/Cyient-checklist-20261221.md) | Cyient |
 
 <!-- REPORTS-INDEX:END -->
 
