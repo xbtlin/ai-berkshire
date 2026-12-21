@@ -1,8 +1,107 @@
 {
-  "count": 2649,
-  "published": 2438,
+  "count": 2658,
+  "published": 2447,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Tata Technologies — Buffett Pre-Purchase Checklist",
+      "path": "reports/Tata-Technologies/Tata-Technologies-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Tata-Technologies",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Nuvama Wealth Management — Buffett Pre-Purchase Checklist",
+      "path": "reports/Nuvama-Wealth-Management/Nuvama-Wealth-Management-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Nuvama-Wealth-Management",
+      "series": "",
+      "type": "组织管理",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Neuland Laboratories — Buffett Pre-Purchase Checklist",
+      "path": "reports/Neuland-Laboratories/Neuland-Laboratories-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Neuland-Laboratories",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Inventurus Knowledge Solutions (IKS Health) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Inventurus-Knowledge-Solutions/Inventurus-Knowledge-Solutions-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Inventurus-Knowledge-Solutions",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Dr. Lal PathLabs — Buffett Pre-Purchase Checklist",
+      "path": "reports/Dr-Lal-Path-Labs/Dr-Lal-Path-Labs-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Dr-Lal-Path-Labs",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Cholamandalam Financial Holdings — Buffett Pre-Purchase Checklist",
+      "path": "reports/Cholamandalam-Financial-Holdings/Cholamandalam-Financial-Holdings-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Cholamandalam-Financial-Holdings",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Capri Global Capital — Buffett Pre-Purchase Checklist",
+      "path": "reports/Capri-Global-Capital/Capri-Global-Capital-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Capri-Global-Capital",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Apollo Tyres — Buffett Pre-Purchase Checklist",
+      "path": "reports/Apollo-Tyres/Apollo-Tyres-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Apollo-Tyres",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Aditya Birla Sun Life AMC — Buffett Pre-Purchase Checklist",
+      "path": "reports/Aditya-Birla-Sun-Life-AMC/Aditya-Birla-Sun-Life-AMC-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Aditya-Birla-Sun-Life-AMC",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Welspun Corp — Buffett Pre-Purchase Checklist",
       "path": "reports/Welspun-Corp/Welspun-Corp-checklist-20261220.md",

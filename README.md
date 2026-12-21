@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2438 份报告（含底稿）· 217 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-20。
+> 📊 全部 2447 份报告（含底稿）· 226 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-20。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -703,18 +703,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2438 份报告 · 217 家公司 · 29 个专题 · 更新至 2026-12-20
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2447 份报告 · 226 家公司 · 29 个专题 · 更新至 2026-12-20
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-12-20 | [Welspun Corp — Buffett Pre-Purchase Checklist](reports/Welspun-Corp/Welspun-Corp-checklist-20261220.md) | Welspun-Corp |
-| 2026-12-20 | [Sai Life Sciences — Buffett Pre-Purchase Checklist](reports/Sai-Life-Sciences/Sai-Life-Sciences-checklist-20261220.md) | Sai-Life-Sciences |
-| 2026-12-20 | [Poonawalla Fincorp — Buffett Pre-Purchase Checklist](reports/Poonawalla-Fincorp/Poonawalla-Fincorp-checklist-20261220.md) | Poonawalla-Fincorp |
-| 2026-12-20 | [Gland Pharma — Buffett Pre-Purchase Checklist](reports/Gland-Pharma/Gland-Pharma-checklist-20261220.md) | Gland-Pharma |
-| 2026-12-20 | [Force Motors — Buffett Pre-Purchase Checklist](reports/Force-Motors/Force-Motors-checklist-20261220.md) | Force-Motors |
-| 2026-12-20 | [Angel One (ANGELONE) — Buffett Pre-Purchase Checklist](reports/Angel-One/Angel-One-checklist-20261220.md) | Angel-One |
+| 2026-12-20 | [Tata Technologies — Buffett Pre-Purchase Checklist](reports/Tata-Technologies/Tata-Technologies-checklist-20261220.md) | Tata-Technologies |
+| 2026-12-20 | [Nuvama Wealth Management — Buffett Pre-Purchase Checklist](reports/Nuvama-Wealth-Management/Nuvama-Wealth-Management-checklist-20261220.md) | Nuvama-Wealth-Management |
+| 2026-12-20 | [Neuland Laboratories — Buffett Pre-Purchase Checklist](reports/Neuland-Laboratories/Neuland-Laboratories-checklist-20261220.md) | Neuland-Laboratories |
+| 2026-12-20 | [Inventurus Knowledge Solutions (IKS Health) — Buffett Pre-Purchase Checklist](reports/Inventurus-Knowledge-Solutions/Inventurus-Knowledge-Solutions-checklist-20261220.md) | Inventurus-Knowledge-Solutions |
+| 2026-12-20 | [Dr. Lal PathLabs — Buffett Pre-Purchase Checklist](reports/Dr-Lal-Path-Labs/Dr-Lal-Path-Labs-checklist-20261220.md) | Dr-Lal-Path-Labs |
+| 2026-12-20 | [Cholamandalam Financial Holdings — Buffett Pre-Purchase Checklist](reports/Cholamandalam-Financial-Holdings/Cholamandalam-Financial-Holdings-checklist-20261220.md) | Cholamandalam-Financial-Holdings |
 
 <!-- REPORTS-INDEX:END -->
 

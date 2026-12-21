@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2438 份报告** · **217 家公司** · **29 个专题** · 最近更新 2026-12-20
+**2447 份报告** · **226 家公司** · **29 个专题** · 最近更新 2026-12-20
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-20 | [Tata Technologies — Buffett Pre-Purchase Checklist](Tata-Technologies/Tata-Technologies-checklist-20261220.md) | Tata-Technologies | 研究 |
+| 2026-12-20 | [Nuvama Wealth Management — Buffett Pre-Purchase Checklist](Nuvama-Wealth-Management/Nuvama-Wealth-Management-checklist-20261220.md) | Nuvama-Wealth-Management | 组织管理 |
+| 2026-12-20 | [Neuland Laboratories — Buffett Pre-Purchase Checklist](Neuland-Laboratories/Neuland-Laboratories-checklist-20261220.md) | Neuland-Laboratories | 研究 |
+| 2026-12-20 | [Inventurus Knowledge Solutions (IKS Health) — Buffett Pre-Purchase Checklist](Inventurus-Knowledge-Solutions/Inventurus-Knowledge-Solutions-checklist-20261220.md) | Inventurus-Knowledge-Solutions | 研究 |
+| 2026-12-20 | [Dr. Lal PathLabs — Buffett Pre-Purchase Checklist](Dr-Lal-Path-Labs/Dr-Lal-Path-Labs-checklist-20261220.md) | Dr-Lal-Path-Labs | 研究 |
+| 2026-12-20 | [Cholamandalam Financial Holdings — Buffett Pre-Purchase Checklist](Cholamandalam-Financial-Holdings/Cholamandalam-Financial-Holdings-checklist-20261220.md) | Cholamandalam-Financial-Holdings | 研究 |
+| 2026-12-20 | [Capri Global Capital — Buffett Pre-Purchase Checklist](Capri-Global-Capital/Capri-Global-Capital-checklist-20261220.md) | Capri-Global-Capital | 研究 |
+| 2026-12-20 | [Apollo Tyres — Buffett Pre-Purchase Checklist](Apollo-Tyres/Apollo-Tyres-checklist-20261220.md) | Apollo-Tyres | 研究 |
+| 2026-12-20 | [Aditya Birla Sun Life AMC — Buffett Pre-Purchase Checklist](Aditya-Birla-Sun-Life-AMC/Aditya-Birla-Sun-Life-AMC-checklist-20261220.md) | Aditya-Birla-Sun-Life-AMC | 研究 |
 | 2026-12-20 | [Welspun Corp — Buffett Pre-Purchase Checklist](Welspun-Corp/Welspun-Corp-checklist-20261220.md) | Welspun-Corp | 研究 |
 | 2026-12-20 | [Sai Life Sciences — Buffett Pre-Purchase Checklist](Sai-Life-Sciences/Sai-Life-Sciences-checklist-20261220.md) | Sai-Life-Sciences | 研究 |
 | 2026-12-20 | [Poonawalla Fincorp — Buffett Pre-Purchase Checklist](Poonawalla-Fincorp/Poonawalla-Fincorp-checklist-20261220.md) | Poonawalla-Fincorp | 研究 |
@@ -45,15 +54,6 @@
 | 2026-12-20 | [NTPC — Buffett Pre-Purchase Checklist](NTPC/NTPC-checklist-20261220.md) | NTPC | 研究 |
 | 2026-12-20 | [Maruti Suzuki India — Buffett Pre-Purchase Checklist](Maruti-Suzuki-India/Maruti-Suzuki-India-checklist-20261220.md) | Maruti-Suzuki-India | 研究 |
 | 2026-12-20 | [Mahindra & Mahindra — Buffett Pre-Purchase Checklist](Mahindra-and-Mahindra/Mahindra-and-Mahindra-checklist-20261220.md) | Mahindra-and-Mahindra | 研究 |
-| 2026-12-20 | [JSW Steel — Buffett Pre-Purchase Checklist](JSW-Steel/JSW-Steel-checklist-20261220.md) | JSW-Steel | 研究 |
-| 2026-12-20 | [ITC — Buffett Pre-Purchase Checklist](ITC/ITC-checklist-20261220.md) | ITC | 研究 |
-| 2026-12-20 | [HCL Technologies — Buffett Pre-Purchase Checklist](HCL-Technologies/HCL-Technologies-checklist-20261220.md) | HCL-Technologies | 研究 |
-| 2026-12-20 | [Bajaj Finserv — Buffett Pre-Purchase Checklist](Bajaj-Finserv/Bajaj-Finserv-checklist-20261220.md) | Bajaj-Finserv | 研究 |
-| 2026-12-20 | [Adani Ports and Special Economic Zone — Buffett Pre-Purchase Checklist](Adani-Ports-and-Special-Economic-Zone/Adani-Ports-and-Special-Economic-Zone-checklist-20261220.md) | Adani-Ports-and-Special-Economic-Zone | 研究 |
-| 2026-12-20 | [Tata Consultancy Services — Buffett Pre-Purchase Checklist](Tata-Consultancy-Services/Tata-Consultancy-Services-checklist-20261220.md) | Tata-Consultancy-Services | 研究 |
-| 2026-12-20 | [Sun Pharmaceutical Industries — Buffett Pre-Purchase Checklist](Sun-Pharmaceutical-Industries/Sun-Pharmaceutical-Industries-checklist-20261220.md) | Sun-Pharmaceutical-Industries | 研究 |
-| 2026-12-20 | [Reliance Industries — Buffett Pre-Purchase Checklist](Reliance-Industries/Reliance-Industries-checklist-20261220.md) | Reliance-Industries | 研究 |
-| 2026-12-20 | [Larsen & Toubro — Buffett Pre-Purchase Checklist](Larsen-and-Toubro/Larsen-and-Toubro-checklist-20261220.md) | Larsen-and-Toubro | 研究 |
 
 ---
 
@@ -1814,6 +1814,13 @@
 </details>
 
 <details>
+<summary><b>Aditya-Birla-Sun-Life-AMC</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Aditya Birla Sun Life AMC — Buffett Pre-Purchase Checklist](Aditya-Birla-Sun-Life-AMC/Aditya-Birla-Sun-Life-AMC-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Aegis-Logistics</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Aegis Logistics — Buffett Pre-Purchase Checklist](Aegis-Logistics/Aegis-Logistics-checklist-20261220.md) — 研究
@@ -1845,6 +1852,13 @@
 <summary><b>Apollo-Hospitals-Enterprise</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Apollo Hospitals Enterprise — Buffett Pre-Purchase Checklist](Apollo-Hospitals-Enterprise/Apollo-Hospitals-Enterprise-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Apollo-Tyres</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Apollo Tyres — Buffett Pre-Purchase Checklist](Apollo-Tyres/Apollo-Tyres-checklist-20261220.md) — 研究
 
 </details>
 
@@ -1954,6 +1968,13 @@
 </details>
 
 <details>
+<summary><b>Capri-Global-Capital</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Capri Global Capital — Buffett Pre-Purchase Checklist](Capri-Global-Capital/Capri-Global-Capital-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Central-Depository-Services-India</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Central Depository Services (India) (CDSL) — Buffett Pre-Purchase Checklist](Central-Depository-Services-India/Central-Depository-Services-India-checklist-20261220.md) — 研究
@@ -1964,6 +1985,13 @@
 <summary><b>Central-Mine-Planning-and-Design-Institute</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Central Mine Planning & Design Institute (CMPDI) — Buffett Pre-Purchase Checklist](Central-Mine-Planning-and-Design-Institute/Central-Mine-Planning-and-Design-Institute-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Cholamandalam-Financial-Holdings</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Cholamandalam Financial Holdings — Buffett Pre-Purchase Checklist](Cholamandalam-Financial-Holdings/Cholamandalam-Financial-Holdings-checklist-20261220.md) — 研究
 
 </details>
 
@@ -1992,6 +2020,13 @@
 <summary><b>Computer-Age-Management-Services</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Computer Age Management Services (CAMS) — Buffett Pre-Purchase Checklist](Computer-Age-Management-Services/Computer-Age-Management-Services-checklist-20261220.md) — 组织管理
+
+</details>
+
+<details>
+<summary><b>Dr-Lal-Path-Labs</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Dr. Lal PathLabs — Buffett Pre-Purchase Checklist](Dr-Lal-Path-Labs/Dr-Lal-Path-Labs-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2185,6 +2220,13 @@
 </details>
 
 <details>
+<summary><b>Inventurus-Knowledge-Solutions</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Inventurus Knowledge Solutions (IKS Health) — Buffett Pre-Purchase Checklist](Inventurus-Knowledge-Solutions/Inventurus-Knowledge-Solutions-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>JSW-Steel</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [JSW Steel — Buffett Pre-Purchase Checklist](JSW-Steel/JSW-Steel-checklist-20261220.md) — 研究
@@ -2304,6 +2346,13 @@
 </details>
 
 <details>
+<summary><b>Neuland-Laboratories</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Neuland Laboratories — Buffett Pre-Purchase Checklist](Neuland-Laboratories/Neuland-Laboratories-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>NewbornTown</b> · 1 份 · 最近 2026-06-23</summary>
 
 - `2026-06-23` [赤子城科技（09911.HK）投资研究报告](NewbornTown/NewbornTown-research-20260623.md) — 研究
@@ -2328,6 +2377,13 @@
 <summary><b>Nittobo</b> · 1 份 · 最近 2026-06-04</summary>
 
 - `2026-06-04` [Nittobo (3110.T) 深度投资研究](Nittobo/Nittobo-3110-research-20260604.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Nuvama-Wealth-Management</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Nuvama Wealth Management — Buffett Pre-Purchase Checklist](Nuvama-Wealth-Management/Nuvama-Wealth-Management-checklist-20261220.md) — 组织管理
 
 </details>
 
@@ -2489,6 +2545,13 @@
 <summary><b>Tata-Motors-Passenger-Vehicles</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Tata Motors Passenger Vehicles — Buffett Pre-Purchase Checklist](Tata-Motors-Passenger-Vehicles/Tata-Motors-Passenger-Vehicles-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Tata-Technologies</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Tata Technologies — Buffett Pre-Purchase Checklist](Tata-Technologies/Tata-Technologies-checklist-20261220.md) — 研究
 
 </details>
 
