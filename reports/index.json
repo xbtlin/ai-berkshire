@@ -1,8 +1,19 @@
 {
-  "count": 2549,
-  "published": 2337,
+  "count": 2550,
+  "published": 2338,
   "drafts": 212,
   "reports": [
+    {
+      "title": "当智能越来越廉价，普通打工人的未来在哪里？",
+      "path": "reports/AI产业研究/公众号-当智能越来越廉价普通打工人的未来在哪里-20261222.md",
+      "bucket": "专题",
+      "group": "AI产业研究",
+      "series": "",
+      "type": "公众号",
+      "date": "2026-12-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "“大睡理论”对吗？读《Sleep Is All You Need》，算清等下一代模型的代价",
       "path": "reports/AI产业研究/大睡理论与Sleep-Is-All-You-Need-20261221.md",
