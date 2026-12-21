@@ -1,8 +1,107 @@
 {
-  "count": 2780,
-  "published": 2569,
+  "count": 2789,
+  "published": 2578,
   "drafts": 211,
   "reports": [
+    {
+      "title": "ZF Commercial Vehicle Control Systems India — Buffett Pre-Purchase Checklist",
+      "path": "reports/ZF-Commercial-Vehicle-Control-Systems-India/ZF-Commercial-Vehicle-Control-Systems-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "ZF-Commercial-Vehicle-Control-Systems-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Timken India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Timken-India/Timken-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Timken-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Sun TV Network — Buffett Pre-Purchase Checklist",
+      "path": "reports/Sun-TV-Network/Sun-TV-Network-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Sun-TV-Network",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "PI Industries — Buffett Pre-Purchase Checklist",
+      "path": "reports/PI-Industries/PI-Industries-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "PI-Industries",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Minda Corporation — Buffett Pre-Purchase Checklist",
+      "path": "reports/Minda-Corporation/Minda-Corporation-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Minda-Corporation",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "IRB Infrastructure Developers — Buffett Pre-Purchase Checklist",
+      "path": "reports/IRB-Infrastructure-Developers/IRB-Infrastructure-Developers-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "IRB-Infrastructure-Developers",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "EIH Ltd (The Oberoi Group) — Buffett Pre-Purchase Checklist",
+      "path": "reports/EIH/EIH-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "EIH",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Castrol India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Castrol-India/Castrol-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Castrol-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Carborundum Universal (CUMI) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Carborundum-Universal/Carborundum-Universal-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Carborundum-Universal",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "NLC India — Buffett Pre-Purchase Checklist",
       "path": "reports/NLC-India/NLC-India-checklist-20261221.md",

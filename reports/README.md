@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2569 份报告** · **348 家公司** · **29 个专题** · 最近更新 2026-12-21
+**2578 份报告** · **357 家公司** · **29 个专题** · 最近更新 2026-12-21
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-21 | [ZF Commercial Vehicle Control Systems India — Buffett Pre-Purchase Checklist](ZF-Commercial-Vehicle-Control-Systems-India/ZF-Commercial-Vehicle-Control-Systems-India-checklist-20261221.md) | ZF-Commercial-Vehicle-Control-Systems-India | 研究 |
+| 2026-12-21 | [Timken India — Buffett Pre-Purchase Checklist](Timken-India/Timken-India-checklist-20261221.md) | Timken-India | 研究 |
+| 2026-12-21 | [Sun TV Network — Buffett Pre-Purchase Checklist](Sun-TV-Network/Sun-TV-Network-checklist-20261221.md) | Sun-TV-Network | 研究 |
+| 2026-12-21 | [PI Industries — Buffett Pre-Purchase Checklist](PI-Industries/PI-Industries-checklist-20261221.md) | PI-Industries | 研究 |
+| 2026-12-21 | [Minda Corporation — Buffett Pre-Purchase Checklist](Minda-Corporation/Minda-Corporation-checklist-20261221.md) | Minda-Corporation | 研究 |
+| 2026-12-21 | [IRB Infrastructure Developers — Buffett Pre-Purchase Checklist](IRB-Infrastructure-Developers/IRB-Infrastructure-Developers-checklist-20261221.md) | IRB-Infrastructure-Developers | 研究 |
+| 2026-12-21 | [EIH Ltd (The Oberoi Group) — Buffett Pre-Purchase Checklist](EIH/EIH-checklist-20261221.md) | EIH | 研究 |
+| 2026-12-21 | [Castrol India — Buffett Pre-Purchase Checklist](Castrol-India/Castrol-India-checklist-20261221.md) | Castrol-India | 研究 |
+| 2026-12-21 | [Carborundum Universal (CUMI) — Buffett Pre-Purchase Checklist](Carborundum-Universal/Carborundum-Universal-checklist-20261221.md) | Carborundum-Universal | 研究 |
 | 2026-12-21 | [NLC India — Buffett Pre-Purchase Checklist](NLC-India/NLC-India-checklist-20261221.md) | NLC-India | 研究 |
 | 2026-12-21 | [LIC Housing Finance — Buffett Pre-Purchase Checklist](LIC-Housing-Finance/LIC-Housing-Finance-checklist-20261221.md) | LIC-Housing-Finance | 研究 |
 | 2026-12-21 | [Jubilant FoodWorks — Buffett Pre-Purchase Checklist](Jubilant-Foodworks/Jubilant-Foodworks-checklist-20261221.md) | Jubilant-Foodworks | 研究 |
@@ -45,15 +54,6 @@
 | 2026-12-21 | [MphasiS — Buffett Pre-Purchase Checklist](MphasiS/MphasiS-checklist-20261221.md) | MphasiS | 研究 |
 | 2026-12-21 | [L&T Technology Services — Buffett Pre-Purchase Checklist](L-and-T-Technology-Services/L-and-T-Technology-Services-checklist-20261221.md) | L-and-T-Technology-Services | 研究 |
 | 2026-12-21 | [Krishna Defence and Allied Industries — Buffett Pre-Purchase Checklist](Krishna-Defence-and-Allied-Industries/Krishna-Defence-and-Allied-Industries-checklist-20261221.md) | Krishna-Defence-and-Allied-Industries | 研究 |
-| 2026-12-21 | [Ipca Laboratories — Buffett Pre-Purchase Checklist](Ipca-Laboratories/Ipca-Laboratories-checklist-20261221.md) | Ipca-Laboratories | 研究 |
-| 2026-12-21 | [Colgate-Palmolive (India) — Buffett Pre-Purchase Checklist](Colgate-Palmolive-India/Colgate-Palmolive-India-checklist-20261221.md) | Colgate-Palmolive-India | 研究 |
-| 2026-12-21 | [Balkrishna Industries (BKT): Buffett Pre-Purchase Checklist](Balkrishna-Industries/Balkrishna-Industries-checklist-20261221.md) | Balkrishna-Industries | 研究 |
-| 2026-12-21 | [APL Apollo Tubes — Buffett Pre-Purchase Checklist](APL-Apollo-Tubes/APL-Apollo-Tubes-checklist-20261221.md) | APL-Apollo-Tubes | 研究 |
-| 2026-12-21 | [Tata Communications — Buffett Pre-Purchase Checklist](Tata-Communications/Tata-Communications-checklist-20261221.md) | Tata-Communications | 研究 |
-| 2026-12-21 | [SBI Cards and Payment Services — Buffett Pre-Purchase Checklist](SBI-Cards-and-Payment-Services/SBI-Cards-and-Payment-Services-checklist-20261221.md) | SBI-Cards-and-Payment-Services | 研究 |
-| 2026-12-21 | [Radico Khaitan: Buffett Pre-Purchase Checklist](Radico-Khaitan/Radico-Khaitan-checklist-20261221.md) | Radico-Khaitan | 研究 |
-| 2026-12-21 | [Petronet LNG — Buffett Pre-Purchase Checklist](Petronet-LNG/Petronet-LNG-checklist-20261221.md) | Petronet-LNG | 研究 |
-| 2026-12-21 | [MRF — Buffett Pre-Purchase Checklist](MRF/MRF-checklist-20261221.md) | MRF | 研究 |
 
 ---
 
@@ -2199,6 +2199,20 @@
 </details>
 
 <details>
+<summary><b>Carborundum-Universal</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Carborundum Universal (CUMI) — Buffett Pre-Purchase Checklist](Carborundum-Universal/Carborundum-Universal-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Castrol-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Castrol India — Buffett Pre-Purchase Checklist](Castrol-India/Castrol-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Central-Bank-of-India</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Central Bank of India — Buffett Pre-Purchase Checklist](Central-Bank-of-India/Central-Bank-of-India-checklist-20261221.md) — 研究
@@ -2349,6 +2363,13 @@
 <summary><b>Dr-Reddys-Laboratories</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Dr. Reddy's Laboratories — Buffett Pre-Purchase Checklist](Dr-Reddys-Laboratories/Dr-Reddys-Laboratories-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>EIH</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [EIH Ltd (The Oberoi Group) — Buffett Pre-Purchase Checklist](EIH/EIH-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2675,6 +2696,13 @@
 </details>
 
 <details>
+<summary><b>IRB-Infrastructure-Developers</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [IRB Infrastructure Developers — Buffett Pre-Purchase Checklist](IRB-Infrastructure-Developers/IRB-Infrastructure-Developers-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>ITC</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [ITC — Buffett Pre-Purchase Checklist](ITC/ITC-checklist-20261220.md) — 研究
@@ -2983,6 +3011,13 @@
 </details>
 
 <details>
+<summary><b>Minda-Corporation</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Minda Corporation — Buffett Pre-Purchase Checklist](Minda-Corporation/Minda-Corporation-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Motilal-Oswal-Financial-Services</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Motilal Oswal Financial Services (MOFSL) — Buffett Pre-Purchase Checklist](Motilal-Oswal-Financial-Services/Motilal-Oswal-Financial-Services-checklist-20261220.md) — 研究
@@ -3105,6 +3140,13 @@
 <summary><b>Oracle-Financial-Services-Software</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Oracle Financial Services Software — Buffett Pre-Purchase Checklist](Oracle-Financial-Services-Software/Oracle-Financial-Services-Software-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>PI-Industries</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [PI Industries — Buffett Pre-Purchase Checklist](PI-Industries/PI-Industries-checklist-20261221.md) — 研究
 
 </details>
 
@@ -3291,6 +3333,13 @@
 </details>
 
 <details>
+<summary><b>Sun-TV-Network</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Sun TV Network — Buffett Pre-Purchase Checklist](Sun-TV-Network/Sun-TV-Network-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Sundaram-Finance</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Sundaram Finance Ltd. — Buffett Pre-Purchase Checklist](Sundaram-Finance/Sundaram-Finance-checklist-20261221.md) — 研究
@@ -3382,6 +3431,13 @@
 </details>
 
 <details>
+<summary><b>Timken-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Timken India — Buffett Pre-Purchase Checklist](Timken-India/Timken-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Titan</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Titan Company — Buffett Pre-Purchase Checklist](Titan/Titan-checklist-20261220.md) — 研究
@@ -3455,6 +3511,13 @@
 <summary><b>Wipro</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Wipro — Buffett Pre-Purchase Checklist](Wipro/Wipro-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>ZF-Commercial-Vehicle-Control-Systems-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [ZF Commercial Vehicle Control Systems India — Buffett Pre-Purchase Checklist](ZF-Commercial-Vehicle-Control-Systems-India/ZF-Commercial-Vehicle-Control-Systems-India-checklist-20261221.md) — 研究
 
 </details>
 
