@@ -1,8 +1,19 @@
 {
-  "count": 2547,
-  "published": 2335,
+  "count": 2548,
+  "published": 2336,
   "drafts": 212,
   "reports": [
+    {
+      "title": "从《AI 2027》到《AI 2040》｜AI Futures Project 历次预测、修订与研究目录",
+      "path": "reports/AI产业研究/AI-Futures-Project-报告与预测更新-20261221.md",
+      "bucket": "专题",
+      "group": "AI产业研究",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "《AI 2027》时间线复盘｜从研发提速到 AI 独立带队，还差哪一步？",
       "path": "reports/AI产业研究/AI-2027-预测时间线与证据复盘-20261221.md",
