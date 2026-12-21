@@ -1,8 +1,19 @@
 {
-  "count": 2546,
-  "published": 2334,
+  "count": 2547,
+  "published": 2335,
   "drafts": 212,
   "reports": [
+    {
+      "title": "《AI 2027》时间线复盘｜从研发提速到 AI 独立带队，还差哪一步？",
+      "path": "reports/AI产业研究/AI-2027-预测时间线与证据复盘-20261221.md",
+      "bucket": "专题",
+      "group": "AI产业研究",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "METR 评估 Anthropic 研发加速｜中文原版与图表索引",
       "path": "reports/AI产业研究/METR-Anthropic研发加速评估-20261221/sources/METR中文原版索引-20261221.md",
