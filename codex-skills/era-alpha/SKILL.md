@@ -109,4 +109,4 @@ This skill is generated from `skills/era-alpha.md` so Claude Code and Codex user
 六、本报告可能错在哪（至少 3 条自我证伪）
 ```
 
-风格要求：数据密度优先，保留全部硬数据，砍掉脚手架语言；纯中文表达；不挂任何投资人名字，用分析维度命名章节。
+风格要求：数据密度优先，保留全部硬数据，砍掉脚手架语言；write in plain English by default (Chinese only when explicitly requested)；不挂任何投资人名字，用分析维度命名章节。

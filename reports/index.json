@@ -1,8 +1,107 @@
 {
-  "count": 2604,
-  "published": 2393,
+  "count": 2613,
+  "published": 2402,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Tata Consultancy Services — Buffett Pre-Purchase Checklist",
+      "path": "reports/Tata-Consultancy-Services/Tata-Consultancy-Services-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Tata-Consultancy-Services",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Sun Pharmaceutical Industries — Buffett Pre-Purchase Checklist",
+      "path": "reports/Sun-Pharmaceutical-Industries/Sun-Pharmaceutical-Industries-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Sun-Pharmaceutical-Industries",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Reliance Industries — Buffett Pre-Purchase Checklist",
+      "path": "reports/Reliance-Industries/Reliance-Industries-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Reliance-Industries",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Larsen & Toubro — Buffett Pre-Purchase Checklist",
+      "path": "reports/Larsen-and-Toubro/Larsen-and-Toubro-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Larsen-and-Toubro",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Kotak Mahindra Bank — Buffett Pre-Purchase Checklist",
+      "path": "reports/Kotak-Mahindra-Bank/Kotak-Mahindra-Bank-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Kotak-Mahindra-Bank",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Infosys — Buffett Pre-Purchase Checklist",
+      "path": "reports/Infosys/Infosys-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Infosys",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "HDFC Bank — Buffett Pre-Purchase Checklist",
+      "path": "reports/HDFC-Bank/HDFC-Bank-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "HDFC-Bank",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Bharti Airtel — Buffett Pre-Purchase Checklist",
+      "path": "reports/Bharti-Airtel/Bharti-Airtel-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Bharti-Airtel",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Axis Bank — Buffett Pre-Purchase Checklist",
+      "path": "reports/Axis-Bank/Axis-Bank-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Axis-Bank",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "eClerx Services — Buffett Pre-Purchase Checklist",
       "path": "reports/eClerx-Services/eClerx-Services-checklist-20261220.md",

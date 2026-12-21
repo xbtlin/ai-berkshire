@@ -219,6 +219,23 @@ python3 tools/financial_rigor.py three-scenario \
 - [ ] 买入理由主要是"别人都在买"或"最近涨得好"
 - [ ] 无法用200字以内写清楚买入理由
 
+**印度股附加红线 / Extra red flags for Indian stocks (NSE/BSE)**
+
+Check these from primary filings (shareholding pattern, annual report, NSE/BSE announcements, SEBI orders; sources per `skills/financial-data.md` India section). Each item below triggers **否决**. Items marked ⚠️ are not an automatic veto: they downgrade the management/safety-margin score by at least one star and must be explained in the report.
+
+- [ ] **Promoter pledge:** more than 25% of promoter shares pledged/encumbered, or the pledged share rising for 2+ consecutive quarters (latest shareholding pattern + 8-quarter trend)
+- [ ] **Auditor:** statutory auditor resigned mid-term, or a qualified/adverse opinion in the last 3 years. ⚠️ An "emphasis of matter" or CARO remarks need a written explanation
+- [ ] **Cash conversion:** cumulative operating cash flow below 50% of cumulative PAT over the last 5 years (non-financials), or receivable days rising faster than revenue for 3 years
+- [ ] **Related parties and group money:** loans, advances, ICDs or guarantees to promoter-group entities that are material (over ~10% of net worth), or large related-party purchases/sales with no clear business reason
+- [ ] **Regulatory and enforcement:** an open SEBI, ED, SFIO or CBI action against the company or its promoters for fraud, fund diversion, insider trading or price manipulation
+- [ ] **Surveillance:** stock currently on the exchange's GSM (Graded Surveillance Measure) list
+- [ ] **Dilution:** repeated preferential allotments or warrants to promoters/insiders at below-market prices, or a share count up more than 25% in 3 years without matching growth in earnings
+- [ ] ⚠️ Promoter holding down more than 10 percentage points in 3 years without a stated reason (OFS for minimum public shareholding is a valid reason)
+- [ ] ⚠️ Contingent liabilities over 50% of net worth, or a large gap between standalone and consolidated profit that the annual report doesn't explain
+- [ ] ⚠️ Stock on the ASM (Additional Surveillance Measure) list, or free float so small that daily traded value can't absorb your position
+
+Report the inputs for each check (% pledged, OCF/PAT ratio, auditor name and tenure, etc.) with source and date. If a filing couldn't be read, mark that check 灰色地带 instead of passing it.
+
 ---
 
 ### 第六步：输出总览对比表（多公司时必须输出）

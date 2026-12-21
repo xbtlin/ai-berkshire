@@ -142,7 +142,7 @@ python3 evals/run_eval.py calibrate \
 
 ## 汇报规范
 
-执行完成后，用简明纯中文汇报：
+执行完成后，用简明英文汇报 (concise English summary; Chinese only when explicitly requested)：
 1. 综合裁决与关键数字（完成度与超时数、完赛均分、去劣通过率、P0 研报硬伤数、深度均分 `/55`、耗时）；
 2. 若命中 P0/P1 缺陷，逐条列出 Rubric 编号、原文片段与修改方向；
 3. 附对应产物路径（如 `evals/LEADERBOARD.md`、`evals/EVAL_REPORT-20261206.md`、`evals/runs/<run_id>/summary.json`）。
