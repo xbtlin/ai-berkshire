@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2551 份报告（含底稿）· 330 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
+> 📊 全部 2560 份报告（含底稿）· 339 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -703,18 +703,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2551 份报告 · 330 家公司 · 29 个专题 · 更新至 2026-12-21
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2560 份报告 · 339 家公司 · 29 个专题 · 更新至 2026-12-21
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-12-21 | [Tube Investments of India — Buffett Pre-Purchase Checklist](reports/Tube-Investments-of-India/Tube-Investments-of-India-checklist-20261221.md) | Tube-Investments-of-India |
-| 2026-12-21 | [Narayana Hrudayalaya (Narayana Health) — Buffett Pre-Purchase Checklist](reports/Narayana-Hrudayalaya/Narayana-Hrudayalaya-checklist-20261221.md) | Narayana-Hrudayalaya |
-| 2026-12-21 | [K.P.R. Mill — Buffett Pre-Purchase Checklist](reports/K-P-R-Mill/K-P-R-Mill-checklist-20261221.md) | K-P-R-Mill |
-| 2026-12-21 | [HDB Financial Services — Buffett Pre-Purchase Checklist](reports/HDB-Financial-Services/HDB-Financial-Services-checklist-20261221.md) | HDB-Financial-Services |
-| 2026-12-21 | [Global Health (Medanta) — Buffett Pre-Purchase Checklist](reports/Global-Health/Global-Health-checklist-20261221.md) | Global-Health |
-| 2026-12-21 | [Endurance Technologies — Buffett Pre-Purchase Checklist](reports/Endurance-Technologies/Endurance-Technologies-checklist-20261221.md) | Endurance-Technologies |
+| 2026-12-21 | [Vishal Mega Mart — Buffett Pre-Purchase Checklist](reports/Vishal-Mega-Mart/Vishal-Mega-Mart-checklist-20261221.md) | Vishal-Mega-Mart |
+| 2026-12-21 | [Supreme Industries — Buffett Pre-Purchase Checklist](reports/Supreme-Industries/Supreme-Industries-checklist-20261221.md) | Supreme-Industries |
+| 2026-12-21 | [Mahindra & Mahindra Financial Services Ltd. — Buffett Pre-Purchase Checklist](reports/Mahindra-and-Mahindra-Financial-Services/Mahindra-and-Mahindra-Financial-Services-checklist-20261221.md) | Mahindra-and-Mahindra-Financial-Services |
+| 2026-12-21 | [J.K. Cement — Buffett Pre-Purchase Checklist](reports/J-K-Cement/J-K-Cement-checklist-20261221.md) | J-K-Cement |
+| 2026-12-21 | [Indian Renewable Energy Development Agency (IREDA) — Buffett Pre-Purchase Checklist](reports/Indian-Renewable-Energy-Development-Agency/Indian-Renewable-Energy-Development-Agency-checklist-20261221.md) | Indian-Renewable-Energy-Development-Agency |
+| 2026-12-21 | [Indian Railway Catering And Tourism Corporation (IRCTC) — Buffett Pre-Purchase Checklist](reports/Indian-Railway-Catering-And-Tourism-Corporation/Indian-Railway-Catering-And-Tourism-Corporation-checklist-20261221.md) | Indian-Railway-Catering-And-Tourism-Corporation |
 
 <!-- REPORTS-INDEX:END -->
 

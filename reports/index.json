@@ -1,8 +1,107 @@
 {
-  "count": 2762,
-  "published": 2551,
+  "count": 2771,
+  "published": 2560,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Vishal Mega Mart — Buffett Pre-Purchase Checklist",
+      "path": "reports/Vishal-Mega-Mart/Vishal-Mega-Mart-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Vishal-Mega-Mart",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Supreme Industries — Buffett Pre-Purchase Checklist",
+      "path": "reports/Supreme-Industries/Supreme-Industries-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Supreme-Industries",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Mahindra & Mahindra Financial Services Ltd. — Buffett Pre-Purchase Checklist",
+      "path": "reports/Mahindra-and-Mahindra-Financial-Services/Mahindra-and-Mahindra-Financial-Services-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Mahindra-and-Mahindra-Financial-Services",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "J.K. Cement — Buffett Pre-Purchase Checklist",
+      "path": "reports/J-K-Cement/J-K-Cement-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "J-K-Cement",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Indian Renewable Energy Development Agency (IREDA) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Indian-Renewable-Energy-Development-Agency/Indian-Renewable-Energy-Development-Agency-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Indian-Renewable-Energy-Development-Agency",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Indian Railway Catering And Tourism Corporation (IRCTC) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Indian-Railway-Catering-And-Tourism-Corporation/Indian-Railway-Catering-And-Tourism-Corporation-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Indian-Railway-Catering-And-Tourism-Corporation",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Hindustan Copper (HCL) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Hindustan-Copper/Hindustan-Copper-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Hindustan-Copper",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Astral Ltd — Buffett Pre-Purchase Checklist",
+      "path": "reports/Astral/Astral-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Astral",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Aegis Vopak Terminals — Buffett Pre-Purchase Checklist",
+      "path": "reports/Aegis-Vopak-Terminals/Aegis-Vopak-Terminals-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Aegis-Vopak-Terminals",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Tube Investments of India — Buffett Pre-Purchase Checklist",
       "path": "reports/Tube-Investments-of-India/Tube-Investments-of-India-checklist-20261221.md",
