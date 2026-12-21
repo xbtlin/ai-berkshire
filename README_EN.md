@@ -173,6 +173,7 @@ Ask AI directly, and you have one context window. Four parallel Agents means 4×
 | Skill | Purpose | When to Use |
 |-------|---------|-------------|
 | [`/investment-research`](skills/investment-research.md) | Four-master comprehensive analysis | Full-spectrum research on a public company |
+| [`/investment-research-lite`](skills/investment-research-lite.md) | Four-master comprehensive analysis (lite) | Same workflow with merged rules, about half the tokens |
 | [`/investment-team`](skills/investment-team.md) | Multi-Agent parallel research team | 4 Agents in parallel — fastest and most comprehensive |
 | [`/management-deep-dive`](skills/management-deep-dive.md) | Management deep dive | "Buying a stock is buying its people" — when management is the key variable |
 | [`/private-company-research`](skills/private-company-research.md) | Private company research | Research info-scarce private companies like Ant Group, SpaceX |
@@ -213,6 +214,7 @@ Ask AI directly, and you have one context window. Four parallel Agents means 4×
 | [`/dyp-ask`](skills/dyp-ask.md) | Duan Yongping Q&A | Think through any question the Duan Yongping way — business, investing, life |
 | [`/financial-data`](skills/financial-data.md) | Financial data retrieval & cross-validation | Ensure key data comes from 2+ independent sources; alerts on >1% deviation |
 | [`/wechat-article`](skills/wechat-article.md) | WeChat article workflow | Author, editor, and reader Agents collaborate to produce a publishable article |
+| [`/eval-bench`](skills/eval-bench.md) | Automated evaluation & model scoring | 26-rubric quality check, dual-track benchmark runs and blind comparisons (see [evals/README.md](evals/README.md)) |
 
 ### 🧭 Chaining Skills by Scenario
 
