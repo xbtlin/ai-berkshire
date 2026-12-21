@@ -1,8 +1,107 @@
 {
-  "count": 2727,
-  "published": 2516,
+  "count": 2736,
+  "published": 2525,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Schaeffler India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Schaeffler-India/Schaeffler-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Schaeffler-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "L&T Finance Ltd. — Buffett Pre-Purchase Checklist",
+      "path": "reports/L-and-T-Finance/L-and-T-Finance-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "L-and-T-Finance",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Jindal Stainless — Buffett Pre-Purchase Checklist",
+      "path": "reports/Jindal-Stainless/Jindal-Stainless-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Jindal-Stainless",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Havells India — Investment Checklist",
+      "path": "reports/Havells-India/Havells-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Havells-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "General Insurance Corporation of India (GIC Re) — Buffett Pre-Purchase Checklist",
+      "path": "reports/General-Insurance-Corporation-of-India/General-Insurance-Corporation-of-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "General-Insurance-Corporation-of-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Fortis Healthcare — Investment Checklist",
+      "path": "reports/Fortis-Healthcare/Fortis-Healthcare-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Fortis-Healthcare",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Bajaj Housing Finance — Buffett Pre-Purchase Checklist",
+      "path": "reports/Bajaj-Housing-Finance/Bajaj-Housing-Finance-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Bajaj-Housing-Finance",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Anthem Biosciences — Buffett Pre-Purchase Checklist",
+      "path": "reports/Anthem-Biosciences/Anthem-Biosciences-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Anthem-Biosciences",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Alkem Laboratories — Investment Checklist — 21 December 2026",
+      "path": "reports/Alkem-Laboratories/Alkem-Laboratories-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Alkem-Laboratories",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "SRF — Buffett Pre-Purchase Checklist",
       "path": "reports/SRF/SRF-checklist-20261221.md",

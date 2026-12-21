@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2516 份报告** · **295 家公司** · **29 个专题** · 最近更新 2026-12-21
+**2525 份报告** · **304 家公司** · **29 个专题** · 最近更新 2026-12-21
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-21 | [Schaeffler India — Buffett Pre-Purchase Checklist](Schaeffler-India/Schaeffler-India-checklist-20261221.md) | Schaeffler-India | 研究 |
+| 2026-12-21 | [L&T Finance Ltd. — Buffett Pre-Purchase Checklist](L-and-T-Finance/L-and-T-Finance-checklist-20261221.md) | L-and-T-Finance | 研究 |
+| 2026-12-21 | [Jindal Stainless — Buffett Pre-Purchase Checklist](Jindal-Stainless/Jindal-Stainless-checklist-20261221.md) | Jindal-Stainless | 研究 |
+| 2026-12-21 | [Havells India — Investment Checklist](Havells-India/Havells-India-checklist-20261221.md) | Havells-India | 研究 |
+| 2026-12-21 | [General Insurance Corporation of India (GIC Re) — Buffett Pre-Purchase Checklist](General-Insurance-Corporation-of-India/General-Insurance-Corporation-of-India-checklist-20261221.md) | General-Insurance-Corporation-of-India | 研究 |
+| 2026-12-21 | [Fortis Healthcare — Investment Checklist](Fortis-Healthcare/Fortis-Healthcare-checklist-20261221.md) | Fortis-Healthcare | 研究 |
+| 2026-12-21 | [Bajaj Housing Finance — Buffett Pre-Purchase Checklist](Bajaj-Housing-Finance/Bajaj-Housing-Finance-checklist-20261221.md) | Bajaj-Housing-Finance | 研究 |
+| 2026-12-21 | [Anthem Biosciences — Buffett Pre-Purchase Checklist](Anthem-Biosciences/Anthem-Biosciences-checklist-20261221.md) | Anthem-Biosciences | 研究 |
+| 2026-12-21 | [Alkem Laboratories — Investment Checklist — 21 December 2026](Alkem-Laboratories/Alkem-Laboratories-checklist-20261221.md) | Alkem-Laboratories | 研究 |
 | 2026-12-21 | [SRF — Buffett Pre-Purchase Checklist](SRF/SRF-checklist-20261221.md) | SRF | 研究 |
 | 2026-12-21 | [Phoenix Mills — Full Investment Checklist (21 December 2026)](Phoenix-Mills/Phoenix-Mills-checklist-20261221.md) | Phoenix-Mills | 研究 |
 | 2026-12-21 | [JSW Infrastructure — Buffett Pre-Purchase Checklist](JSW-Infrastructure/JSW-Infrastructure-checklist-20261221.md) | JSW-Infrastructure | 研究 |
@@ -45,15 +54,6 @@
 | 2026-12-21 | [Tata Motors Ltd (commercial vehicles): Buffett Pre-Purchase Checklist](Tata-Motors/Tata-Motors-checklist-20261221.md) | Tata-Motors | 研究 |
 | 2026-12-21 | [Laurus Labs — Buffett Pre-Purchase Checklist](Laurus-Labs/Laurus-Labs-checklist-20261221.md) | Laurus-Labs | 研究 |
 | 2026-12-21 | [Indian Hotels Co. (IHCL / Taj) — Buffett Pre-Purchase Checklist](Indian-Hotels/Indian-Hotels-checklist-20261221.md) | Indian-Hotels | 研究 |
-| 2026-12-21 | [Hyundai Motor India — Buffett Pre-Purchase Checklist](Hyundai-Motor-India/Hyundai-Motor-India-checklist-20261221.md) | Hyundai-Motor-India | 研究 |
-| 2026-12-21 | [Hitachi Energy India — Buffett Pre-Purchase Checklist](Hitachi-Energy-India/Hitachi-Energy-India-checklist-20261221.md) | Hitachi-Energy-India | 研究 |
-| 2026-12-21 | [Bharat Petroleum Corporation — Buffett Pre-Purchase Checklist](Bharat-Petroleum-Corporation/Bharat-Petroleum-Corporation-checklist-20261221.md) | Bharat-Petroleum-Corporation | 研究 |
-| 2026-12-21 | [Bank of Baroda — Buffett Pre-Purchase Checklist](Bank-of-Baroda/Bank-of-Baroda-checklist-20261221.md) | Bank-of-Baroda | 研究 |
-| 2026-12-21 | [Bajaj Holdings & Investment — Buffett Pre-Purchase Checklist](Bajaj-Holdings-and-Investment/Bajaj-Holdings-and-Investment-checklist-20261221.md) | Bajaj-Holdings-and-Investment | 研究 |
-| 2026-12-21 | [Wipro — Buffett Pre-Purchase Checklist](Wipro/Wipro-checklist-20261221.md) | Wipro | 研究 |
-| 2026-12-21 | [Union Bank of India — Buffett Pre-Purchase Checklist](Union-Bank-of-India/Union-Bank-of-India-checklist-20261221.md) | Union-Bank-of-India | 研究 |
-| 2026-12-21 | [TVS Motor Company — Buffett Pre-Purchase Checklist](TVS-Motor/TVS-Motor-checklist-20261221.md) | TVS-Motor | 横评对比 |
-| 2026-12-21 | [Punjab National Bank — Buffett Pre-Purchase Checklist](Punjab-National-Bank/Punjab-National-Bank-checklist-20261221.md) | Punjab-National-Bank | 研究 |
 
 ---
 
@@ -1863,6 +1863,13 @@
 </details>
 
 <details>
+<summary><b>Alkem-Laboratories</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Alkem Laboratories — Investment Checklist — 21 December 2026](Alkem-Laboratories/Alkem-Laboratories-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Amara-Raja-Energy-and-Mobility</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Amara Raja Energy & Mobility — Buffett Pre-Purchase Checklist](Amara-Raja-Energy-and-Mobility/Amara-Raja-Energy-and-Mobility-checklist-20261220.md) — 研究
@@ -1880,6 +1887,13 @@
 <summary><b>Angel-One</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Angel One (ANGELONE) — Buffett Pre-Purchase Checklist](Angel-One/Angel-One-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Anthem-Biosciences</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Anthem Biosciences — Buffett Pre-Purchase Checklist](Anthem-Biosciences/Anthem-Biosciences-checklist-20261221.md) — 研究
 
 </details>
 
@@ -1985,6 +1999,13 @@
 <summary><b>Bajaj-Holdings-and-Investment</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Bajaj Holdings & Investment — Buffett Pre-Purchase Checklist](Bajaj-Holdings-and-Investment/Bajaj-Holdings-and-Investment-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Bajaj-Housing-Finance</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Bajaj Housing Finance — Buffett Pre-Purchase Checklist](Bajaj-Housing-Finance/Bajaj-Housing-Finance-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2297,6 +2318,13 @@
 </details>
 
 <details>
+<summary><b>Fortis-Healthcare</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Fortis Healthcare — Investment Checklist](Fortis-Healthcare/Fortis-Healthcare-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>GE Vernova</b> · 1 份 · 最近 2026-06-23</summary>
 
 - `2026-06-23` [GE Vernova（GEV）投资研究报告](GE%20Vernova/GEV-research-20260623.md) — 研究
@@ -2314,6 +2342,13 @@
 <summary><b>Gallantt-Ispat</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Gallantt Ispat — Buffett Pre-Purchase Checklist](Gallantt-Ispat/Gallantt-Ispat-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>General-Insurance-Corporation-of-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [General Insurance Corporation of India (GIC Re) — Buffett Pre-Purchase Checklist](General-Insurance-Corporation-of-India/General-Insurance-Corporation-of-India-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2391,6 +2426,13 @@
 <summary><b>HDFC-Bank</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [HDFC Bank — Buffett Pre-Purchase Checklist](HDFC-Bank/HDFC-Bank-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Havells-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Havells India — Investment Checklist](Havells-India/Havells-India-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2584,6 +2626,13 @@
 </details>
 
 <details>
+<summary><b>Jindal-Stainless</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Jindal Stainless — Buffett Pre-Purchase Checklist](Jindal-Stainless/Jindal-Stainless-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>KPIT-Technologies</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [KPIT Technologies — Buffett Pre-Purchase Checklist](KPIT-Technologies/KPIT-Technologies-checklist-20261220.md) — 研究
@@ -2608,6 +2657,13 @@
 <summary><b>Kotak-Mahindra-Bank</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Kotak Mahindra Bank — Buffett Pre-Purchase Checklist](Kotak-Mahindra-Bank/Kotak-Mahindra-Bank-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>L-and-T-Finance</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [L&T Finance Ltd. — Buffett Pre-Purchase Checklist](L-and-T-Finance/L-and-T-Finance-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2909,6 +2965,13 @@
 <summary><b>Sai-Life-Sciences</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Sai Life Sciences — Buffett Pre-Purchase Checklist](Sai-Life-Sciences/Sai-Life-Sciences-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Schaeffler-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Schaeffler India — Buffett Pre-Purchase Checklist](Schaeffler-India/Schaeffler-India-checklist-20261221.md) — 研究
 
 </details>
 
