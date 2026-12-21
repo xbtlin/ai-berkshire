@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2560 份报告** · **339 家公司** · **29 个专题** · 最近更新 2026-12-21
+**2569 份报告** · **348 家公司** · **29 个专题** · 最近更新 2026-12-21
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-21 | [NLC India — Buffett Pre-Purchase Checklist](NLC-India/NLC-India-checklist-20261221.md) | NLC-India | 研究 |
+| 2026-12-21 | [LIC Housing Finance — Buffett Pre-Purchase Checklist](LIC-Housing-Finance/LIC-Housing-Finance-checklist-20261221.md) | LIC-Housing-Finance | 研究 |
+| 2026-12-21 | [Jubilant FoodWorks — Buffett Pre-Purchase Checklist](Jubilant-Foodworks/Jubilant-Foodworks-checklist-20261221.md) | Jubilant-Foodworks | 研究 |
+| 2026-12-21 | [Housing & Urban Development Corporation (HUDCO): Buffett Pre-Purchase Checklist](Housing-and-Urban-Development-Corporation/Housing-and-Urban-Development-Corporation-checklist-20261221.md) | Housing-and-Urban-Development-Corporation | 研究 |
+| 2026-12-21 | [Honeywell Automation India — Buffett Pre-Purchase Checklist](Honeywell-Automation-India/Honeywell-Automation-India-checklist-20261221.md) | Honeywell-Automation-India | 研究 |
+| 2026-12-21 | [Granules India — Buffett Pre-Purchase Checklist](Granules-India/Granules-India-checklist-20261221.md) | Granules-India | 研究 |
+| 2026-12-21 | [Gabriel India — Buffett Pre-Purchase Checklist](Gabriel-India/Gabriel-India-checklist-20261221.md) | Gabriel-India | 研究 |
+| 2026-12-21 | [Central Bank of India — Buffett Pre-Purchase Checklist](Central-Bank-of-India/Central-Bank-of-India-checklist-20261221.md) | Central-Bank-of-India | 研究 |
+| 2026-12-21 | [AIA Engineering — Buffett Pre-Purchase Checklist](AIA-Engineering/AIA-Engineering-checklist-20261221.md) | AIA-Engineering | 研究 |
 | 2026-12-21 | [Vishal Mega Mart — Buffett Pre-Purchase Checklist](Vishal-Mega-Mart/Vishal-Mega-Mart-checklist-20261221.md) | Vishal-Mega-Mart | 研究 |
 | 2026-12-21 | [Supreme Industries — Buffett Pre-Purchase Checklist](Supreme-Industries/Supreme-Industries-checklist-20261221.md) | Supreme-Industries | 研究 |
 | 2026-12-21 | [Mahindra & Mahindra Financial Services Ltd. — Buffett Pre-Purchase Checklist](Mahindra-and-Mahindra-Financial-Services/Mahindra-and-Mahindra-Financial-Services-checklist-20261221.md) | Mahindra-and-Mahindra-Financial-Services | 研究 |
@@ -45,15 +54,6 @@
 | 2026-12-21 | [Radico Khaitan: Buffett Pre-Purchase Checklist](Radico-Khaitan/Radico-Khaitan-checklist-20261221.md) | Radico-Khaitan | 研究 |
 | 2026-12-21 | [Petronet LNG — Buffett Pre-Purchase Checklist](Petronet-LNG/Petronet-LNG-checklist-20261221.md) | Petronet-LNG | 研究 |
 | 2026-12-21 | [MRF — Buffett Pre-Purchase Checklist](MRF/MRF-checklist-20261221.md) | MRF | 研究 |
-| 2026-12-21 | [Indian Overseas Bank — Buffett Pre-Purchase Checklist](Indian-Overseas-Bank/Indian-Overseas-Bank-checklist-20261221.md) | Indian-Overseas-Bank | 研究 |
-| 2026-12-21 | [Berger Paints India — Buffett Pre-Purchase Checklist](Berger-Paints-India/Berger-Paints-India-checklist-20261221.md) | Berger-Paints-India | 研究 |
-| 2026-12-21 | [Adani Total Gas — Buffett Pre-Purchase Checklist](Adani-Total-Gas/Adani-Total-Gas-checklist-20261221.md) | Adani-Total-Gas | 研究 |
-| 2026-12-21 | [Abbott India — Buffett Pre-Purchase Checklist](Abbott-India/Abbott-India-checklist-20261221.md) | Abbott-India | 研究 |
-| 2026-12-21 | [Schaeffler India — Buffett Pre-Purchase Checklist](Schaeffler-India/Schaeffler-India-checklist-20261221.md) | Schaeffler-India | 研究 |
-| 2026-12-21 | [L&T Finance Ltd. — Buffett Pre-Purchase Checklist](L-and-T-Finance/L-and-T-Finance-checklist-20261221.md) | L-and-T-Finance | 研究 |
-| 2026-12-21 | [Jindal Stainless — Buffett Pre-Purchase Checklist](Jindal-Stainless/Jindal-Stainless-checklist-20261221.md) | Jindal-Stainless | 研究 |
-| 2026-12-21 | [Havells India — Buffett Pre-Purchase Checklist](Havells-India/Havells-India-checklist-20261221.md) | Havells-India | 研究 |
-| 2026-12-21 | [General Insurance Corporation of India (GIC Re) — Buffett Pre-Purchase Checklist](General-Insurance-Corporation-of-India/General-Insurance-Corporation-of-India-checklist-20261221.md) | General-Insurance-Corporation-of-India | 研究 |
 
 ---
 
@@ -1793,6 +1793,13 @@
 </details>
 
 <details>
+<summary><b>AIA-Engineering</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [AIA Engineering — Buffett Pre-Purchase Checklist](AIA-Engineering/AIA-Engineering-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>APL-Apollo-Tubes</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [APL Apollo Tubes — Buffett Pre-Purchase Checklist](APL-Apollo-Tubes/APL-Apollo-Tubes-checklist-20261221.md) — 研究
@@ -2192,6 +2199,13 @@
 </details>
 
 <details>
+<summary><b>Central-Bank-of-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Central Bank of India — Buffett Pre-Purchase Checklist](Central-Bank-of-India/Central-Bank-of-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Central-Depository-Services-India</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Central Depository Services (India) (CDSL) — Buffett Pre-Purchase Checklist](Central-Depository-Services-India/Central-Depository-Services-India-checklist-20261220.md) — 研究
@@ -2423,6 +2437,13 @@
 </details>
 
 <details>
+<summary><b>Gabriel-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Gabriel India — Buffett Pre-Purchase Checklist](Gabriel-India/Gabriel-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Gallantt-Ispat</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Gallantt Ispat — Buffett Pre-Purchase Checklist](Gallantt-Ispat/Gallantt-Ispat-checklist-20261220.md) — 研究
@@ -2475,6 +2496,13 @@
 <summary><b>Godrej-Consumer-Products</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Godrej Consumer Products — Buffett Pre-Purchase Checklist](Godrej-Consumer-Products/Godrej-Consumer-Products-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Granules-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Granules India — Buffett Pre-Purchase Checklist](Granules-India/Granules-India-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2587,6 +2615,20 @@
 <summary><b>Hitachi-Energy-India</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Hitachi Energy India — Buffett Pre-Purchase Checklist](Hitachi-Energy-India/Hitachi-Energy-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Honeywell-Automation-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Honeywell Automation India — Buffett Pre-Purchase Checklist](Honeywell-Automation-India/Honeywell-Automation-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Housing-and-Urban-Development-Corporation</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Housing & Urban Development Corporation (HUDCO): Buffett Pre-Purchase Checklist](Housing-and-Urban-Development-Corporation/Housing-and-Urban-Development-Corporation-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2773,6 +2815,13 @@
 </details>
 
 <details>
+<summary><b>Jubilant-Foodworks</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Jubilant FoodWorks — Buffett Pre-Purchase Checklist](Jubilant-Foodworks/Jubilant-Foodworks-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>K-P-R-Mill</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [K.P.R. Mill — Buffett Pre-Purchase Checklist](K-P-R-Mill/K-P-R-Mill-checklist-20261221.md) — 研究
@@ -2825,6 +2874,13 @@
 <summary><b>L-and-T-Technology-Services</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [L&T Technology Services — Buffett Pre-Purchase Checklist](L-and-T-Technology-Services/L-and-T-Technology-Services-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>LIC-Housing-Finance</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [LIC Housing Finance — Buffett Pre-Purchase Checklist](LIC-Housing-Finance/LIC-Housing-Finance-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2958,6 +3014,13 @@
 <summary><b>NATCO-Pharma</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [NATCO Pharma — Buffett Pre-Purchase Checklist](NATCO-Pharma/NATCO-Pharma-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>NLC-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [NLC India — Buffett Pre-Purchase Checklist](NLC-India/NLC-India-checklist-20261221.md) — 研究
 
 </details>
 

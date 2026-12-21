@@ -7,7 +7,7 @@
 
 ---
 
-## Verdict: ✅ PASS (no veto). Margin of safety is thin: PASS needs no further de-rating
+## Verdict: ❓ GREY (flat-multiple test, 21 Dec 2026) — no veto; base case 16.1%/yr needs a re-rating to 39x, 11.5%/yr at today's multiple
 
 - **Base case return: ~15.6%/yr.** That is a **13.7%/yr price CAGR** from ₹27,120 to ₹39,829 (EPS +9.5%/yr, exit at 39.0x) plus a **1.94% dividend yield** (regular ₹525; 2.42% including FY26's ₹131 special).
 - **The verdict depends on the exit PE.** The 12% line is crossed at an exit of ~35.4x on TTM-based EPS, against 34.9x today. If the multiple stays at 34.9x, the return is ~9.5% + 1.94% ≈ **11.4%/yr, which is GREY**. If the stock re-rates to its band median (47.3x), the return is ~21%/yr.
@@ -170,7 +170,7 @@ Not scored. The stock is −3.1% over 1 year, +6.0%/yr over 3 years and +8.4%/yr
 
 | Company | Result | Competence | Good business | Moat | Management | Margin of safety | Conclusion |
 |---|---|---|---|---|---|---|---|
-| Abbott India | ✅ Pass | ★★★★☆ | ★★★★★ | ★★★★☆ | ★★★☆☆ | ★★★☆☆ | Debt-free, 33% ROE, 91% cash conversion, at the 8th–15th percentile of its own PE band. Base case ~15.6%/yr at a 39x (p25) exit; the 12% line is at ~35.4x, so any further de-rating makes it GREY (11.4% at a flat 34.9x). |
+| Abbott India | ❓ Grey (flat-multiple test) | ★★★★☆ | ★★★★★ | ★★★★☆ | ★★★☆☆ | ★★★☆☆ | Debt-free, 33% ROE, 91% cash conversion, at the 8th–15th percentile of its own PE band. Base case ~15.6%/yr at a 39x (p25) exit; the 12% line is at ~35.4x, so any further de-rating makes it GREY (11.4% at a flat 34.9x). |
 
 **Gaps to close before acting:** confirm the Sep-26 shareholding pattern on NSE/BSE; read the FY24–FY25 audit opinions and the reason for the 2024 auditor change; check Sep-26 cash after the August payout; read the Q2 FY27 call or investor presentation (30 Nov 2026) for launch-pipeline commentary.
 
@@ -191,3 +191,20 @@ Not scored. The stock is −3.1% over 1 year, +6.0%/yr over 3 years and +8.4%/yr
 - Phensedyl scrutiny (Reuters via Finviz): https://finviz.com/news/285579/abbotts-india-unit-under-scrutiny-due-to-phensedyl-cough-syrup-supply-chain
 - SEBI 2007 order: https://www.sebi.gov.in/enforcement/orders/jan-2007/order-against-m-s-abbott-india-ltd_8070.html
 - NSE prices and PE band: `tools/india_data.py quote / pe-band ABBOTINDIA` (local NSE bhavcopy store, to 18 Dec 2026)
+
+## Audit note (added 21 Dec 2026, from company filings)
+
+- **Price / market cap:** NSE close 21 Dec 2026 ₹26,760 (−1.3% vs the ₹27,120 used). Shares 2,12,49,302 confirmed by the official Jun-26 SHP total (21,249,302). Market cap ₹56,863 Cr at today's close (₹57,628 Cr at ₹27,120 ✓; stockanalysis ₹56,861 Cr ✓). TTM PE at today's price 34.4x.
+- **FY26 (AR 2025-26, audited P&L):** revenue ₹6,929.05 Cr, other income ₹288.14 Cr, PAT ₹1,552.02 Cr, EPS ₹730.36 ✓ (report's ₹730.39 in the basis check is a rounding slip; no effect). FD interest ₹256.75 Cr ✓ (~12.4% of PAT after tax ✓). OCF ₹1,319.24 Cr, capex ₹40.92 Cr → FCF ₹1,278 Cr (82% of PAT); the report's ₹1,307 Cr includes ₹28.6 Cr asset-sale proceeds. No exceptional items.
+- **TTM:** H1 FY27 PAT ₹881.97 Cr (Q2 ₹453.45 Cr, PBT ₹610.47 Cr; Q2 FY27 results via investywise/BSE filing) + H2 FY26 ₹771 Cr (FY26 ₹1,552 − H1 FY26 ₹781) = **₹1,653 Cr ✓**; Screener quarters agree (376+395+429+453), EPS ₹777.85 ✓, +9.5% YoY ✓. No add-backs made or needed; tax rates normal (24–26%).
+- **Sep-26 balance sheet (Q2 filing):** equity ₹4,270 Cr; cash & equivalents ₹837 Cr (FD split not disclosed in the summary seen), consistent with the Aug payout (H1 financing outflow ₹1,423 Cr). Q2 FY27 other income fell to ₹68 Cr (₹70 Cr a year earlier), confirming the shrinking-treasury point.
+- **Vetoes:** Jun-26 official SHP: promoter 74.99%, pledge / NDU / other encumbrance all "No" ✓. Sep-26 SHP still not retrieved (abbott.co.in path 404s, BSE API blocked) — aggregator only. FY26 auditor (Walker Chandiok) opinion **unmodified**, no emphasis of matter; single KAM on sales-return provisioning ✓. No royalty line in Note 39 (zero "royalt" hits in AR) ✓; Abbott Products Operations AG purchases ₹309.16 + ₹100.11 Cr ✓; all RPTs stated at arm's length; marketing rights from affiliates at no price ✓. Contingent liabilities (income tax ₹85.82 Cr, sales tax ₹17.12 Cr, DPEA ₹3.47 Cr) ✓. No veto fires.
+- **Not verified:** Sep-26 SHP from an exchange; FY24–FY25 audit opinions / reason for 2024 auditor change; brand market shares; NLEM exposure by brand.
+- **Base case recomputed (`financial_rigor.py`):** target ₹39,829 (777.85 × 1.095³ × 39.0) ✓. From ₹26,760: price CAGR 14.2% + 1.96% yield = **16.1%/yr** (report 15.6% at ₹27,120). Entry ₹28,350 ✓.
+- **Sensitivity:** no add-backs → unchanged 16.1% (none were made). Flat multiple (34.4x today) → 9.5% + 1.96% = **11.5%/yr, below 12% (GREY)**. FY-EPS basis (730.36 × 1.095³ × 39) → 13.8%. The 12% line at today's price sits at a ~34.9x exit, so PASS needs a small re-rating from 34.4x, not merely "no further de-rating".
+- **Outcome: confirmed (PASS stands under the written rules; the base case uses the band p25 exit). Flag for the user: the PASS depends on the 39x exit assumption; at a flat multiple the return is GREY.**
+
+## Verdict change (21 Dec 2026, user rule)
+
+- The user added a flat-multiple test: a PASS must also return ≥12%/yr with the exit multiple held at today's PE (reported EPS), otherwise it is capped at GREY.
+- Abbott India: flat-multiple return **11.5%/yr** (audit note above) → **PASS downgraded to GREY**. The base case (16.1%/yr at a 39x exit) and every other finding are unchanged; the verdict now depends on a re-rating the rules no longer credit.

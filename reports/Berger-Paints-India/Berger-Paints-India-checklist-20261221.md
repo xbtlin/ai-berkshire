@@ -7,7 +7,7 @@
 
 ---
 
-## Verdict: ✅ PASS (narrow) — no veto fired; the 12%/yr base case needs the multiple to recover to the post-entry band median
+## Verdict: ❓ GREY (flat-multiple test, 21 Dec 2026) — no veto; base case 14.6%/yr needs a re-rating to ~50x, 7.9%/yr at today's multiple
 
 - **No veto.** Promoter encumbrance is **0%** (Trendlyne series Dec 2023–Sep 2026; MarketsMojo "None"). 5-yr OCF/PAT is **115%**. FY26 audit opinion unmodified (B S R & Co. LLP, appointed on rotation after S.R. Batliboi completed two 5-year terms).
 - **Base case:** 7% EPS growth with a 52x exit on last-FY EPS (the **post-Birla-Opus band median**, 51.8x) gives ₹645 in 3 years: **13.3%/yr price CAGR + 0.90% dividend yield = ~14.2%/yr**. Price for 12%/yr price-only is **₹459 (est.)**, 3.6% above today's ₹443.20.
@@ -204,7 +204,7 @@ Berger has lost less share and trades ~8 turns cheaper. Asian Paints has the bet
 
 | Company | Result | Competence | Good business | Moat | Management | Margin of safety | Conclusion |
 |---|---|---|---|---|---|---|---|
-| Berger Paints | ✅ Pass (narrow) | ★★★★☆ | ★★★☆☆ | ★★★☆☆ | ★★★☆☆ | ★★★☆☆ | No veto; 42x TTM sits at the post-entry band's 9th percentile; base case ~14.2%/yr needs 7% growth plus a re-rating to the 51.8x post-entry median; 7.9%/yr at a flat multiple. |
+| Berger Paints | ❓ Grey (flat-multiple test) | ★★★★☆ | ★★★☆☆ | ★★★☆☆ | ★★★☆☆ | ★★★☆☆ | No veto; 42x TTM sits at the post-entry band's 9th percentile; base case ~14.2%/yr needs 7% growth plus a re-rating to the 51.8x post-entry median; 7.9%/yr at a flat multiple. |
 
 **Gaps to close before acting:** primary Sep-2026 SHP (NDU/encumbrance columns); related-party and contingent-liability notes (FY26 AR); true capex and FCF; why borrowings rose ~₹430 Cr in H1 FY27; a verified FY26/FY27 decorative market-share series.
 
@@ -224,3 +224,24 @@ Berger has lost less share and trades ~8 turns cheaper. Asian Paints has the bet
 - Competitive tactics: https://www.outlookbusiness.com/magazine/can-berger-paints-boring-strategy-beat-the-deep-pocketed-newcomers
 - UK Paints internal restructuring: https://theprint.in/economy/uk-paints-to-acquire-additional-14-48-pc-stake-in-berger-paints-via-internal-restructuring/2810762
 - Prices, PE band, market cap: `tools/india_data.py` (NSE bhavcopy store, to 18 Dec 2026)
+
+---
+
+## Audit note (added 21 Dec 2026, from company filings)
+
+- **Price / market cap: verified.** NSE close 21 Dec 2026 ₹439.25 (report used ₹443.20, the 18 Dec close). Shares 116.60 Cr, two ways: paid-up equity ₹11,660 lakh at ₹1 face value (Q2 FY27 integrated filing, NSE iXBRL, 5 Nov 2026), and 874,328,374 promoter shares ÷ 74.99% (Sep-2026 SHP via Trendlyne) = 116.59 Cr. Market cap ₹51,212 Cr (`india_data.py marketcap`), vs Screener ₹51,188 Cr.
+- **TTM profit / EPS: verified.** Consolidated PAT Dec-25 ₹271 + Mar-26 ₹335 + Jun-26 ₹405 + Sep-26 ₹217 = **₹1,228 Cr**. EPS 2.33 + 2.87 + 3.47 + 1.86 = **₹10.53** (Sovrenn quarterly table of the exchange results). Q2 FY27 consolidated revenue ₹3,200.37 Cr (+13.2%), PAT ₹217.10 Cr (+5.2%), PBDIT margin 11.6% (vs 12.5%). The TTM includes exceptionals of −₹53 Cr (Dec-25) and +₹37 Cr (Mar-26), net −₹16 Cr pre-tax. The report added nothing back, so reported and underlying PE are about the same: **41.7x at ₹439.25**.
+- **Correction, gross margin:** Q2 FY27 gross margin is **36.6%**, not ~39%. Standalone filing: materials + purchases + inventory change = ₹1,742 Cr on revenue of ₹2,750 Cr = 63.4% of revenue. Management/press give the same 36.6% figure against a 38–41% normal range. The Gate 2 gross-margin line is a clearer ❌. The cause given is raw-material inflation and high-cost inventory.
+- **Working capital (new, from the filing):** standalone H1 FY27 OCF was only ₹101 Cr against PAT of ₹532 Cr. Inventory rose ₹441 Cr and receivables ₹288 Cr. Capex (PPE) was ₹203 Cr. Standalone current borrowings were ₹400 Cr at 30 Sep 2026 (0 non-current), against ₹845 Cr of current investments. This explains most of the H1 borrowing rise the report left open: a working-capital build. The 5-yr OCF/PAT of 115% (Screener) was not re-derived from the ARs.
+- **Correction, pledge:** equitiesindia's "15%" is its **institutional (FII+DII) holding**, not a pledge figure. Encumbrance is 0% on Trendlyne for Sep 2026. The promoter group's annual Reg 31(4) declaration for FY26 (filed by U K Paints (India), Apr 2026) states no encumbrance (news summary; the primary PDF was not fetched). NSE and BSE SHP pages were blocked, so the NDU column is still not read from the primary SHP. No evidence of any NDU. **No veto.**
+- **Related parties: partly verified** (H1 FY27 RPT disclosure in the 5 Nov 2026 filing). No loans to the promoter group. Loans went only to the wholly owned subsidiary Beepee Coatings: ₹80 Cr limit, ₹43.75 Cr outstanding. Purchases from the promoter holding company U K Paints were ₹122.5 Cr in H1, about 2% of standalone revenue. Purchases from Seaward Packaging, a KMP-controlled entity, were ₹53 Cr. These are ordinary-course and not a red flag. The FY26 AR notes were still not read.
+- **Auditor: verified (secondary copy of the AR text, IIFL).** The FY26 opinion by B S R & Co. LLP, signed 12 May 2026, is unmodified. No emphasis of matter; KAM = revenue recognition. The Q2 FY27 filing declares an unmodified limited review. **Correction:** CARO disputed statutory dues total **~₹54 Cr** (excise/customs ₹26.6 Cr, income tax ₹17.2 Cr, VAT ₹7.2 Cr, GST ₹3.1 Cr), not only ₹17.18 Cr. That is under 1% of net worth.
+- **Base case recomputed** (`financial_rigor.py`, ₹439.25 → ₹645 in 3 yrs): **13.7%/yr price + 0.91% dividend = 14.6%/yr**, against 14.2% as reported at ₹443.20. Entry for 12%/yr price-only stays **₹459**. With no add-backs the case is unchanged, since none were made.
+- **Flat-multiple sensitivity:** 7% EPS growth at today's 41.7x TTM gives **7.0% + 0.9% = 7.9%/yr, below 8%**. At a 45x exit it is 9.7% + 0.9% = 10.6% (GREY). At the post-entry EPS run-rate of 2%/yr and a flat multiple it is ~2.9%/yr. The PASS needs re-rating to the post-entry band median. No written rule says whether the base-case exit may assume re-rating, so the verdict stands under the written price rule.
+- **Not verified:** the primary SHP NDU column; the FY26 AR related-party and contingent-liability notes; consolidated H1 cash flow; the decorative market-share series.
+- **Outcome: confirmed (PASS)**, with the re-rating dependence flagged for a user decision. Headline unchanged.
+
+## Verdict change (21 Dec 2026, user rule)
+
+- The user added a flat-multiple test: a PASS must also return ≥12%/yr with the exit multiple held at today's PE (reported EPS), otherwise it is capped at GREY.
+- Berger Paints: flat-multiple return **7.9%/yr** (audit note above) → **PASS downgraded to GREY**. The base case (14.6%/yr at a ~50x exit) and every other finding are unchanged; the verdict now depends on a re-rating the rules no longer credit.

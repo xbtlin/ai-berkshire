@@ -189,3 +189,23 @@ Not scored. The stock is −16% over 1 year and −20% from its 52-week high, an
 - TCIL exit / OTSC ruling: https://www.sahi.com/news/government-targets-full-exit-from-bharti-hexacom-via-proposed-15-stake-sale-3066-PE1_COR
 - Sep 2026 shareholding (no pledge): https://www.arthneeti.com/stocks/bharti-hexacom-ltd/shareholding
 - Local NSE price store: `tools/india_data.py quote / pe-band / marketcap / history BHARTIHEXA` (data to 18 Dec 2026)
+
+---
+
+## Audit note (added 21 Dec 2026, from company filings)
+
+- **Price and market cap:** NSE close 21 Dec 2026 ₹1,475.20 (`india_data.py quote`; report used 18 Dec ₹1,480.50). Shares 50.00 Cr: paid-up capital ₹250 Cr at FV ₹5 (Q2 FY27 NSE filing), and 500,000,000 shares in the June 2026 SHP. Market cap ₹73,760 Cr. ✅
+- **TTM profit:** Q2 FY27 NSE integrated filing (5 Nov 2026): revenue ₹2,581.8 Cr, PBT ₹701.1 Cr, current tax ₹231.6 Cr, deferred tax −₹96.6 Cr, PAT ₹566.1 Cr, EPS ₹11.32. H1 FY27 PAT ₹1,048.5 Cr. Exceptional items: none. Screener quarters give TTM PBT ₹2,529 Cr and PAT ₹1,969 Cr, matching the report. Normalised EPS ₹2,529 × 0.745 ÷ 50 = ₹37.68 ✅. Nothing was added back; normalising the tax rate **lowers** EPS against the reported ₹39.37, so it is the conservative choice. PE 39.2x normalised, 42.6x on FY26 EPS, at today's price.
+- **Cash flow (FY26 AR cash-flow statement, ₹ mn):** OCF 44,640 ✅. The report's FCF of ₹1,960 Cr leaves out the FY26 spectrum payment (₹45 Cr) and PPE sale proceeds (₹10 Cr). Corrected FCF is **₹1,925 Cr = 111% of PAT** (was 113%). FY26 spectrum cash-out was unusually low: ₹45 Cr, against ₹1,039 Cr in FY25. H1 FY27 (NSE filing): OCF ₹2,724 Cr, PPE ₹1,006 Cr, intangibles ₹50 Cr, leases ₹196 Cr, interest ₹213 Cr, no borrowing repayment. That matches the report's ₹1,260 Cr. ✅
+- **Debt and AGR (FY26 AR note 15):** deferred payment liabilities ₹2,750 Cr, unsecured; ₹279 Cr is current. The Mar 2025 CP and term loan (₹875 Cr) were fully repaid. The company took a 4-year AGR moratorium under the Oct 2021 reforms and paid the first AGR instalment of ₹338 Cr on 31 Mar 2026. No other borrowings. ✅
+- **Encumbrance veto:** the June 2026 SHP (company PDF, primary) answers "No" to pledge, NDU and other encumbrance. Bharti Airtel holds 349,999,996 shares (70.00%). Bharti Airtel's Reg 31(4) declaration (7 Apr 2026, NSE) states it made no encumbrance of Hexacom shares in FY2025-26. The veto does not fire. ⚪ The Sep 2026 SHP primary file could not be fetched: company URL 404, BSE/NSE APIs blocked. Aggregators show the promoter at 70% as of Dec 2026.
+- **Auditor:** FY26 AR auditor's report (Deloitte) gives an unmodified "true and fair" opinion. No emphasis-of-matter paragraph was found. The Q2 FY27 filing is tagged "Audited", and its modified-opinion field reads "Not applicable". ✅ ⚪ FY24–FY25 opinions were not read.
+- **Public / TCIL:** the June 2026 SHP shows one public bodies-corporate holder at 15.14% (TCIL, inferred). Total public holding is 15.78%. The overhang is unchanged. ✅
+- **Base case recomputed (`financial_rigor.py calc`, from ₹1,475.20):** (₹3,060 ÷ 1,475.20)^(1/3) − 1 = **27.5%/yr + 1.22% yield = ~28.8%/yr**; the report had 28.6% at ₹1,480.50. Sensitivities:
+  - Flat multiple (39.3x on forward EPS ₹57.3, target ₹2,252): 15.1% + 1.2% = **~16.4%/yr**.
+  - Like-for-like re-rating (53.4x applied to FY26 EPS ₹34.66 × 1.15³, target ₹2,815): 24.0% + 1.2% = **~25.2%/yr**.
+  - No add-backs case: not applicable, since none were made. Reported EPS would raise the target.
+  - All cases stay ≥12%/yr. Entry ₹2,178 = ₹3,060 ÷ 1.12³ ✅.
+- **Not verified:** status of the Indus tower sale; the June 2026 Bombay HC OTSC ruling; the ₹112 Cr ICD counterparty.
+- **Corrections:** FY26 FCF ₹1,960 → ₹1,925 Cr (113% → 111% of PAT); price ₹1,480.50 → ₹1,475.20 (base 28.6% → 28.8%/yr). Neither changes any gate.
+- **Outcome: confirmed. PASS holds.** The headline verdict is unchanged.

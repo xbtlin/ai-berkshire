@@ -1,8 +1,107 @@
 {
-  "count": 2771,
-  "published": 2560,
+  "count": 2780,
+  "published": 2569,
   "drafts": 211,
   "reports": [
+    {
+      "title": "NLC India — Buffett Pre-Purchase Checklist",
+      "path": "reports/NLC-India/NLC-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "NLC-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "LIC Housing Finance — Buffett Pre-Purchase Checklist",
+      "path": "reports/LIC-Housing-Finance/LIC-Housing-Finance-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "LIC-Housing-Finance",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Jubilant FoodWorks — Buffett Pre-Purchase Checklist",
+      "path": "reports/Jubilant-Foodworks/Jubilant-Foodworks-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Jubilant-Foodworks",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Housing & Urban Development Corporation (HUDCO): Buffett Pre-Purchase Checklist",
+      "path": "reports/Housing-and-Urban-Development-Corporation/Housing-and-Urban-Development-Corporation-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Housing-and-Urban-Development-Corporation",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Honeywell Automation India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Honeywell-Automation-India/Honeywell-Automation-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Honeywell-Automation-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Granules India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Granules-India/Granules-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Granules-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Gabriel India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Gabriel-India/Gabriel-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Gabriel-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Central Bank of India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Central-Bank-of-India/Central-Bank-of-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Central-Bank-of-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "AIA Engineering — Buffett Pre-Purchase Checklist",
+      "path": "reports/AIA-Engineering/AIA-Engineering-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "AIA-Engineering",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Vishal Mega Mart — Buffett Pre-Purchase Checklist",
       "path": "reports/Vishal-Mega-Mart/Vishal-Mega-Mart-checklist-20261221.md",

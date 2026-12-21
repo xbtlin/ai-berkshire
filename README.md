@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2560 份报告（含底稿）· 339 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
+> 📊 全部 2569 份报告（含底稿）· 348 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -703,18 +703,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2560 份报告 · 339 家公司 · 29 个专题 · 更新至 2026-12-21
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2569 份报告 · 348 家公司 · 29 个专题 · 更新至 2026-12-21
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-12-21 | [Vishal Mega Mart — Buffett Pre-Purchase Checklist](reports/Vishal-Mega-Mart/Vishal-Mega-Mart-checklist-20261221.md) | Vishal-Mega-Mart |
-| 2026-12-21 | [Supreme Industries — Buffett Pre-Purchase Checklist](reports/Supreme-Industries/Supreme-Industries-checklist-20261221.md) | Supreme-Industries |
-| 2026-12-21 | [Mahindra & Mahindra Financial Services Ltd. — Buffett Pre-Purchase Checklist](reports/Mahindra-and-Mahindra-Financial-Services/Mahindra-and-Mahindra-Financial-Services-checklist-20261221.md) | Mahindra-and-Mahindra-Financial-Services |
-| 2026-12-21 | [J.K. Cement — Buffett Pre-Purchase Checklist](reports/J-K-Cement/J-K-Cement-checklist-20261221.md) | J-K-Cement |
-| 2026-12-21 | [Indian Renewable Energy Development Agency (IREDA) — Buffett Pre-Purchase Checklist](reports/Indian-Renewable-Energy-Development-Agency/Indian-Renewable-Energy-Development-Agency-checklist-20261221.md) | Indian-Renewable-Energy-Development-Agency |
-| 2026-12-21 | [Indian Railway Catering And Tourism Corporation (IRCTC) — Buffett Pre-Purchase Checklist](reports/Indian-Railway-Catering-And-Tourism-Corporation/Indian-Railway-Catering-And-Tourism-Corporation-checklist-20261221.md) | Indian-Railway-Catering-And-Tourism-Corporation |
+| 2026-12-21 | [NLC India — Buffett Pre-Purchase Checklist](reports/NLC-India/NLC-India-checklist-20261221.md) | NLC-India |
+| 2026-12-21 | [LIC Housing Finance — Buffett Pre-Purchase Checklist](reports/LIC-Housing-Finance/LIC-Housing-Finance-checklist-20261221.md) | LIC-Housing-Finance |
+| 2026-12-21 | [Jubilant FoodWorks — Buffett Pre-Purchase Checklist](reports/Jubilant-Foodworks/Jubilant-Foodworks-checklist-20261221.md) | Jubilant-Foodworks |
+| 2026-12-21 | [Housing & Urban Development Corporation (HUDCO): Buffett Pre-Purchase Checklist](reports/Housing-and-Urban-Development-Corporation/Housing-and-Urban-Development-Corporation-checklist-20261221.md) | Housing-and-Urban-Development-Corporation |
+| 2026-12-21 | [Honeywell Automation India — Buffett Pre-Purchase Checklist](reports/Honeywell-Automation-India/Honeywell-Automation-India-checklist-20261221.md) | Honeywell-Automation-India |
+| 2026-12-21 | [Granules India — Buffett Pre-Purchase Checklist](reports/Granules-India/Granules-India-checklist-20261221.md) | Granules-India |
 
 <!-- REPORTS-INDEX:END -->
 
