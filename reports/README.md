@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2420 份报告** · **199 家公司** · **29 个专题** · 最近更新 2026-12-20
+**2429 份报告** · **208 家公司** · **29 个专题** · 最近更新 2026-12-20
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-20 | [Tata Consumer Products — Buffett Pre-Purchase Checklist](Tata-Consumer-Products/Tata-Consumer-Products-checklist-20261220.md) | Tata-Consumer-Products | 研究 |
+| 2026-12-20 | [Sona BLW Precision Forgings (Sona Comstar): Buffett Pre-Purchase Checklist](Sona-BLW-Precision-Forgings/Sona-BLW-Precision-Forgings-checklist-20261220.md) | Sona-BLW-Precision-Forgings | 研究 |
+| 2026-12-20 | [Nippon Life India Asset Management — Buffett Pre-Purchase Checklist](Nippon-Life-India-Asset-Management/Nippon-Life-India-Asset-Management-checklist-20261220.md) | Nippon-Life-India-Asset-Management | 组织管理 |
+| 2026-12-20 | [Motilal Oswal Financial Services (MOFSL) — Buffett Pre-Purchase Checklist](Motilal-Oswal-Financial-Services/Motilal-Oswal-Financial-Services-checklist-20261220.md) | Motilal-Oswal-Financial-Services | 研究 |
+| 2026-12-20 | [Max Healthcare Institute — Buffett Pre-Purchase Checklist](Max-Healthcare-Institute/Max-Healthcare-Institute-checklist-20261220.md) | Max-Healthcare-Institute | 研究 |
+| 2026-12-20 | [IDBI Bank — Buffett Pre-Purchase Checklist](IDBI-Bank/IDBI-Bank-checklist-20261220.md) | IDBI-Bank | 研究 |
+| 2026-12-20 | [HDFC Asset Management Company — Buffett Pre-Purchase Checklist](HDFC-Asset-Management/HDFC-Asset-Management-checklist-20261220.md) | HDFC-Asset-Management | 组织管理 |
+| 2026-12-20 | [Dr. Reddy's Laboratories — Buffett Pre-Purchase Checklist](Dr-Reddys-Laboratories/Dr-Reddys-Laboratories-checklist-20261220.md) | Dr-Reddys-Laboratories | 研究 |
+| 2026-12-20 | [Cipla Ltd — Buffett Pre-Purchase Checklist](Cipla/Cipla-checklist-20261220.md) | Cipla | 研究 |
 | 2026-12-20 | [Tech Mahindra — Buffett Pre-Purchase Checklist](Tech-Mahindra/Tech-Mahindra-checklist-20261220.md) | Tech-Mahindra | 研究 |
 | 2026-12-20 | [Power Grid Corporation of India — Buffett Pre-Purchase Checklist](Power-Grid-Corporation-of-India/Power-Grid-Corporation-of-India-checklist-20261220.md) | Power-Grid-Corporation-of-India | 研究 |
 | 2026-12-20 | [Oil and Natural Gas Corporation (ONGC) — Buffett Pre-Purchase Checklist](Oil-and-Natural-Gas-Corporation/Oil-and-Natural-Gas-Corporation-checklist-20261220.md) | Oil-and-Natural-Gas-Corporation | 研究 |
@@ -45,15 +54,6 @@
 | 2026-12-20 | [Vedanta Ltd — Buffett Pre-Purchase Checklist](Vedanta/Vedanta-checklist-20261220.md) | Vedanta | 研究 |
 | 2026-12-20 | [Trent — Buffett Pre-Purchase Checklist](Trent/Trent-checklist-20261220.md) | Trent | 研究 |
 | 2026-12-20 | [Torrent Pharmaceuticals — Buffett Pre-Purchase Checklist](Torrent-Pharmaceuticals/Torrent-Pharmaceuticals-checklist-20261220.md) | Torrent-Pharmaceuticals | 研究 |
-| 2026-12-20 | [Titan Company — Buffett Pre-Purchase Checklist](Titan/Titan-checklist-20261220.md) | Titan | 研究 |
-| 2026-12-20 | [Tenneco Clean Air India — Buffett Pre-Purchase Checklist](Tenneco-Clean-Air-India/Tenneco-Clean-Air-India-checklist-20261220.md) | Tenneco-Clean-Air-India | 研究 |
-| 2026-12-20 | [Tata Motors Passenger Vehicles — Buffett Pre-Purchase Checklist](Tata-Motors-Passenger-Vehicles/Tata-Motors-Passenger-Vehicles-checklist-20261220.md) | Tata-Motors-Passenger-Vehicles | 研究 |
-| 2026-12-20 | [State Bank of India — Buffett Pre-Purchase Checklist](State-Bank-of-India/State-Bank-of-India-checklist-20261220.md) | State-Bank-of-India | 研究 |
-| 2026-12-20 | [Solar Industries India — Buffett Pre-Purchase Checklist](Solar-Industries-India/Solar-Industries-India-checklist-20261220.md) | Solar-Industries-India | 研究 |
-| 2026-12-20 | [Shriram Finance — Buffett Pre-Purchase Checklist](Shriram-Finance/Shriram-Finance-checklist-20261220.md) | Shriram-Finance | 研究 |
-| 2026-12-20 | [Schneider Electric Infrastructure — Buffett Pre-Purchase Checklist](Schneider-Electric-Infrastructure/Schneider-Electric-Infrastructure-checklist-20261220.md) | Schneider-Electric-Infrastructure | 研究 |
-| 2026-12-20 | [SPR Auto Technologies (formerly Shriram Pistons & Rings) — Buffett Pre-Purchase Checklist](SPR-Auto-Technologies/SPR-Auto-Technologies-checklist-20261220.md) | SPR-Auto-Technologies | 研究 |
-| 2026-12-20 | [REC Ltd — Buffett Pre-Purchase Checklist](REC/REC-checklist-20261220.md) | REC | 研究 |
 
 ---
 
@@ -1947,6 +1947,13 @@
 </details>
 
 <details>
+<summary><b>Cipla</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Cipla Ltd — Buffett Pre-Purchase Checklist](Cipla/Cipla-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Coal-India</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Coal India — Buffett Pre-Purchase Checklist](Coal-India/Coal-India-checklist-20261220.md) — 研究
@@ -1957,6 +1964,13 @@
 <summary><b>Computer-Age-Management-Services</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Computer Age Management Services (CAMS) — Buffett Pre-Purchase Checklist](Computer-Age-Management-Services/Computer-Age-Management-Services-checklist-20261220.md) — 组织管理
+
+</details>
+
+<details>
+<summary><b>Dr-Reddys-Laboratories</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Dr. Reddy's Laboratories — Buffett Pre-Purchase Checklist](Dr-Reddys-Laboratories/Dr-Reddys-Laboratories-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2013,6 +2027,13 @@
 <summary><b>HCL-Technologies</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [HCL Technologies — Buffett Pre-Purchase Checklist](HCL-Technologies/HCL-Technologies-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>HDFC-Asset-Management</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [HDFC Asset Management Company — Buffett Pre-Purchase Checklist](HDFC-Asset-Management/HDFC-Asset-Management-checklist-20261220.md) — 组织管理
 
 </details>
 
@@ -2076,6 +2097,13 @@
 <summary><b>ICICI-Prudential-Asset-Management</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [ICICI Prudential Asset Management — Buffett Pre-Purchase Checklist](ICICI-Prudential-Asset-Management/ICICI-Prudential-Asset-Management-checklist-20261220.md) — 组织管理
+
+</details>
+
+<details>
+<summary><b>IDBI-Bank</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [IDBI Bank — Buffett Pre-Purchase Checklist](IDBI-Bank/IDBI-Bank-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2185,6 +2213,20 @@
 </details>
 
 <details>
+<summary><b>Max-Healthcare-Institute</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Max Healthcare Institute — Buffett Pre-Purchase Checklist](Max-Healthcare-Institute/Max-Healthcare-Institute-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Motilal-Oswal-Financial-Services</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Motilal Oswal Financial Services (MOFSL) — Buffett Pre-Purchase Checklist](Motilal-Oswal-Financial-Services/Motilal-Oswal-Financial-Services-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Multi-Commodity-Exchange-of-India</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Multi Commodity Exchange of India (MCX) — Buffett Pre-Purchase Checklist](Multi-Commodity-Exchange-of-India/Multi-Commodity-Exchange-of-India-checklist-20261220.md) — 研究
@@ -2230,6 +2272,13 @@
 <summary><b>Nike</b> · 1 份 · 最近 2026-08-17</summary>
 
 - `2026-08-17` [耐克 Nike Inc.（NYSE: NKE，B类股）投资研究报告](Nike/Nike-investment-research-20260817.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Nippon-Life-India-Asset-Management</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Nippon Life India Asset Management — Buffett Pre-Purchase Checklist](Nippon-Life-India-Asset-Management/Nippon-Life-India-Asset-Management-checklist-20261220.md) — 组织管理
 
 </details>
 
@@ -2346,6 +2395,13 @@
 </details>
 
 <details>
+<summary><b>Sona-BLW-Precision-Forgings</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Sona BLW Precision Forgings (Sona Comstar): Buffett Pre-Purchase Checklist](Sona-BLW-Precision-Forgings/Sona-BLW-Precision-Forgings-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>State-Bank-of-India</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [State Bank of India — Buffett Pre-Purchase Checklist](State-Bank-of-India/State-Bank-of-India-checklist-20261220.md) — 研究
@@ -2363,6 +2419,13 @@
 <summary><b>Tata-Consultancy-Services</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Tata Consultancy Services — Buffett Pre-Purchase Checklist](Tata-Consultancy-Services/Tata-Consultancy-Services-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Tata-Consumer-Products</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Tata Consumer Products — Buffett Pre-Purchase Checklist](Tata-Consumer-Products/Tata-Consumer-Products-checklist-20261220.md) — 研究
 
 </details>
 

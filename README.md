@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2420 份报告（含底稿）· 199 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-20。
+> 📊 全部 2429 份报告（含底稿）· 208 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-20。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -703,18 +703,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2420 份报告 · 199 家公司 · 29 个专题 · 更新至 2026-12-20
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2429 份报告 · 208 家公司 · 29 个专题 · 更新至 2026-12-20
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-12-20 | [Tech Mahindra — Buffett Pre-Purchase Checklist](reports/Tech-Mahindra/Tech-Mahindra-checklist-20261220.md) | Tech-Mahindra |
-| 2026-12-20 | [Power Grid Corporation of India — Buffett Pre-Purchase Checklist](reports/Power-Grid-Corporation-of-India/Power-Grid-Corporation-of-India-checklist-20261220.md) | Power-Grid-Corporation-of-India |
-| 2026-12-20 | [Oil and Natural Gas Corporation (ONGC) — Buffett Pre-Purchase Checklist](reports/Oil-and-Natural-Gas-Corporation/Oil-and-Natural-Gas-Corporation-checklist-20261220.md) | Oil-and-Natural-Gas-Corporation |
-| 2026-12-20 | [Hindalco Industries — Buffett Pre-Purchase Checklist](reports/Hindalco-Industries/Hindalco-Industries-checklist-20261220.md) | Hindalco-Industries |
-| 2026-12-20 | [Eicher Motors — Buffett Pre-Purchase Checklist](reports/Eicher-Motors/Eicher-Motors-checklist-20261220.md) | Eicher-Motors |
-| 2026-12-20 | [Coal India — Buffett Pre-Purchase Checklist](reports/Coal-India/Coal-India-checklist-20261220.md) | Coal-India |
+| 2026-12-20 | [Tata Consumer Products — Buffett Pre-Purchase Checklist](reports/Tata-Consumer-Products/Tata-Consumer-Products-checklist-20261220.md) | Tata-Consumer-Products |
+| 2026-12-20 | [Sona BLW Precision Forgings (Sona Comstar): Buffett Pre-Purchase Checklist](reports/Sona-BLW-Precision-Forgings/Sona-BLW-Precision-Forgings-checklist-20261220.md) | Sona-BLW-Precision-Forgings |
+| 2026-12-20 | [Nippon Life India Asset Management — Buffett Pre-Purchase Checklist](reports/Nippon-Life-India-Asset-Management/Nippon-Life-India-Asset-Management-checklist-20261220.md) | Nippon-Life-India-Asset-Management |
+| 2026-12-20 | [Motilal Oswal Financial Services (MOFSL) — Buffett Pre-Purchase Checklist](reports/Motilal-Oswal-Financial-Services/Motilal-Oswal-Financial-Services-checklist-20261220.md) | Motilal-Oswal-Financial-Services |
+| 2026-12-20 | [Max Healthcare Institute — Buffett Pre-Purchase Checklist](reports/Max-Healthcare-Institute/Max-Healthcare-Institute-checklist-20261220.md) | Max-Healthcare-Institute |
+| 2026-12-20 | [IDBI Bank — Buffett Pre-Purchase Checklist](reports/IDBI-Bank/IDBI-Bank-checklist-20261220.md) | IDBI-Bank |
 
 <!-- REPORTS-INDEX:END -->
 

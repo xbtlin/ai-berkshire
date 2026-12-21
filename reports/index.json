@@ -1,8 +1,107 @@
 {
-  "count": 2631,
-  "published": 2420,
+  "count": 2640,
+  "published": 2429,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Tata Consumer Products — Buffett Pre-Purchase Checklist",
+      "path": "reports/Tata-Consumer-Products/Tata-Consumer-Products-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Tata-Consumer-Products",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Sona BLW Precision Forgings (Sona Comstar): Buffett Pre-Purchase Checklist",
+      "path": "reports/Sona-BLW-Precision-Forgings/Sona-BLW-Precision-Forgings-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Sona-BLW-Precision-Forgings",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Nippon Life India Asset Management — Buffett Pre-Purchase Checklist",
+      "path": "reports/Nippon-Life-India-Asset-Management/Nippon-Life-India-Asset-Management-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Nippon-Life-India-Asset-Management",
+      "series": "",
+      "type": "组织管理",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Motilal Oswal Financial Services (MOFSL) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Motilal-Oswal-Financial-Services/Motilal-Oswal-Financial-Services-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Motilal-Oswal-Financial-Services",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Max Healthcare Institute — Buffett Pre-Purchase Checklist",
+      "path": "reports/Max-Healthcare-Institute/Max-Healthcare-Institute-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Max-Healthcare-Institute",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "IDBI Bank — Buffett Pre-Purchase Checklist",
+      "path": "reports/IDBI-Bank/IDBI-Bank-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "IDBI-Bank",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "HDFC Asset Management Company — Buffett Pre-Purchase Checklist",
+      "path": "reports/HDFC-Asset-Management/HDFC-Asset-Management-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "HDFC-Asset-Management",
+      "series": "",
+      "type": "组织管理",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Dr. Reddy's Laboratories — Buffett Pre-Purchase Checklist",
+      "path": "reports/Dr-Reddys-Laboratories/Dr-Reddys-Laboratories-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Dr-Reddys-Laboratories",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Cipla Ltd — Buffett Pre-Purchase Checklist",
+      "path": "reports/Cipla/Cipla-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Cipla",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Tech Mahindra — Buffett Pre-Purchase Checklist",
       "path": "reports/Tech-Mahindra/Tech-Mahindra-checklist-20261220.md",
