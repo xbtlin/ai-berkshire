@@ -1,8 +1,107 @@
 {
-  "count": 2622,
-  "published": 2411,
+  "count": 2631,
+  "published": 2420,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Tech Mahindra — Buffett Pre-Purchase Checklist",
+      "path": "reports/Tech-Mahindra/Tech-Mahindra-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Tech-Mahindra",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Power Grid Corporation of India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Power-Grid-Corporation-of-India/Power-Grid-Corporation-of-India-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Power-Grid-Corporation-of-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Oil and Natural Gas Corporation (ONGC) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Oil-and-Natural-Gas-Corporation/Oil-and-Natural-Gas-Corporation-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Oil-and-Natural-Gas-Corporation",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Hindalco Industries — Buffett Pre-Purchase Checklist",
+      "path": "reports/Hindalco-Industries/Hindalco-Industries-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Hindalco-Industries",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Eicher Motors — Buffett Pre-Purchase Checklist",
+      "path": "reports/Eicher-Motors/Eicher-Motors-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Eicher-Motors",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Coal India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Coal-India/Coal-India-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Coal-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Bajaj Auto — Buffett Pre-Purchase Checklist",
+      "path": "reports/Bajaj-Auto/Bajaj-Auto-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Bajaj-Auto",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Asian Paints — Buffett Pre-Purchase Checklist",
+      "path": "reports/Asian-Paints/Asian-Paints-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Asian-Paints",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Apollo Hospitals Enterprise — Buffett Pre-Purchase Checklist",
+      "path": "reports/Apollo-Hospitals-Enterprise/Apollo-Hospitals-Enterprise-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Apollo-Hospitals-Enterprise",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "UltraTech Cement — Buffett Pre-Purchase Checklist",
       "path": "reports/UltraTech-Cement/UltraTech-Cement-checklist-20261220.md",

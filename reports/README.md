@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2411 份报告** · **190 家公司** · **29 个专题** · 最近更新 2026-12-20
+**2420 份报告** · **199 家公司** · **29 个专题** · 最近更新 2026-12-20
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-20 | [Tech Mahindra — Buffett Pre-Purchase Checklist](Tech-Mahindra/Tech-Mahindra-checklist-20261220.md) | Tech-Mahindra | 研究 |
+| 2026-12-20 | [Power Grid Corporation of India — Buffett Pre-Purchase Checklist](Power-Grid-Corporation-of-India/Power-Grid-Corporation-of-India-checklist-20261220.md) | Power-Grid-Corporation-of-India | 研究 |
+| 2026-12-20 | [Oil and Natural Gas Corporation (ONGC) — Buffett Pre-Purchase Checklist](Oil-and-Natural-Gas-Corporation/Oil-and-Natural-Gas-Corporation-checklist-20261220.md) | Oil-and-Natural-Gas-Corporation | 研究 |
+| 2026-12-20 | [Hindalco Industries — Buffett Pre-Purchase Checklist](Hindalco-Industries/Hindalco-Industries-checklist-20261220.md) | Hindalco-Industries | 研究 |
+| 2026-12-20 | [Eicher Motors — Buffett Pre-Purchase Checklist](Eicher-Motors/Eicher-Motors-checklist-20261220.md) | Eicher-Motors | 研究 |
+| 2026-12-20 | [Coal India — Buffett Pre-Purchase Checklist](Coal-India/Coal-India-checklist-20261220.md) | Coal-India | 研究 |
+| 2026-12-20 | [Bajaj Auto — Buffett Pre-Purchase Checklist](Bajaj-Auto/Bajaj-Auto-checklist-20261220.md) | Bajaj-Auto | 研究 |
+| 2026-12-20 | [Asian Paints — Buffett Pre-Purchase Checklist](Asian-Paints/Asian-Paints-checklist-20261220.md) | Asian-Paints | 研究 |
+| 2026-12-20 | [Apollo Hospitals Enterprise — Buffett Pre-Purchase Checklist](Apollo-Hospitals-Enterprise/Apollo-Hospitals-Enterprise-checklist-20261220.md) | Apollo-Hospitals-Enterprise | 研究 |
 | 2026-12-20 | [UltraTech Cement — Buffett Pre-Purchase Checklist](UltraTech-Cement/UltraTech-Cement-checklist-20261220.md) | UltraTech-Cement | 研究 |
 | 2026-12-20 | [NTPC — Buffett Pre-Purchase Checklist](NTPC/NTPC-checklist-20261220.md) | NTPC | 研究 |
 | 2026-12-20 | [Maruti Suzuki India — Buffett Pre-Purchase Checklist](Maruti-Suzuki-India/Maruti-Suzuki-India-checklist-20261220.md) | Maruti-Suzuki-India | 研究 |
@@ -45,15 +54,6 @@
 | 2026-12-20 | [Schneider Electric Infrastructure — Buffett Pre-Purchase Checklist](Schneider-Electric-Infrastructure/Schneider-Electric-Infrastructure-checklist-20261220.md) | Schneider-Electric-Infrastructure | 研究 |
 | 2026-12-20 | [SPR Auto Technologies (formerly Shriram Pistons & Rings) — Buffett Pre-Purchase Checklist](SPR-Auto-Technologies/SPR-Auto-Technologies-checklist-20261220.md) | SPR-Auto-Technologies | 研究 |
 | 2026-12-20 | [REC Ltd — Buffett Pre-Purchase Checklist](REC/REC-checklist-20261220.md) | REC | 研究 |
-| 2026-12-20 | [Power Finance Corporation — Buffett Pre-Purchase Checklist](Power-Finance-Corporation/Power-Finance-Corporation-checklist-20261220.md) | Power-Finance-Corporation | 研究 |
-| 2026-12-20 | [Polycab India — Buffett Pre-Purchase Checklist](Polycab-India/Polycab-India-checklist-20261220.md) | Polycab-India | 研究 |
-| 2026-12-20 | [Pidilite Industries — Buffett Pre-Purchase Checklist](Pidilite-Industries/Pidilite-Industries-checklist-20261220.md) | Pidilite-Industries | 研究 |
-| 2026-12-20 | [Persistent Systems — Buffett Pre-Purchase Checklist](Persistent-Systems/Persistent-Systems-checklist-20261220.md) | Persistent-Systems | 研究 |
-| 2026-12-20 | [Page Industries — Buffett Pre-Purchase Checklist](Page-Industries/Page-Industries-checklist-20261220.md) | Page-Industries | 研究 |
-| 2026-12-20 | [Oracle Financial Services Software — Buffett Pre-Purchase Checklist](Oracle-Financial-Services-Software/Oracle-Financial-Services-Software-checklist-20261220.md) | Oracle-Financial-Services-Software | 研究 |
-| 2026-12-20 | [Nestle India — Buffett Pre-Purchase Checklist](Nestle-India/Nestle-India-checklist-20261220.md) | Nestle-India | 研究 |
-| 2026-12-20 | [National Aluminium (NALCO) — Buffett Pre-Purchase Checklist](National-Aluminium/National-Aluminium-checklist-20261220.md) | National-Aluminium | 研究 |
-| 2026-12-20 | [Muthoot Finance — Buffett Pre-Purchase Checklist](Muthoot-Finance/Muthoot-Finance-checklist-20261220.md) | Muthoot-Finance | 研究 |
 
 ---
 
@@ -1814,9 +1814,23 @@
 </details>
 
 <details>
+<summary><b>Apollo-Hospitals-Enterprise</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Apollo Hospitals Enterprise — Buffett Pre-Purchase Checklist](Apollo-Hospitals-Enterprise/Apollo-Hospitals-Enterprise-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Aptus-Value-Housing-Finance-India</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Aptus Value Housing Finance India — Buffett Pre-Purchase Checklist](Aptus-Value-Housing-Finance-India/Aptus-Value-Housing-Finance-India-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Asian-Paints</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Asian Paints — Buffett Pre-Purchase Checklist](Asian-Paints/Asian-Paints-checklist-20261220.md) — 研究
 
 </details>
 
@@ -1845,6 +1859,13 @@
 <summary><b>BYD</b> · 1 份 · 最近 2026-06-24</summary>
 
 - `2026-06-24` [比亚迪（BYD）投资研究报告](BYD/BYD-research-20260624.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Bajaj-Auto</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Bajaj Auto — Buffett Pre-Purchase Checklist](Bajaj-Auto/Bajaj-Auto-checklist-20261220.md) — 研究
 
 </details>
 
@@ -1926,9 +1947,23 @@
 </details>
 
 <details>
+<summary><b>Coal-India</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Coal India — Buffett Pre-Purchase Checklist](Coal-India/Coal-India-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Computer-Age-Management-Services</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Computer Age Management Services (CAMS) — Buffett Pre-Purchase Checklist](Computer-Age-Management-Services/Computer-Age-Management-Services-checklist-20261220.md) — 组织管理
+
+</details>
+
+<details>
+<summary><b>Eicher-Motors</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Eicher Motors — Buffett Pre-Purchase Checklist](Eicher-Motors/Eicher-Motors-checklist-20261220.md) — 研究
 
 </details>
 
@@ -1999,6 +2034,13 @@
 <summary><b>Hexaware-Technologies</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Hexaware Technologies — Buffett Pre-Purchase Checklist](Hexaware-Technologies/Hexaware-Technologies-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Hindalco-Industries</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Hindalco Industries — Buffett Pre-Purchase Checklist](Hindalco-Industries/Hindalco-Industries-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2199,6 +2241,13 @@
 </details>
 
 <details>
+<summary><b>Oil-and-Natural-Gas-Corporation</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Oil and Natural Gas Corporation (ONGC) — Buffett Pre-Purchase Checklist](Oil-and-Natural-Gas-Corporation/Oil-and-Natural-Gas-Corporation-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Oracle-Financial-Services-Software</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Oracle Financial Services Software — Buffett Pre-Purchase Checklist](Oracle-Financial-Services-Software/Oracle-Financial-Services-Software-checklist-20261220.md) — 研究
@@ -2237,6 +2286,13 @@
 <summary><b>Power-Finance-Corporation</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Power Finance Corporation — Buffett Pre-Purchase Checklist](Power-Finance-Corporation/Power-Finance-Corporation-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Power-Grid-Corporation-of-India</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Power Grid Corporation of India — Buffett Pre-Purchase Checklist](Power-Grid-Corporation-of-India/Power-Grid-Corporation-of-India-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2314,6 +2370,13 @@
 <summary><b>Tata-Motors-Passenger-Vehicles</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Tata Motors Passenger Vehicles — Buffett Pre-Purchase Checklist](Tata-Motors-Passenger-Vehicles/Tata-Motors-Passenger-Vehicles-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Tech-Mahindra</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Tech Mahindra — Buffett Pre-Purchase Checklist](Tech-Mahindra/Tech-Mahindra-checklist-20261220.md) — 研究
 
 </details>
 
