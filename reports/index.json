@@ -1,8 +1,96 @@
 {
-  "count": 2745,
-  "published": 2534,
+  "count": 2753,
+  "published": 2542,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Sundaram Finance Ltd. — Buffett Pre-Purchase Checklist",
+      "path": "reports/Sundaram-Finance/Sundaram-Finance-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Sundaram-Finance",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "MphasiS — Buffett Pre-Purchase Checklist",
+      "path": "reports/MphasiS/MphasiS-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "MphasiS",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "L&T Technology Services — Buffett Pre-Purchase Checklist",
+      "path": "reports/L-and-T-Technology-Services/L-and-T-Technology-Services-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "L-and-T-Technology-Services",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Krishna Defence and Allied Industries — Buffett Pre-Purchase Checklist",
+      "path": "reports/Krishna-Defence-and-Allied-Industries/Krishna-Defence-and-Allied-Industries-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Krishna-Defence-and-Allied-Industries",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Ipca Laboratories — Buffett Pre-Purchase Checklist",
+      "path": "reports/Ipca-Laboratories/Ipca-Laboratories-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Ipca-Laboratories",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Colgate-Palmolive (India) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Colgate-Palmolive-India/Colgate-Palmolive-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Colgate-Palmolive-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Balkrishna Industries (BKT): Buffett Pre-Purchase Checklist",
+      "path": "reports/Balkrishna-Industries/Balkrishna-Industries-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Balkrishna-Industries",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "APL Apollo Tubes — Buffett Pre-Purchase Checklist",
+      "path": "reports/APL-Apollo-Tubes/APL-Apollo-Tubes-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "APL-Apollo-Tubes",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Tata Communications — Buffett Pre-Purchase Checklist",
       "path": "reports/Tata-Communications/Tata-Communications-checklist-20261221.md",
@@ -191,7 +279,7 @@
       "ticker": ""
     },
     {
-      "title": "Alkem Laboratories — Investment Checklist — 21 December 2026",
+      "title": "Alkem Laboratories — Buffett Pre-Purchase Checklist",
       "path": "reports/Alkem-Laboratories/Alkem-Laboratories-checklist-20261221.md",
       "bucket": "公司",
       "group": "Alkem-Laboratories",

@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2534 份报告（含底稿）· 313 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
+> 📊 全部 2542 份报告（含底稿）· 321 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -703,18 +703,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2534 份报告 · 313 家公司 · 29 个专题 · 更新至 2026-12-21
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2542 份报告 · 321 家公司 · 29 个专题 · 更新至 2026-12-21
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-12-21 | [Tata Communications — Buffett Pre-Purchase Checklist](reports/Tata-Communications/Tata-Communications-checklist-20261221.md) | Tata-Communications |
-| 2026-12-21 | [SBI Cards and Payment Services — Buffett Pre-Purchase Checklist](reports/SBI-Cards-and-Payment-Services/SBI-Cards-and-Payment-Services-checklist-20261221.md) | SBI-Cards-and-Payment-Services |
-| 2026-12-21 | [Radico Khaitan: Buffett Pre-Purchase Checklist](reports/Radico-Khaitan/Radico-Khaitan-checklist-20261221.md) | Radico-Khaitan |
-| 2026-12-21 | [Petronet LNG — Buffett Pre-Purchase Checklist](reports/Petronet-LNG/Petronet-LNG-checklist-20261221.md) | Petronet-LNG |
-| 2026-12-21 | [MRF — Buffett Pre-Purchase Checklist](reports/MRF/MRF-checklist-20261221.md) | MRF |
-| 2026-12-21 | [Indian Overseas Bank — Buffett Pre-Purchase Checklist](reports/Indian-Overseas-Bank/Indian-Overseas-Bank-checklist-20261221.md) | Indian-Overseas-Bank |
+| 2026-12-21 | [Sundaram Finance Ltd. — Buffett Pre-Purchase Checklist](reports/Sundaram-Finance/Sundaram-Finance-checklist-20261221.md) | Sundaram-Finance |
+| 2026-12-21 | [MphasiS — Buffett Pre-Purchase Checklist](reports/MphasiS/MphasiS-checklist-20261221.md) | MphasiS |
+| 2026-12-21 | [L&T Technology Services — Buffett Pre-Purchase Checklist](reports/L-and-T-Technology-Services/L-and-T-Technology-Services-checklist-20261221.md) | L-and-T-Technology-Services |
+| 2026-12-21 | [Krishna Defence and Allied Industries — Buffett Pre-Purchase Checklist](reports/Krishna-Defence-and-Allied-Industries/Krishna-Defence-and-Allied-Industries-checklist-20261221.md) | Krishna-Defence-and-Allied-Industries |
+| 2026-12-21 | [Ipca Laboratories — Buffett Pre-Purchase Checklist](reports/Ipca-Laboratories/Ipca-Laboratories-checklist-20261221.md) | Ipca-Laboratories |
+| 2026-12-21 | [Colgate-Palmolive (India) — Buffett Pre-Purchase Checklist](reports/Colgate-Palmolive-India/Colgate-Palmolive-India-checklist-20261221.md) | Colgate-Palmolive-India |
 
 <!-- REPORTS-INDEX:END -->
 

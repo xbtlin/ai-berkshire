@@ -1,174 +1,212 @@
-# Alkem Laboratories — Investment Checklist — 21 December 2026
+# Alkem Laboratories — Buffett Pre-Purchase Checklist
 
-**Verdict: FAIL — management-integrity veto; price alone permits GREY at best.**
-**Data cutoff:** 21 December 2026. Valuation price: **₹5,392.50**, NSE close on 18 December 2026.
-Track: standard; Drug Manufacturers - Specialty & Generic. Stage-1: PASS, independently reassessed below.
-Information richness: A for financial history, B for governance completeness. All amounts are INR; financial tables use ₹ crore unless stated otherwise.
+**Ticker:** NSE: ALKEM · BSE: 539523 · **Data cut-off:** price at NSE close 18 Dec 2026 (local store); financials to Q2 FY27 (quarter ended 30 Sep 2026, filed Nov 2026); FY26 audited results filed 28 May 2026 · **Report date:** 21 Dec 2026
+**All amounts:** ₹ crore (Cr), consolidated, unless stated. FY = April–March.
 
-## Decision and six-gate scorecard
+> For research and learning only. Not investment advice.
 
-| Gate | Score | Decision |
-|---|---|---|
-| 1. Competence | ★★★★☆ | Pass: India branded formulations and export generics are understandable |
-| 2. Business economics | ★★★☆☆ | Grey: profitable and cash-generative, but returns and conversion are moderate |
-| 3. Moat | ★★★☆☆ | Grey: India franchise has distribution advantages; export generics remain substitutable |
-| 4. Management | ★★☆☆☆ | Fail: confirmed fraud involving a former senior executive; control remediation unresolved |
-| 5. Margin of safety | ★★★☆☆ | Grey: base return 8.36%/yr, below the 12% PASS hurdle |
-| 6. Discipline | — | No purchase; reconsider only after governance remediation and valuation review |
+---
 
-The integrity conclusion applies to the former Chief Information Security Officer (CISO), not an allegation against the promoter family. The checklist's management-integrity red line is applied to confirmed senior-executive misconduct. This is an analytical classification, separate from the statutory-auditor and enforcement vetoes. Even if that classification were narrowed to directors/promoters, the verdict could rise only to GREY at this price.
+## Verdict: ❓ GREY — no veto; price sets the ceiling (4 of 6 gates passed, 1 grey, 1 failed)
 
-## Reporting date and verified financial inputs
+- **No veto fires.** Promoter pledge is 0% (aggregator data, 8 quarters). 5-yr cumulative OCF/PAT is **95%**. The annual audit opinion is unmodified. The procurement fraud by the ex-CISO is a **controls failure with the company as the victim**, not a promoter/KMP integrity breach (see Gate 4).
+- **Base-case return ≈ 10.2%/yr** = 3-yr price CAGR **9.25%** (₹5,392.50 → ₹7,032) + dividend yield **0.98%** (₹53 FY26 DPS). That falls in the 8–12% band, so **GREY at best**. At the 21 Dec 2026 Screener close of ₹5,280 the figure is about 11.0%/yr (10.02% + 1.00%), still GREY.
+- **What a PASS needs:** about **₹5,000** price-only (est.; base target ÷ 1.12³), or proof that EPS can compound at about 14%+ while the effective tax rate holds at 32%+.
 
-The clock command returned 21 December 2026. FY26 ended 31 March 2026; its 60-day results deadline has passed. Q2/H1 FY27 ended 30 September 2026; its 45-day deadline was 14 November. Alkem published results on **12 November 2026**. December-quarter results are not yet due. FY26 is the latest full annual period; September 2026 is the latest filed quarter. [Company Q2 presentation](https://admin.alkemlabs.com/uploads/Q2_FY_27_results_Press_release_and_Investor_Presentation_3bc141d79e.pdf)
+---
 
-| Input | Primary / preferred source | Independent cross-check | Assessment |
-|---|---|---|---|
-| Price, 18 Dec | NSE store ₹5,392.50 | Stockanalysis web snapshot ₹5,392.50 | Agrees; later 21-Dec live quotes are a different date |
-| Shares | FY26 AR: 119,565,000 | Stockanalysis: 119.57m; Sep-26 SHP: 119,565,000 | Agrees after rounding; no employee-trust shares |
-| Market cap at reference price | Price × exact shares = ₹64,475.43 Cr | Stage-1 ₹64,475 Cr | Agrees; independently checked shares support calculation |
-| FY26 sales | Screener ₹14,712 | Stockanalysis ₹14,712.3 | Agrees |
-| FY26 profit | Screener ₹2,351 total PAT | Stockanalysis ₹2,301.8 attributable profit | 2.1% difference: non-controlling interests, not a growth adjustment |
-| FY26 EPS | Screener ₹192.51 | Stockanalysis ₹192.51 | Agrees; attributable to equity holders |
-| TTM sales / EPS | Screener ₹15,632 / ₹172.94 | Stockanalysis ₹15,632.3 / ₹172.94 | Agrees |
-| Q2 FY27 sales | Company ₹4,552.0 | Business Standard ₹4,552 | Agrees |
-| Q2 FY27 profit | Company attributable ₹675.3 | Upstox ₹675.34; Screener total PAT ₹667 | Negative minority interest explains attributable profit exceeding total PAT |
-| FY26 OCF | AR ₹1,963.03 | Stockanalysis ₹1,963.0; Screener ₹1,963 | Agrees |
-| FY26 FCF | AR OCF less gross capex: ₹1,345.77 | Stockanalysis ₹1,345.8; Screener ₹1,476 | >5% difference: Screener effectively nets asset-disposal proceeds against capex |
-| Net cash, Sep-26 | Company ₹4,905.4 | Stockanalysis ₹2,742.8 | Material unresolved definition difference; use no net-cash valuation premium |
+## Information richness: Grade A
 
-Source pages fetched this session: [Screener consolidated](https://www.screener.in/company/ALKEM/consolidated/), [Stockanalysis financials](https://stockanalysis.com/quote/nse/ALKEM/financials/), [statistics](https://stockanalysis.com/quote/nse/ALKEM/statistics/), and [FY26 annual report](https://admin.alkemlabs.com/uploads/Alkem_Labs_AR_2025_26_C2_C_Web_ready_Interactive_PDF_6bdc9ba197.pdf). Stockanalysis reports in millions: divide by ten for crore. The annual-report extract was checked for Alkem's name before use.
+The company has been listed since Dec 2015. It has quarterly calls, broad broker coverage and full NSE/BSE filings. The trap is that India's #1 anti-infectives franchise looks safe, but the **tax step-up from ~13% to ~33%** has already reset earnings power, and TTM EPS is down 8% while revenue grew 13%.
 
-Screener's live ₹5,280 and ₹63,124 Cr cross-check at that live price to within 0.01%; this is not a disagreement with the reference-date market cap. Stockanalysis later showed ₹5,270.50. No live price is mixed into the scenario model.
+---
 
-**Stage-1 reconciliation:** Yahoo's 16% average ROE differs from Screener's five-year 18%; averaging conventions and periods are not reconciled. Yahoo OCF/NI 1.04 resembles TTM attributable-profit conversion, not the five-year test. Five-year cumulative OCF/PAT is **95.07%** using total PAT, or **96.90%** using attributable profit. The 33% profit CAGR is approximately the FY23–FY26 EPS rebound (**32.74%**); FY22–FY26 EPS CAGR is only **8.75%**. Last-FY PE **28.01x** and market cap are confirmed. A low FY23 earnings base makes extrapolating 33% inappropriate.
+## Core data (two sources, cross-checked)
 
-**Corporate actions:** Trendlyne reports no listed-period split/bonus; Stockanalysis reports no split. The IPO prospectus records a **FY2015 five-for-one split and 1:1 bonus**, before the historical band used here. Thus the claim “no bonus since 2000” on Trendlyne is incomplete. Screener's FY16 onward EPS and constant ₹2 face value are on the current basis; no later action was found. The local store's adjusted price CAGR is +3.2%/yr over three years and +9.6% over five years. [Corporate actions](https://trendlyne.com/equity/corporate-actions/ALKEM/1878/alkem-laboratories-ltd/) · [IPO prospectus, p.204](https://www.sebi.gov.in/sebi_data/attachdocs/1450429083991.pdf)
+| Metric (₹ Cr unless stated) | Value | Screener.in | stockanalysis.com | Check |
+|---|---|---|---|---|
+| Price | ₹5,392.50 (NSE close 18 Dec) | ₹5,280 (21 Dec close) | ₹5,270.50 (21 Dec, 3:39pm) | store = primary; 21 Dec move −2.1% noted |
+| Shares outstanding | 11.9565 Cr | implied 11.955 Cr (63,124 / 5,280) | 119.57M | ✅ |
+| Market cap @ ₹5,392.50 | ₹64,475 Cr | ₹63,124 (at ₹5,280) | ₹63,017 Cr (at ₹5,270.5) | ✅ gap is entirely price-date (2.1%) |
+| TTM revenue | 15,632 | 15,632 | 15,632 | ✅ |
+| TTM net profit | 2,092 (incl. ~₹24 Cr minority) | 2,092 | 2,068 (attributable) | ✅ 1.2% |
+| TTM EPS (reported) | ₹172.94 | 172.94 | 172.94 | ✅ |
+| FY26 EPS | ₹190.87 basic (NSE filing) / ₹192.51 (Screener) | 192.51 | — | ✅ 0.9% |
+| Book value / share | ₹1,243 | 1,243 | — | single source |
+| Dividend FY26 | ₹53 (₹43 interim + ₹10 final) | yield 1.01% | ₹96 / 1.82% ❌ | ₹53 confirmed by board announcement and 28% payout; stockanalysis figure not used |
+| Borrowings (Sep 2026) | 2,310 | 2,310 | — | single source; up from 1,381 (Mar 25) after the Occlutech deal |
+| Promoter holding | 49.70% (Sep 2026) | 49.70 | Trendlyne 49.70 | ✅ |
+| Promoter pledge | 0% for 8 quarters | — | Trendlyne 0% | aggregator only; NDU columns not seen |
+
+**Trend (Screener, consolidated):**
+
+| FY | Sales | OPM | Net profit | EPS ₹ | OCF | FCF | ROCE |
+|---|---|---|---|---|---|---|---|
+| FY22 | 10,634 | 19% | 1,680 | 137.63 | 1,111 | 783 | 18% |
+| FY23 | 11,599 | 14% | 1,007 | 82.31 | 1,682 | 1,453 | 14% |
+| FY24 | 12,668 | 18% | 1,811 | 150.19 | 1,948 | 1,761 | 20% |
+| FY25 | 12,965 | 19% | 2,215 | 181.11 | 1,913 | 1,278 | 20% |
+| FY26 | 14,712 | 20% | 2,351 | 192.51 | 1,963 | 1,476 | 21% |
+| TTM (Sep-26) | 15,632 | 20% | 2,092 | 172.94 | — | — | — |
+
+Quarterly: in Q2 FY27, sales were 4,552 (+14% YoY) and OPM 23%, but the tax rate was **33%** against 13% a year earlier, so net profit fell from 779 to 667. Q4 FY26 carried a ₹135 Cr exceptional charge (real-estate impairment and labour-code liabilities) and a 40% tax rate.
+
+---
 
 ## Gate 1 — Circle of competence ★★★★☆
 
-Alkem develops and sells branded medicines through Indian doctors and distributors, and generic medicines abroad; it is adding biosimilars/CDMO and medical devices. The ten-year need for medicines is durable, but individual products and regulatory permissions are not.
+Alkem sells branded generics to Indian doctors and chemists. India is 68% of sales: IPM rank 6, about 4.1% share and #1 in anti-infectives (Screener key points). The US is about 20% (193 ANDA filings), plus CDMO/biosimilars (Enzene) and MedTech (Occlutech, acquired July 2026). The core is simple. In 10 years it will still be selling prescription brands in India. The key variables are:
 
-The important variables are Indian prescription growth, acute versus chronic mix, US generic pricing, plant compliance, tax rates, and the returns on Enzene and Occlutech. Company Q2 disclosures show domestic sales of ₹3,027.5 Cr, US sales ₹783 Cr, biotech ₹70.4 Cr and MedTech ₹133.1 Cr. Product/geographic sales exclude some other operating revenue, so their percentages should not be divided indiscriminately by consolidated revenue.
+- India volume and price growth versus the IPM.
+- The acute-to-chronic mix.
+- US price erosion and FDA compliance (the Daman plant is under OAI).
+- The effective tax rate.
+- Whether Enzene and Occlutech reach breakeven (management target: ~18 months).
 
-**Counterargument:** biotech and cardiac devices broaden the expertise needed; clinical, regulatory and manufacturing risks cannot be understood from financial ratios alone. This desk review supports business comprehension, not specialist clinical diligence.
+One star off: the two new businesses, with ~₹1,800 Cr of intangibles and goodwill from Occlutech, are hard to underwrite.
 
-## Gate 2 — Business economics ★★★☆☆
+## Gate 2 — Is it a good business? ★★★☆☆
 
-| Test | Evidence | Conclusion |
-|---|---|---|
-| ROE | Screener five-year 18%, FY26 18.9%; Stockanalysis TTM 14.18% | Historical pass, current deterioration |
-| Gross margin | Stockanalysis TTM 65.44%; company Q2 67.2% | Pass; generic competition still limits pricing power |
-| FCF close to PAT | FY26 ₹1,345.8 Cr against attributable PAT ₹2,301.8 Cr; TTM FCF ₹1,629.3 Cr | Positive, but below earnings |
-| Capex intensity | AR gross purchases ₹617.26 Cr, 4.20% of FY26 sales | Moderate; not fully asset-light |
-| Debt / annual profit | Sep debt ₹2,310 Cr versus TTM total PAT ₹2,092 Cr | Below three-year threshold; net cash under both definitions |
+| Test | Alkem | Standard | Result |
+|---|---|---|---|
+| ROE | 18% (5-yr and 10-yr avg, Screener); FY26 18.2% | >15% good, >20% excellent | ✅ good, not excellent |
+| Gross margin | not fetched this session | >40% | Grey: not verified (OPM 20% shown) |
+| FCF vs PAT | FY22–26 cumulative FCF/PAT **74%**; OCF/PAT **95%** | FCF ≈ NI | ⚠️ partial |
+| Capex intensity | ₹600–700 Cr guided over 3–4 yrs (est., call summary) vs ~₹3,000 Cr EBITDA | light | ✅ |
+| Debt | Borrowings ₹2,310 Cr = 1.1x TTM profit | <3 yrs | ✅ |
 
-Five-year FY22–FY26 OCF: **₹8,617 Cr**; total PAT: **₹9,064 Cr**. Cash conversion clears the 50% veto comfortably. Annual OCF: 1,111 / 1,682 / 1,948 / 1,913 / 1,963; annual total PAT: 1,680 / 1,007 / 1,811 / 2,215 / 2,351. Values rounded by Screener.
-
-**Counterargument:** cash generation is real and gross margins improved. Nevertheless, TTM EPS declined, inventory days rose from 194 in FY23 to 239 in FY26, and new ventures absorb operating costs. Three stars reflect moderate economics rather than a broken core business.
+The weakness is working capital. Inventory days rose from 194 to 239 over FY23–26 and debtor days from 65 to 74, so the cash conversion cycle reached 152 days. Growth is mid-single-digit to low-teens: 5-yr sales CAGR 11%, 5-yr profit CAGR 9%. The 3-yr profit CAGR of 32% is flattered by the weak FY23 base.
 
 ## Gate 3 — Moat ★★★☆☆
 
-| Type | Evidence | Direction / limitation |
+| Type | Present? | Evidence | Direction |
+|---|---|---|---|
+| Brand / prescriber loyalty | Yes | #1 in anti-infectives, IPM rank 6, 4.1% share (Screener key points; individual brand data not fetched) | stable |
+| Distribution scale | Yes | 5th–6th largest in IPM, large field force (count behind Screener premium; not verified) | stable |
+| Switching cost | Weak | Acute therapy is prescription-by-prescription; trade generics and Jan Aushadhi chip at price | slowly narrowing |
+| Cost / scale | Moderate | ROCE 21% vs peer median 19% (Screener peers) | stable |
+| Tech / patents | Low | US generics are commodity; biosimilars deprioritised | — |
+
+If a competitor had ₹10,000 Cr, it could not quickly replicate decades of doctor relationships in acute therapy. The chronic portfolio, though, is under-indexed versus Torrent (75% chronic). The moat is real but medium-depth.
+
+## Gate 4 — Management ★★★☆☆ (⚠️ downgraded one star for control failures)
+
+- **Owners:** the Singh family. Basudeo N. Singh is Executive Chairman and Sandeep Singh is MD (re-appointed Oct 2022–Oct 2027; **renewal falls within the holding period**). Mritunjay Singh is an Executive Director.
+- **Capital allocation:** the dividend payout is 25–28% (61% in FY23). Occlutech is the first large overseas acquisition and is not yet EBITDA-breakeven, with ~₹1,100 Cr of intangibles and ~₹700 Cr of goodwill (call summary). Its record is not yet proven.
+- **Ex-CISO procurement fraud:**
+  - **Who:** the former Chief Information Security Officer, named in the FIR as Dr Bijendra Mishra, employed Jul 2020–May 2026. He was not a director or KMP under the Companies Act (those are the MD, CFO and CS), and no promoter, KMP or director is named in any source.
+  - **Victim:** the company. It disclosed the probe on 21 Oct 2026, and its Audit Committee appointed Grant Thornton. The 30 Nov 2026 report found ₹15.81 Cr of vendor payments routed to accounts linked to him, with ~₹7 Cr more under review. He admitted it in writing and refunded ₹5 Cr. Alkem's VP-HR filed the FIR on 4 Dec 2026 (BNS ss. 316/318). The police FIR figure is ₹9.83 Cr, which conflicts with the ₹15.81 Cr in the company filing.
+  - **Decision: integrity veto not applicable.** The veto targets dishonesty by the people running the company, while this was theft from the company, self-reported and prosecuted. It would become **fired/contested** if a promoter, KMP or director were implicated, or if the auditor modified the opinion on it. Neither was found.
+  - **Still a ⚠️:** an IT vendor (iSecureNet) won ₹57.95 Cr of contracts under this official. With the separate ₹22.31 Cr impersonation/cyber fraud in 2025 (US-subsidiary officials spoofed), that points to weak payment and procurement controls.
+- **Income-tax matter:**
+  - **Origin:** the sources fetched show an IT **survey in Sept 2023** (reported Feb 2024), not a 2022 search. A separate 2022 search was **not found**, so the date in the brief is unconfirmed.
+  - **Allegations:** press reports of >₹1,000 Cr excess Sikkim 80-IC/80-IE deductions and unaccounted payments to doctors. These were unproven, the company denied them, and the stock fell ~13% on 26 Feb 2024.
+  - **Outcome so far:** reassessments disallowed part of the 80-IE claims (₹211 Cr for AY22, ₹375 Cr and ₹74 Cr for other years). **CIT(A) deleted the disallowances for AY2018-19 to AY2022-23, involving ₹660.77 Cr of tax**, with orders received 30 Jun 2026.
+  - **Open:** whether the department has appealed to ITAT is unknown. Nothing was found on the doctor-payment allegation, and a DGGI (GST) probe link was surfaced but not read.
+- **Promoter family and succession:**
+  - Promoter holding fell from 56.74% to 49.70% in 3 years (**−7.04 pp**, below the 10 pp ⚠️ line) through block deals by the Samprada & Nanhamati Singh Family Trust and Jayanti Sinha (June 2026). A further 0.5% trust sale on 17 Nov 2026 puts holding at ~49.2% (est.).
+  - **No public family dispute was found.** The sales look like estate/branch diversification, but the reason was not stated in any filing read.
+
+## Gate 5 — Margin of safety ★★☆☆☆
+
+| Measure | Value | History |
 |---|---|---|
-| Brand | Company ranks #1 in anti-infectives and #3 in acute therapies | Established; acute demand is seasonal |
-| Distribution / scale | FY26 14,500+ field force and 17 brand families above ₹100 Cr | Hard to reproduce rapidly |
-| Switching costs | Doctor familiarity supports Indian brands | US pharmacy substitution remains easy |
-| Network effects | No persuasive evidence | Absent |
-| Technology / approvals | 170 US ANDA approvals including tentative approvals | Entry hurdle; does not confer perpetual exclusivity |
+| PE on FY26 EPS ₹192.51 | 28.0x | 39th pct of FY17–FY27 band (median 29.4x) |
+| PE on reported TTM EPS ₹172.94 | 31.2x | 62nd pct |
+| PE on normalised TTM EPS ₹174.90 | **30.8x** | — |
+| P/B | 4.34x | — |
+| Dividend yield | 0.98% | — |
+| FCF yield (FY26 FCF 1,476 / mkt cap 64,475) | 2.3% (est.) | — |
 
-A competitor with ₹10,000 Cr could build facilities and buy portfolios, but rebuilding physician relationships would take time. **Counterargument:** Sun Pharma, Cipla, Torrent and other established firms already possess comparable distribution; money is not the only competitive constraint. Q2 India growth was 9.5%, with branded growth 12.1%; the company did not establish universal pricing power. These operating facts come from the company Q2 presentation; market rankings are company claims based on IQVIA, not independently audited market-share estimates.
+**Normalised EPS.** The last four quarters' PBT (781 + 423 + 772 + 1,000, plus the ₹135 Cr Q4 exceptional = ₹3,111 Cr) is taxed at a uniform **32%** (the H1 FY27 actual) and minority interest (₹24 Cr) is deducted. That gives **₹174.90**. Guidance on the steady-state tax rate conflicts: 27–29% under the new regime in one call summary, 35–38% in another. **No bonus or split since listing** (face value ₹2; the price store shows no actions), so the PE band is like-for-like.
 
-## Gate 4 — Management ★★☆☆☆
+**Three scenarios** (`financial_rigor.py three-scenario`, base EPS ₹174.90, 3 years):
 
-The Singh family retains 49.70%; Sandeep Singh is MD. Dr Amrut Naik became CEO in November after Dr Vikas Gupta's June departure. Succession is institutionalising, but the new CEO's execution record at Alkem is too short to assess.
+| Scenario | EPS CAGR | Exit PE | EPS FY29E | Price | Price CAGR | + yield |
+|---|---|---|---|---|---|---|
+| Bull | 15% | 35x (p75 of band 35.5x) | 266.00 | ₹9,310 | 20.0% | ~21.0% |
+| **Base** | **11%** | **29.4x (band median)** | **239.20** | **₹7,032** | **9.25%** | **~10.2%** |
+| Bear | 5% | 22x (FY22-band median 22.6x; p10 23.5x) | 202.47 | ₹4,454 | −6.2% | ~−5.2% |
 
-Capital allocation combines dividends with expansion into Enzene and the July acquisition of 55% of Occlutech. Low leverage supports experimentation; biotech sales fell 35% in Q2 and the eventual return on that capital remains unproven. Consolidated FY26 related-party remuneration totals ₹135.31 Cr including relatives, requiring continued scrutiny.
-
-**Integrity veto — fired:** Alkem's 30-Nov-2026 NSE disclosure reports that Grant Thornton found procurement manipulation and vendor payments associated with its former CISO, with a written admission. Identified payments were ₹15.81 Cr, a further approximately ₹7 Cr remained under corroboration, and ₹5 Cr had been refunded. These are identified receipts, not an audited measure of Alkem's ultimate loss. Applying the checklist's management-integrity rule to this confirmed senior-executive misconduct produces FAIL. [NSE forensic findings](https://nsearchives.nseindia.com/corporate/ALKEM_30112026202652_Reg30Updateonforensicaudit30112026signed.pdf)
-
-**Counterargument:** the board commissioned an independent investigation and disclosed its findings; the filing does not establish promoter/director complicity or financial-statement falsification. A narrower director-only interpretation would make this a governance Grey rather than a veto. It would not overcome the price ceiling.
-
-FY26 Deloitte opinions on standalone and consolidated accounts are unmodified. Deloitte's current appointment runs from the August-2024 AGM to the 2029 AGM. CARO remarks concern delayed provident-fund/profession-tax remittances; the board describes process changes effective January 2026. This merits a downgrade and explanation, **not the annual-opinion veto**. Prior-year complete audit opinions remain unverified.
-
-## Gate 5 — Margin of safety ★★★☆☆
-
-| Metric, at ₹5,392.50 | Value / basis |
-|---|---|
-| Reported TTM PE | **31.18x**, EPS ₹172.94 |
-| Last-FY PE | 28.01x, EPS ₹192.51 |
-| Forward PE | Stockanalysis 26.62x at its later live price; not independently verified |
-| PB | 4.34x, BVPS ₹1,243.21 |
-| Dividend yield | **0.98%**, ₹53 trailing dividends |
-| TTM FCF yield | 2.53%, FCF/share ₹136.27; provider definition |
-
-Dividend reconciliation: actual 2026 payments are ₹43 interim plus ₹10 final. Stockanalysis's ₹96 current annual figure conflicts with its own FY26 ₹53 and with Trendlyne's dated payments. Use ₹53; do not double-count ₹43. Future dividends are uncertain.
-
-`india_data.py pe-band` uses daily adjusted prices in FY(N+1) divided by FY N EPS, not contemporaneous rolling TTM earnings. FY16–FY26 EPS inputs: 62.02 / 74.61 / 52.77 / 63.61 / 94.26 / 132.57 / 137.63 / 82.31 / 150.19 / 181.11 / 192.51.
-The 2,656-session band has **median 29.0x**, p25 26.0x, p75 34.6x, and range 19.1–66.5x. FY23's profit trough inflated its subsequent window to a 45.7x median; it is not a normal multiple target.
-Latest FY24/FY25/FY26 window medians are 35.2x / 29.9x / 27.8x. Current last-FY PE is at the 43rd percentile; TTM PE maps to the 65th percentile, with a denominator mismatch. The tool's generic “TTM makes today cheaper” note does not apply here: current TTM EPS is lower than FY26 EPS.
-
-**Scenario bounds, before modelling:** bull assumes 15% revenue growth (est.), taking TTM revenue to ₹23,774.8 Cr, alongside 15% EPS growth. This requires domestic expansion and successful new ventures. A matched, dated addressable-market size and defensible share ceiling were not fetched; the requested 80%-of-TAM test cannot be numerically certified. Bull is a sensitivity, not a forecast. Bear assumes flat absolute EPS as competition and venture costs offset domestic growth; 22x lies near FY22-window lows of 21.1x, rather than being an arbitrary discount from today's PE.
-
-Base assumes 10% EPS growth (est.): domestic growth and margin recovery partly offset US price pressure and a higher tax burden. This is above Stockanalysis's 7.34% three-year EPS consensus estimate, so is not deliberately punitive. **Base exit PE is 29x, the stock's own full-band median.**
-
-| Three-year scenario (all est.) | EPS CAGR | Exit PE | Year-3 EPS | Ex-dividend target | Price change |
-|---|---|---|---|---|---|
-| Bear | 0% | 22x | ₹172.94 | **₹3,804.7** | −29.4% |
-| Base | 10% | 29x | ₹230.18 | **₹6,675.3** | +23.8% |
-| Bull | 15% | 34x | ₹263.02 | **₹8,942.7** | +65.8% |
-
-**Base return = 7.37%/yr price CAGR + 0.98% current dividend yield = 8.36%/yr (est.).** By the 21-Dec rules this is GREY at best. It cannot produce PASS even if governance is repaired.
-Price-only entry for a 12% CAGR to the base target is **₹4,751.35 (est.)**. This is a valuation reference, not an actionable entry while the integrity veto remains. No dividend-inclusive entry replaces the price-only number.
-**Counterargument:** a successful 15% earnings trajectory supports substantial upside. The bear is not a maximum loss: plant bans, undiscovered losses, or permanent franchise damage could cause a much larger loss. A 50% price fall would require renewed evidence on compliance and controls before any addition.
+- **Base logic:**
+  - India grows ~11% (guidance, at par with the IPM), the US mid-single digits and international mid-to-high teens.
+  - EBITDA margin holds at 20–21% in FY27, then improves ~50 bps/yr from FY28 (management aspiration).
+  - Occlutech/Enzene losses narrow, offset by ₹28 Cr/qtr of PPA amortisation and acquisition interest.
+  - **The exit PE is the median of the stock's own band.** No reason to depart was found: ROE and growth are similar to the band period.
+- **Bear:**
+  - Daman OAI escalates to a warning letter, US erosion deepens, trade-generic pricing pressure hits India, and MedTech keeps losing money.
+  - The multiple returns to the FY22 trough level, when the market priced Alkem at ~22x.
+- **Bull TAM check:** revenue at 15% for 3 years reaches ~₹23,774 Cr, against an IPM size not fetched this session (est. ~₹2.3 lakh Cr, unverified). That needs share gains plus MedTech scaling, which is aggressive but not beyond a ceiling.
+- **Downside if wrong:** about −17% in the bear case, before dividends.
 
 ## Gate 6 — Discipline
 
-No FOMO or other investors' recommendations form the thesis. A five-year suspension is tolerable only with trust in controls and cash distribution; that condition is not established. Position size and capacity to tolerate complete loss are investor-specific and unverified. Research allocation: no purchase; no averaging down solely on price.
+There is no FOMO signal: the stock is −2.3% over 1 year and +3.2%/yr over 3 years. A 5-year suspension would be acceptable for the core India franchise. The thesis fits in 200 words. ✅
 
-## India red flags and universal veto checks
+---
 
-| Check | Result and evidence |
-|---|---|
-| >25% promoter pledge/encumbrance, including NDU | No current trigger: Sep-26 SHP declares no promoter pledge or other encumbrance; NDU/other columns blank under zero-default declaration. Promoters hold 59,424,889 shares. No promoter-borrowing NDU identified. The user ruling would fire a veto if such an NDU exceeded 25% |
-| Pledge rising in latest 2+ quarters | Latest four quarters are 0% per Economic Times; eight-quarter complete filing trail not verified. No current rising trend established |
-| Auditor qualification/resignation | FY26 standalone/consolidated clean; CARO remittance issue explained above. FY24–25 full opinion trail and exhaustive resignation search Grey |
-| Five-year OCF/PAT <50% | Clear: 95.07% total-PAT basis |
-| Receivables outgrow revenue for three years | No three-year trigger established: debtor days FY23–26 67→65→69→74; FY24 decline breaks the run. Underlying receivable balances not fully reconciled |
-| Promoter-group lending / unexplained RPT | FY26 consolidated note 3.31 read: remuneration, rent, consultancy, dividends and reimbursements disclosed; no material group-loan item shown. Full standalone subsidiary loan/guarantee look-through Grey |
-| Open SEBI/ED/SFIO/CBI fraud action | Grey: exhaustive agency docket not verified. Forensic finding is separate from a confirmed agency proceeding; tax disputes are not automatically a fraud veto |
-| GSM | Grey: dated official list not fetched; F&O membership is supporting context, not list verification |
-| Insider dilution / >25% shares growth | Shares remain 119.565m; no warrants in Sep SHP. Repeated below-market allotment history not exhaustively checked |
-| Promoter holding falls >10 percentage points | No: 56.74% Dec-23 to 49.70% Sep-26; decline 7.04 points. Selling still deserves monitoring |
-| Contingencies >50% net worth | No: FY26 note 3.26 ₹1,113.14 Cr / attributable equity ₹13,820.1 Cr = 8.05%; includes tax and CCI disputes. Later tax developments do not settle every claim |
-| Standalone/consolidated profit gap | Grey: full bridge not constructed; total-versus-attributable PAT difference is explained separately |
-| ASM / float / liquidity | Official ASM list Grey; 20-session daily turnover ₹68.5 Cr, public holding 50.30%. Suitability depends on position size |
+## India red-flag checks
 
-Primary ownership evidence: [September SHP](https://admin.alkemlabs.com/uploads/Regulation_31_Shareholding_Pattern_30_09_2026_Signed_da414c69f0.pdf); latest four-quarter pledge cross-check: [Economic Times](https://economictimes.indiatimes.com/alkem-laboratories-ltd/stocks/companyid-15059.cms).
-Universal checks: business understandable; no three consecutive negative FCF years in FY22–26; no evidence proving irreversible moat erosion; thesis does not require a higher exit multiple than historical median. **Management-integrity veto fires.** Personal loss capacity is Grey, and the under-200-word purchase rationale fails on governance rather than inability to describe the business.
+| Check | Input (source, date) | Result |
+|---|---|---|
+| Promoter pledge / encumbrance >25% | 0% pledged and 0% locked, Dec-24 to Sep-26 (Trendlyne). NDU/other-encumbrance columns not seen; the NSE SHP API was not reachable this session | **Grey: not verified from filing** (no evidence of encumbrance); no veto |
+| Pledge rising 2+ quarters | flat at 0% | ✅ |
+| Auditor | FY26 annual results: unmodified opinion (NSE iXBRL, 28 May 2026). Auditor name and tenure not read | ✅ on opinion; tenure Grey |
+| Cash conversion (5-yr OCF/PAT) | 8,617 / 9,064 = **95%** (FY22–26) | ✅ |
+| Receivables outgrowing revenue 3 yrs | FY24: +6.0% vs revenue +9.2% (no). FY25: +8.6% vs +2.3% (yes). FY26: +21.7% vs +13.5% (yes). Days × sales proxy | ✅ not fired (2 yrs, not 3); ⚠️ watch |
+| Related parties / group money | not read | Grey: not verified |
+| SEBI/ED/SFIO/CBI fraud action vs company/promoters | none found. IT reassessment largely deleted by CIT(A); FIR is **by** the company against an ex-employee | ✅ / ⚠️ |
+| GSM / ASM | not listed (F&O stock, ₹68.5 Cr ADTV) | ✅ |
+| Dilution | equity capital flat at ₹24 Cr since listing | ✅ |
+| ⚠️ Promoter holding −10 pp in 3 yrs | −7.04 pp | ✅ (below threshold) |
+| ⚠️ Contingent liabilities >50% NW | not read; tax demands of ~₹660 Cr were deleted at CIT(A) | Grey: not verified |
 
-## Key risks and recent developments
+---
 
-1. Confirmed procurement fraud; further amounts and effectiveness of remediation remain unresolved.
-2. Daman formulations facility has USFDA OAI status, with remediation in progress; Mandva API inspection had zero observations, per Q2 company presentation. Regulatory outcomes can overwhelm valuation assumptions.
-3. Enzene execution and Occlutech integration: costs arrive before reliable incremental returns; Q2 EBITDA margin fell despite better gross margin.
-4. Higher tax burden depresses EPS relative to operating growth; extrapolating FY23's depressed-base rebound is unsafe.
-5. Promoter selling, rising inventory days, and disputed tax/CCI claims require monitoring. Alkem also announced an animal-health initiative in December; expansion adds execution demands.
+## Key risks
 
-## Mirror test — FAIL
+1. **The tax reset is permanent.** The effective rate went from ~13% to ~33% as the Sikkim/80-IE benefits ended, so FY27 EPS (~₹188 est.) may barely exceed FY26 despite double-digit sales growth.
+2. **M&A execution.** Occlutech diluted margin ~80 bps, carries ~₹1,800 Cr of intangibles and goodwill, and its US launch is 2028. Enzene was repositioned as a CDMO after the biosimilar pipeline was deprioritised and the denosumab filing was delayed.
+3. **FDA.** Daman is under OAI, a key US supply site.
+4. **Controls and governance.** The ex-CISO fraud (₹15.81 Cr+, the full extent still under review), the 2025 ₹22 Cr cyber fraud, the doctor-payment allegations from the IT survey, and a possible ITAT appeal by the department.
+5. **Promoter selling.** The family trust is a steady seller (June and Nov 2026 blocks), creating supply overhang. The MD's term ends Oct 2027.
 
-> At ₹5,392.50, Alkem sells Indian branded medicines and export generics, a comprehensible business.
-> Its principal moat is physician relationships and distribution; this is durable but not demonstrably widening across all markets.
-> The family retains significant ownership, but confirmed former-senior-executive fraud prevents an unqualified integrity pass.
-> The three-year base target is ₹6,675.3, delivering only 8.36%/yr including the present dividend yield.
-> The bear target implies a 29.4% loss, with more severe losses possible; governance uncertainty makes that risk unacceptable for this checklist.
+## Mirror test
 
-## Data gaps, calculation record and conclusion
+> "I buy Alkem Laboratories at ₹5,392 because:
+> 1. The business is branded acute generics for Indian doctors, and I understand it;
+> 2. Its moat is prescriber loyalty and distribution in anti-infectives, stable but not widening;
+> 3. Management is a family that pays dividends and keeps debt low, but procurement and payment controls failed twice in two years;
+> 4. The price is ~31x normalised earnings, about the band median, so it sits at roughly intrinsic value, with **no margin of safety**;
+> 5. If I'm wrong, the downside is ~17% (bear), which is tolerable, but the base return of ~10%/yr does not pay for that risk."
 
-Unresolved: complete eight-quarter encumbrance trail; FY24–25 audit opinions; full standalone group-funding look-through; dated GSM/ASM lists and enforcement dockets; net-cash definition bridge; full standalone/consolidated profit bridge; quantified market-size ceiling; final forensic loss and remediation effectiveness. Latest-call PDF returned 403, including a retry after other work; the company presentation and broker commentary were used instead. No missing figure was filled from memory.
+**Fails on line 4.** Buffett: "Price is what you pay; value is what you get." Here they are about equal.
 
-Arithmetic used `financial_rigor.py verify-valuation`, `three-scenario` and `calc`; price, corporate-action context, PE band and market cap used `india_data.py`. Scenario assumptions are estimates, not company guidance. FY26 statutory report and primary Q2 presentation were read directly; the independent [ICICI Securities Q2 commentary](https://images.moneycontrol.com/static-mcnews/2026/11/20261116073300_Alkem-Laboratories-1611026-icici.pdf) flags venture margin drag and execution delays. [Upstox Q2 profit cross-check](https://upstox.com/news/market-news/earnings/alkem-laboratories-q2-profit-falls-12-yo-y-to-675-crore-ebitda-grows-22-board-appoints-new-cfo/article-203367/) supports attributable profit.
+---
 
-**Final: FAIL.** Integrity veto is decisive; the 8.36% base return separately caps the result at GREY. This is a study/research checklist, not investment advice.
+## Summary
 
-“Price is what you pay; value is what you get.” — Warren Buffett. His first-rule emphasis on avoiding loss argues for resolving integrity and control evidence before relying on a plausible earnings multiple.
+| Gate | Stars | Result |
+|---|---|---|
+| Competence | ★★★★☆ | Pass |
+| Business | ★★★☆☆ | Pass |
+| Moat | ★★★☆☆ | Pass (medium) |
+| Management | ★★★☆☆ | Grey (controls ⚠️, no veto) |
+| Margin of safety | ★★☆☆☆ | Fail: base ~10.2%/yr |
+| Discipline | — | Pass |
+
+**❓ GREY.** This is a sound, cash-generative India pharma franchise priced at fair value after a structural tax step-up. Munger: "A great business at a fair price is superior to a fair business at a great price." Alkem is a good, not great, business at a fair price, which is not enough. Revisit near **₹5,000** or below, or if tax-adjusted EPS growth proves to be 14%+.
+
+*"Rule No. 1: never lose money."*
+
+---
+
+## Sources (fetched 21 Dec 2026)
+
+- Screener.in consolidated page, ALKEM (P&L, balance sheet, cash flow, ratios, shareholding, announcements to 15 Dec 2026)
+- stockanalysis.com/quote/nse/ALKEM (price, shares, TTM revenue/NI/EPS)
+- `tools/india_data.py quote / pe-band / history / marketcap` (NSE bhavcopy store, close 18 Dec 2026)
+- Trendlyne shareholding (Sep 2026 SHP, 8-quarter pledge trend)
+- Medical Dialogues, 1 Dec 2026 (Grant Thornton forensic report) and 4 Jul 2026 (CIT(A) relief); Free Press Journal (FIR against the ex-CISO; Feb 2024 IT-survey report)
+- compoundingai.in Q2 FY27 call summary (guidance, Occlutech PPA, Daman OAI); sahi.com / multibagg (Q2 FY27 figures, margin-guidance conflict)
+- Search results: NSE iXBRL FY26 results (unmodified opinion, ₹53 DPS, EPS ₹190.87); Business Today / Ventura (2026 promoter block deals); Alkem FY24 corporate governance report (board, family ties)
