@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2507 份报告** · **286 家公司** · **29 个专题** · 最近更新 2026-12-21
+**2516 份报告** · **295 家公司** · **29 个专题** · 最近更新 2026-12-21
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-21 | [SRF — Buffett Pre-Purchase Checklist](SRF/SRF-checklist-20261221.md) | SRF | 研究 |
+| 2026-12-21 | [Phoenix Mills — Full Investment Checklist (21 December 2026)](Phoenix-Mills/Phoenix-Mills-checklist-20261221.md) | Phoenix-Mills | 研究 |
+| 2026-12-21 | [JSW Infrastructure — Buffett Pre-Purchase Checklist](JSW-Infrastructure/JSW-Infrastructure-checklist-20261221.md) | JSW-Infrastructure | 研究 |
+| 2026-12-21 | [IndusInd Bank — Buffett Pre-Purchase Checklist](IndusInd-Bank/IndusInd-Bank-checklist-20261221.md) | IndusInd-Bank | 研究 |
+| 2026-12-21 | [Dixon Technologies (India) — Buffett Pre-Purchase Checklist](Dixon-Technologies-India/Dixon-Technologies-India-checklist-20261221.md) | Dixon-Technologies-India | 研究 |
+| 2026-12-21 | [Dabur India — Buffett Pre-Purchase Checklist](Dabur-India/Dabur-India-checklist-20261221.md) | Dabur-India | 研究 |
+| 2026-12-21 | [Bharti Hexacom — Buffett Pre-Purchase Checklist](Bharti-Hexacom/Bharti-Hexacom-checklist-20261221.md) | Bharti-Hexacom | 研究 |
+| 2026-12-21 | [Bank of India — Buffett Pre-Purchase Checklist](Bank-of-India/Bank-of-India-checklist-20261221.md) | Bank-of-India | 研究 |
+| 2026-12-21 | [AU Small Finance Bank — Buffett Pre-Purchase Checklist](AU-Small-Finance-Bank/AU-Small-Finance-Bank-checklist-20261221.md) | AU-Small-Finance-Bank | 研究 |
 | 2026-12-21 | [United Spirits (Diageo India): Buffett Pre-Purchase Checklist](United-Spirits/United-Spirits-checklist-20261221.md) | United-Spirits | 研究 |
 | 2026-12-21 | [Lupin — Investment Checklist — 21 December 2026](Lupin/Lupin-checklist-20261221.md) | Lupin | 研究 |
 | 2026-12-21 | [Indian Railway Finance Corporation (IRFC) — Buffett Pre-Purchase Checklist](Indian-Railway-Finance-Corporation/Indian-Railway-Finance-Corporation-checklist-20261221.md) | Indian-Railway-Finance-Corporation | 研究 |
@@ -45,15 +54,6 @@
 | 2026-12-21 | [Union Bank of India — Buffett Pre-Purchase Checklist](Union-Bank-of-India/Union-Bank-of-India-checklist-20261221.md) | Union-Bank-of-India | 研究 |
 | 2026-12-21 | [TVS Motor Company — Buffett Pre-Purchase Checklist](TVS-Motor/TVS-Motor-checklist-20261221.md) | TVS-Motor | 横评对比 |
 | 2026-12-21 | [Punjab National Bank — Buffett Pre-Purchase Checklist](Punjab-National-Bank/Punjab-National-Bank-checklist-20261221.md) | Punjab-National-Bank | 研究 |
-| 2026-12-21 | [Hindustan Zinc — Buffett Pre-Purchase Checklist](Hindustan-Zinc/Hindustan-Zinc-checklist-20261221.md) | Hindustan-Zinc | 研究 |
-| 2026-12-21 | [Divi's Laboratories — Buffett Pre-Purchase Checklist](Divis-Laboratories/Divis-Laboratories-checklist-20261221.md) | Divis-Laboratories | 研究 |
-| 2026-12-21 | [DLF Ltd — Buffett Pre-Purchase Checklist](DLF/DLF-checklist-20261221.md) | DLF | 研究 |
-| 2026-12-21 | [Bosch Ltd — Buffett Pre-Purchase Checklist](Bosch/Bosch-checklist-20261221.md) | Bosch | 研究 |
-| 2026-12-21 | [ABB India — Buffett Pre-Purchase Checklist](ABB-India/ABB-India-checklist-20261221.md) | ABB-India | 研究 |
-| 2026-12-20 | [Indian Energy Exchange — Buffett Pre-Purchase Checklist](Indian-Energy-Exchange/Indian-Energy-Exchange-checklist-20261220.md) | Indian-Energy-Exchange | 研究 |
-| 2026-12-20 | [Gujarat Mineral Development Corporation (GMDC) — Buffett Pre-Purchase Checklist](Gujarat-Mineral-Development-Corporation/Gujarat-Mineral-Development-Corporation-checklist-20261220.md) | Gujarat-Mineral-Development-Corporation | 研究 |
-| 2026-12-20 | [Godawari Power & Ispat (GPIL) — Buffett Pre-Purchase Checklist](Godawari-Power-and-Ispat/Godawari-Power-and-Ispat-checklist-20261220.md) | Godawari-Power-and-Ispat | 研究 |
-| 2026-12-20 | [Gallantt Ispat — Buffett Pre-Purchase Checklist](Gallantt-Ispat/Gallantt-Ispat-checklist-20261220.md) | Gallantt-Ispat | 研究 |
 
 ---
 
@@ -1793,6 +1793,13 @@
 </details>
 
 <details>
+<summary><b>AU-Small-Finance-Bank</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [AU Small Finance Bank — Buffett Pre-Purchase Checklist](AU-Small-Finance-Bank/AU-Small-Finance-Bank-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Aadhar-Housing-Finance</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Aadhar Housing Finance — Buffett Pre-Purchase Checklist](Aadhar-Housing-Finance/Aadhar-Housing-Finance-checklist-20261220.md) — 研究
@@ -1996,6 +2003,13 @@
 </details>
 
 <details>
+<summary><b>Bank-of-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Bank of India — Buffett Pre-Purchase Checklist](Bank-of-India/Bank-of-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Bank-of-Maharashtra</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Bank of Maharashtra — Buffett Pre-Purchase Checklist](Bank-of-Maharashtra/Bank-of-Maharashtra-checklist-20261220.md) — 研究
@@ -2020,6 +2034,13 @@
 <summary><b>Bharti-Airtel</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Bharti Airtel — Buffett Pre-Purchase Checklist](Bharti-Airtel/Bharti-Airtel-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Bharti-Hexacom</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Bharti Hexacom — Buffett Pre-Purchase Checklist](Bharti-Hexacom/Bharti-Hexacom-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2192,9 +2213,23 @@
 </details>
 
 <details>
+<summary><b>Dabur-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Dabur India — Buffett Pre-Purchase Checklist](Dabur-India/Dabur-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Divis-Laboratories</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Divi's Laboratories — Buffett Pre-Purchase Checklist](Divis-Laboratories/Divis-Laboratories-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Dixon-Technologies-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Dixon Technologies (India) — Buffett Pre-Purchase Checklist](Dixon-Technologies-India/Dixon-Technologies-India-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2500,6 +2535,13 @@
 </details>
 
 <details>
+<summary><b>IndusInd-Bank</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [IndusInd Bank — Buffett Pre-Purchase Checklist](IndusInd-Bank/IndusInd-Bank-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Infosys</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Infosys — Buffett Pre-Purchase Checklist](Infosys/Infosys-checklist-20261220.md) — 研究
@@ -2524,6 +2566,13 @@
 <summary><b>Inventurus-Knowledge-Solutions</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Inventurus Knowledge Solutions (IKS Health) — Buffett Pre-Purchase Checklist](Inventurus-Knowledge-Solutions/Inventurus-Knowledge-Solutions-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>JSW-Infrastructure</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [JSW Infrastructure — Buffett Pre-Purchase Checklist](JSW-Infrastructure/JSW-Infrastructure-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2766,6 +2815,13 @@
 </details>
 
 <details>
+<summary><b>Phoenix-Mills</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Phoenix Mills — Full Investment Checklist (21 December 2026)](Phoenix-Mills/Phoenix-Mills-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Pidilite-Industries</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Pidilite Industries — Buffett Pre-Purchase Checklist](Pidilite-Industries/Pidilite-Industries-checklist-20261220.md) — 研究
@@ -2832,6 +2888,13 @@
 <summary><b>SPR-Auto-Technologies</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [SPR Auto Technologies (formerly Shriram Pistons & Rings) — Buffett Pre-Purchase Checklist](SPR-Auto-Technologies/SPR-Auto-Technologies-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>SRF</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [SRF — Buffett Pre-Purchase Checklist](SRF/SRF-checklist-20261221.md) — 研究
 
 </details>
 

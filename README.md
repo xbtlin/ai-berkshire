@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2507 份报告（含底稿）· 286 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
+> 📊 全部 2516 份报告（含底稿）· 295 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -703,18 +703,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2507 份报告 · 286 家公司 · 29 个专题 · 更新至 2026-12-21
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2516 份报告 · 295 家公司 · 29 个专题 · 更新至 2026-12-21
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-12-21 | [United Spirits (Diageo India): Buffett Pre-Purchase Checklist](reports/United-Spirits/United-Spirits-checklist-20261221.md) | United-Spirits |
-| 2026-12-21 | [Lupin — Investment Checklist — 21 December 2026](reports/Lupin/Lupin-checklist-20261221.md) | Lupin |
-| 2026-12-21 | [Indian Railway Finance Corporation (IRFC) — Buffett Pre-Purchase Checklist](reports/Indian-Railway-Finance-Corporation/Indian-Railway-Finance-Corporation-checklist-20261221.md) | Indian-Railway-Finance-Corporation |
-| 2026-12-21 | [Godrej Consumer Products — Buffett Pre-Purchase Checklist](reports/Godrej-Consumer-Products/Godrej-Consumer-Products-checklist-20261221.md) | Godrej-Consumer-Products |
-| 2026-12-21 | [GE Vernova T&D India — Buffett Pre-Purchase Checklist](reports/GE-Vernova-T-and-D-India/GE-Vernova-T-and-D-India-checklist-20261221.md) | GE-Vernova-T-and-D-India |
-| 2026-12-21 | [Federal Bank — Buffett Pre-Purchase Checklist](reports/Federal-Bank/Federal-Bank-checklist-20261221.md) | Federal-Bank |
+| 2026-12-21 | [SRF — Buffett Pre-Purchase Checklist](reports/SRF/SRF-checklist-20261221.md) | SRF |
+| 2026-12-21 | [Phoenix Mills — Full Investment Checklist (21 December 2026)](reports/Phoenix-Mills/Phoenix-Mills-checklist-20261221.md) | Phoenix-Mills |
+| 2026-12-21 | [JSW Infrastructure — Buffett Pre-Purchase Checklist](reports/JSW-Infrastructure/JSW-Infrastructure-checklist-20261221.md) | JSW-Infrastructure |
+| 2026-12-21 | [IndusInd Bank — Buffett Pre-Purchase Checklist](reports/IndusInd-Bank/IndusInd-Bank-checklist-20261221.md) | IndusInd-Bank |
+| 2026-12-21 | [Dixon Technologies (India) — Buffett Pre-Purchase Checklist](reports/Dixon-Technologies-India/Dixon-Technologies-India-checklist-20261221.md) | Dixon-Technologies-India |
+| 2026-12-21 | [Dabur India — Buffett Pre-Purchase Checklist](reports/Dabur-India/Dabur-India-checklist-20261221.md) | Dabur-India |
 
 <!-- REPORTS-INDEX:END -->
 

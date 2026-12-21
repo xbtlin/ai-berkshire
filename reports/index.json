@@ -1,8 +1,107 @@
 {
-  "count": 2718,
-  "published": 2507,
+  "count": 2727,
+  "published": 2516,
   "drafts": 211,
   "reports": [
+    {
+      "title": "SRF — Buffett Pre-Purchase Checklist",
+      "path": "reports/SRF/SRF-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "SRF",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Phoenix Mills — Full Investment Checklist (21 December 2026)",
+      "path": "reports/Phoenix-Mills/Phoenix-Mills-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Phoenix-Mills",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "JSW Infrastructure — Buffett Pre-Purchase Checklist",
+      "path": "reports/JSW-Infrastructure/JSW-Infrastructure-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "JSW-Infrastructure",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "IndusInd Bank — Buffett Pre-Purchase Checklist",
+      "path": "reports/IndusInd-Bank/IndusInd-Bank-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "IndusInd-Bank",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Dixon Technologies (India) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Dixon-Technologies-India/Dixon-Technologies-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Dixon-Technologies-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Dabur India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Dabur-India/Dabur-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Dabur-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Bharti Hexacom — Buffett Pre-Purchase Checklist",
+      "path": "reports/Bharti-Hexacom/Bharti-Hexacom-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Bharti-Hexacom",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Bank of India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Bank-of-India/Bank-of-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Bank-of-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "AU Small Finance Bank — Buffett Pre-Purchase Checklist",
+      "path": "reports/AU-Small-Finance-Bank/AU-Small-Finance-Bank-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "AU-Small-Finance-Bank",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "United Spirits (Diageo India): Buffett Pre-Purchase Checklist",
       "path": "reports/United-Spirits/United-Spirits-checklist-20261221.md",
