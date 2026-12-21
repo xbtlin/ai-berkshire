@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2596 份报告（含底稿）· 375 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
+> 📊 全部 2605 份报告（含底稿）· 384 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -703,18 +703,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2596 份报告 · 375 家公司 · 29 个专题 · 更新至 2026-12-21
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2605 份报告 · 384 家公司 · 29 个专题 · 更新至 2026-12-21
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-12-21 | [Nava Ltd. — Buffett Pre-Purchase Checklist](reports/Nava/Nava-checklist-20261221.md) | Nava |
-| 2026-12-21 | [LT Foods — Buffett Pre-Purchase Checklist](reports/LT-Foods/LT-Foods-checklist-20261221.md) | LT-Foods |
-| 2026-12-21 | [Jindal Saw — Buffett Pre-Purchase Checklist](reports/Jindal-Saw/Jindal-Saw-checklist-20261221.md) | Jindal-Saw |
-| 2026-12-21 | [Jammu & Kashmir Bank — Buffett Pre-Purchase Checklist](reports/Jammu-and-Kashmir-Bank/Jammu-and-Kashmir-Bank-checklist-20261221.md) | Jammu-and-Kashmir-Bank |
-| 2026-12-21 | [Fractal Analytics — Buffett Pre-Purchase Checklist](reports/Fractal-Analytics/Fractal-Analytics-checklist-20261221.md) | Fractal-Analytics |
-| 2026-12-21 | [Cyient — Buffett Pre-Purchase Checklist](reports/Cyient/Cyient-checklist-20261221.md) | Cyient |
+| 2026-12-21 | [Zensar Technologies — Buffett Pre-Purchase Checklist](reports/Zensar-Technolgies/Zensar-Technolgies-checklist-20261221.md) | Zensar-Technolgies |
+| 2026-12-21 | [Usha Martin — Buffett Pre-Purchase Checklist](reports/Usha-Martin/Usha-Martin-checklist-20261221.md) | Usha-Martin |
+| 2026-12-21 | [Trident Ltd — Buffett Pre-Purchase Checklist](reports/Trident/Trident-checklist-20261221.md) | Trident |
+| 2026-12-21 | [Rainbow Children's Medicare — Buffett Pre-Purchase Checklist](reports/Rainbow-Childrens-Medicare/Rainbow-Childrens-Medicare-checklist-20261221.md) | Rainbow-Childrens-Medicare |
+| 2026-12-21 | [Kirloskar Brothers — Buffett Pre-Purchase Checklist](reports/Kirloskar-Brothers/Kirloskar-Brothers-checklist-20261221.md) | Kirloskar-Brothers |
+| 2026-12-21 | [Chambal Fertilisers & Chemicals — Buffett Pre-Purchase Checklist](reports/Chambal-Fertilizers-and-Chemicals/Chambal-Fertilizers-and-Chemicals-checklist-20261221.md) | Chambal-Fertilizers-and-Chemicals |
 
 <!-- REPORTS-INDEX:END -->
 

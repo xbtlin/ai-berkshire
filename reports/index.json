@@ -1,8 +1,107 @@
 {
-  "count": 2807,
-  "published": 2596,
+  "count": 2816,
+  "published": 2605,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Zensar Technologies — Buffett Pre-Purchase Checklist",
+      "path": "reports/Zensar-Technolgies/Zensar-Technolgies-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Zensar-Technolgies",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Usha Martin — Buffett Pre-Purchase Checklist",
+      "path": "reports/Usha-Martin/Usha-Martin-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Usha-Martin",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Trident Ltd — Buffett Pre-Purchase Checklist",
+      "path": "reports/Trident/Trident-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Trident",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Rainbow Children's Medicare — Buffett Pre-Purchase Checklist",
+      "path": "reports/Rainbow-Childrens-Medicare/Rainbow-Childrens-Medicare-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Rainbow-Childrens-Medicare",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Kirloskar Brothers — Buffett Pre-Purchase Checklist",
+      "path": "reports/Kirloskar-Brothers/Kirloskar-Brothers-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Kirloskar-Brothers",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Chambal Fertilisers & Chemicals — Buffett Pre-Purchase Checklist",
+      "path": "reports/Chambal-Fertilizers-and-Chemicals/Chambal-Fertilizers-and-Chemicals-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Chambal-Fertilizers-and-Chemicals",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Ceat Ltd — Buffett Pre-Purchase Checklist",
+      "path": "reports/Ceat/Ceat-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Ceat",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "CarTrade Tech — Buffett Pre-Purchase Checklist",
+      "path": "reports/Cartrade-Tech/Cartrade-Tech-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Cartrade-Tech",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "CCL Products (India) — Buffett Pre-Purchase Checklist",
+      "path": "reports/CCL-Products-I/CCL-Products-I-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "CCL-Products-I",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Nava Ltd. — Buffett Pre-Purchase Checklist",
       "path": "reports/Nava/Nava-checklist-20261221.md",

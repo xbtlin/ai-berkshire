@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2596 份报告** · **375 家公司** · **29 个专题** · 最近更新 2026-12-21
+**2605 份报告** · **384 家公司** · **29 个专题** · 最近更新 2026-12-21
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-21 | [Zensar Technologies — Buffett Pre-Purchase Checklist](Zensar-Technolgies/Zensar-Technolgies-checklist-20261221.md) | Zensar-Technolgies | 研究 |
+| 2026-12-21 | [Usha Martin — Buffett Pre-Purchase Checklist](Usha-Martin/Usha-Martin-checklist-20261221.md) | Usha-Martin | 研究 |
+| 2026-12-21 | [Trident Ltd — Buffett Pre-Purchase Checklist](Trident/Trident-checklist-20261221.md) | Trident | 研究 |
+| 2026-12-21 | [Rainbow Children's Medicare — Buffett Pre-Purchase Checklist](Rainbow-Childrens-Medicare/Rainbow-Childrens-Medicare-checklist-20261221.md) | Rainbow-Childrens-Medicare | 研究 |
+| 2026-12-21 | [Kirloskar Brothers — Buffett Pre-Purchase Checklist](Kirloskar-Brothers/Kirloskar-Brothers-checklist-20261221.md) | Kirloskar-Brothers | 研究 |
+| 2026-12-21 | [Chambal Fertilisers & Chemicals — Buffett Pre-Purchase Checklist](Chambal-Fertilizers-and-Chemicals/Chambal-Fertilizers-and-Chemicals-checklist-20261221.md) | Chambal-Fertilizers-and-Chemicals | 研究 |
+| 2026-12-21 | [Ceat Ltd — Buffett Pre-Purchase Checklist](Ceat/Ceat-checklist-20261221.md) | Ceat | 研究 |
+| 2026-12-21 | [CarTrade Tech — Buffett Pre-Purchase Checklist](Cartrade-Tech/Cartrade-Tech-checklist-20261221.md) | Cartrade-Tech | 研究 |
+| 2026-12-21 | [CCL Products (India) — Buffett Pre-Purchase Checklist](CCL-Products-I/CCL-Products-I-checklist-20261221.md) | CCL-Products-I | 研究 |
 | 2026-12-21 | [Nava Ltd. — Buffett Pre-Purchase Checklist](Nava/Nava-checklist-20261221.md) | Nava | 研究 |
 | 2026-12-21 | [LT Foods — Buffett Pre-Purchase Checklist](LT-Foods/LT-Foods-checklist-20261221.md) | LT-Foods | 研究 |
 | 2026-12-21 | [Jindal Saw — Buffett Pre-Purchase Checklist](Jindal-Saw/Jindal-Saw-checklist-20261221.md) | Jindal-Saw | 研究 |
@@ -45,15 +54,6 @@
 | 2026-12-21 | [LIC Housing Finance — Buffett Pre-Purchase Checklist](LIC-Housing-Finance/LIC-Housing-Finance-checklist-20261221.md) | LIC-Housing-Finance | 研究 |
 | 2026-12-21 | [Jubilant FoodWorks — Buffett Pre-Purchase Checklist](Jubilant-Foodworks/Jubilant-Foodworks-checklist-20261221.md) | Jubilant-Foodworks | 研究 |
 | 2026-12-21 | [Housing & Urban Development Corporation (HUDCO): Buffett Pre-Purchase Checklist](Housing-and-Urban-Development-Corporation/Housing-and-Urban-Development-Corporation-checklist-20261221.md) | Housing-and-Urban-Development-Corporation | 研究 |
-| 2026-12-21 | [Honeywell Automation India — Buffett Pre-Purchase Checklist](Honeywell-Automation-India/Honeywell-Automation-India-checklist-20261221.md) | Honeywell-Automation-India | 研究 |
-| 2026-12-21 | [Granules India — Buffett Pre-Purchase Checklist](Granules-India/Granules-India-checklist-20261221.md) | Granules-India | 研究 |
-| 2026-12-21 | [Gabriel India — Buffett Pre-Purchase Checklist](Gabriel-India/Gabriel-India-checklist-20261221.md) | Gabriel-India | 研究 |
-| 2026-12-21 | [Central Bank of India — Buffett Pre-Purchase Checklist](Central-Bank-of-India/Central-Bank-of-India-checklist-20261221.md) | Central-Bank-of-India | 研究 |
-| 2026-12-21 | [AIA Engineering — Buffett Pre-Purchase Checklist](AIA-Engineering/AIA-Engineering-checklist-20261221.md) | AIA-Engineering | 研究 |
-| 2026-12-21 | [Vishal Mega Mart — Buffett Pre-Purchase Checklist](Vishal-Mega-Mart/Vishal-Mega-Mart-checklist-20261221.md) | Vishal-Mega-Mart | 研究 |
-| 2026-12-21 | [Supreme Industries — Buffett Pre-Purchase Checklist](Supreme-Industries/Supreme-Industries-checklist-20261221.md) | Supreme-Industries | 研究 |
-| 2026-12-21 | [Mahindra & Mahindra Financial Services Ltd. — Buffett Pre-Purchase Checklist](Mahindra-and-Mahindra-Financial-Services/Mahindra-and-Mahindra-Financial-Services-checklist-20261221.md) | Mahindra-and-Mahindra-Financial-Services | 研究 |
-| 2026-12-21 | [J.K. Cement — Buffett Pre-Purchase Checklist](J-K-Cement/J-K-Cement-checklist-20261221.md) | J-K-Cement | 研究 |
 
 ---
 
@@ -2157,6 +2157,13 @@
 </details>
 
 <details>
+<summary><b>CCL-Products-I</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [CCL Products (India) — Buffett Pre-Purchase Checklist](CCL-Products-I/CCL-Products-I-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>CESC</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [CESC Ltd — Buffett Pre-Purchase Checklist](CESC/CESC-checklist-20261220.md) — 研究
@@ -2227,9 +2234,23 @@
 </details>
 
 <details>
+<summary><b>Cartrade-Tech</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [CarTrade Tech — Buffett Pre-Purchase Checklist](Cartrade-Tech/Cartrade-Tech-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Castrol-India</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Castrol India — Buffett Pre-Purchase Checklist](Castrol-India/Castrol-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Ceat</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Ceat Ltd — Buffett Pre-Purchase Checklist](Ceat/Ceat-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2251,6 +2272,13 @@
 <summary><b>Central-Mine-Planning-and-Design-Institute</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Central Mine Planning & Design Institute (CMPDI) — Buffett Pre-Purchase Checklist](Central-Mine-Planning-and-Design-Institute/Central-Mine-Planning-and-Design-Institute-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Chambal-Fertilizers-and-Chemicals</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Chambal Fertilisers & Chemicals — Buffett Pre-Purchase Checklist](Chambal-Fertilizers-and-Chemicals/Chambal-Fertilizers-and-Chemicals-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2955,6 +2983,13 @@
 </details>
 
 <details>
+<summary><b>Kirloskar-Brothers</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Kirloskar Brothers — Buffett Pre-Purchase Checklist](Kirloskar-Brothers/Kirloskar-Brothers-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Kotak-Mahindra-Bank</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Kotak Mahindra Bank — Buffett Pre-Purchase Checklist](Kotak-Mahindra-Bank/Kotak-Mahindra-Bank-checklist-20261220.md) — 研究
@@ -3340,6 +3375,13 @@
 </details>
 
 <details>
+<summary><b>Rainbow-Childrens-Medicare</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Rainbow Children's Medicare — Buffett Pre-Purchase Checklist](Rainbow-Childrens-Medicare/Rainbow-Childrens-Medicare-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Reliance-Industries</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Reliance Industries — Buffett Pre-Purchase Checklist](Reliance-Industries/Reliance-Industries-checklist-20261220.md) — 研究
@@ -3578,6 +3620,13 @@
 </details>
 
 <details>
+<summary><b>Trident</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Trident Ltd — Buffett Pre-Purchase Checklist](Trident/Trident-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Tube-Investments-of-India</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Tube Investments of India — Buffett Pre-Purchase Checklist](Tube-Investments-of-India/Tube-Investments-of-India-checklist-20261221.md) — 研究
@@ -3602,6 +3651,13 @@
 <summary><b>United-Spirits</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [United Spirits (Diageo India): Buffett Pre-Purchase Checklist](United-Spirits/United-Spirits-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Usha-Martin</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Usha Martin — Buffett Pre-Purchase Checklist](Usha-Martin/Usha-Martin-checklist-20261221.md) — 研究
 
 </details>
 
@@ -3644,6 +3700,13 @@
 <summary><b>ZF-Commercial-Vehicle-Control-Systems-India</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [ZF Commercial Vehicle Control Systems India — Buffett Pre-Purchase Checklist](ZF-Commercial-Vehicle-Control-Systems-India/ZF-Commercial-Vehicle-Control-Systems-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Zensar-Technolgies</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Zensar Technologies — Buffett Pre-Purchase Checklist](Zensar-Technolgies/Zensar-Technolgies-checklist-20261221.md) — 研究
 
 </details>
 
