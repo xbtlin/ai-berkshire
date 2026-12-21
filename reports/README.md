@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2465 份报告** · **244 家公司** · **29 个专题** · 最近更新 2026-12-20
+**2471 份报告** · **250 家公司** · **29 个专题** · 最近更新 2026-12-20
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,12 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-20 | [Indian Energy Exchange — Buffett Pre-Purchase Checklist](Indian-Energy-Exchange/Indian-Energy-Exchange-checklist-20261220.md) | Indian-Energy-Exchange | 研究 |
+| 2026-12-20 | [Gujarat Mineral Development Corporation (GMDC) — Buffett Pre-Purchase Checklist](Gujarat-Mineral-Development-Corporation/Gujarat-Mineral-Development-Corporation-checklist-20261220.md) | Gujarat-Mineral-Development-Corporation | 研究 |
+| 2026-12-20 | [Godawari Power & Ispat (GPIL) — Buffett Pre-Purchase Checklist](Godawari-Power-and-Ispat/Godawari-Power-and-Ispat-checklist-20261220.md) | Godawari-Power-and-Ispat | 研究 |
+| 2026-12-20 | [Gallantt Ispat — Buffett Pre-Purchase Checklist](Gallantt-Ispat/Gallantt-Ispat-checklist-20261220.md) | Gallantt-Ispat | 研究 |
+| 2026-12-20 | [Avanti Feeds — Buffett Pre-Purchase Checklist](Avanti-Feeds/Avanti-Feeds-checklist-20261220.md) | Avanti-Feeds | 研究 |
+| 2026-12-20 | [Amara Raja Energy & Mobility — Buffett Pre-Purchase Checklist](Amara-Raja-Energy-and-Mobility/Amara-Raja-Energy-and-Mobility-checklist-20261220.md) | Amara-Raja-Energy-and-Mobility | 研究 |
 | 2026-12-20 | [Syngene International — Buffett Pre-Purchase Checklist](Syngene-International/Syngene-International-checklist-20261220.md) | Syngene-International | 研究 |
 | 2026-12-20 | [Sagility Ltd — Buffett Pre-Purchase Checklist](Sagility/Sagility-checklist-20261220.md) | Sagility | 研究 |
 | 2026-12-20 | [NATCO Pharma — Buffett Pre-Purchase Checklist](NATCO-Pharma/NATCO-Pharma-checklist-20261220.md) | NATCO-Pharma | 研究 |
@@ -48,12 +54,6 @@
 | 2026-12-20 | [Force Motors — Buffett Pre-Purchase Checklist](Force-Motors/Force-Motors-checklist-20261220.md) | Force-Motors | 研究 |
 | 2026-12-20 | [Angel One (ANGELONE) — Buffett Pre-Purchase Checklist](Angel-One/Angel-One-checklist-20261220.md) | Angel-One | 研究 |
 | 2026-12-20 | [Anand Rathi Wealth — Buffett Pre-Purchase Checklist](Anand-Rathi-Wealth/Anand-Rathi-Wealth-checklist-20261220.md) | Anand-Rathi-Wealth | 研究 |
-| 2026-12-20 | [Aegis Logistics — Buffett Pre-Purchase Checklist](Aegis-Logistics/Aegis-Logistics-checklist-20261220.md) | Aegis-Logistics | 研究 |
-| 2026-12-20 | [360 ONE WAM — Buffett Pre-Purchase Checklist](360-ONE-WAM/360-ONE-WAM-checklist-20261220.md) | 360-ONE-WAM | 研究 |
-| 2026-12-20 | [Tata Consumer Products — Buffett Pre-Purchase Checklist](Tata-Consumer-Products/Tata-Consumer-Products-checklist-20261220.md) | Tata-Consumer-Products | 研究 |
-| 2026-12-20 | [Sona BLW Precision Forgings (Sona Comstar): Buffett Pre-Purchase Checklist](Sona-BLW-Precision-Forgings/Sona-BLW-Precision-Forgings-checklist-20261220.md) | Sona-BLW-Precision-Forgings | 研究 |
-| 2026-12-20 | [Nippon Life India Asset Management — Buffett Pre-Purchase Checklist](Nippon-Life-India-Asset-Management/Nippon-Life-India-Asset-Management-checklist-20261220.md) | Nippon-Life-India-Asset-Management | 组织管理 |
-| 2026-12-20 | [Motilal Oswal Financial Services (MOFSL) — Buffett Pre-Purchase Checklist](Motilal-Oswal-Financial-Services/Motilal-Oswal-Financial-Services-checklist-20261220.md) | Motilal-Oswal-Financial-Services | 研究 |
 
 ---
 
@@ -1842,6 +1842,13 @@
 </details>
 
 <details>
+<summary><b>Amara-Raja-Energy-and-Mobility</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Amara Raja Energy & Mobility — Buffett Pre-Purchase Checklist](Amara-Raja-Energy-and-Mobility/Amara-Raja-Energy-and-Mobility-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Anand-Rathi-Wealth</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Anand Rathi Wealth — Buffett Pre-Purchase Checklist](Anand-Rathi-Wealth/Anand-Rathi-Wealth-checklist-20261220.md) — 研究
@@ -1880,6 +1887,13 @@
 <summary><b>Asian-Paints</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Asian Paints — Buffett Pre-Purchase Checklist](Asian-Paints/Asian-Paints-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Avanti-Feeds</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Avanti Feeds — Buffett Pre-Purchase Checklist](Avanti-Feeds/Avanti-Feeds-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2143,6 +2157,13 @@
 </details>
 
 <details>
+<summary><b>Gallantt-Ispat</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Gallantt Ispat — Buffett Pre-Purchase Checklist](Gallantt-Ispat/Gallantt-Ispat-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Gillette-India</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Gillette India — Buffett Pre-Purchase Checklist](Gillette-India/Gillette-India-checklist-20261220.md) — 研究
@@ -2164,9 +2185,23 @@
 </details>
 
 <details>
+<summary><b>Godawari-Power-and-Ispat</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Godawari Power & Ispat (GPIL) — Buffett Pre-Purchase Checklist](Godawari-Power-and-Ispat/Godawari-Power-and-Ispat-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Great-Eastern-Shipping</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Great Eastern Shipping — Buffett Pre-Purchase Checklist](Great-Eastern-Shipping/Great-Eastern-Shipping-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Gujarat-Mineral-Development-Corporation</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Gujarat Mineral Development Corporation (GMDC) — Buffett Pre-Purchase Checklist](Gujarat-Mineral-Development-Corporation/Gujarat-Mineral-Development-Corporation-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2272,6 +2307,13 @@
 <summary><b>ITC</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [ITC — Buffett Pre-Purchase Checklist](ITC/ITC-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Indian-Energy-Exchange</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Indian Energy Exchange — Buffett Pre-Purchase Checklist](Indian-Energy-Exchange/Indian-Energy-Exchange-checklist-20261220.md) — 研究
 
 </details>
 

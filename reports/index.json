@@ -1,8 +1,74 @@
 {
-  "count": 2676,
-  "published": 2465,
+  "count": 2682,
+  "published": 2471,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Indian Energy Exchange — Buffett Pre-Purchase Checklist",
+      "path": "reports/Indian-Energy-Exchange/Indian-Energy-Exchange-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Indian-Energy-Exchange",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Gujarat Mineral Development Corporation (GMDC) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Gujarat-Mineral-Development-Corporation/Gujarat-Mineral-Development-Corporation-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Gujarat-Mineral-Development-Corporation",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Godawari Power & Ispat (GPIL) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Godawari-Power-and-Ispat/Godawari-Power-and-Ispat-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Godawari-Power-and-Ispat",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Gallantt Ispat — Buffett Pre-Purchase Checklist",
+      "path": "reports/Gallantt-Ispat/Gallantt-Ispat-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Gallantt-Ispat",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Avanti Feeds — Buffett Pre-Purchase Checklist",
+      "path": "reports/Avanti-Feeds/Avanti-Feeds-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Avanti-Feeds",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Amara Raja Energy & Mobility — Buffett Pre-Purchase Checklist",
+      "path": "reports/Amara-Raja-Energy-and-Mobility/Amara-Raja-Energy-and-Mobility-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Amara-Raja-Energy-and-Mobility",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Syngene International — Buffett Pre-Purchase Checklist",
       "path": "reports/Syngene-International/Syngene-International-checklist-20261220.md",
