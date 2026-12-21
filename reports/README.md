@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2525 份报告** · **304 家公司** · **29 个专题** · 最近更新 2026-12-21
+**2534 份报告** · **313 家公司** · **29 个专题** · 最近更新 2026-12-21
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,16 +14,25 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-21 | [Tata Communications — Buffett Pre-Purchase Checklist](Tata-Communications/Tata-Communications-checklist-20261221.md) | Tata-Communications | 研究 |
+| 2026-12-21 | [SBI Cards and Payment Services — Buffett Pre-Purchase Checklist](SBI-Cards-and-Payment-Services/SBI-Cards-and-Payment-Services-checklist-20261221.md) | SBI-Cards-and-Payment-Services | 研究 |
+| 2026-12-21 | [Radico Khaitan: Buffett Pre-Purchase Checklist](Radico-Khaitan/Radico-Khaitan-checklist-20261221.md) | Radico-Khaitan | 研究 |
+| 2026-12-21 | [Petronet LNG — Buffett Pre-Purchase Checklist](Petronet-LNG/Petronet-LNG-checklist-20261221.md) | Petronet-LNG | 研究 |
+| 2026-12-21 | [MRF — Buffett Pre-Purchase Checklist](MRF/MRF-checklist-20261221.md) | MRF | 研究 |
+| 2026-12-21 | [Indian Overseas Bank — Buffett Pre-Purchase Checklist](Indian-Overseas-Bank/Indian-Overseas-Bank-checklist-20261221.md) | Indian-Overseas-Bank | 研究 |
+| 2026-12-21 | [Berger Paints India — Buffett Pre-Purchase Checklist](Berger-Paints-India/Berger-Paints-India-checklist-20261221.md) | Berger-Paints-India | 研究 |
+| 2026-12-21 | [Adani Total Gas — Buffett Pre-Purchase Checklist](Adani-Total-Gas/Adani-Total-Gas-checklist-20261221.md) | Adani-Total-Gas | 研究 |
+| 2026-12-21 | [Abbott India — Buffett Pre-Purchase Checklist](Abbott-India/Abbott-India-checklist-20261221.md) | Abbott-India | 研究 |
 | 2026-12-21 | [Schaeffler India — Buffett Pre-Purchase Checklist](Schaeffler-India/Schaeffler-India-checklist-20261221.md) | Schaeffler-India | 研究 |
 | 2026-12-21 | [L&T Finance Ltd. — Buffett Pre-Purchase Checklist](L-and-T-Finance/L-and-T-Finance-checklist-20261221.md) | L-and-T-Finance | 研究 |
 | 2026-12-21 | [Jindal Stainless — Buffett Pre-Purchase Checklist](Jindal-Stainless/Jindal-Stainless-checklist-20261221.md) | Jindal-Stainless | 研究 |
-| 2026-12-21 | [Havells India — Investment Checklist](Havells-India/Havells-India-checklist-20261221.md) | Havells-India | 研究 |
+| 2026-12-21 | [Havells India — Buffett Pre-Purchase Checklist](Havells-India/Havells-India-checklist-20261221.md) | Havells-India | 研究 |
 | 2026-12-21 | [General Insurance Corporation of India (GIC Re) — Buffett Pre-Purchase Checklist](General-Insurance-Corporation-of-India/General-Insurance-Corporation-of-India-checklist-20261221.md) | General-Insurance-Corporation-of-India | 研究 |
 | 2026-12-21 | [Fortis Healthcare — Investment Checklist](Fortis-Healthcare/Fortis-Healthcare-checklist-20261221.md) | Fortis-Healthcare | 研究 |
 | 2026-12-21 | [Bajaj Housing Finance — Buffett Pre-Purchase Checklist](Bajaj-Housing-Finance/Bajaj-Housing-Finance-checklist-20261221.md) | Bajaj-Housing-Finance | 研究 |
 | 2026-12-21 | [Anthem Biosciences — Buffett Pre-Purchase Checklist](Anthem-Biosciences/Anthem-Biosciences-checklist-20261221.md) | Anthem-Biosciences | 研究 |
 | 2026-12-21 | [Alkem Laboratories — Investment Checklist — 21 December 2026](Alkem-Laboratories/Alkem-Laboratories-checklist-20261221.md) | Alkem-Laboratories | 研究 |
-| 2026-12-21 | [SRF — Buffett Pre-Purchase Checklist](SRF/SRF-checklist-20261221.md) | SRF | 研究 |
+| 2026-12-21 | [SRF Ltd — Buffett Pre-Purchase Checklist](SRF/SRF-checklist-20261221.md) | SRF | 研究 |
 | 2026-12-21 | [Phoenix Mills — Full Investment Checklist (21 December 2026)](Phoenix-Mills/Phoenix-Mills-checklist-20261221.md) | Phoenix-Mills | 研究 |
 | 2026-12-21 | [JSW Infrastructure — Buffett Pre-Purchase Checklist](JSW-Infrastructure/JSW-Infrastructure-checklist-20261221.md) | JSW-Infrastructure | 研究 |
 | 2026-12-21 | [IndusInd Bank — Buffett Pre-Purchase Checklist](IndusInd-Bank/IndusInd-Bank-checklist-20261221.md) | IndusInd-Bank | 研究 |
@@ -45,15 +54,6 @@
 | 2026-12-21 | [Lodha Developers Ltd — Buffett Pre-Purchase Checklist](Lodha-Developers/Lodha-Developers-checklist-20261221.md) | Lodha-Developers | 研究 |
 | 2026-12-21 | [LTM Ltd (formerly LTIMindtree) — Buffett Pre-Purchase Checklist](LTM/LTM-checklist-20261221.md) | LTM | 研究 |
 | 2026-12-21 | [Indian Bank — Buffett Pre-Purchase Checklist](Indian-Bank/Indian-Bank-checklist-20261221.md) | Indian-Bank | 研究 |
-| 2026-12-21 | [Cummins India — Buffett Pre-Purchase Checklist](Cummins-India/Cummins-India-checklist-20261221.md) | Cummins-India | 研究 |
-| 2026-12-21 | [CG Power and Industrial Solutions — Buffett Pre-Purchase Checklist](CG-Power-and-Industrial-Solutions/CG-Power-and-Industrial-Solutions-checklist-20261221.md) | CG-Power-and-Industrial-Solutions | 研究 |
-| 2026-12-21 | [Britannia Industries — Buffett Pre-Purchase Checklist](Britannia-Industries/Britannia-Industries-checklist-20261221.md) | Britannia-Industries | 研究 |
-| 2026-12-21 | [Aurobindo Pharma — Buffett Pre-Purchase Checklist](Aurobindo-Pharma/Aurobindo-Pharma-checklist-20261221.md) | Aurobindo-Pharma | 研究 |
-| 2026-12-21 | [Aditya Birla Capital — Buffett Pre-Purchase Checklist](Aditya-Birla-Capital/Aditya-Birla-Capital-checklist-20261221.md) | Aditya-Birla-Capital | 研究 |
-| 2026-12-21 | [Zydus Lifesciences — Buffett Pre-Purchase Checklist](Zydus-Lifesciences/Zydus-Lifesciences-checklist-20261221.md) | Zydus-Lifesciences | 研究 |
-| 2026-12-21 | [Tata Motors Ltd (commercial vehicles): Buffett Pre-Purchase Checklist](Tata-Motors/Tata-Motors-checklist-20261221.md) | Tata-Motors | 研究 |
-| 2026-12-21 | [Laurus Labs — Buffett Pre-Purchase Checklist](Laurus-Labs/Laurus-Labs-checklist-20261221.md) | Laurus-Labs | 研究 |
-| 2026-12-21 | [Indian Hotels Co. (IHCL / Taj) — Buffett Pre-Purchase Checklist](Indian-Hotels/Indian-Hotels-checklist-20261221.md) | Indian-Hotels | 研究 |
 
 ---
 
@@ -1807,6 +1807,13 @@
 </details>
 
 <details>
+<summary><b>Abbott-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Abbott India — Buffett Pre-Purchase Checklist](Abbott-India/Abbott-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Action-Construction-Equipment</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Action Construction Equipment (ACE) — Buffett Pre-Purchase Checklist](Action-Construction-Equipment/Action-Construction-Equipment-checklist-20261220.md) — 研究
@@ -1824,6 +1831,13 @@
 <summary><b>Adani-Power</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Adani Power — Buffett Pre-Purchase Checklist](Adani-Power/Adani-Power-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Adani-Total-Gas</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Adani Total Gas — Buffett Pre-Purchase Checklist](Adani-Total-Gas/Adani-Total-Gas-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2034,6 +2048,13 @@
 <summary><b>Bank-of-Maharashtra</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Bank of Maharashtra — Buffett Pre-Purchase Checklist](Bank-of-Maharashtra/Bank-of-Maharashtra-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Berger-Paints-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Berger Paints India — Buffett Pre-Purchase Checklist](Berger-Paints-India/Berger-Paints-India-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2432,7 +2453,7 @@
 <details>
 <summary><b>Havells-India</b> · 1 份 · 最近 2026-12-21</summary>
 
-- `2026-12-21` [Havells India — Investment Checklist](Havells-India/Havells-India-checklist-20261221.md) — 研究
+- `2026-12-21` [Havells India — Buffett Pre-Purchase Checklist](Havells-India/Havells-India-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2552,6 +2573,13 @@
 <summary><b>Indian-Hotels</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Indian Hotels Co. (IHCL / Taj) — Buffett Pre-Purchase Checklist](Indian-Hotels/Indian-Hotels-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Indian-Overseas-Bank</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Indian Overseas Bank — Buffett Pre-Purchase Checklist](Indian-Overseas-Bank/Indian-Overseas-Bank-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2706,6 +2734,13 @@
 <summary><b>Lupin</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Lupin — Investment Checklist — 21 December 2026](Lupin/Lupin-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>MRF</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [MRF — Buffett Pre-Purchase Checklist](MRF/MRF-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2871,6 +2906,13 @@
 </details>
 
 <details>
+<summary><b>Petronet-LNG</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Petronet LNG — Buffett Pre-Purchase Checklist](Petronet-LNG/Petronet-LNG-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Phoenix-Mills</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Phoenix Mills — Full Investment Checklist (21 December 2026)](Phoenix-Mills/Phoenix-Mills-checklist-20261221.md) — 研究
@@ -2934,9 +2976,23 @@
 </details>
 
 <details>
+<summary><b>Radico-Khaitan</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Radico Khaitan: Buffett Pre-Purchase Checklist](Radico-Khaitan/Radico-Khaitan-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Reliance-Industries</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Reliance Industries — Buffett Pre-Purchase Checklist](Reliance-Industries/Reliance-Industries-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>SBI-Cards-and-Payment-Services</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [SBI Cards and Payment Services — Buffett Pre-Purchase Checklist](SBI-Cards-and-Payment-Services/SBI-Cards-and-Payment-Services-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2950,7 +3006,7 @@
 <details>
 <summary><b>SRF</b> · 1 份 · 最近 2026-12-21</summary>
 
-- `2026-12-21` [SRF — Buffett Pre-Purchase Checklist](SRF/SRF-checklist-20261221.md) — 研究
+- `2026-12-21` [SRF Ltd — Buffett Pre-Purchase Checklist](SRF/SRF-checklist-20261221.md) — 研究
 
 </details>
 
@@ -3028,6 +3084,13 @@
 <summary><b>TVS-Motor</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [TVS Motor Company — Buffett Pre-Purchase Checklist](TVS-Motor/TVS-Motor-checklist-20261221.md) — 横评对比
+
+</details>
+
+<details>
+<summary><b>Tata-Communications</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Tata Communications — Buffett Pre-Purchase Checklist](Tata-Communications/Tata-Communications-checklist-20261221.md) — 研究
 
 </details>
 

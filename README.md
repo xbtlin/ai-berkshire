@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2525 份报告（含底稿）· 304 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
+> 📊 全部 2534 份报告（含底稿）· 313 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -703,18 +703,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2525 份报告 · 304 家公司 · 29 个专题 · 更新至 2026-12-21
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2534 份报告 · 313 家公司 · 29 个专题 · 更新至 2026-12-21
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-12-21 | [Schaeffler India — Buffett Pre-Purchase Checklist](reports/Schaeffler-India/Schaeffler-India-checklist-20261221.md) | Schaeffler-India |
-| 2026-12-21 | [L&T Finance Ltd. — Buffett Pre-Purchase Checklist](reports/L-and-T-Finance/L-and-T-Finance-checklist-20261221.md) | L-and-T-Finance |
-| 2026-12-21 | [Jindal Stainless — Buffett Pre-Purchase Checklist](reports/Jindal-Stainless/Jindal-Stainless-checklist-20261221.md) | Jindal-Stainless |
-| 2026-12-21 | [Havells India — Investment Checklist](reports/Havells-India/Havells-India-checklist-20261221.md) | Havells-India |
-| 2026-12-21 | [General Insurance Corporation of India (GIC Re) — Buffett Pre-Purchase Checklist](reports/General-Insurance-Corporation-of-India/General-Insurance-Corporation-of-India-checklist-20261221.md) | General-Insurance-Corporation-of-India |
-| 2026-12-21 | [Fortis Healthcare — Investment Checklist](reports/Fortis-Healthcare/Fortis-Healthcare-checklist-20261221.md) | Fortis-Healthcare |
+| 2026-12-21 | [Tata Communications — Buffett Pre-Purchase Checklist](reports/Tata-Communications/Tata-Communications-checklist-20261221.md) | Tata-Communications |
+| 2026-12-21 | [SBI Cards and Payment Services — Buffett Pre-Purchase Checklist](reports/SBI-Cards-and-Payment-Services/SBI-Cards-and-Payment-Services-checklist-20261221.md) | SBI-Cards-and-Payment-Services |
+| 2026-12-21 | [Radico Khaitan: Buffett Pre-Purchase Checklist](reports/Radico-Khaitan/Radico-Khaitan-checklist-20261221.md) | Radico-Khaitan |
+| 2026-12-21 | [Petronet LNG — Buffett Pre-Purchase Checklist](reports/Petronet-LNG/Petronet-LNG-checklist-20261221.md) | Petronet-LNG |
+| 2026-12-21 | [MRF — Buffett Pre-Purchase Checklist](reports/MRF/MRF-checklist-20261221.md) | MRF |
+| 2026-12-21 | [Indian Overseas Bank — Buffett Pre-Purchase Checklist](reports/Indian-Overseas-Bank/Indian-Overseas-Bank-checklist-20261221.md) | Indian-Overseas-Bank |
 
 <!-- REPORTS-INDEX:END -->
 

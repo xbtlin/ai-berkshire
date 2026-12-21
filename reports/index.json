@@ -1,8 +1,107 @@
 {
-  "count": 2736,
-  "published": 2525,
+  "count": 2745,
+  "published": 2534,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Tata Communications — Buffett Pre-Purchase Checklist",
+      "path": "reports/Tata-Communications/Tata-Communications-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Tata-Communications",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "SBI Cards and Payment Services — Buffett Pre-Purchase Checklist",
+      "path": "reports/SBI-Cards-and-Payment-Services/SBI-Cards-and-Payment-Services-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "SBI-Cards-and-Payment-Services",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Radico Khaitan: Buffett Pre-Purchase Checklist",
+      "path": "reports/Radico-Khaitan/Radico-Khaitan-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Radico-Khaitan",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Petronet LNG — Buffett Pre-Purchase Checklist",
+      "path": "reports/Petronet-LNG/Petronet-LNG-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Petronet-LNG",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "MRF — Buffett Pre-Purchase Checklist",
+      "path": "reports/MRF/MRF-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "MRF",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Indian Overseas Bank — Buffett Pre-Purchase Checklist",
+      "path": "reports/Indian-Overseas-Bank/Indian-Overseas-Bank-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Indian-Overseas-Bank",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Berger Paints India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Berger-Paints-India/Berger-Paints-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Berger-Paints-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Adani Total Gas — Buffett Pre-Purchase Checklist",
+      "path": "reports/Adani-Total-Gas/Adani-Total-Gas-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Adani-Total-Gas",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Abbott India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Abbott-India/Abbott-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Abbott-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Schaeffler India — Buffett Pre-Purchase Checklist",
       "path": "reports/Schaeffler-India/Schaeffler-India-checklist-20261221.md",
@@ -37,7 +136,7 @@
       "ticker": ""
     },
     {
-      "title": "Havells India — Investment Checklist",
+      "title": "Havells India — Buffett Pre-Purchase Checklist",
       "path": "reports/Havells-India/Havells-India-checklist-20261221.md",
       "bucket": "公司",
       "group": "Havells-India",
@@ -103,7 +202,7 @@
       "ticker": ""
     },
     {
-      "title": "SRF — Buffett Pre-Purchase Checklist",
+      "title": "SRF Ltd — Buffett Pre-Purchase Checklist",
       "path": "reports/SRF/SRF-checklist-20261221.md",
       "bucket": "公司",
       "group": "SRF",
