@@ -1,8 +1,19 @@
 {
-  "count": 2548,
-  "published": 2336,
+  "count": 2549,
+  "published": 2337,
   "drafts": 212,
   "reports": [
+    {
+      "title": "“大睡理论”对吗？读《Sleep Is All You Need》，算清等下一代模型的代价",
+      "path": "reports/AI产业研究/大睡理论与Sleep-Is-All-You-Need-20261221.md",
+      "bucket": "专题",
+      "group": "AI产业研究",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "从《AI 2027》到《AI 2040》｜AI Futures Project 历次预测、修订与研究目录",
       "path": "reports/AI产业研究/AI-Futures-Project-报告与预测更新-20261221.md",
