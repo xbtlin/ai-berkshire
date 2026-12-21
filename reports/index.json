@@ -1,8 +1,19 @@
 {
-  "count": 2550,
-  "published": 2338,
+  "count": 2551,
+  "published": 2339,
   "drafts": 212,
   "reports": [
+    {
+      "title": "五粮液值不值 75 元？从每吨酒赚多少钱，算到每年能不能分 200 亿",
+      "path": "reports/五粮液/五粮液-research-20261222.md",
+      "bucket": "公司",
+      "group": "五粮液",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-22",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "当智能越来越廉价，普通打工人的未来在哪里？",
       "path": "reports/AI产业研究/公众号-当智能越来越廉价普通打工人的未来在哪里-20261222.md",
