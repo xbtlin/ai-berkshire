@@ -7,11 +7,12 @@
 
 ---
 
-## Verdict: ❓ GREY — no veto; good business, no margin of safety after the Feb 2026 tax reset
+## Verdict: ❌ FAIL — no veto; good business, no margin of safety after the Feb 2026 tax reset
 
 - **No red flag fires.** 5-yr cash conversion (OCF/PAT) was **78.6%** (90.8% excluding the non-cash ITC Hotels demerger gain). The auditor's FY26 opinion was unmodified. ITC has no promoter, so there is nothing to pledge. Contingent liabilities are 1.7% of net worth.
 - **The earnings base reset.** The 1 Feb 2026 excise duty on cigarettes cut Q2 FY27 cigarette EBIT by 27% YoY. Normalised run-rate EPS is **₹13.3 (est.)**: H1 FY27 × 2, less an unusually high Q1 other income, which cross-checks with Q2 × 4 = ₹13.32. That is 19% below FY26's ₹16.51. At ₹305 the stock is on **22.9x run-rate earnings** (20.2x reported TTM).
 - **Margin of safety: none.** The base case gives **+0.5%/yr in price** over 3 years, roughly 5%/yr including the dividend if it holds. The dividend is **109% of run-rate EPS**. The bear case is **−48%**.
+- **Verdict rule (21 Dec 2026):** with no veto, a base case under 8%/yr including dividends is FAIL. ITC's base case is ~0.5%/yr in price plus a 4.75% yield, about 5%/yr in total, so the verdict is FAIL (first issued as GREY on 20 Dec).
 - **What a pass needs:** a price near **₹220 (est.)**, which gives ~12%/yr price-only to the base case, or 2 quarters of evidence that cigarette EBIT is back near pre-hike levels.
 
 ---
@@ -166,7 +167,7 @@ Not scored; this is the buyer's own check. Context: the stock is down 24% in a y
 
 | Company | Result | Competence | Good business | Moat | Management | Margin of safety | Conclusion |
 |---|---|---|---|---|---|---|---|
-| ITC | ❓ Grey | ★★★★☆ | ★★★★☆ | ★★★☆☆ | ★★★★☆ | ★★☆☆☆ | Clean books, net cash, 59% gross margin, but post-hike earnings are lower and the price isn't. Revisit near ₹220 (est.) or once cigarette EBIT recovers to pre-hike levels. |
+| ITC | ❌ Fail | ★★★★☆ | ★★★★☆ | ★★★☆☆ | ★★★★☆ | ★★☆☆☆ | Clean books, net cash, 59% gross margin, but post-hike earnings are lower and the price isn't. Revisit near ₹220 (est.) or once cigarette EBIT recovers to pre-hike levels. |
 
 **Gaps to close before acting:** ITC's own cigarette volume trend (not disclosed); FY24–FY25 audit opinions; a direct GSM-list check; the exact size of the Feb 2026 duty per stick in ITC's own filings; the cause of Q1 FY27's high other income (₹1,148 Cr; possibly the Sproutlife consolidation from 1 Apr 2026, not verified). `tools/report_audit.py` sampling was not run; an independent audit follows in the batch.
 
