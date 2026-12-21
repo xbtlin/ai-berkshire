@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2605 份报告（含底稿）· 384 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
+> 📊 全部 2614 份报告（含底稿）· 393 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -703,18 +703,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2605 份报告 · 384 家公司 · 29 个专题 · 更新至 2026-12-21
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2614 份报告 · 393 家公司 · 29 个专题 · 更新至 2026-12-21
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-12-21 | [Zensar Technologies — Buffett Pre-Purchase Checklist](reports/Zensar-Technolgies/Zensar-Technolgies-checklist-20261221.md) | Zensar-Technolgies |
-| 2026-12-21 | [Usha Martin — Buffett Pre-Purchase Checklist](reports/Usha-Martin/Usha-Martin-checklist-20261221.md) | Usha-Martin |
-| 2026-12-21 | [Trident Ltd — Buffett Pre-Purchase Checklist](reports/Trident/Trident-checklist-20261221.md) | Trident |
-| 2026-12-21 | [Rainbow Children's Medicare — Buffett Pre-Purchase Checklist](reports/Rainbow-Childrens-Medicare/Rainbow-Childrens-Medicare-checklist-20261221.md) | Rainbow-Childrens-Medicare |
-| 2026-12-21 | [Kirloskar Brothers — Buffett Pre-Purchase Checklist](reports/Kirloskar-Brothers/Kirloskar-Brothers-checklist-20261221.md) | Kirloskar-Brothers |
-| 2026-12-21 | [Chambal Fertilisers & Chemicals — Buffett Pre-Purchase Checklist](reports/Chambal-Fertilizers-and-Chemicals/Chambal-Fertilizers-and-Chemicals-checklist-20261221.md) | Chambal-Fertilizers-and-Chemicals |
+| 2026-12-21 | [UTI Asset Management Company — Buffett Pre-Purchase Checklist](reports/UTI-Asset-Management/UTI-Asset-Management-checklist-20261221.md) | UTI-Asset-Management |
+| 2026-12-21 | [Tega Industries — Buffett Pre-Purchase Checklist](reports/Tega-Industries/Tega-Industries-checklist-20261221.md) | Tega-Industries |
+| 2026-12-21 | [PCBL Chemical — Buffett Pre-Purchase Checklist](reports/PCBL-Chemical/PCBL-Chemical-checklist-20261221.md) | PCBL-Chemical |
+| 2026-12-21 | [Mahanagar Gas — Buffett Pre-Purchase Checklist](reports/Mahanagar-Gas/Mahanagar-Gas-checklist-20261221.md) | Mahanagar-Gas |
+| 2026-12-21 | [Lemon Tree Hotels — Buffett Pre-Purchase Checklist](reports/Lemon-Tree-Hotels/Lemon-Tree-Hotels-checklist-20261221.md) | Lemon-Tree-Hotels |
+| 2026-12-21 | [JK Tyre & Industries — Buffett Pre-Purchase Checklist](reports/JK-Tyre-and-Industries/JK-Tyre-and-Industries-checklist-20261221.md) | JK-Tyre-and-Industries |
 
 <!-- REPORTS-INDEX:END -->
 

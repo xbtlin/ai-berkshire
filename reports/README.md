@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2605 份报告** · **384 家公司** · **29 个专题** · 最近更新 2026-12-21
+**2614 份报告** · **393 家公司** · **29 个专题** · 最近更新 2026-12-21
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-21 | [UTI Asset Management Company — Buffett Pre-Purchase Checklist](UTI-Asset-Management/UTI-Asset-Management-checklist-20261221.md) | UTI-Asset-Management | 组织管理 |
+| 2026-12-21 | [Tega Industries — Buffett Pre-Purchase Checklist](Tega-Industries/Tega-Industries-checklist-20261221.md) | Tega-Industries | 研究 |
+| 2026-12-21 | [PCBL Chemical — Buffett Pre-Purchase Checklist](PCBL-Chemical/PCBL-Chemical-checklist-20261221.md) | PCBL-Chemical | 研究 |
+| 2026-12-21 | [Mahanagar Gas — Buffett Pre-Purchase Checklist](Mahanagar-Gas/Mahanagar-Gas-checklist-20261221.md) | Mahanagar-Gas | 研究 |
+| 2026-12-21 | [Lemon Tree Hotels — Buffett Pre-Purchase Checklist](Lemon-Tree-Hotels/Lemon-Tree-Hotels-checklist-20261221.md) | Lemon-Tree-Hotels | 研究 |
+| 2026-12-21 | [JK Tyre & Industries — Buffett Pre-Purchase Checklist](JK-Tyre-and-Industries/JK-Tyre-and-Industries-checklist-20261221.md) | JK-Tyre-and-Industries | 研究 |
+| 2026-12-21 | [Home First Finance Company India — Buffett Pre-Purchase Checklist](Home-First-Finance-Company-India/Home-First-Finance-Company-India-checklist-20261221.md) | Home-First-Finance-Company-India | 研究 |
+| 2026-12-21 | [Elecon Engineering — Buffett Pre-Purchase Checklist](Elecon-Engineering/Elecon-Engineering-checklist-20261221.md) | Elecon-Engineering | 研究 |
+| 2026-12-21 | [Concord Biotech — Buffett Pre-Purchase Checklist](Concord-Biotech/Concord-Biotech-checklist-20261221.md) | Concord-Biotech | 研究 |
 | 2026-12-21 | [Zensar Technologies — Buffett Pre-Purchase Checklist](Zensar-Technolgies/Zensar-Technolgies-checklist-20261221.md) | Zensar-Technolgies | 研究 |
 | 2026-12-21 | [Usha Martin — Buffett Pre-Purchase Checklist](Usha-Martin/Usha-Martin-checklist-20261221.md) | Usha-Martin | 研究 |
 | 2026-12-21 | [Trident Ltd — Buffett Pre-Purchase Checklist](Trident/Trident-checklist-20261221.md) | Trident | 研究 |
@@ -45,15 +54,6 @@
 | 2026-12-21 | [Timken India — Buffett Pre-Purchase Checklist](Timken-India/Timken-India-checklist-20261221.md) | Timken-India | 研究 |
 | 2026-12-21 | [Sun TV Network — Buffett Pre-Purchase Checklist](Sun-TV-Network/Sun-TV-Network-checklist-20261221.md) | Sun-TV-Network | 研究 |
 | 2026-12-21 | [PI Industries — Buffett Pre-Purchase Checklist](PI-Industries/PI-Industries-checklist-20261221.md) | PI-Industries | 研究 |
-| 2026-12-21 | [Minda Corporation — Buffett Pre-Purchase Checklist](Minda-Corporation/Minda-Corporation-checklist-20261221.md) | Minda-Corporation | 研究 |
-| 2026-12-21 | [IRB Infrastructure Developers — Buffett Pre-Purchase Checklist](IRB-Infrastructure-Developers/IRB-Infrastructure-Developers-checklist-20261221.md) | IRB-Infrastructure-Developers | 研究 |
-| 2026-12-21 | [EIH Ltd (The Oberoi Group) — Buffett Pre-Purchase Checklist](EIH/EIH-checklist-20261221.md) | EIH | 研究 |
-| 2026-12-21 | [Castrol India — Buffett Pre-Purchase Checklist](Castrol-India/Castrol-India-checklist-20261221.md) | Castrol-India | 研究 |
-| 2026-12-21 | [Carborundum Universal (CUMI) — Buffett Pre-Purchase Checklist](Carborundum-Universal/Carborundum-Universal-checklist-20261221.md) | Carborundum-Universal | 研究 |
-| 2026-12-21 | [NLC India — Buffett Pre-Purchase Checklist](NLC-India/NLC-India-checklist-20261221.md) | NLC-India | 研究 |
-| 2026-12-21 | [LIC Housing Finance — Buffett Pre-Purchase Checklist](LIC-Housing-Finance/LIC-Housing-Finance-checklist-20261221.md) | LIC-Housing-Finance | 研究 |
-| 2026-12-21 | [Jubilant FoodWorks — Buffett Pre-Purchase Checklist](Jubilant-Foodworks/Jubilant-Foodworks-checklist-20261221.md) | Jubilant-Foodworks | 研究 |
-| 2026-12-21 | [Housing & Urban Development Corporation (HUDCO): Buffett Pre-Purchase Checklist](Housing-and-Urban-Development-Corporation/Housing-and-Urban-Development-Corporation-checklist-20261221.md) | Housing-and-Urban-Development-Corporation | 研究 |
 
 ---
 
@@ -2360,6 +2360,13 @@
 </details>
 
 <details>
+<summary><b>Concord-Biotech</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Concord Biotech — Buffett Pre-Purchase Checklist](Concord-Biotech/Concord-Biotech-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>CreditAccess-Grameen</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [CreditAccess Grameen — Buffett Pre-Purchase Checklist](CreditAccess-Grameen/CreditAccess-Grameen-checklist-20261220.md) — 研究
@@ -2433,6 +2440,13 @@
 <summary><b>Eicher-Motors</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Eicher Motors — Buffett Pre-Purchase Checklist](Eicher-Motors/Eicher-Motors-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Elecon-Engineering</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Elecon Engineering — Buffett Pre-Purchase Checklist](Elecon-Engineering/Elecon-Engineering-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2717,6 +2731,13 @@
 </details>
 
 <details>
+<summary><b>Home-First-Finance-Company-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Home First Finance Company India — Buffett Pre-Purchase Checklist](Home-First-Finance-Company-India/Home-First-Finance-Company-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Honasa-Consumer</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Honasa Consumer (Mamaearth) — Buffett Pre-Purchase Checklist](Honasa-Consumer/Honasa-Consumer-checklist-20261221.md) — 研究
@@ -2906,6 +2927,13 @@
 </details>
 
 <details>
+<summary><b>JK-Tyre-and-Industries</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [JK Tyre & Industries — Buffett Pre-Purchase Checklist](JK-Tyre-and-Industries/JK-Tyre-and-Industries-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>JSW-Infrastructure</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [JSW Infrastructure — Buffett Pre-Purchase Checklist](JSW-Infrastructure/JSW-Infrastructure-checklist-20261221.md) — 研究
@@ -3053,6 +3081,13 @@
 </details>
 
 <details>
+<summary><b>Lemon-Tree-Hotels</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Lemon Tree Hotels — Buffett Pre-Purchase Checklist](Lemon-Tree-Hotels/Lemon-Tree-Hotels-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Life-Insurance-Corporation-of-India</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Life Insurance Corporation of India — Buffett Pre-Purchase Checklist](Life-Insurance-Corporation-of-India/Life-Insurance-Corporation-of-India-checklist-20261220.md) — 研究
@@ -3077,6 +3112,13 @@
 <summary><b>MRF</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [MRF — Buffett Pre-Purchase Checklist](MRF/MRF-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Mahanagar-Gas</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Mahanagar Gas — Buffett Pre-Purchase Checklist](Mahanagar-Gas/Mahanagar-Gas-checklist-20261221.md) — 研究
 
 </details>
 
@@ -3266,6 +3308,13 @@
 <summary><b>Oracle-Financial-Services-Software</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Oracle Financial Services Software — Buffett Pre-Purchase Checklist](Oracle-Financial-Services-Software/Oracle-Financial-Services-Software-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>PCBL-Chemical</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [PCBL Chemical — Buffett Pre-Purchase Checklist](PCBL-Chemical/PCBL-Chemical-checklist-20261221.md) — 研究
 
 </details>
 
@@ -3585,6 +3634,13 @@
 </details>
 
 <details>
+<summary><b>Tega-Industries</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Tega Industries — Buffett Pre-Purchase Checklist](Tega-Industries/Tega-Industries-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Tenneco-Clean-Air-India</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Tenneco Clean Air India — Buffett Pre-Purchase Checklist](Tenneco-Clean-Air-India/Tenneco-Clean-Air-India-checklist-20261220.md) — 研究
@@ -3630,6 +3686,13 @@
 <summary><b>Tube-Investments-of-India</b> · 1 份 · 最近 2026-12-21</summary>
 
 - `2026-12-21` [Tube Investments of India — Buffett Pre-Purchase Checklist](Tube-Investments-of-India/Tube-Investments-of-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>UTI-Asset-Management</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [UTI Asset Management Company — Buffett Pre-Purchase Checklist](UTI-Asset-Management/UTI-Asset-Management-checklist-20261221.md) — 组织管理
 
 </details>
 

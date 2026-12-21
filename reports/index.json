@@ -1,8 +1,107 @@
 {
-  "count": 2816,
-  "published": 2605,
+  "count": 2825,
+  "published": 2614,
   "drafts": 211,
   "reports": [
+    {
+      "title": "UTI Asset Management Company — Buffett Pre-Purchase Checklist",
+      "path": "reports/UTI-Asset-Management/UTI-Asset-Management-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "UTI-Asset-Management",
+      "series": "",
+      "type": "组织管理",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Tega Industries — Buffett Pre-Purchase Checklist",
+      "path": "reports/Tega-Industries/Tega-Industries-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Tega-Industries",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "PCBL Chemical — Buffett Pre-Purchase Checklist",
+      "path": "reports/PCBL-Chemical/PCBL-Chemical-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "PCBL-Chemical",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Mahanagar Gas — Buffett Pre-Purchase Checklist",
+      "path": "reports/Mahanagar-Gas/Mahanagar-Gas-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Mahanagar-Gas",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Lemon Tree Hotels — Buffett Pre-Purchase Checklist",
+      "path": "reports/Lemon-Tree-Hotels/Lemon-Tree-Hotels-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Lemon-Tree-Hotels",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "JK Tyre & Industries — Buffett Pre-Purchase Checklist",
+      "path": "reports/JK-Tyre-and-Industries/JK-Tyre-and-Industries-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "JK-Tyre-and-Industries",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Home First Finance Company India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Home-First-Finance-Company-India/Home-First-Finance-Company-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Home-First-Finance-Company-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Elecon Engineering — Buffett Pre-Purchase Checklist",
+      "path": "reports/Elecon-Engineering/Elecon-Engineering-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Elecon-Engineering",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Concord Biotech — Buffett Pre-Purchase Checklist",
+      "path": "reports/Concord-Biotech/Concord-Biotech-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Concord-Biotech",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Zensar Technologies — Buffett Pre-Purchase Checklist",
       "path": "reports/Zensar-Technolgies/Zensar-Technolgies-checklist-20261221.md",
