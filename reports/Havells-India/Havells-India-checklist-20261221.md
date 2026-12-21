@@ -1,173 +1,209 @@
-# Havells India — Investment Checklist
+# Havells India — Buffett Pre-Purchase Checklist
 
-**Data cutoff: 21 December 2026. Valuation price: ₹1,073.00, NSE close 18 December 2026.**
-NSE: HAVELLS | Standard track | Electrical Equipment & Parts | Stage 1: PASS (screen only).
-All financial amounts are consolidated ₹ crore unless stated; per-share amounts are ₹.
-**Verdict: GREY. No confirmed veto; governance verification incomplete and cash returns weak.**
-**Base return (est.): 23.37% annual price CAGR + 0.93% current dividend yield = 24.30%/yr.**
-Information richness: A for financial history, B for governance verification. Confidence: medium.
-This is a research checklist, not investment advice. Estimates are labelled (est.).
+**Ticker:** NSE: HAVELLS · BSE: 517354 · **Data cut-off:** price at NSE close 18 Dec 2026 (₹1,073); financials to Q2 FY27 (quarter ended 30 Sep 2026, results 22 Oct 2026) · **Report date:** 21 Dec 2026
+**All amounts:** ₹ crore (Cr), consolidated, unless labelled "standalone". FY = April–March.
 
-## Timing and evidence discipline
+> For research and learning only. Not investment advice.
 
-- System `date` confirmed 21 December 2026. FY26 ended 31 March; its 60-day deadline was 30 May 2026.
-- Latest required quarter: Q2 FY27 ended 30 September, deadline 14 November. Results were approved/filed 22 October [3].
-- December quarter is unfinished. No FY27 annual results are due. FY26 annual report was filed 15 May [4].
-- Local close is deliberately held at 18 December for screen comparability. Stockanalysis financials independently displayed ₹1,073 on that date; its live statistics later displayed ₹1,054.10 on 21 December [2].
-- Screener snapshot ₹1,060 / ₹66,506 Cr and stockanalysis ₹66,151 Cr reflect later prices. These are not same-date market-cap disagreements.
-- Primary filings override summaries: ICICI Direct's prose incorrectly calls ₹349.22 versus ₹318.28 a decline; the actual comparison is positive [3,6].
+---
 
-## Core data and Stage-1 reconciliation
+## Verdict: ❓ GREY — price clears the bar, the business gates don't
 
-| Item | Verified reading | Independent check / limitation |
+- **No veto fires.** Promoters hold 59.35% with **zero** shares pledged or encumbered (company's Sep-2026 shareholding filing); 5-yr OCF/PAT is **110%**; FY26 annual audit opinion is **unmodified** (Price Waterhouse & Co).
+- **Base-case return: ~14.4%/yr** = price CAGR **13.4%** (₹1,073 → ₹1,566 in 3 years) + dividend yield **0.93%**. The price ceiling allows PASS (≥12%).
+- **Why GREY, not PASS:** (1) the base case needs EPS growth to re-accelerate to 10%/yr after two flat years (normalised TTM PAT ₹1,448 Cr vs ₹1,470 Cr in FY25); at 7% growth the return falls to ~11.3%/yr and at the 5-yr normalised rate (~6%) to ~10.2%/yr; (2) free cash flow is weak: FCF was **53%** of PAT over FY22–26, **9%** in FY26, and standalone operating cash flow was **−₹160 Cr** in H1 FY27; (3) the moat is under pressure in three of its biggest segments: Lloyd (losses), cables (UltraTech and Adani entering), fans/ECD (margins falling).
+- **What turns it into a PASS:** two quarters of Lloyd near breakeven plus OCF back above ~80% of PAT, at today's price; or a price near ₹1,026 (est.), where 7% growth at 51x gives ~12%/yr price CAGR.
+
+---
+
+## Information richness: Grade A
+
+Large-cap F&O stock, quarterly "Information Update" with segment margins, full call transcripts. Consensus-trap warning: "Havells = premium electrical brand" was priced at 85x in FY25; the stock is down 23% in a year and 4%/yr over 5 years while profit grew.
+
+---
+
+## Core data (two sources, cross-checked)
+
+| Metric | Value | Screener.in (consol.) | stockanalysis | Check |
+|---|---|---|---|---|
+| Share price | ₹1,073.00 (NSE close 18 Dec) | ₹1,053 (21 Dec) | ₹1,052 (21 Dec, 3:39 pm) | ✅ price moved −2% on 21 Dec |
+| Shares outstanding | 62,75,61,652 | equity capital ₹63 Cr (FV ₹1) | 627.56M | ✅ matches Sep-26 SHP exactly; no employee trust |
+| Market cap (₹1,073 × shares) | ₹67,337 Cr | ₹66,089 Cr | ₹66,019 Cr | ✅ 1.89% gap = price date only |
+| TTM revenue | ₹25,243 Cr | 25,243 | ₹252.43B | ✅ 0.0% |
+| TTM net profit (reported) | ₹1,662 Cr | 1,662 | ₹16.64B | ✅ 0.1% |
+| TTM net profit, normalised | **₹1,448 Cr (est.)** | — | — | less ₹248 Cr post-tax Goldi Solar fair-value gain (Q4 FY26, ₹283 Cr pre-tax), plus ₹34 Cr post-tax Q3 FY26 exceptional charge (₹45 Cr) |
+| Normalised EPS (TTM) | **₹23.07 (est.)** | reported ₹26.53 | ₹26.50 | computed |
+| Book value / share | ₹155.73 | ₹156 | — | ✅ |
+| Dividend (FY26) | ₹10/share (₹6 final per filing; ₹4 interim implied) | yield 0.95% | ₹10.00 | ✅ |
+| Borrowings (Sep 2026) | ₹239 Cr (mostly leases) | 239 | — | net cash ₹1,190 Cr standalone |
+| Promoter holding / pledge | 59.35%, **0 pledged/encumbered** | 59.35% | — | ✅ primary: SHP 30 Sep 2026 |
+
+**Standalone vs consolidated:** FY26 standalone PAT ₹1,705 Cr vs consolidated ₹1,689 Cr (gap 1%); subsidiaries are small. The segment tables below are standalone (company Information Update).
+**Bonus/split check:** equity capital flat at ₹62–63 Cr (FV ₹1) since FY15; `india_data.py quote` lists no corporate actions in 5 years. PE band from FY17 is on a like-for-like share basis.
+
+---
+
+## Gate 1 — Circle of competence ★★★★☆
+
+- **How it makes money:** makes and sells electrical goods through ~2.7 lakh retail outlets: cables & wires (₹8,677 Cr FY26, 39% of standalone revenue), switchgear (₹2,585 Cr), lighting (₹1,655 Cr), electrical consumer durables — fans, water heaters, appliances (₹3,874 Cr) — and Lloyd air-conditioners/refrigerators/TVs (₹3,948 Cr). ~90% manufactured in-house (17 plants).
+- **In 10 years:** very likely still selling wires, switches and fans into Indian housing and construction.
+- **Key variables:** copper/aluminium prices (cables margin), summer weather (Lloyd, fans), housing/infra capex, new-entrant pricing in cables.
+- **Why not 5 stars:** Lloyd (white goods) is a different, lower-margin game with seasonal swings, and cable economics are commodity-linked.
+
+## Gate 2 — Is it a good business? ★★☆☆☆
+
+| Metric | Havells | Standard | Pass? |
+|---|---|---|---|
+| ROE (5-yr, Screener) | 19% (10-yr 19%); 15.1% on normalised TTM PAT (est.) | >15% good, >20% excellent | ✅ (not excellent) |
+| Gross margin | Contribution margin 19.8% FY26, 18.3% H1 FY27 (standalone; after variable selling costs); gross margin not separately disclosed | >40% | ❌ |
+| FCF ≈ net profit | FY22–26 FCF ₹3,570 Cr = **53%** of PAT; FY26 FCF ₹156 Cr (9% of PAT); H1 FY27 standalone OCF −₹160 Cr, capex ₹654 Cr | ≈100% | ❌ |
+| Capex intensity | FY26 capex ₹1,484 Cr (6.6% of revenue); FY27 guided ~₹1,400 Cr (cables capacity, R&D centre) | asset-light | ⚠️ rising |
+| Debt / net profit | 0.17 years (₹239 Cr ÷ ₹1,448 Cr) | <3 years | ✅ |
+
+Two clear passes of five (★★ per rubric). OPM has slid from 13–15% (FY17–FY22) to 9–10% (FY23–TTM) as the mix shifted to cables and Lloyd.
+
+**On the other hand:** OCF/PAT over FY22–26 is a healthy 110%; FCF is low because capex doubled, not because cash is stuck in receivables (debtor days 12–13). Inventory build in H1 FY27 is commodity-price-driven (company: "inventory days broadly stable").
+
+## Gate 3 — Moat ★★★☆☆
+
+| Moat | Present? | Evidence | Direction |
+|---|---|---|---|
+| Brand / pricing power | Yes in switchgear, partial elsewhere | Switchgear segment margin 25.4% in Q2 FY27, 22.8% FY26 — real pricing power. Cables 10.1% (Q2 FY27) vs 13.7% a year earlier | Stable (switchgear), narrowing (cables) |
+| Switching costs | Weak | Electricians' preference and dealer loyalty only | Stable |
+| Network effects | No | — | — |
+| Scale / distribution | Yes | 2.72 lakh outlets (Screener, Mar-26), 17 plants; Polycab larger in cables (₹28,884 Cr sales) | Contested |
+| Technology / patents | No | — | — |
+
+**Lloyd consumer-durables segment (standalone):**
+
+| Period | Revenue | Contribution margin | Segment result |
+|---|---|---|---|
+| FY25 | ₹5,123 Cr | 13.5% | **+₹131 Cr** (2.6%) |
+| FY26 | ₹3,948 Cr (−22.9%) | 8.4% | **−₹203 Cr** (−5.1%) |
+| H1 FY26 | ₹1,740 Cr | 8.5% | −₹119 Cr (−6.8%) |
+| H1 FY27 | ₹2,074 Cr (+19.2%) | 7.2% | **−₹155 Cr** (−7.5%) |
+| Q2 FY27 | ₹615 Cr (+28.4%) | 2.6% | −₹104 Cr (−16.9%) |
+
+Lloyd's losses widened in H1 FY27 despite 19% revenue growth; the company blames raw-material inflation and under-absorption. On the Q2 FY27 call the CMD declined to give a breakeven timeline: the aim is to "start making profitability in the medium term", while continuing to invest in brand and distribution.
+
+**Cables & wires:** FY26 was a strong year (segment margin 13.1%), but Q2 FY27 margin fell to 10.1% (company: aluminium-price volatility; H1 contribution ~15%, "in line with long-term average"). UltraTech's Ultravolt started commercial production at Jhagadia, Gujarat on 1 Sep 2026 with ₹1,800 Cr committed, and Adani entered via Kutch Copper (Business Today, Upstox, Kotak Neo). On the Q2 FY27 call the CMD said "irrational behaviours from new competition can affect certain market shares for some time", possibly with "a slight compromise on the contribution margins", and noted the unorganised share of wires has been rising again with inflation. The Birla Opus/paints parallel: incumbents' earnings recovered, multiples did not.
+
+**Fans / ECD:** ECD revenue fell 3.4% in FY26 and segment result fell from ₹399 Cr to ₹343 Cr (margin 10.0% → 8.9%); H1 FY27 margin 5.7% vs 6.6%, though Q2 FY27 alone improved (revenue +10.7%, margin 6.2% vs 5.2%). Crompton (No. 1 in fans per Screener peer note) and Orient (34% premium-fan mix, 30% BLDC) are direct rivals. **No fan market-share data was found in this session;** the Q2 FY27 call transcript does not discuss fans specifically.
+
+**If a competitor got ₹10,000 Cr:** in cables, UltraTech and Adani are doing exactly this. Switchgear (Havells' best business) is harder to copy: certification, electrician networks, and decades of brand.
+
+## Gate 4 — Management ★★★★☆
+
+| Check | Assessment |
+|---|---|
+| Promises vs delivery | 10-yr sales CAGR 11%, profit CAGR 12% (Screener); 5-yr normalised EPS CAGR ~6% (est.) |
+| Capital allocation | Mixed. Payout ~37–44%, no debt, no dilution. But Lloyd is loss-making with no breakeven timeline; ₹600 Cr into Goldi Solar (FY26) is a diversification bet, now marked up ₹283 Cr |
+| Shareholder alignment | Gupta family (Anil Rai Gupta, CMD) via QRG Investments & Holdings (41.21%) and family; 59.35%, down only 0.23 pp since Mar-2018 (59.58%) |
+| Governance | Auditor Price Waterhouse & Co LLP, re-appointed for a 2nd 5-yr term (AGM 19 Jun 2026); FY26 annual standalone and consolidated opinions **unmodified** (NSE outcome, 22 Apr 2026). Q3 FY26 settled the "HAVELLS" trademark dispute with HPL Group for ₹129.60 Cr, capitalised as an intangible (filing note 5) |
+| Runs without the CEO? | Largely; professional segment heads, but family-run |
+
+## Gate 5 — Margin of safety ★★★☆☆
+
+| Metric | Value | Band / comparison |
 |---|---|---|
-| FY26 revenue | 22,528 [1] | 22,527.8 [2]; agrees |
-| FY26 PAT | 1,689 [1] | Owner net income 1,690.6 [2]; small attribution difference |
-| TTM revenue / PAT | 25,243 / 1,662 [1] | 25,243.3 / owner income 1,663.7 [2]; agrees |
-| Q2 FY27 revenue / PAT | 6,431.99 / 349.22 [3] | ETManufacturing confirms both [6] |
-| Q2 owner profit / EPS | 349.52 / 5.57 [3] | Distinguish owners from total PAT |
-| TTM EPS | 26.53 [1] | 26.50 [2], immaterial difference |
-| Shares | 627.56 million [2] | FY26 filing: 627,256,842; subsequent employee allotments explain direction [4] |
-| Market cap at selected close | **67,337.19** | ₹1,073 × 627.56 million; Stage-1 ₹67,337 matches |
-| ROE | Five-year 19% [1] | TTM average-equity ROE 18% [2]; Stage-1 17% is not same period/basis |
-| Profit CAGR | FY23–26 16.36% | Reproduces Stage-1 16%; reported profit includes a revaluation gain |
-| OCF/PAT | FY22–26 cumulative **1.096x** | Stage-1 1.02x not reproduced on these fiscal years; do not equate different windows |
-| FY26 PE / reported TTM PE | **39.81x / 40.44x** | Stage-1 39.8x is last FY, not current TTM |
+| PE, normalised TTM | **46.5x** | 3rd percentile of own FY17–FY26 band (median 63.9x) |
+| PE, reported TTM | 40.4x | inflated EPS (Goldi gain) |
+| PB | 6.89x | — |
+| Dividend yield | 0.93% | — |
+| FCF yield (5-yr avg FCF) | 1.06% | thin |
+| Peer median PE (Screener, 7 cos.) | 29.8x | Havells at a ~56% premium |
 
-Share reconciliation: FY26 statutory capital versus current secondary count differs by only 0.0483%; current primary issued/treasury reconciliation remains incomplete. The rounded Screener capital is consistent, but not an exact share-count source. Market cap and PE use the independently cross-checked current secondary count, not Yahoo.
+**PE band** (`india_data.py pe-band`, NSE adjusted prices ÷ Screener FY EPS; FY26 EPS normalised to ₹23.50, same basis as TTM): min 37.1x · p10 50.5x · p25 57.3x · **median 63.9x** · p75 74.3x · max 103.5x. Window medians: FY24 85.0x → FY25 63.7x → FY26 (partial) 50.3x. Today 45.7x on the band's own basis (3rd percentile).
 
-**Corporate actions:** 1:1 bonuses in 2005, 2006 and 2010; last split was ₹5 to ₹1 in August 2014 [2,7]. The PE sample starts April 2017, after these actions. No later action was returned by the local store. No unadjusted pre-2014 price is used; FY16's disposal-distorted EPS is excluded. Thus the multi-year EPS comparisons and chosen PE band are on the current face-value basis.
+**Exit-PE choice — departing from the band median (stated reason):** the 63.9x median was earned when OPM was 13–15% and the stock was a scarce "consumer electricals" proxy. Today OPM is 9–10%, normalised EPS has compounded ~6%/yr over five years, Lloyd is loss-making, two well-funded entrants are in cables, and the multiple has de-rated in three consecutive windows. Base exit = **51x**, ≈ the band's own p10 (50.5x) and the current-window median (50.3x), rounded. Median-anchored result shown below for comparison.
 
-## Gate 1 — Circle of competence ★★★★☆ — Pass
+**Three scenarios (3 years, `financial_rigor.py three-scenario`, base EPS ₹23.07 normalised):**
 
-Havells manufactures and distributes branded electrical products: cables, switchgear, lighting, fans/appliances and Lloyd consumer durables, with a growing renewables business.
-Ten-year demand rests on electrification, housing, replacement and cooling; variables are copper/aluminium pass-through, channel stock, utilisation and Lloyd profitability.
-Understanding comes from statements, segment results and the earnings call, rather than the Stage-1 ratios.
-**Counterargument:** appliances and solar have different economics from high-return switchgear; group sales growth alone says little about incremental profit.
-
-## Gate 2 — Business economics ★★☆☆☆ — Grey
-
-| Test | Evidence | Assessment |
-|---|---|---|
-| ROE above 15% | Five-year 19%; TTM 18% | Pass, though one-offs flatter profit |
-| Gross margin above 40% | TTM 31.14% [2] | Fail: brand does not eliminate material costs |
-| FCF approximately PAT | FY26 FCF 156 [1]; TTM 346, only 20.8% of owner profit [2] | Fail |
-| Low capex needs | TTM capex 1,442, 5.71% of sales [2] | Fail: manufacturing expansion absorbs cash |
-| Debt below three years' profit | Sep debt 239; cash 1,208 [2]; debt/PAT 0.14x | Pass |
-
-FY22–26 OCF: 1,728 / 565 / 1,953 / 1,523 / 1,572; PAT: 1,196 / 1,072 / 1,271 / 1,470 / 1,689 [1].
-Tool totals: OCF **7,341**, PAT **6,698**, cash conversion **109.60%**. No cash-conversion veto.
-The single FY23 negative FCF does not satisfy three consecutive negative years.
-**Counterargument:** net cash and cumulative cash conversion provide resilience; capacity spending can generate future returns. But current FCF is far below accounting profit, and the investment outcome is unproven.
-FCF definitions differ: Screener's FY26 figure uses its capex presentation; no claim that it equals gross cash purchases subtracted from OCF. TTM figures above use stockanalysis consistently.
-
-## Gate 3 — Moat ★★★☆☆ — Grey
-
-| Type | Evidence and direction | Limitation |
-|---|---|---|
-| Brand | Havells/Lloyd and broad electrical basket | Pricing power differs by segment |
-| Distribution / scale | 15,148 dealers in FY26 annual report [4] | Peers can access overlapping retailers |
-| Switching costs | Safety reputation and installer familiarity | Replacement products are substitutable |
-| Network effects | None demonstrated | More buyers do not directly improve the product |
-| Technology | Manufacturing and R&D capabilities | No verified exclusive patent barrier |
-
-₹10,000 Cr could finance competing factories, but would not immediately reproduce brand trust and channel relationships (assessment).
-**Counterargument:** Polycab, KEI, Crompton, V-Guard and new cable entrants constrain returns. The 23 October industry coverage describes rising cable competition [8]. Moat looks stable, not demonstrably widening.
-
-## Gate 4 — Management ★★★☆☆ — Grey
-
-Anil Rai Gupta is chairman/MD; promoter ownership is 59.35%. Founder-family control supports a long horizon, but does not itself establish minority alignment [1,5].
-FY26 dividend ₹10/share; net cash limits financing risk. The Goldi investment and persistent Lloyd losses make capital allocation a mixed record.
-Annual consolidated audit opinion is unmodified; Lloyd asset impairment is a key audit matter, not an audit qualification [4].
-PwC was appointed in 2021 and reappointed for a second five-year term in June 2026. FY25 clean opinion is corroborated, but FY24 audit text was not read [4,9].
-Operational breadth suggests the company could continue after the CEO left, but succession readiness was not independently verified (assessment).
-**Counterargument:** heavy investment can build durable capacity. Nevertheless, weak FCF and incomplete latest encumbrance checks prevent a clean management pass.
-
-## Gate 5 — Price and margin of safety ★★★☆☆ — Grey
-
-**Earnings bridge (est.):** reported TTM EPS 26.53 minus Goldi's 282.74 gain after assumed 25% tax, plus 45.03 labour-code charge after assumed 25% tax, divided by 62.756 Cr shares = **23.6891**.
-The Goldi gain is non-cash; its precise tax treatment is not independently reconciled. The Faridabad land gain was in September 2025, outside the current TTM, so it is not removed again [3,4].
-Normalised PE **45.30x**; reported PE **40.44x**; PB **6.89x**; yield **0.932%**; TTM FCF yield **0.51%**. Forward PE 38.46x is secondary consensus, not a filing [2].
-
-**Own PE band:** daily adjusted NSE closes in FY(N+1) divided by FY N EPS; 2,408 sessions from April 2017 to 18 December 2026.
-Whole-period min / p25 / median / p75 / max: **37.1 / 57.3 / 63.9 / 74.3 / 103.5x**.
-FY25-window median 63.7x; FY26 partial-window median 43.8x. Current reported PE lies around the second percentile; on FY26 EPS, 39.8x is around the first percentile.
-The band is lagged annual PE, not daily contemporaneous TTM PE. COVID and Lloyd weakness distorted some denominator years; FY26 includes Goldi. Percentiles describe history, not a guaranteed floor.
-**Base exit 63.9x is the stock's own whole-period median**, per the user's rule. It is an explicit rerating assumption, not a peer multiple or intrinsic-value fact. The recent 43.8x median is the key alternative.
-
-All scenario inputs below are (est.), three years, ex-dividends, starting from normalised EPS 23.6891.
-
-| Scenario | EPS CAGR | Exit PE | Year-3 EPS | Target share price | Price outcome |
+| Scenario | EPS growth | Exit PE | Target EPS | Target price | Price CAGR |
 |---|---|---|---|---|---|
-| Bear | −5% | 37.1x | 20.31 | **753.5** | −29.8% total |
-| Base | 10% | 63.9x | 31.53 | **2,014.8** | +87.8%; **23.37%/yr** |
-| Bull | 18% | 75x | 38.92 | **2,919.1** | +172.1% total |
+| Bull | 15% | 63.9x (band median) | ₹35.09 | ₹2,242 | +27.8%/yr |
+| **Base** | **10%** | **51x** | ₹30.71 | **₹1,566** | **+13.4%/yr** |
+| Bear | 4% | 37.1x (band min) | ₹25.95 | ₹963 | −3.5%/yr (−10%) |
+| Base at band median (for reference) | 10% | 63.9x | ₹30.71 | ₹1,962 | +22.3%/yr |
 
-- **Bull ceiling:** 15% revenue CAGR implies sales 38,391 Cr; 18% earnings growth additionally requires margin recovery. Cable revenue under the same growth reaches 15,467 Cr.
-- CRISIL puts FY26 cable/wire TAM near 160,000 Cr and FY31 near 310,000 Cr [10]. At 14% annual TAM growth (est.) and a 10% company share ceiling (est.), 80% of the three-year share ceiling is 18,964 Cr: projected cable sales remain below it. Other businesses need separate demand validation; no single TAM is applied to the whole group.
-- **Bear floor:** stagnant/declining Lloyd economics and price competition shrink EPS 5% annually; 37.1x is the observed historical trough. It is not an absolute downside limit: an unprecedented 25x multiple would be worse.
-- **Base return:** 23.37% price CAGR + 0.93% current dividend yield = **24.30%/yr**. This exceeds the 12% price ceiling test, but cannot turn Grey business/governance gates into Pass.
-- **Sensitivity:** base earnings at 43.8x exit give **9.71%/yr including yield** (GREY ceiling); at 40x, **6.47%/yr** (FAIL). Historical-median rerating supplies much of the headline return.
-- **Entry for 12% price CAGR:** **₹1,434.08 (est.)**, target divided by 1.12³; including a constant current yield gives approximately ₹1,470.50. Store the price-only entry. These are model thresholds, not buy recommendations.
-- At ₹1,073 the price is 53.26% of the year-3 base target; this is not a present-value intrinsic-value discount.
-- **If it halves:** reassess normalised earnings, Lloyd impairments and promoter funding before adding; low historical percentile alone is insufficient.
+- **Base-case return:** 13.4% price CAGR + 0.93% yield = **~14.4%/yr**.
+- **Sensitivities (est.):** 10% growth at an unchanged 46.5x → ₹1,428, 10.0% + 0.93% = **~10.9%/yr**; 7% growth at 51x → ₹1,441, 10.3% + 0.93% = **~11.3%/yr**; 6% at 51x → 9.3% + 0.93% = **~10.2%/yr**; flat EPS at 51x → 3.1% + 0.93% = ~4%/yr. The PASS-level return depends on growth re-accelerating.
+- **Why 10% base growth:** support — H1 FY27 standalone revenue +26.7% (cables +37.7%, partly copper pass-through), ex-Lloyd segment result +9.6% (₹1,154 Cr vs ₹1,053 Cr), Q2 FY27 standalone PAT +11.1%, and management expects Lloyd price hikes to pass through in Q3–Q4. Headwinds — H1 PAT −2.8%; other income falls as cash went from ₹2,351 Cr (Mar-26) to ₹1,190 Cr (Sep-26) in six months; depreciation rising with capex. 10% assumes Lloyd losses narrow and cables capacity fills; it is above the 5-yr normalised rate (~6%) and below the 10-yr reported rate (12%).
+- **Ceiling check (bull):** 15%/yr takes revenue to ~₹38,000 Cr (est.); Polycab alone already sells ₹28,884 Cr, so a 15% path is plausible but not conservative.
+- **Floor check (bear):** 37.1x is the band's all-time minimum (FY20 window). Bear assumes Lloyd losses persist and cables margins compress further.
+- **Entry price for ~12%/yr to the base target (price-only):** ₹1,566 ÷ 1.12³ = **₹1,115 (est.)**, above today's ₹1,073.
+- **Would you add if it halved?** At ~₹540 it would be ~23x normalised EPS (est.), below the peer median, for a debt-free switchgear and cables leader — yes, cheap.
 
-## Gate 6 — Position and discipline — Grey / investor-specific
+## Gate 6 — Discipline
 
-No investor balance sheet or portfolio was supplied. No position size is prescribed. Five-year illiquidity and a total loss must be affordable before purchase.
-Neither a 29% drawdown from the high nor the Stage-1 PASS is a buying thesis. Avoid recommendation-driven buying and FOMO; require cash returns and governance evidence.
-A sub-200-word thesis is possible: established electrical brands and distribution, funded by net cash, with growth and rerating upside; however weak FCF, Lloyd losses and missing encumbrance evidence require resolution. Five-year suspension tolerance remains the investor's decision.
+Not scored. The stock is −23% in a year and −29% from its 52-week high, while FIIs cut from 25.3% (Jun-24) to 14.5% (Sep-26) and DIIs rose to 19.9%. Buying now is contrarian, not FOMO; the risk is anchoring on the old 60–80x multiples.
 
-## India red flags and general vetoes
+---
 
-| Rule | Finding | Status |
+## India red-flag checks
+
+| Check | Result | Basis |
 |---|---|---|
-| >25% promoter pledged/encumbered | Secondary September ownership summary says none; primary SHP XML timed out and retry failed | **Grey: latest pledge, NDU and other restrictions not verified** |
-| Pledge rising in latest 2+ quarters | Full eight-quarter encumbrance series not obtained; holding percentages are not pledge percentages | **Grey**, no invented zero series |
-| Auditor annual qualification / mid-term resignation | FY26 annual opinion clean, FY25 corroborated; FY24 unread; no resignation established | **Grey** for full three-year check |
-| Five-year OCF below 50% of PAT | 109.60% FY22–26 | Clear |
-| Receivables outrun revenue for three years | Debtor days 21 → 23 → 21 → 13, FY23–26 [1] | Clear; no current three-year adverse run |
-| Material promoter-group money / RPT | FY26 note says no promoter/director/KMP/related-party loans; no guarantees on RPT receivables/payables [4] | Clear for stated FY26 scope; latest half-year detailed note unread |
-| Open SEBI/ED/SFIO/CBI fraud etc. action | 2023 insider-trading SCN disposed; SEBI final order dated 28 June 2023 [11] | That case closed; **Grey** for exhaustive current enforcement check |
-| GSM | No direct current list obtained; F&O eligibility is supporting context, not list verification | **Grey: not verified** |
-| Dilution / insider below-market issuance | Small employee issuance; no >25% expansion evident; preferential issue history not exhaustively checked | **Grey** on pricing/history |
-| Promoter holding down >10 points | 59.43% Dec-23 → 59.35% Sep-26 [1] | Clear |
-| Contingent liabilities >50% of net worth | FY26 claims 7.96 + disputed tax 30.39 = 38.35; about 0.41% of equity [4] | Clear on disclosed quantifiable contingencies; no claim all litigation is measurable |
-| Standalone / consolidated unexplained gap | Subsidiary operations identified; no large unexplained gap in latest results | Clear on latest filing |
-| ASM / liquidity | Average daily turnover ₹90.5 Cr; ASM list not read | **Grey** for ASM; sizing depends on portfolio |
+| Promoter pledge / encumbrance >25% (incl. NDUs) or rising | ✅ Clear: declaration Q5 "Whether any shares held by promoters are pledge or otherwise encumbered?" = No; filing defines encumbrance per SAST Reg 28(3), which includes NDUs | SHP 30 Sep 2026 (company site); Equitymaster 0.00% Dec-24 to Mar-26 |
+| Auditor resigned / qualified opinion | ✅ Clear: FY26 annual standalone + consolidated unmodified; auditor re-appointed | NSE outcome 22 Apr 2026 |
+| Cash conversion: 5-yr OCF < 50% of PAT | ✅ Clear: **110%** (₹7,341 Cr OCF vs ₹6,698 Cr PAT, FY22–26) | Screener |
+| Receivable days rising faster than revenue | ✅ Clear: debtor days 21 (FY25) → 13 (FY26) → 12 (Q2 FY27) | Screener; company |
+| Material related-party / group lending | ⚪ Grey: not verified (annual report not read) | — |
+| SEBI / ED / SFIO / CBI action | ✅ None found (limited search) | web search |
+| GSM list | ✅ F&O stock, Nifty-100; list not checked directly | `india_data.py` |
+| Dilution | ✅ Clear: share count unchanged since FY15 | Screener; SHP |
+| ⚠️ Promoter holding down >10 pp in 3 yrs | ✅ Clear: 59.43% → 59.35% | Screener |
+| ⚠️ Contingent liabilities / standalone–consolidated gap | ⚪ Grey: contingent liabilities not read; standalone–consolidated gap 1% ✅ | company |
+| ⚠️ ASM / free float | ✅ Clear: ₹90.5 Cr daily turnover | `india_data.py quote` |
 
-**NDU ruling applied:** an encumbrance above 25% securing promoter-group borrowing fires a veto even if called an NDU. Only company-funding covenants or restrictions securing no borrowing qualify for contested treatment. Missing documents are Grey, not a contested veto.
-General checks: business is explainable; no three-year negative FCF run; no proven integrity violation or irreversible moat loss established. Thesis does not require a buyer paying above the historical median. Investor loss tolerance is unknown. **No confirmed fired veto; `veto: null` means not established, not fully cleared.**
+---
 
-## Mirror test and decision
+## Key risks
 
-> At ₹1,073, the products and distribution are understandable. The moat is brand/channel breadth, stable rather than proven to widen. Management has long-term ownership but cash allocation and latest encumbrances need work. The base target offers upside only under explicit growth and rerating assumptions. The bear case loses about 30%, and worse outcomes are possible.
+1. **Cables price war:** UltraTech (Ultravolt) and Adani have entered with deep pockets; cables are ~39% of revenue and the largest profit pool.
+2. **Lloyd:** losses of ₹203 Cr (FY26) and ₹155 Cr (H1 FY27) despite growth; a weak summer makes it worse.
+3. **Cash flow:** capex ~₹1,400 Cr/yr and inventory build leave little FCF; the cash pile halved in six months (Mar–Sep 2026).
+4. **Earnings quality:** the ₹283 Cr Goldi Solar fair-value gain can reverse; reported PE (40x) flatters.
+5. **De-rating:** at 46x the stock still trades ~56% above the peer median; if Havells is valued as an industrial rather than a consumer brand, the bear case (−10%) is not the floor.
 
-**Mirror test: not passed for purchase.** Management assurance and downside protection cannot yet be stated confidently.
+---
 
-| Result | Competence | Business | Moat | Management | Safety |
-|---|---|---|---|---|---|
-| **GREY** | ★★★★☆ | ★★☆☆☆ | ★★★☆☆ | ★★★☆☆ | ★★★☆☆ |
+## Mirror test
 
-Only Gate 1 is a clean pass; five gates are Grey or investor-dependent. Price permits Pass under the median-exit model, but other gates do not. Revisit after primary September SHP/NDU checks, current pledge trend, full prior audit history and evidence of better Lloyd/FCF economics.
+> "I'm buying Havells at ₹1,073 because:
+> 1. It sells wires, switches, fans and ACs into Indian homes; I understand it.
+> 2. Its moat is the switchgear brand and distribution reach — stable in switchgear, narrowing in cables, fans and Lloyd.
+> 3. Management is a clean, debt-free family company with an unmodified audit, but Lloyd shows weak capital allocation.
+> 4. The price is roughly fair: ~14%/yr in the base case if EPS growth restarts at 10%; ~11% at 7% growth, ~4% if EPS stays flat.
+> 5. If I'm wrong, the bear case is −10% over 3 years at the band floor."
 
-## Sources, calculations and unresolved gaps
+**Lines 2 and 4 are conditional. Grey.**
 
-[1] [Screener consolidated](https://www.screener.in/company/HAVELLS/consolidated/), fetched 21 Dec 2026; historical financial inputs and shareholding.
-[2] [Stockanalysis financials](https://stockanalysis.com/quote/nse/HAVELLS/financials/) and [statistics](https://stockanalysis.com/quote/nse/HAVELLS/statistics/), fetched 21 Dec; live dates differ. Direct Python access returned 403; browser search fetch succeeded. TTM gross margin/cash flow are secondary-source only.
-[3] [Q2 FY27 filed statements mirror](https://financialfilings.com/filings/havells-india-limited/interim-quarterly-report/2026/74440083/), approved 22 Oct; [NSE conference call](https://nsearchives.nseindia.in/corporate/HAVELLS1_24102026122932_signed_Transcript_Q2FY2627.pdf).
-[4] [FY26 annual report, downloaded and company identity checked](https://filings.stockinsights.ai/in/annual-reports/HAVELLS-Havells_India_Ltd-AnnualReport-FY2026.pdf); audit, capital, notes 32 and related-party disclosures; [NSE FY26 results](https://nsearchives.nseindia.com/corporate/HAVELLS1_22042026143006_Results_plus_Outcome_BM_22042026.pdf).
-[5] [September ownership and primary SHP link](https://theraisinapost.com/ownership-atlas/havells-india/); primary XML inaccessible after retry. Secondary claim is not complete NDU evidence.
-[6] [ETManufacturing Q2 results](https://manufacturing.economictimes.indiatimes.com/news/hi-tech/havells-india-q2-fy27-profit-rises-9-to-349-crore/135116375); [ICICI Direct summary](https://www.icicidirect.com/research/equity/rapid-results/havells-india-ltd), prose sign/year errors flagged.
-[7] [Bonus history](https://www.moneycontrol.com/company-facts/havellsindia/bonus/HI01/); [2014 split contemporaneous report](https://www.business-standard.com/article/markets/havells-india-turns-ex-stock-split-today-stock-soars-11-114082600216_1.html).
-[8] [Cable competition, 23 Oct 2026](https://www.informistmedia.com/EquityWire/62680/Analyst-Concall-Havells-eyes-market-share-gain-in-wires-despite-rising-competition); [R&D incentives filing, 6 Nov](https://nsearchives.nseindia.com/corporate/HAVELLS1_06112026121359_signed_Intimation_Reg30_CRI_06112026.pdf): conditional incentives, not guaranteed cash receipts.
-[9] [FY25 annual report audit corroboration](https://bsmedia.business-standard.com/_media/bs/data/announcements/bse/16052025/5aef9310-5c2e-4d99-8fd5-e4f147519cf8.pdf).
-[10] [CRISIL December 2026 cable-market outlook](https://intelligence.crisil.com/en/homepage/newsroom/press-releases/2026/12/wire-and-cable-market-to-double-to-rs-3-1-lakh-crore-by-fiscal-2031.html).
-[11] [SEBI final-order index](https://www.sebi.gov.in/enforcement/orders/jun-2023/final-order-in-the-matter-of-havells-india-limited_73270.html); [Moneylife disposition coverage](https://www.moneylife.in/article/havells-india-sebi-disposes-scn-issued-against-promoter-family-members-in-insidertrading-case/71318.html). Order PDF text did not render; outcome independently described by coverage.
+---
 
-Reproduction: `india_data.py quote / pe-band / marketcap HAVELLS`; `financial_rigor.py calc`, `verify-valuation`, and `three-scenario`. Historical EPS inputs FY17–26: 7.91, 10.60, 12.59, 11.75, 16.68, 19.10, 17.11, 20.28, 23.48, 26.95. Scenario growth 0.18 / 0.10 / -0.05; PE 75 / 63.9 / 37.1; shares 6.2756 hundred-million.
-Validation: `python3 tools/checklist_result.py validate local/stage2_results/HAVELLS.json` returned **`ok HAVELLS.json`**. Report audit extraction sampled nine items; it misread FY23 as a 23% CAGR and Stage-1 as −1. Those are parser artefacts. The actual 16.36% CAGR and 109.60% cash conversion were checked with the calculation tool; scenario samples reproduce the stated inputs. This is not a claim of an independent audit.
-Gaps: exact current primary issued versus treasury shares; latest NDU/other encumbrances and eight-quarter pledge trend; FY24 audit; current regulatory/surveillance lists; latest detailed RPT note; exact one-off tax bridge; multi-segment TAM; independent TTM FCF reconciliation. No missing item is silently passed.
+## Summary
 
-> “Price is what you pay; value is what you get.” — Warren Buffett
-Capital preservation requires checking the cash and the ownership constraints, not merely accepting a low historical PE percentile.
+| Company | Result | Competence | Good business | Moat | Management | Margin of safety | Conclusion |
+|---|---|---|---|---|---|---|---|
+| Havells India | ❓ Grey | ★★★★☆ | ★★☆☆☆ | ★★★☆☆ | ★★★★☆ | ★★★☆☆ | Clean, debt-free franchise at the bottom of its own PE band; base case ~14.4%/yr needs growth to restart while Lloyd bleeds and cables face new entrants. |
+
+**Gaps to close before acting:** fan market-share data; FY26 annual report (related parties, contingent liabilities); consolidated Q2 FY27 cash flow.
+
+> "It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price." — Warren Buffett. Havells is now at a fair price; whether it is still wonderful is the open question.
+
+---
+
+## Sources
+
+- Screener.in, Havells consolidated: https://www.screener.in/company/HAVELLS/consolidated/ (fetched 21 Dec 2026)
+- stockanalysis.com, NSE:HAVELLS: https://stockanalysis.com/quote/nse/HAVELLS/ (21 Dec 2026)
+- Havells Information Update Q2 FY27 (standalone): https://havells.com/media/wysiwyg/PDF/Financial/Quarterly-Results/2026-2027/Quarter-2/Havells_Information_Update_Q2_FY27.pdf
+- Havells Information Update Q4 FY26 (standalone): https://havells.com/media/wysiwyg/PDF/Financial/Quarterly-Results/2025-2026/Quarter-4/Havells_Information_Update_Q4_FY26.pdf
+- NSE board outcome and audited results, 22 Apr 2026: https://nsearchives.nseindia.com/corporate/HAVELLS1_22042026143127_Results_plus_Outcome_BM_22042026.pdf
+- Shareholding pattern, 30 Sep 2026: https://havells.com/media/wysiwyg/PDF/Shareholding-pattern/2026-2027/Quarter-2/Q2_2026_2027.pdf
+- Equitymaster shareholding (pledge history): https://www.equitymaster.com/stock-research/shareholding-pattern/HAVL/HAVELLS-INDIA-Shareholding-Pattern
+- Business Today, UltraTech cables entry: https://www.businesstoday.in/markets/stocks/story/ultratech-cements-cables-wires-entry-will-peer-stocks-face-near-term-pressure-553611-2026-09-07
+- Upstox, wires & cables margins vs new entrants: https://upstox.com/news/upstox-originals/latest-updates/can-india-s-wires-and-cables-makers-keep-their-margins-as-competition-heats-up/article-201375/
+- Kotak Neo, Ultravolt entry: https://www.kotakneo.com/news/sectors/ultravolt-entry-puts-wires-cables-stocks-under-pressure/
+- Havells Q2 FY27 earnings-call transcript (22 Oct 2026): https://havells.com/media/wysiwyg/PDF/Financial/Quarterly-Results/2026-2027/Quarter-2/Earnings_Call_Transcript_Q2_FY27.pdf
+- NSE price store: `python3 tools/india_data.py quote / pe-band / history HAVELLS` (data to 18 Dec 2026)

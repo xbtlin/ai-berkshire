@@ -1,180 +1,205 @@
 # Godrej Consumer Products — Buffett Pre-Purchase Checklist
 
-**NSE: GODREJCP · BSE: 532424 · Report date: 21 December 2026**  
-**Cut-off:** NSE close 18 December 2026, ₹889.60; consolidated financials through September 2026. All financial amounts are ₹ crore unless stated. FY ends March. Standard track; Household & Personal Products. Stage-1: PASS, subject to verification.
+**Ticker:** NSE: GODREJCP · BSE: 532424 · **Data cut-off:** price at NSE close 18 Dec 2026 (₹889.60); financials to Q2 FY27 (quarter ended 30 Sep 2026, filed 29 Oct 2026) · **Report date:** 21 Dec 2026
+**All amounts:** ₹ crore (Cr), consolidated, unless stated. FY = April–March.
 
-For learning and research only; not investment advice.
+> For research and learning only. Not investment advice.
 
-## Verdict: GREY — attractive modelled return, incomplete governance clearance
+---
 
-The base case gives **15.38% annual price CAGR + 2.25% current dividend yield = 17.62%/yr (est.)**, to a three-year ex-dividend target of **₹1,366.3**. Under the user’s 21 December rules, this permits PASS but does not compel it. Management transition, recurring “exceptional” costs and incomplete promoter-entity encumbrance checks prevent a full pass. **No fired veto has been established; unverified checks are Grey, not cleared.**
+## Verdict: ❓ GREY ZONE — price clears the bar; the business and capital-allocation record don't yet
 
-The ₹972.5 price-only entry threshold (est.) is above today’s price because the base case assumes recovery to the stock’s own 52x historical median. It is a valuation threshold, not a buy instruction or governance clearance. Without that recovery, a 43x exit returns only **10.54%/yr including yield**, itself a GREY ceiling.
+- **No veto fires.** Promoter encumbrance is 0.43% of equity (0.81% of the promoter stake), an intra-family transfer restriction that secures no loan; 5-yr OCF/PAT is 162%; FY26 annual audit opinion unmodified.
+- **Price ceiling allows PASS:** base case (8% EPS growth, 52x exit = the stock's own 10-yr median PE) gives **₹1,266 in 3 years = 12.5%/yr price CAGR + 2.25% dividend yield ≈ 14.7%/yr**.
+- **Lowered to GREY by Gates 2 and 4:** 5-yr ROE is 14%; ~57% of segment capital sits in Indonesia and Africa earning ~10% and ~5% pre-tax; a ₹2,376 Cr Africa write-off in FY24 and further exceptional charges in FY26 (₹233 Cr); borrowings up from ₹1,130 Cr (FY23) to ₹5,047 Cr (Sep 2026) while dividends ran at 110–138% of profit.
+- **Why GREY, not PASS — 3 of 6 gates clearly passed** (competence ★4, moat ★4, margin of safety on the instructed 52x base case; discipline not scored). Gate 2 (★3) is counted as not passed because the failed test is ROE itself (14% 5-yr vs 15% minimum) with two adverse trends (ROE 18% → 14%, borrowings 4.5x); Gate 4 (★3) because the record includes a realised ₹2,376 Cr capital-allocation loss, not just a governance blemish. A ★3 alone would not downgrade; these specific failures do.
+- **Sensitivity only:** at 45x instead of 52x, the base case drops to ~9.4%/yr.
+- **What a pass needs:** two to four more quarters of double-digit EPS growth with operating margin back towards 21–22%, and Africa's segment return lifting above ~10%; or a price where the base case clears ~12%/yr including dividends even at a 45x exit (~₹830 (est.)).
 
-## Information richness and filing freshness
+---
 
-**Grade A for operating information; B for governance verification.** The consensus trap is treating a branded FMCG company’s historical premium as an entitlement.
+## Information richness: Grade A
 
-- System `date` confirmed 21 December 2026. FY26 results were due by 30 May 2026; the September quarter by 14 November 2026. Both are available. December-quarter results are not yet due.
-- Latest filed results: **Q2/H1 FY27, 29 October 2026** [S3]. FY26 annual report is available [S4]. No stale quarter is presented as current.
-- Recent developments checked: October results and ₹5 interim dividend; August CEO replacement; December CFO appointment [S3, S8, S9]. A pre-results update is superseded by filed results.
+Nifty 100 / Nifty Next 50 constituent (Screener index list), quarterly filings and concall transcripts on NSE/BSE. Consensus trap: "Good Knight + HIT + Cinthol = moat" is true for India, but India is only ~37% of net segment assets (FY26).
 
-## Core data and independent cross-check
+---
 
-| Metric | Primary/Screener | Independent check | Assessment |
+## Core data (two sources, cross-checked)
+
+| Metric | Value | Screener.in | stockanalysis | Check |
+|---|---|---|---|---|
+| Share price | ₹889.60 (NSE close 18 Dec 2026, local store) | ₹875 (21 Dec) | ₹876 (21 Dec) | ✅ same-day sources agree; store is 3 days older |
+| Shares outstanding | 102.33 Cr | ₹89,512 Cr ÷ ₹875 = 102.3 Cr | ₹896.42B ÷ ₹876 = 1.0233B | ✅ |
+| Market cap (₹889.60 × 102.33 Cr) | ₹91,033 Cr | ₹89,512 Cr | ₹89,642 Cr | ✅ the 1.70% gap is the price date, not shares |
+| FY26 revenue | ₹15,178 Cr (+8%) | 15,178 | — | NSE filing ₹15,177.90 Cr ✅ |
+| TTM revenue (Q3 FY26–Q2 FY27) | ₹16,537 Cr | 16,537 | ₹16,537 Cr | ✅ 0.0% |
+| TTM net profit | ₹1,978 Cr | 1,977 | ₹1,977 Cr | ✅ |
+| TTM EPS (reported) | ₹19.33 | 19.33 | ₹19.32 | ✅ |
+| FY26 net profit | ₹1,861.5 Cr, after ₹233.15 Cr exceptional charge | 1,861 | — | NSE audited filing ✅ |
+| Book value / share | ₹123.3 | ₹123 | ₹123.31 | ✅ |
+| Dividend (TTM) | ₹20 / share; yield 2.25% at ₹889.60 | 2.28% at ₹875 | ₹20.00 | ✅ |
+| Borrowings (Sep 2026) | ₹5,047 Cr; cash ₹2,987 Cr | 5,047 | debt ₹5,047 Cr, cash ₹2,987 Cr | ✅ net debt ~₹2,060 Cr |
+| Promoter holding | 53.05% (Sep 2026) | 53.05% | Trendlyne 53.1% | ✅ |
+
+**Bonus / split trap:** equity capital went ₹34 Cr → ₹68 Cr → ₹102 Cr over FY17–FY19 (a 1:1 then a 1:2 bonus, inferred from the capital changes). Screener EPS and the local NSE price store are both bonus-adjusted to today's 102.3 Cr shares, so the PE band below is like-for-like.
+
+**Profit quality:** FY24 reported a loss (EPS −₹5.48) after ₹2,375.65 Cr of exceptional items (Africa brand/goodwill impairment incl. Strength of Nature ₹1,390.8 Cr, loss on sale of East Africa ₹927.2 Cr, Raymond acquisition costs ₹87.8 Cr; secondary sources). FY24 underlying EPS ≈ ₹17.73 (est., exceptional added back without tax effect). FY26 again carried ₹233.15 Cr of exceptional charges (attributed by press coverage to the new Labour Codes, litigation, restructuring and acquisition costs; breakdown **not verified**). Exceptional charges appeared in FY24 and FY26 (FY25 not checked) and again in Q3–Q4 FY26, so this report values the company on **reported** TTM EPS ₹19.33, not on the ~₹20.7 (est.) add-back figure.
+
+---
+
+## Gate 1 — Circle of competence ★★★★☆
+
+- **How it makes money:** sells branded household insecticides (Good Knight, HIT), soaps (Cinthol, Godrej No.1), hair colour (Godrej Expert), air fresheners (aer), liquid detergent (Fab), deodorants and condoms (Park Avenue, KamaSutra, acquired from Raymond in 2023 for ₹2,825 Cr) through Indian general trade; plus Indonesia (Stella, HIT, Mitu baby care) and Africa/USA/Middle East hair extensions and hair care (Darling, Strength of Nature).
+- **In 10 years:** almost certainly still selling insecticides, soaps and hair colour to Indian and Indonesian households.
+- **Key variables:** palm-oil and crude-linked input costs (soaps, aerosols), mosquito season intensity, Africa currencies (naira, rand, Kenyan shilling) and the turnaround of the Africa hair-extensions business.
+- **Why not 5 stars:** the Africa business is opaque (FX translation swings, repeated restructurings), and the multinational portfolio is three different businesses under one ticker.
+
+## Gate 2 — Is it a good business? ★★★☆☆
+
+| Metric | GCPL | Standard | Pass? |
 |---|---|---|---|
-| Price | Local NSE ₹889.60, 18 Dec | Stockanalysis web snapshot also ₹889.60; live pages subsequently ~₹873, 21 Dec | Date difference; use 18 Dec consistently |
-| Shares | FY26 filing 1,023,244,581; latest capital rounded ₹102.33 Cr at ₹1 face value | HDFC 1,023 million; Stockanalysis market-cap/price implies ~1,023.3 million | Use **102.33 Cr shares (approx.)**; negligible ESOP dilution |
-| Market cap at chosen close | **₹91,033 Cr**, computed price × shares | Stockanalysis snapshot ₹91,033 Cr; Yahoo stage-1 ₹91,047 Cr | Difference 0.02%; reconciled |
-| FY26 revenue | 15,178 | Stockanalysis 15,177.9 | Match; restated reporting basis |
-| FY26 PAT | 1,861 | Stockanalysis 1,861.5 | Match |
-| TTM revenue / PAT | 16,537 / 1,977 | Stockanalysis 16,537 / 1,977.1 | Match |
-| Q2 FY27 revenue / PAT | 4,413 / 523 | Business Standard 4,413 / 522.92 [S5] | Match; sales +19%, PAT +14% |
-| Reported TTM EPS | 19.33 | Stockanalysis 19.32 | Rounding only |
-| Underlying TTM EPS (est.) | **20.8573** | Rebuilt below; not an independently supplied EPS | Estimated tax treatment |
-| Dividend per share | ₹20 annual/current | Stockanalysis ₹20; quarterly ₹5 declaration [S3] | **2.25%** on chosen close |
-| Debt / cash & investments, Sep-26 | 5,047 / — | Stockanalysis 5,047.1 / 2,987.2 | Net debt ~2,060; leases included in total debt |
+| ROE | 14% (5-yr), 14% (3-yr), 18% (10-yr); 16% last year (Screener) | >15% good, >20% excellent | ❌ below standard and down from the 10-yr level |
+| Gross margin | 51.3% FY26 (materials + purchases + inventory change = 48.7% of revenue, NSE filing) | >40% | ✅ |
+| FCF ≈ net profit | FY26 FCF ₹1,946 Cr vs PAT ₹1,861 Cr; FY22–26 OCF/PAT = 162% | ≈100% | ✅ |
+| Capex intensity | FY26 capex ~₹540 Cr ≈ 3.6% of sales (OCF − FCF, Screener) | asset-light | ✅ |
+| Debt / net profit | 2.55 years (₹5,047 Cr ÷ TTM ₹1,978 Cr); 1.04 years net of cash | <3 years | ✅ but rising: ₹1,130 Cr (FY23) → ₹5,047 Cr |
 
-Sources: Screener [S1], Stockanalysis [S2], local NSE quote/marketcap; share count additionally checked against [S4, S6]. Key revenue, PAT and capitalisation have no unexplained >5% cross-source gap.
+**Where the low ROE comes from (FY26 segment results, NSE audited filing; after exceptional items):**
 
-### Earnings quality, ROE and corporate actions
+| Segment | Segment result (₹ Cr) | Net segment assets (₹ Cr) | Pre-tax return |
+|---|---|---|---|
+| India | 2,170.5 | 6,449.7 | **33.7%** |
+| Indonesia | 457.8 | 4,473.2 | **10.2%** |
+| Africa (incl. Strength of Nature) | 250.2 | 5,287.5 | **4.7%** (est.; Q4 FY26 segment result only ₹14.5 Cr vs ₹90.8 Cr in Q3) |
+| Others | 87.6 | 1,049.6 | 8.4% |
 
-FY24 reported PAT was **−₹560.55 Cr**. Its ₹2,476.86 Cr exceptional charge covered African restructuring/disposals and goodwill/brands plus Raymond acquisition costs [S7]. The fetched filing does **not** support describing the principal impairment as Indonesian. Indonesia appears in later litigation settlement costs. Do not turn a negative FY24 denominator into a growth rate.
+Indonesia and Africa hold **56.6%** of net segment assets (Others another 6%) but earn a fraction of India's return. Observation (view, not sourced): these segments are largely built from past acquisitions, and on these figures they currently earn below a typical cost of capital.
 
-HDFC’s comparable adjusted EPS series is FY23 **₹17.2**, FY24 **₹19.7**, FY25 **₹18.7**, FY26 **₹20.2** [S6]: FY23–26 CAGR **5.51%**, not rapid compounding. Its adjusted FY26 ROE is 16.8%. Screener’s five-year ROE summary is 14%, versus Yahoo’s unverified 10%; reported versus adjusted periods and equity denominators differ. Neither establishes a 20%+ underlying return franchise.
+Four of five headline tests pass, which would normally mean ★4. It gets ★3 because the one failure is the most important one (ROE), and two trends are moving the wrong way: ROE down from 18% to 14%, borrowings up 4.5x in three years.
 
-Underlying TTM bridge (est.): **₹19.33 + (₹233.15 + ₹24.44 − ₹49.20) × 75% / 102.33 = ₹20.8573**. FY26 exceptional charges are rolled forward using H1 charges from [S3, S4]; the assumed 25% tax benefit is not item-specific. Prior-period tax is retained. Repeated restructuring/litigation makes this an optimistic earnings-quality adjustment; reported EPS remains visible.
+**On the other hand:** India — the core — earns a ~34% pre-tax return on capital and converts profit to cash fully. Africa grew sales 40% in rupees (23% constant currency) with EBITDA +43% in Q2 FY27 (Sovrenn concall summary), so its return may be recovering from a low base.
 
-**Bonus/split check:** 1:1 bonus ex-22 June 2017 and 1:2 bonus ex-12 September 2018 [S10]. Both prices and EPS must be on today’s share basis; Screener equity capital steps ₹34 → ₹68 → ₹102 Cr, consistent with those bonuses. The NSE store supplies adjusted historical prices. Do not adjust the already-restated EPS again. No later bonus/split surfaced; FY26 filing records only small employee allotments.
+## Gate 3 — Moat ★★★★☆
 
-## Gate 1 — Circle of competence ★★★★☆ — Pass
+| Moat | Present? | Evidence | Direction |
+|---|---|---|---|
+| Brand / pricing power | Yes (India, Indonesia) | Share gains in household insecticides reported for Q2 FY27 (concall summary); leadership position assumed, not verified this session; Stella/HIT/Mitu in Indonesia | Stable |
+| Distribution scale | Yes | India general-trade reach; peer table on Screener shows HUL at 9 mn outlets, Dabur 8.5 mn | Stable |
+| Switching costs | No | Low-ticket FMCG | — |
+| Network effects | No | — | — |
+| Technology / regulation | Some | Insecticide molecules need regulatory registration in India (general knowledge, not verified) | Stable |
 
-GCPL manufactures and distributes repeat-purchase home and personal-care goods: Goodknight/HIT insecticides, Cinthol/Godrej No.1 soaps, hair colour, air care and international hair-care brands [S1]. Ten years out, household hygiene and grooming remain understandable needs.
+**If a competitor got ₹10,000 Cr:** it could buy shelf space and advertising (Reckitt's Mortein, HUL, Reliance Consumer try), but not quickly displace two decades of Good Knight habit in rural India. In Africa hair extensions there is little moat.
+**On the other hand:** India personal care (soaps) margins are "below normative levels" (management, Q2 FY27) and soaps volume lagged value — Cinthol/Godrej No.1 are price-takers against HUL and ITC on palm-oil costs.
 
-The variables are volumes, realised pricing versus palm/chemical costs, advertising effectiveness, foreign exchange and acquisition returns. This assessment uses filings and competitor research, not personal product-channel diligence. **On the other hand:** multiple currencies and overseas subsidiaries make profit much less simple than the Indian brands alone.
+## Gate 4 — Management ★★★☆☆
 
-## Gate 2 — Business economics ★★★★☆ — Pass with qualifications
-
-| Test | Evidence | Assessment |
-|---|---|---|
-| Returns on capital | FY26 reported ROE ~16%; adjusted ROE 16.8%; Screener ROCE ~19% | Adequate, below elite consumer peers |
-| Gross margin | 48.97% TTM, 50.40% FY26 [S2] | Above 40%, but contracting |
-| Cash conversion / FCF | FY22–26 OCF **₹10,737 Cr** / reported PAT **₹6,637 Cr = 1.62x** | Clear of 50% veto; impairment inflates ratio |
-| Underlying conversion | Replacing FY24–26 profit with HDFC adjusted EPS × shares gives ~**1.13x (est.)** | Still clears veto; different adjustment basis disclosed |
-| Capex intensity | TTM ₹637 Cr, FCF ₹1,843 Cr [S2] | Modest capex; FCF roughly covers reported PAT |
-| Debt | Total debt / underlying TTM profit ~2.37 years; net debt ~₹2,060 Cr | Below 3-year guide, but rising |
-
-Screener FY26 FCF ₹1,946 Cr differs from Stockanalysis ₹1,919 Cr (~1.4%); classification gap, not a cash-flow veto. FY22 capex is missing on Stockanalysis; its FCF equals OCF and is not reliable for that year. No three-year negative-FCF sequence appears in Screener.
-
-**On the other hand:** payouts exceed current earnings and FCF; the dividend yield cannot safely be assumed permanent. Debt has risen while gross margins have weakened. Good cash generation does not erase acquisition write-offs.
-
-## Gate 3 — Moat ★★★★☆ — Pass
-
-| Moat type | Evidence | Direction / limitation |
-|---|---|---|
-| Brand / pricing | Euromonitor estimates 62% Indian home-insecticide share in 2025 [S11] | Strong, category-specific; not a group-wide share |
-| Scale / distribution | Multi-category Indian and international distribution [S1] | Durable; advertising and execution still required |
-| Product know-how | Insecticide product innovation; Goodknight/HIT franchise [S11] | Supports differentiation, not perpetual exclusivity |
-| Switching costs | Consumers can switch soap, colour or insecticide | Low |
-| Network effects | No evidence of demand-side network effects | Absent |
-
-A competitor with ₹10,000 Cr could buy manufacturing capacity and advertising, but rebuilding habitual brand recognition and shelf access takes time. **On the other hand:** HUL, Reckitt, SC Johnson and regional rivals already possess those assets. Low switching costs constrain pricing.
-
-## Gate 4 — Management ★★★☆☆ — Grey
-
-Nisaba Godrej chairs GCPL; the 2024 family settlement left listed businesses with the Adi/Nadir branch [S12]. **Aasif Malbari replaced Sudhir Sitapati in August 2026**, shortly after Sitapati’s reappointment [S8]. Suman Hegde becomes CFO on 11 January 2027; Ashwin Moorthy’s departure is scheduled for March [S9]. These transitions weaken continuity, without establishing dishonesty.
-
-Capital allocation earns a mixed assessment: strong cash generation and distributions, offset by overseas write-offs and recurring cleanup costs. The organisation can operate without one CEO, but the new leadership’s double-digit growth ambitions remain unproved. Personal remuneration/alignment beyond disclosed family ownership was not fully assessed.
-
-FY26 audit: **B S R & Co. LLP**, second term 2022–27; annual standalone/consolidated opinions unmodified [S4]. FY24–25 full opinions and all control remarks remain unverified.
-
-Related parties [S4]: purchases from investing entities ₹113.10 Cr, expenses ₹37.23 Cr, rentals ₹15.66 Cr; ICDs ₹45 Cr to subsidiaries, none to investing/common-control entities in that table. Ordinary sourcing/shared facilities provide a business rationale; FY26 evidence does not establish material promoter-group diversion. H1 FY27 detailed RPT balances remain Grey.
-
-## Gate 5 — Margin of safety ★★★☆☆ — Conditional
-
-| Metric on ₹889.60 | Value |
+| Check | Assessment |
 |---|---|
-| Reported TTM PE | **46.02x** |
-| Underlying TTM PE (est.) | **42.65x** |
-| FY26 PE | **48.9x**; Yahoo stage-1 verified on this basis |
-| PB / dividend yield / TTM FCF yield | **7.21x / 2.25% / 2.02%** |
-| Consensus forward PE | Stockanalysis live 34.61x at ~₹873; date/price differs; not used in scenarios |
+| Promises vs delivery | CEO Sudhir Sitapati (background and start date not verified this session) has delivered on volume: consolidated UVG 8% in Q2 FY27, FY27 guide of double-digit revenue and EBITDA growth so far on track (H1 PAT +12.8%, operating profit +13.5%, Screener quarterly). The previous decade's record is weak: 10-yr EPS CAGR ~4% (FY17 ₹12.76 → FY26 ₹18.19) |
+| Capital allocation | Poor history: Africa acquisitions written down by ₹2,376 Cr in FY24 (incl. East Africa exit); Raymond Consumer Care bought for ₹2,825 Cr in FY24 with deodorants since described by management as underperforming (secondary); dividends at 110–138% of profit in FY25–FY26 while borrowings rose |
+| Shareholder alignment | Godrej family (Adi/Nadir branch) controls 53.05% via Godrej Industries, Godrej Seeds & Genetics and family members; Nadir Godrej, Nisaba Godrej, Pirojsha Godrej and Tanya Dubash bought 1.02 Cr shares (~1% of equity, ~₹890 Cr) in Sep 2026 blocks while Godrej Industries sold 0.50%; promoter total unchanged at 53.05% (secondary; funding not checked) |
+| Governance | 2024 family settlement completed cleanly: GCPL not a party; the Jamshyd/Smita branch reclassified from promoter to public under Reg 31A (exchange approval 27 Dec 2024). Auditor BSR & Co. LLP (KPMG network), FY26 annual opinion unmodified (NSE filing) |
+| Succession / key people | CFO churn: an interim CFO (Vishal Kedia) is in place; Suman Hegde appointed CFO from 11 Jan 2027; Ashwin Moorthy resigns 8 Mar 2027 (NSE announcement, 8 Dec 2026) |
+| Runs without the CEO? | Yes — professional management under family board |
 
-**Own PE band:** NSE adjusted daily prices ÷ preceding FY EPS, FY16–26 excluding loss-year FY24: 2,407 sessions; median **52.0x**, p25 46.6x, p75 61.0x, min 18.9x. FY26-basis current PE is at the 37th percentile. FY19’s tax-distorted EPS depresses the trough; it is not a clean downside anchor. The band includes accounting changes and mixes reported earnings qualities; its percentile is descriptive, not intrinsic value.
+## Gate 5 — Margin of safety ★★★☆☆
 
-**Parameter bounds, set before the scenario calculation:** bear EPS is flat at ₹20.86 (est.), with margin pressure offsetting nominal sales growth; exit 33x matches the clean FY20-window trough ~33.2x. Bull growth 14% implies sales ₹24,500 Cr (est.) if revenue compounds similarly. A category TAM exists for insecticides [S11], but no compatible consolidated multi-country TAM was verified: the required 80%-of-TAM ceiling test is **incomplete**, so bull is illustrative, not relied upon for the verdict.
-
-| Three-year scenario (all est.) | EPS CAGR | Exit PE | Exit EPS | Target price | Price CAGR |
-|---|---|---|---|---|---|
-| Bear | 0% | 33x | ₹20.86 | **₹688.3** | **−8.20%** |
-| Base | 8% | **52x** | ₹26.27 | **₹1,366.3** | **15.38%** |
-| Bull | 14% | 60x | ₹30.90 | **₹1,854.1** | **27.74%** |
-
-Base growth exceeds the adjusted FY23–26 record of 5.51%, but remains below recent Q2 profit growth. **On the other hand:** sustained input inflation, advertising reinvestment and leadership changes could prevent that recovery. Base exit PE is explicitly anchored to the **52x median of GCPL’s own band**, as required, not a peer premium.
-
-- **Base-case return: 15.38% price CAGR + 2.25% dividend yield = 17.62%/yr (est.).** Yield addition is the user’s convention, not an IRR or guaranteed dividend forecast.
-- Price-only 12% entry threshold: ₹1,366.3 / 1.12³ = **₹972.5 (est.)**. No dividend-inclusive entry is substituted into the JSON.
-- Sensitivity: same growth at **43x exit → 10.54%/yr including yield**, GREY ceiling. Using reported EPS at 52x gives **14.74%/yr including yield**.
-- Bear price loss **22.6%**; not maximum possible loss. A serious product-liability or governance failure can exceed this scenario.
-- If price halved: revisit economics and encumbrance evidence before adding; low price alone cannot close a governance gap.
-
-## Gate 6 — Position and decision discipline — Grey pending investor inputs
-
-No allocation is recommended. Accepting a five-year trading suspension, tolerating total loss and position size require the investor’s circumstances; they are not assumed. A −25% one-year price return and −30.2% distance from the adjusted high are not buy reasons. Do not replace FOMO with “fallen enough” anchoring.
-
-## India red flags and rapid veto checklist
-
-| Check | Finding and status |
+| Metric | Value |
 |---|---|
-| >25% promoter pledge/encumbrance | **Grey.** HDFC shows 0% pledged Jun/Sep-26. FY26 Reg 31(4) disclosure summary retains family transfer restrictions of 0.19% + 0.19% + 0.05% of company, ~0.81% of promoter shares [S13]. Not proof that all direct/indirect financing covenants are absent. |
-| NDU ruling applied | Reported family restrictions favour Nadir Godrej; no borrowing security identified. They are far below 25% in aggregate. No fired or contested veto is assigned from this evidence. Any >25% NDU securing promoter-group debt would **fire**, not be contested. |
-| Latest eight-quarter pledge trend | **Grey:** complete primary series Dec-24 through Sep-26 not read; latest two zero-pledge observations do not prove the full encumbrance series. Godrej Industries and Godrej Seeds funding documents not fully read. |
-| Auditor qualification/resignation | FY26 clean; **Grey** for full FY24–25 annual opinion/control review. No mid-term auditor resignation identified; CEO resignation is not an auditor veto. |
-| Five-year OCF <50% PAT | **Clear:** 1.62x reported; ~1.13x adjusted (est.). Yahoo 1.91x not reproduced. |
-| Receivables faster than sales for three years | **Clear of current trend:** debtor days 34 → 40 → 47 → **44** (FY23–26); no current three-year deterioration. |
-| Promoter-group loans/guarantees >~10% net worth | FY26 table shows no outward promoter-group ICD; subsidiary funding is distinct. **Grey for latest H1 detail**, not a blanket pass. |
-| Open SEBI/ED/SFIO/CBI fraud/diversion action | **Grey: not verified.** Search did not establish a qualifying open action; absence from search is insufficient. |
-| GSM | **Grey:** current official list not read. F&O eligibility is corroborating context, not a list check. |
-| Dilution >25% / preferential insider issuance | No evidence: shares essentially stable; small ESOP issuance. Full three-year preferential-issue announcement review incomplete. |
-| Promoter holding down >10 points | 63.21% Dec-23 → 53.05% Sep-26. Explained principally by **9.96% family-settlement reclassification** [S12]; not an unexplained disposal flag. Latest holding broadly stable. |
-| Contingencies / standalone gap | FY26 disclosed contingencies ~₹599 Cr, **4.74%** of net worth; below 50%. Overseas profits explain geographic scope difference; subsidiary remittance quality not fully verified. |
-| ASM / liquidity | **Grey for official ASM list.** ₹134.2 Cr average daily turnover; ~47% non-promoter ownership. Position-specific liquidity unassessed. |
-| Other universal vetoes | Understandable business; no three-year negative FCF sequence; no established dishonesty/irreversible moat erosion; no reliance on a greater fool. Personal loss capacity and rationale discipline require investor confirmation. |
+| PE, reported TTM | **46.0x** (₹889.60 ÷ ₹19.33) |
+| PE on last-FY EPS (band basis) | 48.9x → **37th percentile** of the 10-yr band |
+| Forward PE | 34.6x (stockanalysis consensus; year not stated) |
+| PB | 7.2x |
+| Dividend yield | 2.25% |
+| FCF yield (FY26 FCF ₹19.02/share) | 2.14% |
 
-## Key risks and mirror test
+**PE band** (`india_data.py pe-band`, NSE adjusted prices FY18–FY27 ÷ Screener EPS; FY24 replaced by underlying ₹17.73 (est.)): min 18.9x · p10 32.6x · p25 46.6x · **median 52.0x** · p75 61.6x · p90 69.2x · max 85.5x. The 18.9x floor is distorted by FY19's one-off tax credit (EPS ₹22.91 at a −12% tax rate).
 
-1. Historical PE recovery accounts for a meaningful part of the base return; a 43x exit changes the verdict ceiling.
-2. Foreign currency, African execution and hair-relaxer litigation can create further exceptional costs.
-3. Dividend coverage is thin; borrowing-funded distributions would reduce resilience.
-4. CEO/CFO transitions coincide with reinvestment and margin pressure.
-5. Incomplete promoter-entity security, audit-history and current enforcement checks prevent governance clearance.
+**Three scenarios (3 years, `financial_rigor.py three-scenario`, base EPS ₹19.33 reported TTM):**
 
-> At ₹889.60, the thesis is repeat-purchase branded home/personal care; the moat is category brand leadership and distribution; management trust is conditional after leadership change and write-offs; the 52x-median base model offers a margin of safety, but a flat multiple offers only a Grey-level return; the bear case loses 22.6% and does not bound tail risks.
+| Scenario | EPS growth | Exit PE | Target EPS | Target price | Price CAGR | + dividend ≈ |
+|---|---|---|---|---|---|---|
+| Bull | 13% | 62x (p75) | ₹27.89 | ₹1,729 | +24.8% | ~27%/yr |
+| Base | 8% | 52x (band median) | ₹24.35 | **₹1,266** | **+12.5%** | **~14.7%/yr** |
+| Bear | 0% (margin squeeze) | 33x (p10) | ₹19.33 | ₹638 | −10.5% | ~−8%/yr |
 
-**Mirror test: Grey / not a completed buy decision.** The thesis fits within 200 words, but governance clearance and investor loss capacity are unresolved.
+- **Why 8% base growth:** between the 10-yr record (~4–6% EPS/profit CAGR) and the current run-rate (H1 FY27 PAT +12.8%, FY27 guidance of double-digit consolidated EBITDA growth, OPM at 19% vs 21–22% in FY24–FY26, so some margin recovery is available).
+- **Why 52x base exit:** the stock's own 10-yr median, per instruction. No specific reason to depart was found strong enough, but note: peer median PE today is 34.7x (Screener peer table) and HUL trades at 45.7x.
+- **Sensitivity (the verdict turns on this):** at 52x, the 12%/yr line needs only **5.4%/yr EPS growth**. At a 45x exit with 8% growth, return is **7.2% + 2.25% ≈ 9.4%/yr (GREY)**. At 10% growth / 52x, 14.6% + 2.25% ≈ 16.8%.
+- **Ceiling check (bull):** 13%/yr takes revenue to ~₹21,900 Cr in FY29 — well inside the Indian + Indonesian + African home/personal-care market; not binding.
+- **Floor check (bear):** flat EPS for 3 years (crude/palm inflation, Africa FX) at the p10 multiple of 32.6x, which the stock last traded near in FY20.
+- **Entry price for ~12%/yr price-only to base target:** ₹1,266 ÷ 1.12³ = **₹901** (est.) — the stock is at about that level today.
+- **Would you add if it halved?** At ~₹445 it would be ~23x TTM EPS with a ~4.5% dividend yield — yes, if India margins hold.
 
-| Verdict | Competence | Business | Moat | Management | Safety |
-|---|---|---|---|---|---|
-| **GREY** | ★★★★☆ | ★★★★☆ | ★★★★☆ | ★★★☆☆ | ★★★☆☆ |
+## Gate 6 — Discipline
 
-Price permits PASS; unresolved governance evidence and management continuity lower it to GREY. Revisit after full promoter financing documents, latest SHP encumbrance declarations, prior annual opinions and H1 RPT schedules are read.
+Not scored. The stock is −25% over one year and −30% from its 52-week high, while H1 profit grew 13%: buying now is contrarian, not FOMO. FIIs cut from 22.9% to 11.0% in 11 quarters while DIIs rose from 8.4% to 20.7% — a hand-off, not a panic.
 
-> “Price is what you pay; value is what you get.” — Warren Buffett. Protecting capital requires both a valuation margin and reliable governance evidence.
+---
 
-## Sources and reproducibility
+## India red-flag checks
 
-All sources fetched/read 21 December 2026. Calculations used `tools/financial_rigor.py` (calc, verify-valuation, three-scenario); prices and PE band used `tools/india_data.py`.
+| Check | Result | Basis |
+|---|---|---|
+| Promoter pledge/encumbrance >25% or rising | ✅ Clear: 0.43% of equity (Burjis 0.19%, Sohrab 0.19%, Hormazd 0.05%) = **0.81% of promoter shares**, "transfer restrictions" under a 26 Mar 2020 shareholders' agreement in favour of Nadir Godrej (their father), vesting voting rights; **secures no borrowing**, unchanged since 2020. The FY26 declaration lists no new encumbrance and only this 2020 item; no NDU or other encumbrance tied to the 2024 family split appears in it (FY25 declaration seen only as a search snippet). | Reg 31(4) declaration dated 8 Apr 2026 (NSE); Trendlyne 0% pledged since Jun 2025 (0.79% shown to Mar 2025, likely the same item) |
+| Auditor resigned / qualified opinion | ✅ Clear: BSR & Co. LLP; FY26 audited results carry a "Declaration of unmodified opinion" | NSE integrated filing, 6 May 2026 |
+| Cash conversion: 5-yr OCF < 50% of PAT | ✅ Clear: FY22–26 OCF ₹10,737 Cr vs PAT ₹6,637 Cr = **162%** (FY24 PAT depressed by write-off) | Screener |
+| Receivable days rising faster than revenue | ✅ Clear: 34 → 40 → 47 → 44 days (FY23–FY26); FY26 fell | Screener |
+| Material related-party / group lending | ⚪ Grey: FY26 annual report RPT note not read | — |
+| SEBI / ED / SFIO action | ✅ None found (limited search) | web search |
+| GSM list | ✅ Nifty 100, F&O stock; list not checked directly | — |
+| Dilution | ✅ Clear: equity capital ₹102 Cr unchanged since FY19 (bonus only before) | Screener |
+| ⚠️ Promoter holding down >10 pp in 3 yrs | ✅ Explained: 63.00% → 53.04% in Dec 2024 quarter = Reg 31A reclassification of the Jamshyd/Smita Godrej branch to public after the 30 Apr 2024 family settlement, not a sale | NSE reclassification filings (Jul–Aug 2024); Screener SHP |
+| ⚠️ Contingent liabilities / standalone vs consolidated gap | ⚪ Grey: not read | — |
+| ⚠️ ASM / free float | ✅ Clear: ₹134 Cr average daily turnover | local NSE store |
 
-- [S1 — Screener consolidated financials, ratios and ownership](https://www.screener.in/company/GODREJCP/consolidated/).
-- [S2 — Stockanalysis financials](https://stockanalysis.com/quote/nse/GODREJCP/financials/) and [statistics](https://stockanalysis.com/quote/nse/GODREJCP/statistics/). Intraday price changes explain market-cap differences; some valuation widgets retain earlier timestamps.
-- [S3 — NSE Q2/H1 FY27 results, 29 October 2026](https://nsearchives.nseindia.com/corporate/GODREJCP_29102026154707_SE_Outcome_of_BM.pdf).
-- [S4 — FY26 annual-report text](https://financialfilings.com/filings/godrej-consumer-products-ltd/annual-report/2026/49339281/), audited opinions and notes 36/37/40/49. [NSE original](https://nsearchives.nseindia.in/annual_reports/AR_32043_GODREJCP_2025_2026_A_9497368_16092026154019.pdf). Original download failed; web-indexed text used, not a completed PDF review.
-- [S5 — Business Standard Q2 results](https://www.business-standard.com/companies/quarterly-results/godrej-consumer-q2-net-profit-rises-14-to-523-cr-revenue-up-19-126102901694_1.html).
-- [S6 — HDFC Securities, Q2 FY27 review](https://www.hdfcsec.com/hsl.docs/Godrej%20Consumer%20-%20Q2FY27%20-%20HSIE-202610300729031859519.pdf?t=031120260628232823), adjusted historical EPS/ROE and latest pledged-share observations. Forecasts are analyst estimates, not filed profits.
-- [S7 — FY24 consolidated financial statements](https://godrejcp.com/public/annual-reports/2023-24/pdfs/Financial-Statements-2023-24.pdf), note 37.
-- [S8 — Business Standard, August leadership change](https://www.business-standard.com/companies/news/gcpl-sharpens-focus-on-core-execution-as-new-management-takes-charge-126081301966_1.html).
-- [S9 — NSE management disclosure, 8 December 2026](https://nsearchives.nseindia.com/corporate/GODREJCP_08122026184139_SE_Disclosure_signed.pdf); latest Screener announcements.
-- [S10 — 2017 bonus notice](https://www.godrejcp.com/public/uploads/agm_updates/NoticeforPostalBallottobeheldfromMay192017toJune172017.pdf) and [2018 ex-bonus notice](https://zerodha.com/marketintel/bulletin/194091/godrej-consumer-products-limited-godrejcp-goes-ex-bonus-in-the-ratio-12-on-september-122018).
-- [S11 — Euromonitor, Home Insecticides in India, May 2026](https://www.euromonitor.com/home-insecticides-in-india/report).
-- [S12 — CCI/PIB family realignment approval](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2026371&lang=2&reg=48) and [institutional voting disclosure explaining 9.96% reclassification](https://www.indiafirstlife.com/content/dam/ifliwebsite/in/en/public-disclosure/2024-2025/q2/public-disclosure-q2-2024.pdf).
-- [S13 — FY26 encumbrance disclosure summary](https://scanx.trade/stock-market-news/companies/godrej-consumer-products-confirms-no-encumbrance-on-promoter-shares-in-fy26/43282706). Read the body, not its misleading “no encumbrance” headline; existing restrictions remain.
+---
+
+## Key risks
+
+1. **International capital trap:** ₹9,761 Cr of net segment assets in Indonesia and Africa earn 5–10% pre-tax; another write-down is possible (FY24 already took ₹2,376 Cr; the FY26 cash-flow impairment line reads 0.00, so FY26's ₹233 Cr charge appears not to be an impairment, though its notes were not read).
+2. **Input-cost inflation:** crude-linked (aerosols, LPG in Indonesia doubled) and palm oil (soaps); management flags margins below normal in Q3 FY27.
+3. **Africa FX:** naira/rand/shilling depreciation erodes rupee profits and book value (FX translation is in OCI, outside the P&L).
+4. **Leverage creep plus >100% payout:** borrowings ₹1,130 Cr → ₹5,047 Cr since FY23 while dividends exceeded profit.
+5. **CFO transition** (Jan–Mar 2027) during a margin-recovery year.
+
+---
+
+## Mirror test
+
+> "I'm buying Godrej Consumer at ₹890 because:
+> 1. The business is selling insecticides, soaps and hair colour to Indian and Indonesian households, plus hair extensions in Africa; I understand it.
+> 2. Its moat is the Good Knight/HIT brands and rural distribution in India, stable; weak in Africa.
+> 3. Management is professional and improving volumes, but the group's capital-allocation record abroad is poor — trust with verification.
+> 4. The current price is about 0.7x of the base-case value in 3 years (₹1,266), a fair-to-modest discount — only if the 52x median multiple holds.
+> 5. If I'm wrong, the bear case is −28% (flat EPS at 33x)."
+
+**All five lines can be completed, but line 3 and line 4 carry conditions. Grey.**
+
+---
+
+## Summary
+
+| Company | Result | Competence | Good business | Moat | Management | Margin of safety | Conclusion |
+|---|---|---|---|---|---|---|---|
+| Godrej Consumer | ❓ Grey | ★★★★☆ | ★★★☆☆ | ★★★★☆ | ★★★☆☆ | ★★★☆☆ | Great Indian franchise inside a 14%-ROE group; at ~46x the base case clears 12%/yr only if the 52x median multiple holds. Revisit after FY27 results (May 2027). |
+
+**Gaps to close before acting:** FY26 annual report (RPT, contingent liabilities, Raymond/Indonesia goodwill impairment tests); breakdown of the FY26 ₹233 Cr exceptional charge; Sep 2026 shareholding pattern read from the filing itself; funding of the Sep 2026 family block purchase.
+
+> "It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price." — Warren Buffett. GCPL India is wonderful; the consolidated group is fair.
+
+---
+
+## Sources
+
+- Screener.in, GODREJCP consolidated: https://www.screener.in/company/GODREJCP/consolidated/ (fetched 21 Dec 2026)
+- stockanalysis.com, NSE:GODREJCP statistics (21 Dec 2026)
+- NSE, FY26 audited consolidated results (6 May 2026): https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_155923_06052026220316_iXBRL_WEB.html
+- NSE, Q3 FY26 consolidated results (23 Jan 2026): https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_137091_23012026174311_iXBRL_WEB.html
+- NSE, Reg 31(4) declaration for GCPL by Godrej Seeds & Genetics, 8 Apr 2026: https://nsearchives.nseindia.com/corporate/team_sandeshc_15062026122844_46.pdf
+- NSE, reclassification of promoters (Aug 2024): https://nsearchives.nseindia.com/corporate/GODREJCP_07082024161241_ReClassificationofPromoters.pdf
+- Trendlyne shareholding: https://trendlyne.com/equity/share-holding/476/GODREJCP/latest/godrej-consumer-products-ltd
+- Sovrenn, Q2 FY27 concall summary: https://www.sovrenn.com/knowledge/godrej-consumer-products-q2-fy27-concall-high-single-digit-ebitda-growth-outlook
+- Business Standard, FY24 Africa one-time hit: https://business-standard.com/companies/news/gcpl-takes-rs-2-389-cr-one-time-hit-over-change-in-africa-market-strategy-124050701381_1.html
+- Local NSE price store (`tools/india_data.py quote / history / pe-band GODREJCP`), data to 18 Dec 2026

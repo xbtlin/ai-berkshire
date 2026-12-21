@@ -1,185 +1,219 @@
 # Dixon Technologies (India) — Buffett Pre-Purchase Checklist
 
-**Ticker:** NSE: DIXON / BSE: 540699 · **Report date:** 21 Dec 2026 · **Track:** standard (Consumer Electronics).
-**Data cut-off:** NSE closing price 18 Dec 2026; consolidated financials through 30 Sep 2026. All financial amounts are ₹ crore (Cr), except per-share figures and explicitly labelled shares.
-**Calendar check:** `date` confirmed 21 Dec 2026. FY26 ended 31 Mar 2026; annual results were due 30 May. Q2 FY27 ended 30 Sep 2026, due 14 Nov, filed 30 Oct. Q3 FY27 has not ended and is not yet due; expected deadline 14 Feb 2027.
+**Ticker:** NSE: DIXON · BSE: 540699 · **Data cut-off:** price at NSE close 18 Dec 2026 (₹12,942); financials to Q2 FY27 (quarter ended 30 Sep 2026, results filed 30 Oct 2026) · **Report date:** 21 Dec 2026
+**All amounts:** ₹ crore (Cr), consolidated, unless stated. FY = April–March. Shares: 6.117 Cr.
 
-> Research and learning only. Not investment advice.
+> For research and learning only. Not investment advice.
 
-## Verdict — GREY; no verified hard veto
+## Verdict: ❓ GREY — no veto fires; price caps the result
 
-The base case produces **10.72% annual price CAGR + 0.077% current dividend yield = 10.80%/yr (est.)**. Under the user’s 21 Dec rules, 8% to under 12% permits GREY at best. Business economics and governance uncertainty also prevent a pass.
-Dixon has genuine manufacturing scale and high historical ROE. However, reported earnings include investment gains, mobile PLI-1 has expired, and rising working capital has reversed free cash generation. The FY26 auditor highlights uncollected PLI income. Latest primary NDU declarations and two older annual audit opinions remain unverified.
-**Revisit price:** ₹12,503 (est.) for a 12% price-only annual return to the base target; meeting that price alone would not clear the other gates.
+- **Base-case return: 8.5%/yr** = 8.46%/yr price CAGR (₹12,942 → ₹16,511 in 3 years) + 0.08% dividend yield. That falls in the 8–12% band, so GREY is the most this can get.
+- **The headline PE is wrong.** The 50.9x reported PE uses TTM EPS of ₹254, which includes fair-value gains on Dixon's stake in Aditya Infotech (₹576 Cr in H1 FY27 alone). On underlying earnings attributable to shareholders (₹883 Cr TTM, est.) the stock trades at **89.7x**.
+- **The business is good but thin.** It is a high-turnover, negative-working-capital assembler, so exemption C applies to the gross and net margin screens. Underlying ROE was 22% in FY26 and has slipped to ~17% TTM. Margins fell to 2.7% in Q2 FY27 as the mobile PLI scheme ended, and PLI was ~25% of FY26 adjusted PAT (est.).
+- **What a PASS needs:** a price near **₹11,750** (est.), or evidence that underlying EPS compounds at 25%+ after the PLI roll-off.
+- **Exit-PE departure:** base exit 63x vs the 111x underlying band median (median scaled to 22% growth vs 38.5% historic). At the median the base case would return ~31%/yr and the price ceiling would not bind; at 21% growth or 62x it drops below 8% (FAIL).
 
-## Information richness — A, with material accounting gaps
+## Information richness: Grade A
 
-Annual report and latest call are available. Historical growth is easy to overstate by treating fair-value gains as recurring manufacturing profits.
-Stage-1 is REVIEW: R4 gross margin 8% and R6 net margin 2.5%, possible exemption C. A low-margin, high-turnover EMS model explains the screen exceptions; it does not automatically establish pricing power or justify a pass. No financial-sector exemptions apply.
+Listed 2017, concalls since 2017, wide coverage. **Consensus trap:** "India's Foxconn" is the crowd's story. The reported PE (~51x) also *looks* cheap against the stock's own history, but only because accounting gains inflate the denominator.
 
-## Core data and reconciliation
+---
 
-| Metric | Verified input / reconciliation | Sources |
-|---|---|---|
-| Price | ₹12,942, official 18 Dec close; stockanalysis shows ₹12,726 intraday 21 Dec and −₹216, corroborating the prior close | NSE store; stockanalysis financials |
-| Shares | 6.117 Cr / 61.17m; Sep promoter 17,432,220 shares ÷ rounded 28.50% implies 61.1657m | stockanalysis statistics; Trendlyne Sep SHP |
-| Market cap | **₹79,166 Cr**, price × reconciled shares; Yahoo ₹79,167 Cr differs by <0.01% | `india_data.py marketcap`; stockanalysis intraday ₹77,369 Cr at ₹12,648 |
-| FY26 sales | ₹48,873; stockanalysis ₹48,872.8; filing ₹48,872.80 | Screener; stockanalysis; Q2 comparison column |
-| TTM sales | ₹58,523; stockanalysis ₹58,523.4 | Screener; stockanalysis |
-| FY26 total PAT / owner PAT | ₹1,644 / ₹1,438.64; minority interest explains the difference | Screener; FY26 AR; stockanalysis owner PAT ₹1,438.6 |
-| TTM total PAT / owner PAT | ₹1,747 / ₹1,550.8; **11.2% difference is definition, not a cross-source confirmation** | Screener total; stockanalysis owner profit |
-| Reported owner EPS | Screener TTM ₹254.29; stockanalysis ₹251.16, a 1.25% gap; FY26 ₹236.61 vs ₹235.67 | Both aggregators; weighted/diluted denominator differences unresolved |
-| Underlying TTM EPS (est.) | **₹145.22**, rebuilt from adjusted owner PAT ₹888.3 Cr ÷ 6.117 Cr current shares | MOFSL quarterly table; primary FY26 adjusted PAT ₹845 Cr is close to broker ₹849.1 Cr |
-| Book value | Screener ₹961; stockanalysis ₹1,153.64 is 20% higher and unreconciled; use owner-equity basis ₹961 provisionally | Both aggregators |
-| Dividend | ₹10/share; yield **0.077%** at the reference close | FY26 AR; stockanalysis |
-| Sep borrowings / cash | ₹1,236 Cr / ₹596 Cr; net debt about ₹640 Cr on secondary-source definitions | Screener borrowings; stockanalysis |
+## Core data (two sources, cross-checked)
 
-**Critical EPS caveat:** FY26 AR note 49 prints basic EPS ₹271.59 from total PAT ₹1,644.25 Cr ÷ 6.0543 Cr weighted shares. It therefore differs from owner-profit EPS ₹236.61 on Screener. Q2 filing similarly prints ₹67.44 basic EPS versus Screener ₹56.18. Do not value minority earnings as if all belonged to Dixon shareholders. This discrepancy needs an issuer explanation; use owner earnings for this checklist.
+| Metric | Value | Screener.in | stockanalysis | Check |
+|---|---|---|---|---|
+| Share price | ₹12,942 (NSE close 18 Dec) | ₹12,699 (21 Dec) | ₹12,740 (21 Dec, intraday) | 21 Dec move only; local NSE store used |
+| Shares outstanding | 6.117 Cr | 6.121 Cr (implied by market cap ÷ price) | 61.17M | ✅ 0.07%; ESOP filing Sep 2026: paid-up ₹12.23 Cr at ₹2 FV = 6.115 Cr |
+| Market cap | ₹79,166 Cr (price × shares) | ₹77,729 Cr | ₹77,931 Cr | 1.85% gap = 18 Dec vs 21 Dec price only |
+| TTM revenue | ₹58,523 Cr (+21%) | 58,523 | ₹585.23 bn | ✅ 0.0% |
+| FY26 revenue | ₹48,873 Cr (+26%) | 48,873 | — | Directors' report ₹48,872.8 Cr ✅ |
+| TTM PAT, reported | ₹1,747 Cr pre-NCI / ₹1,551 Cr to owners | 1,747 | 1,551 | ✅ the ₹196 Cr gap is minority interest in JV subsidiaries, not a data error |
+| TTM EPS, reported | ₹254.29 | 254.29 | ₹251.16 | ✅ 1.2% |
+| **TTM PAT to owners, underlying** | **₹883 Cr (est.)** | — | — | FY26 adjusted ₹845 Cr − H1 FY26 adjusted ₹473 Cr (est.) + H1 FY27 adjusted ₹511 Cr |
+| **Underlying EPS (TTM)** | **₹144.33 (est.)** | — | — | computed |
+| Book value / share | ₹961 | 961 | — | single source |
+| Borrowings (Sep 2026) | ₹1,236 Cr | 1,236 | ₹1,236 Cr total debt | ✅ |
+| Dividend (FY26) | ₹10 / share (yield 0.08%) | 0.08% | ₹10, 0.08% | ✅ |
+| Promoter holding | 28.50% (Sep 2026), down from 33.63% (Dec 2023) | ✅ | MarketsMojo 28.50% | ✅ |
 
-**Bonus/split check before PE or CAGR:** the FY21 annual report confirms a 5-for-1 split (₹10 to ₹2), record date 19 Mar 2021; stockanalysis records the 18 Mar ex-date. FY26 AR says no bonus that year. The NSE adjusted store links the ISIN change; the PE sample below starts April 2022, after the split. Screener FY22 onward EPS is on the ₹2 basis; no second split adjustment is made.
+**Profit quality note.** Other income was ₹838 Cr TTM against ₹1,883 Cr of operating profit. Most of it is non-cash fair-value gains on Dixon's Aditya Infotech stake:
+- **Adjusted figures (secondary sources, not read in filings):** H1 FY27 PAT to owners was ₹1,007 Cr reported and ₹511 Cr adjusted (+8% YoY). FY26 adjusted PAT to owners was ₹845 Cr (+20%), against ₹1,439 Cr reported.
+- **Gains that recur:** these gains come back every quarter the Aditya stake is marked to market, and they can turn negative.
+- **Basis check:** 1,551 reported − 883 underlying = ₹668 Cr of after-tax gains in the TTM, consistent with H1 FY27 (₹496 Cr) plus H2 FY26 gains.
 
-**Stage-1 cross-check:** 27% average ROE is close to Screener five-year 26%; OCF/NI 1.34 is close to **1.35 on owner PAT**, versus **1.22 on total PAT**. Use the more conservative total-PAT denominator for the veto. Yahoo profit CAGR 78% is not reproduced: rounded total PAT FY23–26 gives **86.1%**, while Screener’s displayed three-year figure is 56%; differing windows/bases remain unresolved. Neither is a sustainable forecast. Last-FY PE 55x is corroborated by **54.70x** on ₹236.61 EPS.
+---
 
-## Gate 1 — Circle of competence ★★★★☆ — Pass
+## Gate 1 — Circle of competence ★★★★☆
 
-Dixon earns conversion/design/manufacturing income by making electronics for branded customers, buying components and assembling phones, IT hardware, telecom equipment, TVs and appliances.
-The business is understandable; the product mix ten years out is not fixed. Success depends on customer retention, factory utilization, component pass-through, incentive collection, localization and incremental returns on capex.
-This assessment uses audited statements and the latest call rather than market enthusiasm. **Counterpoint:** inventory and input-price inflation can grow billed revenue without comparable value added; brand owners retain bargaining power.
+- **How it makes money:** contract assembly of smartphones (Motorola, Xiaomi, Transsion, Samsung and others), TVs, washing machines, lighting and IT hardware. It earns a ~3–4% operating margin on very high volumes. Mobile & EMS was 90% of FY26 revenue (Screener).
+- **In 10 years:** very likely still assembling electronics in India for global brands. The open question is whether it moves up into components (display modules via the HKC JV, camera modules, ODM design) or stays a pure assembler.
+- **Key variables:**
+  - market share of its anchor customers, chiefly Motorola;
+  - government incentives (PLI and ECMS);
+  - Chinese-partner approvals under Press Note 3;
+  - component backward integration.
+- **Why not 5 stars:** profit depends on policy (PLI) and on a few customers. One accounting line (Aditya fair value) now swings reported profit by ±50%.
 
-## Gate 2 — Good business ★★★☆☆ — Grey
+## Gate 2 — Is it a good business? ★★★☆☆
 
-| Test | Evidence | Assessment |
-|---|---|---|
-| ROE | Screener five-year 26%, FY26 25%; owner EPS/book cross-check 26.46% is only a current-book proxy | Strong historical returns; gains inflate earnings |
-| Gross / net margins | FY26 gross 7.30%, TTM 6.09%; TTM owner net margin 2.65% | Thin EMS economics; no evidence of brand-like pricing power |
-| Cash conversion | FY22–26 OCF ₹4,515 / total PAT ₹3,697 = **1.22x** | Clears 0.50x veto |
-| Free cash flow | Screener FY22–26 −145, +276, +16, +254, +724 | Not three consecutive negative years |
-| Capex and recent cash | FY26 secondary-source capex ₹1,067.5; TTM FCF **−₹594.1** | Investment and working-capital burden; definitions differ slightly from Screener |
-| Debt | Gross borrowings ₹1,236 vs underlying owner TTM PAT ₹888.3 | Manageable; cash quality matters |
+| Metric | Dixon | Standard | Pass? |
+|---|---|---|---|
+| ROE | 10-yr 26%, 5-yr 26% reported (Screener). Underlying: **22.0% FY26**, **16.7% TTM** (calc; understated, since equity includes the gains) | >20% | ⚠️ FY26 passes; the TTM figure is below and falling |
+| Gross margin | 6.1% (stockanalysis) | >40% | ❌, but **exemption C applies**: asset turns 2.7x (FY26), cash conversion cycle −7 days, so returns come from turnover, not price |
+| FCF ≈ net profit | FY22–26 cumulative OCF / PAT = **122%** ✅; cumulative FCF ₹1,125 Cr = **30% of PAT**; TTM FCF −₹594 Cr (stockanalysis) | ≈100% | ❌ capex absorbs most of the cash |
+| Capex intensity | FY26 capex ~₹1,058 Cr (est., OCF − FCF) ≈ 2.2% of sales; CWIP ₹885 Cr (Sep 2026) | asset-light | ⚠️ rising with the component push |
+| Debt / net profit | ₹1,236 Cr ÷ ₹883 Cr = **1.4 years** | <3 years | ✅ |
 
-**Counterpoint:** scale and customer advances historically supported a short cash cycle; FY26 OCF was ₹1,782. H1 FY27 OCF turned negative (MOFSL about −₹280), as inventory, receivables and pending incentives absorbed cash. Management expects reversal, which is a forecast, not collected cash.
+**Stage-1 review items (R4 GM 8%, R6 NM 2.5%).** Exemption C is the Costco-style test: a high-turnover model with ROE >20% and OCF > profit. Dixon fits it, because working capital is funded by suppliers (86 payable days vs 49 debtor days). **On the other hand:**
+- underlying TTM ROE is now below 20%;
+- free cash after capex has been only 30% of profit over five years;
+- the 0–5% margin leaves no cushion for one bad customer contract. In Q1 FY27 a subsidiary recognised a **₹604 Cr liability payable to a customer** under an arrangement; the filing note was not read.
 
-## Gate 3 — Moat ★★★☆☆ — Grey
+**PLI dependence.**
+- **FY26:** PLI income was ~₹355 Cr (est., secondary). That is ~27% of adjusted PBT and ~25% of adjusted PAT after tax (calc, est.). PLI receivables were ~₹1,380 Cr, ≈23% of net worth.
+- **FY27:** the mobile PLI scheme ended with FY26. Brokers flag no PLI in FY27E, and OPM has already fallen from 3.8% to 2.7% (Q2 FY27).
 
-| Type | Evidence | Direction / limit |
-|---|---|---|
-| Brand / pricing | Manufacturer behind customers’ brands | Weak pricing power; contract pass-through has lag |
-| Switching costs | Factory qualification, reliable delivery, integrated customer programs | Moderate; customers can dual-source |
-| Network effects | No verified platform network effect | Absent |
-| Cost / scale | Annual-report/Screener footprint of 30 facilities, 65m smartphone capacity; established volume programs | Valuable scale, but utilization is critical |
-| Technology | Camera/display localization, Inventec and Gemtek collaborations | Potentially widening; new capability requires capital and execution |
+## Gate 3 — Moat ★★★☆☆
 
-A competitor with ₹10,000 Cr could build factories; replicating qualifications, relationships and execution would take time. Foxconn and other established manufacturers already possess scale. **Counterpoint:** localization can deepen customer ties, but there is no evidence of an unassailable moat or irreversible erosion either.
+| Moat | Present? | Evidence | Direction |
+|---|---|---|---|
+| Brand / pricing power | No | Customers' brands, not Dixon's; 3–4% margins | — |
+| Switching costs | Moderate | Lines are customer-specific; ODM design work in TVs and washing machines (~37% share of outsourced TV manufacturing, ~35% semi-automatic washing machines, per Screener) | Stable |
+| Network effects | No | — | — |
+| Scale / cost | Yes | Largest Indian EMS; 30 facilities; India's fastest-growing EMS company by revenue | Widening |
+| Regulatory / partner access | Yes | Press Note 3 approvals for Chinese JVs: Longcheer (Jul 2025, Dixon 74%), HKC displays (~Mar 2026, 74%), Vivo (8 Jul 2026, 51%). Chongqing Yuhai: **status not found** | Widening, but given by policy and revocable |
 
-## Gate 4 — Management ★★☆☆☆ — Grey
+**If a competitor had ₹10,000 Cr:** it could build factories in 2–3 years (est.). Dixon's edge is breadth of customers and approvals, not technology.
+**On the other hand:**
+- **Customer concentration:** the top five customers are ~58–62% of revenue (third-party estimates, not filings), and Motorola is reportedly ~72% of mobile revenue (single secondary source).
+- **Customer share loss:** Reuters flagged eroding market share at Xiaomi and Transsion.
+
+## Gate 4 — Management ★★★☆☆
 
 | Check | Assessment |
 |---|---|
-| Execution | Large revenue expansion delivered, but recent underlying profit growth trails sales |
-| Allocation | Backward integration has a plausible industrial purpose; cash returns on the next capex wave remain unproven |
-| Alignment | Promoters 28.50% Sep-26; holding down from 33.63% Dec-23; 5.13 points, below 10-point warning |
-| Compensation | FY26 note 56: KMP/family remuneration ₹24.78 Cr plus ESOP disclosure ₹76.79 Cr; dilution and incentive costs deserve monitoring |
-| Succession | Sunil Vachani chairman, Atul Lall MD; operating team exists, but a sudden Lall departure would increase execution risk |
-| Audit | S N Dhawan & Co LLP, second five-year term renewed Sep-2023; FY26 standalone/consolidated clean opinions, with consolidated **emphasis of matter** |
+| Promises vs delivery | Strong on revenue: 10-yr sales CAGR 43%, 5-yr 50% (Screener). Margins have stayed thin as promised |
+| Capital allocation | Low debt, 4–8% payout, ESOP-only dilution. **But** a heavy JV/partner strategy: 49% of the Vivo JV and 26% of HKC go to minorities, so profit attributable to shareholders grows slower than revenue |
+| Shareholder alignment | Founder Sunil Vachani's family holds 28.50% (via the PSV and KSV family trusts plus individuals). Promoter stake down **5.13 pp** since Dec 2023 (reason not checked; below the 10 pp flag) |
+| Governance | Auditor S.N. Dhawan & Co LLP. FY26 annual results: unmodified opinion declared (NSE filing). Related-party transactions and contingent liabilities **not read** |
+| Runs without the CEO? | Partly. A founder-led, deal-driven model, with partner relationships tied to the founder |
 
-**Mandatory one-star governance downgrade:** start at three, reduce to two for the EOM concerning ₹1,110.06 Cr accrued PLI and ₹726.34 Cr pass-through liability, pending formal determination/disbursement (FY26 AR, p400). Legal eligibility is management’s assessment supported by legal advice, not cash receipt. This is **not an auditor veto**, under the user’s ruling.
-**Counterpoint:** transparent disclosure and an unmodified opinion weigh against alleging misconduct; no verified dishonesty is established.
+The ★ is cut one notch for the shrinking promoter stake and for minority leakage from the JV strategy.
 
-## Gate 5 — Margin of safety ★★☆☆☆ — Grey
+## Gate 5 — Margin of safety ★★☆☆☆
 
-| Measure at ₹12,942 | Value |
+| Metric | Value |
 |---|---|
-| Reported owner TTM PE | **50.89x**, using ₹254.29; source conflict disclosed above |
-| Underlying TTM PE (est.) | **89.12x**, using ₹145.21824 |
-| Forward PE | Secondary-source consensus 58.9x at its intraday price; not the valuation anchor |
-| PB / dividend yield | 13.47x on provisional ₹961 book / 0.077% |
-| TTM FCF yield | −0.75%, secondary-source definition |
+| PE, reported TTM | 50.9x (calc); 50.1x Screener (21 Dec price); 50.7x stockanalysis |
+| **PE, underlying TTM** | **89.7x** (₹12,942 ÷ ₹144.33, est.) |
+| Forward PE | 58.9x (stockanalysis consensus; the basis is unclear and may include gains) |
+| PB | 13.5x |
+| Dividend yield | 0.08% |
+| FCF yield | negative TTM |
 
-**Own PE band:** adjusted daily prices divided by prior FY EPS, not contemporaneous quarterly EPS. All inputs are Screener owner EPS.
+**PE band** (`india_data.py pe-band`; NSE prices Sep 2017–Dec 2026 ÷ Screener FY EPS, with FY25/FY26 EPS rebuilt as underlying ₹117.41 / ₹138.94, est.):
+- **Full band:** min 33.0x · p10 43.3x · p25 69.2x · **median 111.0x** · p75 147.8x · max 308.1x.
+- **Today:** 93.1x on FY26 underlying EPS, the **40th percentile**. On reported EPS the same tool says 54.7x / 23rd percentile, but that comparison is not like-for-like.
+- **Recent window:** FY2026 window 71.4x–107.9x, median 91.4x.
 
-| EPS FY / ₹ | PE low | Median | High |
-|---|---|---|---|
-| FY22 / 32.05 | 82.5x | 120.4x | 144.7x |
-| FY23 / 42.90 | 66.0x | 119.8x | 174.3x |
-| FY24 / 61.47 | 122.0x | 221.6x | 308.1x |
-| FY25 / 181.87 | 53.2x | 82.4x | 100.8x |
-| FY26 / 236.61, partial | 41.9x | 53.7x | 63.4x |
+**Three scenarios (3 years, `financial_rigor.py three-scenario`, base EPS ₹144.33 underlying, est.):**
 
-Whole-period median **109.9x**, 1,170 sessions; current 54.7x last-FY PE is the ninth percentile. The FY25–26 denominator contains gains; prior-year lag also inflates historical multiples during rapid growth. A low percentile is not automatically cheap.
-**Specific reason to depart from the median:** base exit **70x underlying earnings** reflects expired PLI-1, current operating-margin compression and uncertain cash realization. It remains a substantial growth premium but does not assume the 120–220x earlier-window medians recur. It is a valuation judgment (est.), not a statistically derived fair multiple. At 109.9x, identical base earnings would give 28.68% annual price return; the outcome is highly multiple-sensitive.
+| Scenario | EPS growth | Exit PE | Target EPS | Target price | vs ₹12,942 | Price CAGR |
+|---|---|---|---|---|---|---|
+| Bull | 32% | 90x | ₹331.95 | ₹29,876 | +131% | +32.2%/yr |
+| **Base** | **22%** | **63x** | ₹262.08 | **₹16,511** | **+27.6%** | **+8.46%/yr** |
+| Bear | 8% | 40x | ₹181.81 | ₹7,273 | −44% | −17.5%/yr |
 
-**Scenario controls, before calculating:**
-- Bull assumes 30% sales growth to **₹1,28,575 Cr** in three years. FY26 AR projects domestic electronics production of ₹27.7 lakh Cr by FY28. Applying 25% outsourced share (est., consistent with the AR’s later-horizon framework) and a 25% Dixon share ceiling (est.) gives ₹1,73,125 Cr. Bull sales use **74.27%** of that ceiling, below the 80% limit. This broad upper bound is low-confidence, not booked demand; exports provide optionality, not an extra counted TAM.
-- Bear assumes 5% underlying EPS growth and **40x** earnings, anchored to manufacturing profit near today’s level and the observed 41.9x reported historical trough, rounded conservatively. Because underlying earnings exclude gains, this is a harsher profit/multiple combination; it does not assume a multiple just below today’s PE.
-- Base assumes 20% EPS growth from underlying ₹145.21824: Vivo/exports and localization help, while customer pricing power and capex prevent extrapolating historical reported CAGR. Bull EPS growth matches sales growth rather than assuming a margin windfall.
+**Why the base exit is 63x, not the 111x band median (a stated departure):**
+- The band was earned while underlying EPS compounded **38.5%/yr (FY21–FY26)**.
+- Holding the same price-to-growth ratio at 22% growth gives **63.5x** (calc).
+- PLI has rolled off and H1 FY27 adjusted profit grew only 8%.
+- Listed Indian EMS peers trade at 42–135x reported PE (Screener peer table), so 63x is mid-range, not distressed.
 
-| Three-year scenario (all est.) | EPS CAGR | Exit PE | Target EPS ₹ | Target price ₹ | Price CAGR |
-|---|---|---|---|---|---|
-| Bear | 5% | 40x | 168.11 | **6,724.3** | −19.61% |
-| Base | 20% | 70x | 250.94 | **17,565.6** | **10.72%** |
-| Bull | 30% | 100x | 319.04 | **31,904.4** | 35.09% |
+**Sensitivity:** the result depends on the exit multiple. At the 111x band median the base case returns ~31%/yr. At the 91.4x recent-window median it returns ~23%/yr. At a peer-like 75x it returns ~15%/yr. At 60x it returns ~6.7%/yr.
 
-Underlying TTM rebuild uses MOFSL adjusted owner PAT for Dec-25, Mar-26, Jun-26, Sep-26: **₹182.2 + 194.5 + 218.3 + 293.3 = ₹888.3 Cr**. Q2 company call corroborates adjusted PAT near ₹293 Cr. Broker FY26 adjusted ₹849.1 differs from management ₹845 by <1%; the complete four-quarter adjustment bridge is not independently verified.
-Base return is **10.72% price + 0.077% dividend = 10.80%** using current yield, without reinvestment. Price-only entry for 12% is **₹12,502.85**; including the current yield gives about **₹12,529**. Entry in JSON uses price-only.
-Bear downside is **48.0%**; worse losses remain possible. At half price, re-underwrite customer orders, PLI recovery and cash conversion before adding; no automatic averaging down.
+**Other checks:**
+- **Base growth of 22%:** sits between H1 FY27 adjusted growth (+8%, post-PLI), FY26 (+20%) and the consensus forward EPS implied by 58.9x forward PE (₹216, +50%, basis unclear). The Q2 FY27 call guided H2 mobile volumes of 33–34M (ex-Vivo) vs 17.2M in H1, and HKC display production from Q4 FY27 (third-party summaries). 49% of Vivo-JV profit goes to minorities.
+- **The verdict is knife-edge:** 21% growth (with a 60.6x growth-scaled exit) gives 6.2%/yr, and 22% at 62x gives 7.9%/yr: both FAIL. GREY rests on 22%/63x.
+- **Ceiling (bull):** 32%/yr takes revenue to ~₹1,34,601 Cr, 2.3x TTM; the India electronics-production TAM was not sourced this session, so the ceiling check is unverified.
+- **Floor (bear):** 40x is near the band's p10 (43.3x) and above its all-time lows (33–36x in FY19–FY20). The bear case assumes PLI-free margins stay ~2.7% and growth slows to 8%.
+- **Entry for 12%/yr:** ₹16,511 ÷ 1.12³ = **₹11,752** (est.), ~81x underlying TTM EPS.
+- **If it halved (~₹6,500):** ~45x underlying earnings, near the bottom decile of its own history. That would be a real margin of safety.
 
-## Gate 6 — Position and discipline — Grey, buyer-specific
+## Gate 6 — Discipline
 
-No personal portfolio size or loss capacity was supplied. No position recommendation can pass this gate. The stock’s adjusted three-year price CAGR is 27.3%, but past appreciation is not a purchase reason. Accepting a five-year suspension requires confidence in customer economics and incentive collection that this checklist does not yet establish.
-A valid sub-200-word thesis is possible: scalable Indian EMS, qualified customer programs and localization could grow owner earnings; buy only with sufficient expected return and verified cash/governance. Today’s base case and unresolved filings do not meet a clean buy decision.
+Not scored. −2.7% over 1 year, +27.3%/yr over 3; F&O stock, ₹489 Cr daily turnover, 31.8% delivery. The thesis fails on line 4 (below).
 
-## India red flags — every test
+---
 
-| Check | Finding as of report cut-off |
-|---|---|
-| >25% promoter pledge / encumbrance | Latest secondary SHP sources show 0% pledge; MarketPing reports no NDU/other encumbrance and none across 12 patterns. **Grey: latest primary declaration not read.** No fired veto established |
-| Latest 2+ quarters rising pledge | Dec-25, Mar-26, Jun-26, Sep-26 all 0% (ET); 12-pattern history reported nil by MarketPing. Current trend does not fire; full primary eight-quarter series not verified |
-| NDU user ruling | Any >25% securing promoter-group borrowing would fire, even without pledge. No such arrangement found; absence is not proved by pledge-only data |
-| Auditor qualified/adverse or resignation | FY26 clean annual opinion verified; EOM explained above. **Grey:** FY24–25 full opinions and complete mid-term-resignation history not verified |
-| Five-year OCF <50% PAT | **Clear:** 122% using total PAT; about 135% using owner PAT. No veto |
-| Receivables exceed sales growth three years | Debtor days FY23–26 51 → 48 → 65 → 49: no three-year run. H1 FY27 deterioration is a monitoring issue, not the required three-year trigger |
-| Related-party diversion / lending | FY26 note 56 shows ordinary JV trading; no material external promoter-group loan balance identified. CARO: subsidiary/JV loans ₹44.33 Cr and guarantees ₹567.93 Cr; business purpose disclosed. **Grey:** latest H1 transactions and all arrangements not fully verified |
-| SEBI / ED / SFIO / CBI fraud action | **Grey: not verified.** No matching action surfaced; annual report discloses DRI customs-classification disputes, not proof of a listed fraud trigger |
-| GSM | **Grey:** current official list not fetched. F&O inclusion corroborated by NSE store; not substituted for a list check |
-| Repeated cheap insider placements / >25% dilution | FY26 ESOP issuance 565,205 shares; 60.2367m → 60.8019m; latest ~61.17m. No >25% share increase established; no bonus FY26. Preferential-allotment history remains Grey |
-| Promoter holding down >10 points | **Clear on available history:** Dec-23 33.63% → Sep-26 28.50%, less than threshold; June-2025 promoter sale appears in Trendlyne |
-| Contingencies >50% equity / unexplained profit gap | FY26 note 46 quantified claims, guarantees, LCs, bonds plus supplier corporate guarantees total about **44.57%** of ₹4,676.51 Cr owner equity, excluding capital commitments. One supplier guarantee has no specified limit: **Grey** for a complete ceiling. Standalone PAT ₹759.44 vs consolidated owner ₹1,438.64 is principally subsidiary operations; not an unexplained gain attributed to the parent |
-| ASM / free float / liquidity | **Grey:** official ASM list not fetched. Average daily turnover ₹489 Cr, public holding 71.50%; liquidity adequate for ordinary small positions, capacity unknown for this buyer |
+## India red-flag checks
 
-Generic vetoes: business understandable; no three-year FCF-loss run; no verified integrity breach or irreversible moat erosion; base case does not require PE expansion from the underlying 89x; no FOMO thesis used. Personal ability to tolerate total loss is unknown, so position discipline remains Grey.
+| Check | Result | Basis |
+|---|---|---|
+| Promoter pledge / encumbrance >25% or rising | ✅ Clear on pledge: 0% (Sep 2026), no change vs Jun 2026. One search summary cited a "38.93% pledge, Sep 2024" from Trendlyne; that equals the promoter *holding* in 2018–19 (Screener) and is treated as a misread. **NDU / other encumbrance: Grey, not verified** (no NSE SHP read) | MarketsMojo, Arthneeti search snippet (secondary); Screener |
+| Auditor resigned / qualified opinion | ⚪ FY26 clear: S.N. Dhawan & Co LLP, unmodified opinion on annual results (search snippet of NSE filing). FY24–FY25 opinions not checked: Grey | NSE filing 12 May 2026 |
+| Cash conversion: 5-yr OCF < 50% of PAT | ✅ Clear: **122%** (₹4,515 Cr OCF vs ₹3,697 Cr PAT, FY22–26) | Screener |
+| Receivables outgrowing revenue | ✅ Clear: debtor days 65 → 49 (FY25 → FY26) while revenue grew 26% | Screener |
+| Material related-party / group lending | ⚪ Grey: not read | — |
+| SEBI / ED / SFIO action | ✅ None found (limited search) | web search |
+| GSM list | ✅ F&O stock, Nifty Midcap constituent; list not checked directly | — |
+| Dilution | ✅ Clear: ESOP only; paid-up ₹12 Cr → ₹12.23 Cr | Screener; NSE ESOP filing Sep 2026 |
+| ⚠️ Promoter holding down >10 pp in 3 yrs | ✅ Clear: −5.13 pp (Dec 2023 → Sep 2026) | Screener |
+| ⚠️ Contingent liabilities / standalone vs consolidated gap | ⚪ Grey: not checked; the ₹604 Cr customer liability (Q1 FY27) is unexplained here | NSE filing (search snippet) |
+| ⚠️ ASM / free float | ✅ Clear: ₹79,166 Cr market cap, deep liquidity | NSE store |
 
-## Key risks and counter-evidence
+No veto fires.
 
-1. **Customer concentration / demand:** mobile dominates economics and December reports flag weak festive demand. On the other hand, Vivo integration and exports could add substantial volume.
-2. **Incentive and accounting quality:** investment gains overstate recurring EPS; audit EOM highlights PLI collection risk. On the other hand, the company discloses adjusted earnings and has historically generated operating cash.
-3. **Capital and working capital:** negative recent FCF plus new component plants could require financing. On the other hand, current debt is modest relative to operating profit and FY26 cash conversion was strong.
-4. **Execution / valuation:** 70x underlying exit still embeds sustained growth; a 40x bear exit causes nearly 48% loss. On the other hand, multiple expansion toward the historical median generates large upside.
-5. **Governance / source reliability:** minority-EPS treatment, book-value discrepancies and incomplete latest primary encumbrance checks limit confidence. These are unresolved checks, not allegations of wrongdoing.
+---
 
-## Mirror test — Not passed for purchase
+## Key risks
 
-> I would buy Dixon at ₹12,942 because I understand its manufacturing economics; its moat is customer qualification and scale, with localization potentially deepening it; management has delivered growth but incentive collection and accounting require verification; the base target is ₹17,565.6 in three years, providing only 10.80% annual return including today’s yield; and the bear loss of 48% is not yet demonstrably acceptable to this buyer.
+1. **PLI cliff:** ~25% of FY26 adjusted profit came from incentives that have largely ended; management expects efficiency and component localisation to offset only part of the 50–70 bps hit (third-party call summary).
+2. **Customer concentration:** top five ≈ 60% of revenue (est.); a single anchor (Motorola) dominates mobiles.
+3. **Earnings quality:** Aditya Infotech mark-to-market gains swing reported profit by hundreds of crores a quarter, in either direction.
+4. **China policy:** the model now runs on Chinese-partner JVs (Vivo, HKC, Longcheer). A policy reversal or border tension could stall them.
+5. **Minority leakage:** 49% of Vivo-JV profits go to Vivo, so revenue growth overstates per-share growth.
 
-The business explanation can be completed, but sufficient margin of safety and personal loss capacity cannot. **Do not treat GREY as a buy.**
+---
 
-| Result | Competence | Business | Moat | Management | Safety |
-|---|---|---|---|---|---|
-| **GREY — price ceiling and verification gaps** | ★★★★☆ | ★★★☆☆ | ★★★☆☆ | ★★☆☆☆ | ★★☆☆☆ |
+## Mirror test
 
-## Sources and reproducibility
+> "I'm buying Dixon at ₹12,942 because:
+> 1. The business is high-volume, thin-margin contract assembly of phones and appliances in India for global brands; I understand it.
+> 2. Its moat is scale plus government and Chinese-partner approvals. It is widening, but it is policy-dependent.
+> 3. Management is founder-led and has executed growth well. The promoter stake is shrinking and reported profits lean on fair-value gains.
+> 4. The price is about ___ of intrinsic value: **cannot be completed.** At ~90x underlying earnings the base case returns 8.5%/yr; there is no discount.
+> 5. If I'm wrong, the bear case loses 44%."
 
-- [Screener consolidated](https://www.screener.in/company/DIXON/consolidated/), fetched 21 Dec 2026; annual P&L, cash flows, ratios, shareholding and FY EPS.
-- [Stockanalysis financials](https://stockanalysis.com/quote/nse/DIXON/financials/) and [statistics](https://stockanalysis.com/quote/nse/DIXON/statistics/), fetched 21 Dec; owner profit, shares, valuation and secondary cash data. Direct Python request returned 403; web-tool fetch succeeded. Internally inconsistent book/share-change fields are not accepted blindly.
-- [FY26 annual report](https://dixon-website.s3.ap-south-1.amazonaws.com/uploads/32282683-8e2c-4787-87d0-42c596c8aec0-AnnualReportFY2025-26.pdf), downloaded and company identity checked; CFO letter, auditor report p400, notes 46, 49 and 56, share capital and CARO.
-- [FY21 annual report split disclosure](https://files.tijorifinance.com/insight/india/5754/Annual%20Report/AR-21.pdf), record date/ISIN cross-check.
-- [Q2 FY27 exchange-filed call](https://nsearchives.nseindia.com/corporate/DIXON_05112026163605_EarningCallTranscriptQ2Intimation.pdf), 30 Oct call; web text read (direct download stalled and was stopped).
-- [Q2 filing mirror](https://financialfilings.com/filings/dixon-technologies-india-limited/interim-quarterly-report/2026/75082829/), Oct-30 results and comparative financials.
-- [MOFSL Q2 update, 31 Oct](https://investmentguruindia.com/editorial/uploads/news-pdf/730b3b4f_DIXON-20261031-MOFSL-RU-PG014.pdf), downloaded; adjusted quarterly PAT bridge and business outlook. Forecasts are analyst views, not facts.
-- [Trendlyne shareholding](https://trendlyne.com/equity/share-holding/60393/DIXON/latest/dixon-technologies-india-ltd/), [ET shareholding](https://economictimes.indiatimes.com/dixon-technologies-india-ltd/stocks/companyid-61461.cms?frmapp=yes), [MarketPing encumbrance history](https://marketping.in/companies/dixon-techno-india/ownership), and [April annual encumbrance declaration summary](https://alfafinder.com/filings/dixon-technologies-india/2026-04-08-other-announcement-g3xdfjj6/). MarketPing/ALFA full-page fetch failed; search extracts only, explicitly secondary evidence.
-- [December news feed](https://fyers.in/stocks/dixon-technologies-india-ltd?tabs=news) and [CNBC-TV18 Dec-9 downgrade](https://www.youtube.com/watch?v=HsqWIMv7M64): recent demand risk; price targets are opinions.
-- Local commands: `india_data.py quote`, `marketcap --shares 61170000 --reported 791670000000`, and `pe-band` with FY22–26 EPS 32.05, 42.90, 61.47, 181.87, 236.61; current EPS 254.29.
-- All arithmetic: `financial_rigor.py calc`, `verify-valuation`, `three-scenario --price 12942 --eps 145.21824 --shares 0.6117 --growth 0.30 0.20 0.05 --pe 100 70 40 --currency INR`.
+**Line 4 fails. Not a buy at this price.**
 
-**Data gaps:** primary latest SHP/NDU and full eight-quarter filings; prior annual audits/resignation record; latest related-party and enforcement/surveillance checks; owner EPS versus filed group EPS; book-value reconciliation; complete adjusted-profit bridge; unlimited supplier guarantee; broad TAM assumptions. No missing FY27 results are represented as current facts.
+---
 
-> “The first rule of investment is: don’t lose.” — Warren Buffett
+## Summary
+
+| Company | Result | Competence | Good business | Moat | Management | Margin of safety | Conclusion |
+|---|---|---|---|---|---|---|---|
+| Dixon Technologies | ❓ Grey (price ceiling, 8.5%/yr base) | ★★★★☆ | ★★★☆☆ | ★★★☆☆ | ★★★☆☆ | ★★☆☆☆ | A real scale franchise, priced at ~90x underlying earnings just as PLI rolls off. Revisit near ₹11,750 or after 2–3 quarters of post-PLI adjusted EPS growth ≥25%. |
+
+**Gaps to close before acting:**
+- read the FY26 annual report (auditor's report, related parties, contingent liabilities, customer concentration note, PLI receivable ageing);
+- read the Q1 FY27 note on the ₹604 Cr customer liability;
+- read the Sep 2026 NSE shareholding pattern for NDUs;
+- confirm the adjusted-PAT figures in the company's investor presentations.
+
+> "Price is what you pay; value is what you get." — Warren Buffett. At 90x underlying earnings for a 3%-margin assembler, you pay for a decade of execution up front.
+
+---
+
+## Sources
+
+- Screener.in consolidated https://www.screener.in/company/DIXON/consolidated/ · stockanalysis https://stockanalysis.com/quote/nse/DIXON/statistics/ (both fetched 21 Dec 2026) · NSE local price store (`tools/india_data.py`), data to 18 Dec 2026
+- Multibagg, Q2 FY27 reported vs adjusted: https://www.multibagg.ai/market-pulse/articles/dixon-q2-income-margin-drop-announcement-cmvv7szk200el2klzhj02h442
+- Free Press Journal, Q2 FY27: https://www.freepressjournal.in/business/dixon-technologies-q2-fy27-profit-falls-45-to-411-crore-revenue-jumps-47-to-21794-crore · Q2 FY27 call summaries: https://www.sovrenn.com/knowledge/dixon-technologies-india-q2-fy27-concall-9-7-million-mobile-units-35-40-price-hikes-outlook · https://compoundingai.in/market-news/dixon-q2-fy27-earnings-call
+- Q4 FY26 and FY26 adjusted PAT, PLI (search summaries): https://www.multibagg.ai/market-pulse/articles/dixon-q4-94505 · https://quartr.com/events/dixon-technologies-india-limited-dixon-q4-25-26_FPkxotSD · https://bsmedia.business-standard.com/_media/bs/data/market-reports/equity-brokertips/2026-05/17786540340.68905100.pdf
+- NSE FY26 results filing (auditor, unmodified opinion): https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_157112_12052026233824_iXBRL_WEB.html
+- NSE Q1 FY27 filing (₹604 Cr customer liability, search snippet only): https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_181258_31072026181259_iXBRL_WEB.html
+- Vivo JV approval: https://www.freepressjournal.in/business/govt-approves-dixon-vivo-jv-for-smartphone-manufacturing-in-india-under-press-note-3-framework · HKC: https://www.business-standard.com/markets/news/hkc-jv-approval-removes-overhang-to-boost-dixon-margins-126031001112_1.html · Longcheer: https://www.business-standard.com/companies/news/dixon-technologies-longcheer-joint-venture-dixtel-infocomm-govt-approval-125072501047_1.html
+- MarketsMojo shareholding (pledge 0%): https://www.marketsmojo.com/stocks-analysis/financial-shareholding/dixon-technologies-india-1002816-0
+- Customer concentration (third-party): https://koalagains.com/stocks/NSE/DIXON/business-and-moat · https://dcf-analysis.com/products/dixonns-swot-analysis

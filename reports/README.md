@@ -28,12 +28,12 @@
 | 2026-12-21 | [Jindal Stainless — Buffett Pre-Purchase Checklist](Jindal-Stainless/Jindal-Stainless-checklist-20261221.md) | Jindal-Stainless | 研究 |
 | 2026-12-21 | [Havells India — Buffett Pre-Purchase Checklist](Havells-India/Havells-India-checklist-20261221.md) | Havells-India | 研究 |
 | 2026-12-21 | [General Insurance Corporation of India (GIC Re) — Buffett Pre-Purchase Checklist](General-Insurance-Corporation-of-India/General-Insurance-Corporation-of-India-checklist-20261221.md) | General-Insurance-Corporation-of-India | 研究 |
-| 2026-12-21 | [Fortis Healthcare — Investment Checklist](Fortis-Healthcare/Fortis-Healthcare-checklist-20261221.md) | Fortis-Healthcare | 研究 |
+| 2026-12-21 | [Fortis Healthcare — Buffett Pre-Purchase Checklist](Fortis-Healthcare/Fortis-Healthcare-checklist-20261221.md) | Fortis-Healthcare | 研究 |
 | 2026-12-21 | [Bajaj Housing Finance — Buffett Pre-Purchase Checklist](Bajaj-Housing-Finance/Bajaj-Housing-Finance-checklist-20261221.md) | Bajaj-Housing-Finance | 研究 |
 | 2026-12-21 | [Anthem Biosciences — Buffett Pre-Purchase Checklist](Anthem-Biosciences/Anthem-Biosciences-checklist-20261221.md) | Anthem-Biosciences | 研究 |
 | 2026-12-21 | [Alkem Laboratories — Investment Checklist — 21 December 2026](Alkem-Laboratories/Alkem-Laboratories-checklist-20261221.md) | Alkem-Laboratories | 研究 |
 | 2026-12-21 | [SRF Ltd — Buffett Pre-Purchase Checklist](SRF/SRF-checklist-20261221.md) | SRF | 研究 |
-| 2026-12-21 | [Phoenix Mills — Full Investment Checklist (21 December 2026)](Phoenix-Mills/Phoenix-Mills-checklist-20261221.md) | Phoenix-Mills | 研究 |
+| 2026-12-21 | [Phoenix Mills — Buffett Pre-Purchase Checklist](Phoenix-Mills/Phoenix-Mills-checklist-20261221.md) | Phoenix-Mills | 研究 |
 | 2026-12-21 | [JSW Infrastructure — Buffett Pre-Purchase Checklist](JSW-Infrastructure/JSW-Infrastructure-checklist-20261221.md) | JSW-Infrastructure | 研究 |
 | 2026-12-21 | [IndusInd Bank — Buffett Pre-Purchase Checklist](IndusInd-Bank/IndusInd-Bank-checklist-20261221.md) | IndusInd-Bank | 研究 |
 | 2026-12-21 | [Dixon Technologies (India) — Buffett Pre-Purchase Checklist](Dixon-Technologies-India/Dixon-Technologies-India-checklist-20261221.md) | Dixon-Technologies-India | 研究 |
@@ -42,13 +42,13 @@
 | 2026-12-21 | [Bank of India — Buffett Pre-Purchase Checklist](Bank-of-India/Bank-of-India-checklist-20261221.md) | Bank-of-India | 研究 |
 | 2026-12-21 | [AU Small Finance Bank — Buffett Pre-Purchase Checklist](AU-Small-Finance-Bank/AU-Small-Finance-Bank-checklist-20261221.md) | AU-Small-Finance-Bank | 研究 |
 | 2026-12-21 | [United Spirits (Diageo India): Buffett Pre-Purchase Checklist](United-Spirits/United-Spirits-checklist-20261221.md) | United-Spirits | 研究 |
-| 2026-12-21 | [Lupin — Investment Checklist — 21 December 2026](Lupin/Lupin-checklist-20261221.md) | Lupin | 研究 |
+| 2026-12-21 | [Lupin Ltd. — Buffett Pre-Purchase Checklist](Lupin/Lupin-checklist-20261221.md) | Lupin | 研究 |
 | 2026-12-21 | [Indian Railway Finance Corporation (IRFC) — Buffett Pre-Purchase Checklist](Indian-Railway-Finance-Corporation/Indian-Railway-Finance-Corporation-checklist-20261221.md) | Indian-Railway-Finance-Corporation | 研究 |
 | 2026-12-21 | [Godrej Consumer Products — Buffett Pre-Purchase Checklist](Godrej-Consumer-Products/Godrej-Consumer-Products-checklist-20261221.md) | Godrej-Consumer-Products | 研究 |
 | 2026-12-21 | [GE Vernova T&D India — Buffett Pre-Purchase Checklist](GE-Vernova-T-and-D-India/GE-Vernova-T-and-D-India-checklist-20261221.md) | GE-Vernova-T-and-D-India | 研究 |
 | 2026-12-21 | [Federal Bank — Buffett Pre-Purchase Checklist](Federal-Bank/Federal-Bank-checklist-20261221.md) | Federal-Bank | 研究 |
 | 2026-12-21 | [FSN E-Commerce Ventures (Nykaa) — Buffett Pre-Purchase Checklist](FSN-E-Commerce-Ventures/FSN-E-Commerce-Ventures-checklist-20261221.md) | FSN-E-Commerce-Ventures | 研究 |
-| 2026-12-21 | [Coforge — Investment Checklist — 21 December 2026](Coforge/Coforge-checklist-20261221.md) | Coforge | 研究 |
+| 2026-12-21 | [Coforge — Buffett Pre-Purchase Checklist](Coforge/Coforge-checklist-20261221.md) | Coforge | 研究 |
 | 2026-12-21 | [Bharat Forge — Buffett Pre-Purchase Checklist](Bharat-Forge/Bharat-Forge-checklist-20261221.md) | Bharat-Forge | 研究 |
 | 2026-12-21 | [Mankind Pharma — Buffett Pre-Purchase Checklist](Mankind-Pharma/Mankind-Pharma-checklist-20261221.md) | Mankind-Pharma | 研究 |
 | 2026-12-21 | [Lodha Developers Ltd — Buffett Pre-Purchase Checklist](Lodha-Developers/Lodha-Developers-checklist-20261221.md) | Lodha-Developers | 研究 |
@@ -2215,7 +2215,7 @@
 <details>
 <summary><b>Coforge</b> · 1 份 · 最近 2026-12-21</summary>
 
-- `2026-12-21` [Coforge — Investment Checklist — 21 December 2026](Coforge/Coforge-checklist-20261221.md) — 研究
+- `2026-12-21` [Coforge — Buffett Pre-Purchase Checklist](Coforge/Coforge-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2341,7 +2341,7 @@
 <details>
 <summary><b>Fortis-Healthcare</b> · 1 份 · 最近 2026-12-21</summary>
 
-- `2026-12-21` [Fortis Healthcare — Investment Checklist](Fortis-Healthcare/Fortis-Healthcare-checklist-20261221.md) — 研究
+- `2026-12-21` [Fortis Healthcare — Buffett Pre-Purchase Checklist](Fortis-Healthcare/Fortis-Healthcare-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2733,7 +2733,7 @@
 <details>
 <summary><b>Lupin</b> · 1 份 · 最近 2026-12-21</summary>
 
-- `2026-12-21` [Lupin — Investment Checklist — 21 December 2026](Lupin/Lupin-checklist-20261221.md) — 研究
+- `2026-12-21` [Lupin Ltd. — Buffett Pre-Purchase Checklist](Lupin/Lupin-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2915,7 +2915,7 @@
 <details>
 <summary><b>Phoenix-Mills</b> · 1 份 · 最近 2026-12-21</summary>
 
-- `2026-12-21` [Phoenix Mills — Full Investment Checklist (21 December 2026)](Phoenix-Mills/Phoenix-Mills-checklist-20261221.md) — 研究
+- `2026-12-21` [Phoenix Mills — Buffett Pre-Purchase Checklist](Phoenix-Mills/Phoenix-Mills-checklist-20261221.md) — 研究
 
 </details>
 

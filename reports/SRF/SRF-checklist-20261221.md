@@ -1,177 +1,192 @@
-# SRF — Buffett Pre-Purchase Checklist
+# SRF Ltd — Buffett Pre-Purchase Checklist
 
-**Ticker:** NSE: SRF · **Report date / research cut-off:** 21 December 2026.
-**Price:** NSE close 18 December 2026, ₹2,666.50. **Track:** standard (Yahoo industry: Conglomerates); stage-1 PASS is a screening input, not this verdict.
-**Units:** ₹ crore (Cr), consolidated, unless stated; EPS, dividends and prices in ₹ per share. FY ends March.
-> Research and learning only; not investment advice.
+**Ticker:** NSE: SRF · BSE: 503806 · **Data cut-off:** price at close 18 Dec 2026 (local NSE store); financials to Q2 FY27 (quarter ended 30 Sep 2026) · **Report date:** 21 Dec 2026
+**All amounts:** ₹ crore (Cr), consolidated, unless stated. FY = April–March.
 
-## Verdict: GREY — return hurdle clears, business certainty does not
+> For research and learning only. Not investment advice.
 
-The base case produces **₹4,093.8 in three years (est.): 15.36% annual price CAGR + 0.34% current dividend yield = 15.70%/yr** using the user's additive convention. The price rule therefore permits PASS, but cannot establish one. Moderate returns on capital, cyclicality, valuation dependence and incomplete governance checks keep the verdict GREY. **No veto is established; this is not an all-clear.**
+---
 
-The price-only entry for 12% annual return to that base target is **₹2,913.9 (est.)**, above today's price. This is a conditional model threshold, not a buy recommendation. A lower historical exit multiple materially changes the result.
+## Verdict: ❓ GREY (price ceiling) — no veto; base case returns 8.8%/yr, inside the 8–12% band
 
-## Information richness and reporting period
+- **No veto fires.** Cash conversion is strong (FY22–26 OCF = 143% of PAT), promoter shares are unencumbered (secondary sources), auditor's FY26 annual opinion reported unmodified (search summary of the NSE filing; filing itself not opened).
+- **Price sets the ceiling.** On mid-cycle EPS of ₹73.99 (est.) the stock trades at **36.0x**. Base case (11% EPS growth, exit at the 33.6x band median) gives **₹3,400 in 3 years: 8.4%/yr price CAGR + 0.34% dividend yield = 8.8%/yr** → GREY at best under the 21 Dec 2026 rule.
+- **Sensitivity to the EPS base (same 11% growth, 33.6x):** 10-yr-margin EPS ₹71.74 → 7.7%/yr (FAIL); tax-normalised TTM ₹73.85 → 8.7%/yr (GREY); 5-yr-margin ₹73.99 → 8.8%/yr (GREY, used); reported TTM ₹77.01 → 10.2%/yr (GREY). The verdict is near the FAIL line; only the 10-yr margin window (reaching back to FY17) pushes it below.
+- **What a pass needs:** a price near **₹2,420** (est., 12%/yr price-only to the base target), or evidence that ~14% EPS growth on mid-cycle earnings is sustainable.
 
-**Grade A for financial history; B for current governance verification.** Listed operating history and public financials are substantial. The risk is treating a chemicals upcycle as durable compounding.
-By 21 December, FY26 annual results were due by 30 May 2026 (60 days); the September quarter was due by 14 November (45 days). Q2/H1 FY27 was actually filed on **21 October 2026**. December-quarter results are not yet due; their deadline is 14 February 2027. The latest annual financials are FY26, not FY25. [Q2 filing](https://financialfilings.com/filings/srf-ltd/interim-quarterly-report/2026/74370466/)
+---
 
-## Core data and cross-checks
+## Information richness: Grade A
 
-| Metric | Main source / selected value | Independent check and qualification |
-|---|---|---|
-| 18-Dec close | NSE local store ₹2,666.50 | Stockanalysis financials page shows exactly ₹2,666.50 at 18-Dec close |
-| Actual shares | 296,424,825, September promoter acquisition disclosure | Stockanalysis current share class 296.42M; agreement after rounding |
-| Market cap at selected close | **₹79,041.68 Cr**, price × actual shares | Yahoo stage-1 ₹79,037 Cr; tool reports 0.01% deviation |
-| FY26 revenue | ₹15,786.51 Cr, annual report | Stockanalysis ₹157,865M, Screener ₹15,787 Cr; rounding agreement |
-| FY26 PAT / EPS | ₹1,835.18 Cr / ₹61.91, annual report | Stockanalysis ₹18,352M / ₹61.91; Screener rounds PAT to ₹1,835 Cr |
-| TTM revenue / PAT | ₹18,265.2 Cr / ₹2,282.7 Cr, Stockanalysis | Screener ₹18,265 / ₹2,283 Cr; agreement |
-| TTM EPS | **₹77.01 reported**, both financials pages | At selected close, tool PE **34.63x**; do not copy an intraday PE |
-| Q2 FY27 revenue / PAT | ₹4,904 Cr / ₹509 Cr | Company release and Screener agree; +35% / +31% YoY per release |
-| H1 FY27 revenue / PAT | ₹9,937 Cr / ₹1,268 Cr | Company call; quarterly aggregates agree after rounding |
-| Book value / dividend | ₹516 / ₹9 annual cash dividend | Screener; ₹9 is consistent with FY26 annual-report holding-company dividend; independent per-share dividend cross-check incomplete; yield 0.34% |
-| Debt | FY26 ₹5,083 Cr; Sep-26 ₹5,375 Cr | Screener; FY26 ₹5,083 Cr independently in ICICI Direct |
-| Promoter holding | 50.26% Sep-26 | NSE shareholding listing; Screener and broker table agree after rounding |
+Listed for decades, Nifty 500 / F&O stock, broad sell-side coverage, quarterly filings on NSE/BSE. Consensus trap: "China+1 fluorochemicals compounder" has been the thesis for five years, yet the stock's 5-yr price CAGR is only +4.3%: the market already paid up for growth in FY22.
 
-Sources: [Screener consolidated](https://www.screener.in/company/SRF/consolidated/), [Stockanalysis financials](https://stockanalysis.com/quote/nse/SRF/financials/), [statistics](https://stockanalysis.com/quote/nse/SRF/statistics/), [September acquisition disclosure](https://bazaarwatch.com/announcement/117677/srf-ltd-the-exchange-has-received-the-disclosure-under-regulation-29-2-of-sebi-substantial-acquisiti), [FY26 consolidated statements](https://www.srf.com/annual-report-2025-26/docs/consolidated-financials.pdf).
+---
 
-**Price timing:** Screener ₹2,646 and Stockanalysis statistics ₹2,636.50 were 21-Dec observations, not the selected close. Their market caps therefore should not match an 18-Dec calculation exactly. No unresolved >5% discrepancy in selected revenue, PAT or share-count comparisons.
-**Share-count trap:** ₹297.44 Cr reported equity capital includes forfeited-share amounts; dividing this aggregate by ₹10 overstates actual outstanding shares. Use the explicit 296,424,825 shares, reconciled above. Diluted shares in the acquisition filing are 296,657,635, including outstanding employee options.
-**Profit quality:** FY26 includes ₹99.12 Cr CER tax-provision reversal and ₹84.95 Cr one-time Labour Codes expense. These partly offset but are not identical after tax. Reported EPS is retained; no unsupported clean-EPS uplift. Screener nets exceptional items into its presentation of other income; the annual report separately shows ₹107.06 Cr other income and the labour charge. [Annual report](https://www.srf.com/annual-report-2025-26/docs/consolidated-financials.pdf)
+## Core data (two sources, cross-checked)
 
-**Stage-1 re-verification:** Yahoo ROE 14% corresponds broadly to FY26, not Screener's 16% five-year average; Yahoo OCF/NI 1.52 differs from the five-year 1.433 calculated below. Yahoo profit CAGR −5% is consistent with FY23–FY26 −5.32% from rounded PAT; it is not a long-term structural growth rate. FY26 PE 43.1x and market cap reconcile.
+| Metric (₹ Cr unless stated) | Value | Screener.in | stockanalysis | Check |
+|---|---|---|---|---|
+| Share price | ₹2,666.50 (18 Dec close, NSE store) | ₹2,642 (21 Dec) | ₹2,641.80 (21 Dec) | ✅ 0.9% intraday drift; ₹2,666.50 used throughout |
+| Shares outstanding | 29.642 Cr | equity capital ₹297 Cr ÷ FV ₹10 ≈ 29.7 Cr | 296.42M | ✅ |
+| Market cap | ₹79,040 Cr (price × shares) | ₹78,327 Cr | ₹78,320 Cr | ✅ 0.91% gap (price date) |
+| FY26 revenue | 15,787 | 15,787 | 15,786.5 | ✅ 0.00% |
+| FY26 net profit | 1,835 | 1,835 | 1,835.2 | ✅ |
+| TTM revenue (to Sep-26) | 18,265 | 18,265 | 18,265.2 | ✅ |
+| TTM net profit / EPS | 2,283 / ₹77.01 | 2,283 / ₹77.01 | 2,282.7 / ₹77.01 | ✅ |
+| Book value / share | ₹516.4 | ₹516 | ₹516.43 | ✅ |
+| Dividend | ₹9 (FY26) | payout 15% | ₹9 FY26; ₹10 "current" | ✅ FY26 ₹9 used (yield 0.34%) |
+| Borrowings (Sep-26) | 5,375 | 5,375 | total debt 5,375; cash 903 | ✅ |
+| Promoter holding | 50.26%, flat since Jun-24 | 50.26% | Trendlyne 50.3% | ✅ |
+| Promoter pledge / encumbrance | 0% | — | Trendlyne 0%; KAMA FY26 Reg 31 declaration: nil | ✅ (secondary) |
 
-## Bonus and split check — before using history
+**Bonus/split trap checked:** equity capital jumped ₹60 Cr → ₹297 Cr in FY22 (a bonus issue); Screener's EPS series is already on today's share basis (FY21 PAT ₹1,198 Cr ÷ 29.64 Cr shares = ₹40.4 = Screener's ₹40.44) and the local price store is adjusted, so the PE band is like-for-like.
 
-NSE confirms **4:1 bonus, ex-date 13 October 2021, record date 14 October**: one old share became five. Post-bonus historical EPS must pair with adjusted prices. The band below begins April 2022 and uses post-bonus FY22–FY26 EPS, avoiding any reliance on unverified pre-bonus price adjustment. No later action appeared in the action history fetched. Ten-year CAGR is not used in valuation.
-[NSE adjustment circular](https://archives.nseindia.com/content/circulars/FAOP49927.pdf), [NSE corporate actions](https://www.nseindia.in/companies-listing/corporate-filings-actions?symbol=SRF).
+**Profit quality:** TTM includes the Dec-25 quarter at a 4% tax rate (₹433 Cr PAT on ₹452 Cr PBT) and a −₹46 Cr other-income item. At a 25% tax rate TTM PAT would be ₹2,189 Cr (EPS ₹73.85). Q1 FY27 (OPM 25%) also benefited from low-cost inventory (PL Research); Q2 OPM fell back to 19%.
 
-## Gate 1 — Circle of competence: ★★★☆☆ — Grey
+---
 
-SRF earns money manufacturing chemicals, performance films/foil, and technical textiles. The cash engines have different cycles: refrigerant volumes/prices, specialty-chemical customer launches, packaging spreads and tyre/textile demand.
-Ten years out the manufacturing franchise is understandable; product economics are less predictable as refrigerants transition toward HFO and new materials require qualification.
-**Assessment:** sector-level understanding is adequate, but product-level pricing, customer concentration and future returns on new plants are not verified. This is a genuine forecasting limitation, not evidence the business is unintelligible.
-**On the other hand:** the existing operating platform and repeat customer relationships are tangible, and diversification reduces dependence on one end market.
+## Gate 1 — Circle of competence ★★★☆☆
 
-## Gate 2 — Economic characteristics: ★★★☆☆ — Grey
+- **How it makes money:** Screener's profile lists technical textiles, chemicals, packaging films, aluminium foil and other polymers. **Chemicals** (49% of FY26 business per Screener, vs 46% FY25) has two divisions: fluorochemicals (refrigerants such as R22 and HFC blends, pharma propellants, chloromethanes, HF) and specialty chemicals (fluorinated intermediates for agrochem, pharma, materials). Chemicals is the profit engine; the films/textiles product detail was not verified this session.
+- **In 10 years:** very likely still making fluorine chemistry; the mix will shift from HFCs (being phased down under Kigali) toward HFOs (₹2,300 Cr Odisha project), specialty intermediates and new lines (₹600 Cr battery-grade aluminium foil approved Q2 FY27).
+- **Key variables:** refrigerant prices (driven by quota discipline and HFC phase-downs, not verified in detail), agrochem destocking cycles, Chinese overcapacity in specialty chemicals (Q2 FY27 commentary), execution of ~₹2,500 Cr FY27 capex (Q1 call, secondary).
+- **Why only 3 stars:** three unrelated cyclical businesses; specialty chemicals profitability depends on customer pipelines that outsiders can't see.
 
-| Test | Evidence | Assessment |
-|---|---|---|
-| ROE | Five-year 16%, FY26 14% (Screener rounded) | Historical average clears 15%; current year does not |
-| Gross margin | TTM 47.00%, calculated from Stockanalysis gross profit/revenue | Clears 40%, but manufacturing gross margin alone is not pricing power |
-| Cash conversion | FY22–26 OCF ₹12,143 / PAT ₹8,473 = **143.31%** | Strong; clearly above 50% veto floor |
-| FCF quality | FY22–26 ₹289, ₹50, −₹108, ₹1,265, ₹747 Cr | Mostly positive, but well below earnings in expansion years |
-| Capital intensity | FY26 inferred capex ₹1,807 Cr, 11.45% of sales | Heavy reinvestment; not asset-light |
-| Debt | Sep debt / TTM PAT = 2.35 years | Below three-year guideline; different dates disclosed |
+## Gate 2 — Is it a good business? ★★★☆☆
 
-Annual cash-flow and FCF inputs are from Screener; not all are independently checked. FCF means operating cash less capital expenditure, not total investing cash flow. FY26 FCF yield is **0.95%** at the selected market value, materially below earnings yield **2.89%**.
-**Assessment:** profitable and cash-generative, but the cost of sustaining growth limits owner cash earnings.
-**On the other hand:** FY25 and FY26 FCF improved from FY24; three consecutive negative-FCF years are absent. No FCF veto fires.
-
-## Gate 3 — Moat: ★★★☆☆ — Grey
-
-| Moat | Evidence | Direction / limitation |
-|---|---|---|
-| Brand/pricing | Refrigerant market positions; current pricing strength | Cyclical; no consumer-brand premium established |
-| Switching costs | Specialty chemistry development and customer qualification | Plausible and supported by call commentary; contracts/retention not quantified |
-| Network effects | None identified | Not applicable |
-| Scale/cost | Integrated plants, process know-how and global distribution | Useful; China overcapacity constrains pricing |
-| Technology | Company describes over 500 scientists/engineers/scale-up specialists and HFO development | Potentially widening; investment returns remain unproven |
-
-₹10,000 Cr could fund substantial competing capacity; it would not instantly reproduce process learning and customer approvals. Thus the moat is meaningful in selected products, not across the whole conglomerate.
-**On the other hand:** commoditised films and parts of chemicals remain exposed to price competition. The October call explicitly acknowledges specialty pricing pressure. [Q2 call](https://www.srf.com/storage/files/earning-calls/1793166072.pdf)
-
-## Gate 4 — Management: ★★☆☆☆ — Grey
-
-Ashish Bharat Ram is chairman/MD; the promoter group owns 50.26%. The 2026 KAMA transfer is intra-group and should not be mistaken for aggregate promoter selling.
-Management reiterated chemicals revenue growth toward the top of its **15–20% FY27 guidance**, but declined to promise margins. H1 growth supports execution; it does not prove through-cycle returns.
-Capital allocation is ambitious: new HFO and advanced-material investments plus a **₹600 Cr battery-grade aluminium foil project**. The ₹9 dividend is modest against the reinvestment programme. [ICICI Direct Q2 note](https://mailcontent.icicidirect.com/mailcontent/idirect_srf_q2fy27.pdf)
-FY26 B S R & Co. LLP annual opinion is unmodified. However, GST/vendor/inventory master audit logs were disabled for parts of FY26 and privileged edits to logs were not themselves logged. This warrants a one-star governance downgrade from a provisional three stars; it is **not a qualified/adverse financial-statement opinion** and does not fire the user-defined auditor veto.
-**On the other hand:** the report gives a clean financial-statement opinion and clean Indian-component CARO conclusion; no actual log tampering is established. Prior-year opinions and auditor appointment tenure remain unverified. [FY26 audit](https://www.srf.com/annual-report-2025-26/docs/consolidated-financials.pdf)
-CEO succession resilience is unproven; the technical workforce offers some institutional depth.
-
-## Gate 5 — Price and margin of safety: ★★★☆☆ — Grey
-
-At ₹2,666.50: reported TTM PE **34.63x**, FY26 PE **43.07x**, P/B **5.17x**, FY26 FCF yield **0.95%**, dividend yield **0.34%**. Stockanalysis's displayed forward PE is 31.55x at a different price timestamp; analyst estimates are not used as facts.
-
-`india_data.py pe-band` uses daily prices during FY(N+1) divided by FY N EPS; this is a lagged annual-earnings band, not a true daily TTM band.
-
-| EPS year / EPS | PE min | Median | Max |
+| Metric | SRF | Standard | Pass? |
 |---|---|---|---|
-| FY22 / ₹63.72 | 32.2x | 36.8x | 44.4x |
-| FY23 / ₹72.95 | 28.9x | 32.4x | 35.5x |
-| FY24 / ₹45.06 | 47.6x | 54.1x | 67.1x |
-| FY25 / ₹42.20 | 56.7x | 69.7x | 77.9x |
-| FY26 / ₹61.91, partial | 37.2x | 41.8x | 47.5x |
+| ROE | 10-yr 17%, 5-yr 16%, 3-yr 12% (Screener); TTM 14–16% | >15% good, >25% excellent | ⚠️ pass on 5-yr, falling |
+| Gross margin | 48.1% FY26, 47.0% TTM (stockanalysis) | >40% | ✅ |
+| FCF ≈ net profit | FY22–26 cumulative FCF ₹2,243 Cr = **26% of PAT**; TTM FCF ₹376 Cr | ≈100% | ❌ |
+| Capex intensity | capex = 82% of OCF (FY22–26); TTM capex ₹1,910 Cr = 10.5% of sales | asset-light | ❌ capital-heavy |
+| Debt / net profit | 2.35 years (₹5,375 Cr ÷ TTM PAT) | <3 years | ✅ |
 
-Across 1,170 sessions: **median 42.2x**, p25 35.1x, p75 58.4x. Current FY26-basis PE is the 53rd percentile; TTM-basis PE is the 22nd percentile, but mixing bases overstates apparent cheapness. FY24–25 depressed earnings inflated the historical band.
+Three of five pass. SRF converts profit into operating cash very well (OCF/PAT 1.43x), but almost all of it goes back into plants: chemicals is a reinvestment treadmill, and the 3-yr ROE of 12% shows the FY23–25 capex earned little during the downcycle.
 
-### Three-year scenarios — all estimates, ex-dividends
+**Mid-cycle earnings (chemicals are cyclical):** net margin swung 15.2% (FY22) → 8.5% (FY25) → 12.5% (TTM). FY22–26 is one full chemicals cycle (two peak years FY22–23, two trough years FY24–25, recovery FY26); its average net margin 12.0% × TTM sales ₹18,265 Cr = **mid-cycle EPS ₹73.99 (est., used)**. Cross-checks: tax-normalised TTM ₹73.85; 10-yr average margin (11.6%, which adds FY17–21, a different, smaller asset base) gives ₹71.74; mid-cycle ROE 16% × BVPS ₹516 = ₹82.6 (upper bound). FY22–26 average EPS ₹57.17 reflects a smaller asset base.
 
-| Case | EPS CAGR (est.) | Exit PE (est.) | Year-3 EPS | Target | Price return |
-|---|---|---|---|---|---|
-| Bull | 15% | 47.5x | ₹117.12 | **₹5,563.3** | +27.78%/yr |
-| Base | 8% | **42.2x** | ₹97.01 | **₹4,093.8** | **+15.36%/yr** |
-| Bear | −10% | 28.9x | ₹56.14 | **₹1,622.5** | −39.15% total |
+**On the other hand:** the current upcycle is real: HFC quotas in China and the US phase-down have lifted refrigerant prices, H1 FY27 revenue is up ~33%, and management reiterated FY27 chemicals growth of 15–20% (higher end). If refrigerant pricing holds, TTM earnings are the floor, not the peak.
 
-**Base anchor:** exactly the stock's own whole-period median, per user rule. Eight-percent EPS growth assumes moderate plant utilisation gains after the H1 rebound, not perpetual 30–50% profit growth. The target also relies on multiple expansion from today's TTM PE: it is not solely operating compounding.
-**Upper-bound test:** illustrative 15% sales growth gives ₹27,779.09 Cr after three years. The call/broker describes new addressable applications, but no independently verified total group TAM and maximum share were obtained. Therefore the 80%-of-TAM constraint cannot be certified; the bull case remains low confidence. The bull exit is capped at the recent FY26 window high, below FY24–25 extremes; no unverified new-market revenue is separately added.
-**Absolute bear anchor:** falling earnings from weaker refrigerants/films and delayed projects take EPS to ₹56.14, between FY24 trough and FY26 earnings. The 28.9x exit is the actual post-bonus band low, not a discount invented from today's PE. The −39.15% loss is a scenario, not a maximum; severe operating/governance failures can lose much more.
-**Countercase:** using the FY23-window median of 32.4x with the same base EPS gives ₹3,143.14 and **5.97%/yr including dividend**: FAIL under the user's price rule. The historical premium is the key valuation risk.
-Price-only 12% entry: ₹4,093.8 / 1.12³ = **₹2,913.89 (est.)**. Even below this threshold, business/governance gates must improve before PASS.
-Would a halving justify adding? Only after verifying that the fall reflects a cycle rather than permanent asset impairment, financing trouble or governance damage. No automatic averaging down.
+## Gate 3 — Moat ★★★☆☆
 
-## Gate 6 — Discipline: Grey, buyer-dependent
+| Moat | Present? | Evidence | Direction |
+|---|---|---|---|
+| Brand / pricing power | No | Commodity refrigerants and films; prices set by the global cycle | — |
+| Switching costs | Partial | Specialty intermediates are qualified into innovators' regulatory filings; switching suppliers takes years | Stable |
+| Network effects | No | — | — |
+| Scale / cost | Yes | Makes its own HF feedstock and downstream refrigerants/intermediates (Screener profile); HFO project under way | Stable |
+| Technology / regulation | Yes | Fluorine chemistry is hazardous and hard to permit; HFC phase-down quotas limit new entrants | Widening (HFO move) |
 
-Do not buy because the stock passed stage 1, appears cheap against a high historical PE, or has a recent earnings rebound. A five-year trading suspension would require confidence in project cash returns and refrigerant transition economics that this review has not established. No position size is prescribed without the investor's loss capacity; inability to tolerate a total loss would veto the trade personally.
+**If a competitor got ₹10,000 Cr:** other Indian fluorochemical producers and much larger Chinese capacity already exist (peer set not verified this session). Money buys plants; permits and innovator qualifications take years.
+**On the other hand:** films and specialty chemicals face Chinese oversupply right now (Q2 FY27 commentary); in those segments the moat is thin.
 
-## India red flags — every required check
+## Gate 4 — Management ★★★★☆
 
-| Check | Finding and status |
+| Check | Assessment |
 |---|---|
-| >25% promoter pledge/encumbrance; latest trend | **Grey: partial verification.** September KAMA disclosure says nil pledge/lien/NDU/other; secondary sources show 0% latest pledge. Full Sep group NDU declarations and full eight-quarter primary trend not read; no firing evidence found |
-| NDU ruling | >25% securing promoter/sponsor borrowing would **fire**, irrespective of name. No such arrangement established; absence of a pledge alone is insufficient |
-| Annual auditor / mid-term resignation | FY26 unmodified B S R opinion; audit-trail issue explained above. **Grey** for FY24–25 opinions, tenure and complete subsequent resignation search; no auditor veto established |
-| Five-year OCF/PAT | **Clear**, 143.31%; no three-year negative-FCF run |
-| Receivables faster than revenue for three years | **Grey**, debtor days 44→54→54→59 (FY23–26); flat FY25 breaks a continuously rising-days sequence. Amount-based growth series not independently verified; do not fire merely because days rose once |
-| Material group loans / related parties | FY26 note 34 lists goods sales ₹48.72 Cr, rent ₹9.93 Cr, services ₹7 Cr and CSR contributions ₹37.36 Cr; no >10%-of-net-worth group loan seen in the note. **Grey** pending standalone guarantees/advances and latest interim RPT completeness |
-| SEBI / ED / SFIO / CBI fraud etc. | **Grey: not verified exhaustively.** Customs/tax proceedings exist; not automatically a fraud/fund-diversion veto. No qualifying open action established |
-| GSM | **Grey: current list not checked directly.** F&O eligibility supports liquidity, not a substitute for list verification |
-| Preferential dilution / >25% unexplained share growth | Actual shares broadly stable since FY22 post-bonus; small ESOP overhang. FY26 CARO says no preferential/private placement; no dilution veto established |
-| Promoter holding down >10 percentage points | **Clear**: 50.53% Dec-23 vs 50.26% Sep-26; internal KAMA transfers are not group exits |
-| Contingent liabilities >50% net worth | FY26 claims plus show-cause amounts ₹269.87 Cr / ₹14,042 Cr book equity = **1.92%**, well below threshold; gross erroneous tax demand discussed below |
-| Standalone vs consolidated profit gap | **Grey:** overseas manufacturing subsidiaries explain direction, but full profit bridge not independently reconciled |
-| ASM / free float | **Grey** current ASM list not read; local average turnover ₹82.7 Cr/day supports tradability, not clearance for every position size |
+| Promises vs delivery | 10-yr sales CAGR 13%, profit CAGR 16% (Screener); the FY24–25 downturn was industry-wide |
+| Capital allocation | Disciplined but capex-heavy: ~₹9,900 Cr capex FY22–26 (OCF − FCF), debt kept at ~2.4x PAT; acquisition history not checked |
+| Shareholder alignment | Promoter group (KAMA Holdings + KAMA Realty) holds 50.26%; no pledge |
+| Governance | Auditor B S R & Co. LLP; FY26 annual results reported with an **unmodified opinion** (search summary of NSE Q4 FY26 filing; filing timed out when opened). Screener flags "might be capitalizing the interest cost" (plausible given large CWIP, ₹2,122 Cr; not verified). Related-party note not read |
+| Succession | Family-controlled; leadership names not verified this session |
+| Runs without the CEO? | Largely yes: process-driven chemical operations |
 
-The FY26 tax note records a ₹327.44 Cr demand said to contain computational errors, with only ₹10.67 Cr recognised in contingencies for that assessment. The distinction is material to disclosure quality even though neither amount approaches half of net worth. The CER tax benefit remains subject to ultimate legal finality. [Notes 30, 32, 34](https://www.srf.com/annual-report-2025-26/docs/consolidated-financials.pdf)
+## Gate 5 — Margin of safety ★★☆☆☆
 
-## Key risks and counter-evidence
+| Metric | Value |
+|---|---|
+| PE, reported TTM | 34.6x (₹77.01) |
+| PE, mid-cycle EPS (₹73.99, est.) | **36.0x** |
+| PE on last FY (band basis, FY26 ₹61.91) | 43.1x → **70th percentile** of the band |
+| Forward PE | 31.6x (stockanalysis consensus) |
+| PB | 5.2x |
+| Dividend yield | 0.34% (FY26 ₹9) |
+| FCF yield (TTM) | 0.48% |
 
-1. **Cycle mistaken for moat:** refrigerant/film pricing can reverse; customer qualification and process development offer some protection.
-2. **Heavy reinvestment:** new materials and refrigerant transitions may dilute returns; existing OCF and manageable debt provide capacity to invest.
-3. **Historical-PE dependence:** base 42.2x supports attractive return; 32.4x changes it to a price FAIL.
-4. **Controls and verification gaps:** audit-log weaknesses and incomplete current declarations prevent clean governance clearance; FY26 financial opinions are unmodified.
-5. **Tax/earnings noise:** CER reversal flatters earnings and litigation remains; the Labour Codes expense depresses reported earnings in the opposite direction.
+**PE band** (`india_data.py pe-band`, NSE adjusted prices FY18–FY27 ÷ Screener FY EPS): min 15.0x · p10 20.6x · p25 25.0x · **median 33.6x** · p75 50.3x · p90 64.7x · max 77.9x. The band is distorted by the cycle: trough-EPS years (FY24, FY25) traded at 54–70x because the market looked through the trough.
 
-## Mirror test — not passed for purchase
+**Three scenarios (3 years, `financial_rigor.py three-scenario`, base EPS = mid-cycle ₹73.99 est.):**
 
-> At ₹2,666.50, SRF makes chemicals, films/foil and technical textiles. Its defensible assets are process expertise and customer qualification, with substantial commodity exposure. Promoter management has delivered growth, but controls and capital returns need stronger evidence. The historical-median model offers 15.70% annual return including dividend, yet a lower observed PE gives only 5.97%. The bear case loses 39.15%, and that is not a worst-case bound. Therefore the evidence does not yet support a confident purchase.
+| Scenario | EPS growth | Exit PE | Target EPS | Target price | vs ₹2,666.50 | Price CAGR |
+|---|---|---|---|---|---|---|
+| Bull | 16% | 45x | ₹115.49 | ₹5,197 | +95% | +24.9%/yr |
+| Base | 11% | 33.6x (band median) | ₹101.19 | **₹3,400** | +27.5% | **+8.4%/yr** |
+| Bear | −2.5% | 25x (band p25) | ₹68.58 | ₹1,715 | −36% | −13.7%/yr |
 
-| Result | Competence | Business | Moat | Management | Safety |
-|---|---|---|---|---|---|
-| **GREY** | ★★★☆☆ | ★★★☆☆ | ★★★☆☆ | ★★☆☆☆ | ★★★☆☆ |
+- **Base logic:** 11% sits between 5-yr profit CAGR (10%) and 10-yr sales CAGR (13%), with ~₹2,500 Cr/yr capex adding capacity; margins held at mid-cycle. Exit at the band median per house rule; no reason to depart (the median already mixes peak and trough years).
+- **Base-case return = 8.4% price CAGR + 0.34% dividend yield = 8.8%/yr → GREY (8–12%).**
+- **Break-evens (not back-solved into the base):** off ₹73.99, 8%/yr needs 10.2% EPS growth and 12%/yr needs 14.3%. Off reported TTM ₹77.01: 8.7% and 12.8%. Off the 10-yr-margin ₹71.74: 11.3% and 15.5%.
+- **Ceiling check (bull):** 16% a year takes revenue to ~₹28,510 Cr. That needs the HFO, specialty and foil projects all ramping on time; aggressive but not beyond SRF's capex plan (est.).
+- **Floor check (bear):** anchored on the FY24–25 trough net margin (9.3% avg) on today's sales base (EPS ₹57.56), sales +6%/yr → EPS ₹68.6 in 3 years, at the band p25 of 25x. Trough EPS × p10 (20.6x) would be a double hit (₹1,413, est.); the market paid 54–70x on trough EPS last cycle, so the bear case is not certain to be this bad.
+- **Entry price for 12%/yr price-only to the base target:** ₹3,400.0 ÷ 1.12³ = **₹2,420** (est.).
+- **Would you add if it halved?** At ~₹1,333 it would be ~18x mid-cycle EPS, near the band p10: yes, for a business this entrenched in fluorine chemistry.
 
-No unconditional PASS gate count is asserted: Gates 1–5 are qualified and Gate 6 is investor-dependent. Close the audit-history, encumbrance, current enforcement/surveillance and product-return gaps before upgrading.
-> “Price is what you pay; value is what you get.” — Warren Buffett. The first rule remains avoiding permanent loss.
+## Gate 6 — Discipline
 
-## Reproducibility and remaining gaps
+Not scored. The stock is −12.6% over a year and −15% from its 52-week high while TTM profit rose 46% (Screener), so a buy now would be a "cheaper than it was" argument, not FOMO. But "cheaper than FY22" is not cheap: 36x mid-cycle earnings for a capital-heavy cyclical.
 
-Commands run from repository root: `date`; `india_data.py quote SRF`; `marketcap SRF --shares 296424825 --reported 790370000000`; `pe-band SRF --eps 2022:63.72 2023:72.95 2024:45.06 2025:42.20 2026:61.91 --current-eps 77.01`; `financial_rigor.py verify-valuation`, `three-scenario`, and `calc` for all derived arithmetic.
-The scenario call used EPS 77.01, growth 0.15/0.08/−0.10, PE 47.5/42.2/28.9 and three years. Exact multiples apply even though the tool visually rounds its PE labels.
-Downloads/extracts are confined to the authorised SRF scratch folder. Company names were checked in the annual report and call.
-The call initially failed in the web reader, then succeeded via direct company PDF download; annual PDFs likewise succeeded by direct download. Stockanalysis direct Python fetch returned 403; web-reader pages succeeded, so no values were filled from memory.
-Main gaps: full eight-quarter primary encumbrance series/current NDU declarations; FY24–25 opinions/tenure; exhaustive enforcement and GSM/ASM status; standalone group guarantees and profit bridge; independently verified product TAM/customer concentration; full second-source cash-flow history. Bull TAM validation is incomplete.
+---
 
-Additional ownership sources: [NSE Sep-2026 shareholding listing](https://www.nseindia.in/companies-listing/corporate-filings-shareholding-pattern?symbol=SRF), [latest pledge observations](https://www.plenitude.co.in/pages/srf-share-price). These supplement, but do not replace, the unread current NDU declarations.
+## India red-flag checks
 
-Validation: `python3 tools/checklist_result.py validate local/stage2_results/SRF.json` returned **`ok SRF.json`**. `report_audit.py extract --dry-run` sampled 11 of 70 detected points; this is a preview, not independent audit clearance. The parser mistook some FY26 references for numerical metrics.
+| Check | Result | Basis |
+|---|---|---|
+| Promoter pledge/encumbrance >25% (incl. NDUs securing promoter borrowing) or rising | ✅ Clear: 0% pledged; KAMA Holdings declared nil encumbrance for FY26; Sep-26 KAMA → KAMA Realty transfers are inter-se, not encumbrances | Trendlyne; ScanX (KAMA Reg 31 declaration); Investywise. Sep-26 SHP not read directly |
+| Auditor resigned / qualified opinion | ⚪ Grey (partial): B S R & Co. LLP, FY26 audited results reported unmodified per a search summary of the NSE filing (filing timed out when opened); FY24/FY25 opinions not checked; FY25 KAM on derivatives accounting | NSE integrated filing (5 May 2026), via search |
+| Cash conversion: 5-yr OCF < 50% of PAT | ✅ Clear: **143%** (₹12,143 Cr OCF vs ₹8,473 Cr PAT, FY22–26) | Screener |
+| Receivables growing faster than revenue (3 yrs) | ✅ Clear on the current trend, ⚠️ watch: year by year, receivables vs revenue growth FY24 +8.8% vs −11.6%; FY25 +11.6% vs +11.8%; FY26 +18.1% vs +7.4% (FY25 breaks a 3-year run). Cumulative FY23→FY26: receivables +43% vs revenue +6% (the stricter reading). Current trend: debtor days 59 at Mar-26 → 58 at Sep-26 on annualised H1 FY27 sales (₹3,161 Cr receivables; H1 revenue +33% YoY) | Screener (balance-sheet schedule) |
+| Material related-party / group lending | ⚪ Grey: FY26 annual report not read | — |
+| SEBI / ED / SFIO / CBI action | ✅ None found. Disclosed tax/customs disputes: ₹327 Cr income-tax demand (Apr 2026, company calls it a technical error), ₹38.5 Cr customs demand (Jan 2026) | web search, ScanX (secondary) |
+| GSM list | ✅ F&O stock, ₹83 Cr daily turnover; list not checked directly | india_data.py |
+| Dilution | ✅ Clear: share count unchanged since the FY22 bonus | Screener |
+| ⚠️ Promoter holding falling | ✅ Clear: 50.53% → 50.26% in 3 years | Screener |
+| ⚠️ Contingent liabilities / standalone vs consolidated gap | ⚪ Grey: FY26 note not read; ₹327 Cr tax demand alone is ~2% of net worth | — |
+| ⚠️ ASM / free float | ✅ Clear | — |
+
+---
+
+## Key risks
+
+1. **Refrigerant price cycle:** TTM margins rest on HFC pricing; a loosening of Chinese quotas or a demand slump would take earnings back toward FY25's ₹42 EPS.
+2. **Capex treadmill:** 82% of operating cash reinvested; returns on the FY23–25 wave were poor (3-yr ROE 12%).
+3. **Chinese oversupply** in specialty chemicals and packaging films (Q2 FY27 commentary).
+4. **HFC phase-down:** Kigali schedules eventually shrink HFC volumes; the HFO transition must succeed.
+5. **Working capital:** receivables and inventory rose faster than sales in FY26 (inventory days 111 → 131).
+
+---
+
+## Mirror test
+
+> "I'm buying SRF at ₹2,666.50 because:
+> 1. The business is fluorine chemistry (refrigerants, agrochem intermediates) plus films and tyre cord; I understand it, though the cycle is hard to call.
+> 2. Its moat is integration and regulatory/permit barriers, stable to widening.
+> 3. Management (promoter family via KAMA Holdings) looks trustworthy and capital-disciplined, if capex-hungry.
+> 4. The current price is about ___ of intrinsic value — **cannot be completed:** base case returns 8.8%/yr, below the 12% bar; no discount.
+> 5. If I'm wrong, the downside is ~36% in the bear case."
+
+**Line 4 fails. Grey: a good business, not a bargain at this price.**
+
+---
+
+## Summary
+
+| Company | Result | Competence | Good business | Moat | Management | Margin of safety | Conclusion |
+|---|---|---|---|---|---|---|---|
+| SRF | ❓ Grey (price ceiling, no veto) | ★★★☆☆ | ★★★☆☆ | ★★★☆☆ | ★★★★☆ | ★★☆☆☆ | Clean, cash-generative fluorochemicals cyclical at 36x mid-cycle earnings; base case 8.8%/yr, near the FAIL line. Watch list: revisit near ₹2,420. |
+
+**Gaps to close before acting:** read the FY26 annual report (related parties, contingent liabilities, interest capitalisation, auditor's full opinion, FY24–26 opinions); read the Sep-26 shareholding pattern directly; reconcile Q2 FY27 chemicals segment profit (sources disagree: +10% vs −10%).
+
+> "Price is what you pay; value is what you get." — Warren Buffett
+
+---
+
+## Sources
+
+- Screener.in, SRF consolidated (incl. balance-sheet schedules): https://www.screener.in/company/SRF/consolidated/ (fetched 21 Dec 2026)
+- stockanalysis.com, NSE:SRF statistics and financials: https://stockanalysis.com/quote/nse/SRF/statistics/ (fetched 21 Dec 2026)
+- Local NSE bhavcopy store: `tools/india_data.py quote / history / pe-band / marketcap SRF` (close 18 Dec 2026)
+- Q2 FY27 results: https://www.indianchemicalnews.com/chemical/srf-q2-profit-jumps-31-to-rs-509-crore-revenue-35-32367 ; https://www.multibagg.ai/market-pulse/articles/srf-q2-fy27-results-margins-cmvkx1opp00102ls0mzpn2rx6 ; https://www.plindia.com/pl-research/srf-srf-in-q2fy27-result-update-higher-hfc-volumes-and-realisations-support-growth-upgrade-to-hold/
+- Pledge: https://trendlyne.com/equity/share-holding/1283/SRF/latest/srf-ltd ; https://scanx.trade/stock-market-news/companies/kama-holdings-limited-confirms-zero-encumbrance-on-srf-limited-shares-for-fy26-under-sebi-takeover-regulations/40699427
+- Auditor (unmodified opinion, FY26): https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_155714_05052026224132_iXBRL_WEB.html
+- Disputes: https://scanx.trade/stock-market-news/stocks/srf-limited-faces-38-49-crore-customs-duty-and-penalty-demand-over-import-classification-issues/30632370

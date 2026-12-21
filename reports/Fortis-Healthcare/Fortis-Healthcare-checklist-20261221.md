@@ -1,179 +1,205 @@
-# Fortis Healthcare — Investment Checklist
+# Fortis Healthcare — Buffett Pre-Purchase Checklist
 
-**Data cutoff: 21 December 2026. Price anchor: ₹909.55, NSE close 18 December 2026.**
-Standard track: Medical Care Facilities. Stage-1: PASS. All financial amounts are consolidated ₹ crore unless stated; per-share values are ₹.
-Latest required annual period is FY26, ended 31 March 2026 (60-day deadline: 30 May); latest required quarter is Q2 FY27, ended 30 September 2026 (45-day deadline: 14 November). Q3 FY27 has not ended. Q2/H1 results were filed 5 November 2026. [Q2 filing][Q2]
+**Ticker:** NSE: FORTIS · BSE: 532843 · **Data cut-off:** NSE close 18 Dec 2026 (₹909.55, local bhavcopy store); financials to Q2 FY27 (quarter ended 30 Sep 2026, results 5 Nov 2026) · **Report date:** 21 Dec 2026
+**All amounts:** ₹ crore (Cr), consolidated, unless stated. FY = April–March. Track: standard (Medical Care Facilities).
 
-## Decision — FAIL: enforcement veto
+> For research and learning only. Not investment advice.
 
-- **Fired veto:** the latest statutory review explicitly identifies an ongoing SFIO investigation into alleged improper transactions at Fortis and subsidiaries. This meets the checklist's open-enforcement rule. It is separate from the court-directed forensic audit and from an auditor qualification. [Q2 filing][Q2]
-- **Counterevidence:** the matters originate before the reconstituted board took control in FY18; Fortis is cooperating and pursuing recovery against former promoters. Management expects limited additional financial impact. This is not a finding of wrongdoing by current management, but the rule has no legacy-case exemption.
-- **Price ceiling independently limits the result to GREY:** base-case return **10.85% price CAGR + 0.11% dividend yield = 10.96%/yr (est.)**. The required 12% is not met.
-- Base target **₹1,238.89 in three years (est.)**; conditional price-only 12% entry **₹881.82 (est.)**. A cheaper price cannot cure an open enforcement veto.
+---
 
-## Information richness — Grade A, legal confidence lower
+## Verdict: ❓ GREY — price ceiling + contested enforcement veto
 
-Fortis has substantial operating and financial disclosure. Legal outcomes remain uncertain; a clean audit does not resolve the investigation. Stage-1 averages are screening inputs, not conclusions.
+- **Base-case return ≈ 10.0%/yr:** 3-yr price CAGR **9.89%** to ₹1,207 (14% EPS growth, 59.2x exit = median of own PE band) **+ 0.11%** dividend yield. Inside the 8–12% band ⇒ GREY at best.
+- **Contested veto (enforcement):** the FY26 auditor's report (unmodified) carries an Emphasis of Matter on an **ongoing SFIO investigation "on Fortis Healthcare Limited"** into pre-2018 transactions. The wrongdoing alleged is by the former Singh-brothers promoters; the company is the complainant and no source fetched names FHL or current promoter IHH/NTK as accused. Literal trigger present, substance points away from the company ⇒ `contested`, not fired.
+- **What a pass needs:** a price near **₹859** (est.) for 12%/yr on the same base case, or evidence that EPS growth re-accelerates above ~16%/yr, plus closure of the SFIO probe and the Delhi HC forensic audit without findings against FHL.
 
-| Stage-1 item | Re-verification | Assessment |
-|---|---|---|
-| Average ROE 9% | Screener five-year average 9%; last year 11.2% | Confirmed, below 15% quality hurdle |
-| OCF/NI 1.65 | FY22–26 OCF/PAT 1.47x total consolidated PAT; 1.63x attributable PAT | Denominator explains much of difference |
-| Profit CAGR 21% | FY23–26 EPS ₹7.80 → ₹13.80: 20.95% CAGR | Confirmed per-share, not proof of future growth |
-| Last-FY PE 65.9x | ₹909.55 / FY26 EPS ₹13.80 | Confirmed |
-| Market cap ₹68,667 Cr | ₹909.55 × 754,958,148 / 10 million = ₹68,667.22 Cr | Confirmed |
+---
 
-## Core data and source reconciliation
+## Information richness: Grade A−
 
-| Metric | Primary / Screener | Independent cross-check | Conclusion |
+Listed since 2007, broker-covered, quarterly filings and concalls. But the legacy (2016–18) fraud saga generates litigation whose current state is reported inconsistently by the press, so legal items below are B-grade.
+
+---
+
+## Core data (two sources, cross-checked)
+
+| Metric | Value | Screener.in | stockanalysis | Check |
+|---|---|---|---|---|
+| Share price | ₹909.55 (18 Dec, NSE store) | ₹891 (21 Dec) | ₹893.75 (21 Dec, intraday) | price-date difference; 18 Dec close used throughout |
+| Shares outstanding | 75.50 Cr | equity cap ₹755 Cr ÷ ₹10 FV | 754.96M | ✅ |
+| Market cap @ ₹909.55 | ₹68,667 Cr | ₹67,267 Cr @ ₹891 | ₹67,474 Cr @ ₹893.75 | ⚠️ 2.08% gap = price date only (891 × 75.496 = 67,267) |
+| TTM revenue | ₹9,910 Cr (+18%) | 9,910 | 99.10B | ✅ 0.0% |
+| TTM net profit | ₹1,062 Cr (incl. minorities) / ₹1,038 Cr (owners) | 1,062 | 10.38B | ⚠️ 2.3% gap = minority interest |
+| TTM EPS | ₹13.76 | 13.76 (sum of 4 qtrs) | 13.76 | ✅ |
+| FY26 revenue / PAT | ₹9,128 / ₹1,064 Cr | ✅ | — | single source for FY |
+| Book value / share | ₹138.87 | ₹139 | 138.87 | ✅ |
+| Dividend | ₹1.00 / share (0.11%) | 0.11% | 1.00 | ✅ |
+| Debt | ₹2,525–3,164 Cr (Sep 2026) | 3,164 (borrowings) | 31.64B (total debt) | ⚠️ DSIJ quotes ₹2,525 Cr; gap likely lease liabilities. ₹654 Cr NCDs redeemed 18 Dec 2026 |
+| Promoter | Northern TK Venture (IHH) 31.17%, flat 12 qtrs | ✅ | Trendlyne 31.17% | ✅ |
+| Pledge / encumbrance | 0.0% pledged, 0.0% locked, all qtrs Dec-23→Sep-26 | — | Trendlyne | secondary only |
+
+**Split/bonus:** none (stockanalysis; Screener equity capital ₹755 Cr unchanged since FY19). The 2018 preferential issue to IHH (₹170/share) lifted equity capital from ₹519 Cr to ₹755 Cr (+45%) in FY19 — outside the 3-year dilution window and outside the PE band below.
+
+**Profit quality:** Q2 FY27 adjusted PAT ₹317 Cr vs reported ₹320 Cr (Quartr summary); exceptional items are small. But growth has stalled: **H1 FY27 EPS ₹7.67 vs ₹7.71 in H1 FY26**; adjusted H1 PAT +3.9% (₹581 vs ₹559 Cr) while revenue grew 17.4%. Interest (₹78–86 Cr/qtr vs ₹35 Cr two years ago), depreciation (+30% YoY) and ESOP cost (~₹140 Cr FY27, ~1.5% of revenue) absorbed the operating gains.
+
+---
+
+## Gate 1 — Circle of competence ★★★★☆
+
+- **How it makes money:** runs ~36 hospitals (~6,300 operational beds incl. O&M) in North India–heavy clusters; inpatient bed-days × ARPOB is the engine (~85% of revenue). Agilus Diagnostics (~57% owned via SRL legacy) adds ~₹448 Cr/qtr of path-lab revenue.
+- **In 10 years:** very likely still running tertiary hospitals; demand (ageing, insurance penetration, bed shortage) is structural.
+- **Key variables:** occupancy (72% Q2 FY27), ARPOB, payer mix (insurance/government schemes), regulatory pricing, execution of ~6,000 new beds (12,000 aspiration over 3–5 yrs).
+- **Why not 5:** the legal overhang (Daiichi, SFIO, forensic audit) and pending regulatory changes on pricing — management declined FY28 margin guidance "until there is clarity on regulatory impacts".
+
+## Gate 2 — Is it a good business? ★★☆☆☆
+
+| Metric | Fortis | Standard | Pass? |
 |---|---|---|---|
-| Price | Local NSE ₹909.55, 18 Dec | Screener ~₹887; stockanalysis ₹887.15, 21 Dec intraday | Different timestamps; anchor stays 18 Dec |
-| Shares | Company December valuation report: 754,958,148 | stockanalysis 754.96 million; SHP dematerialised total 754,869,809 | Valuation count agrees with secondary; demat count differs only 0.012%, not used as issued capital |
-| Market cap | Calculated ₹68,667.22 Cr | Yahoo screen ₹68,667 Cr; Screener ₹66,935 Cr at lower intraday price | No unexplained >5% difference |
-| FY26 revenue | Screener ₹9,128; Q2 filing FY26 comparator ₹9,127.84 | stockanalysis ₹9,127.8 | Agrees |
-| FY26 PAT | Total ₹1,064.19 in filing; Screener ₹1,064 | stockanalysis attributable ₹1,041.8 | Minority-interest basis differs |
-| TTM revenue | Screener ₹9,910 | stockanalysis ₹9,909.5 | Agrees |
-| TTM earnings | Screener total PAT ₹1,062, EPS ₹13.76 | stockanalysis attributable PAT ₹1,038.3, EPS ₹13.76 | Use attributable EPS for PE |
-| Q2 FY27 revenue / PAT | Filing ₹2,734.83 / ₹320.47 total PAT | PTI/The Week ₹2,735 / ₹320.47 | Revenue +17.3%, PAT −2.5% YoY |
-| Q2 / H1 EPS | ₹4.14 / ₹7.67, company release | TTM EPS independently matches secondary | H1 growth essentially flat |
-| BVPS / dividend | Screener ₹139 / 0.11% yield | stockanalysis ₹138.87 / ₹1 DPS; Trendlyne July-2026 dividend ₹1 | PB 6.55x; yield 0.11% |
-| September debt | Screener ₹3,164 including leases | stockanalysis ₹3,164.5 including leases | Management net debt ₹2,188 excludes leases; definitions differ |
-| TTM OCF / capex / FCF | Secondary ₹1,677.9 / ₹725.4 / ₹952.5 | FY26 CFO matches Screener ₹1,601 | TTM capex/FCF independently unverified |
+| ROE | 5-yr avg 9%, 3-yr 10%, last yr 11% (Screener); TTM 9.9% on book | >15% | ❌ |
+| Gross / EBITDA margin | OPM 23% FY26, 22% TTM | >40% gross (n/a for hospitals; EBITDA used) | ⚪ mid-tier vs Max/Medanta |
+| FCF ≈ net profit | FY22–26 OCF ₹5,812 Cr = **147% of PAT** (₹3,941 Cr); FY26 FCF ₹673 Cr = 63% of PAT | ≈100% | ✅ cash conversion strong, FCF diluted by capex |
+| Capex intensity | FY26 investing outflow ₹1,537 Cr ≈ OCF ₹1,601 Cr | asset-light | ❌ capital-heavy, rising with bed plan |
+| Debt / net profit | 3.0–3.3 yrs (₹3,164 Cr ÷ ₹1,038–1,064 Cr) | <3 yrs | ⚠️ borderline; ₹2,000 Cr IHH cash earmarked for debt reduction |
 
-**Corporate actions checked first:** local quote shows no split/bonus adjustment; Trendlyne records no split or bonus since 2000, stockanalysis no split. FY22–26 EPS is therefore used on the current ₹10 face-value basis. New preferential issues are dilution, not a split. Historical price CAGR is ex-dividend: 1/3/5-year +5.0% / +32.3% / +26.9% annually in the NSE store. [Corporate actions][CA]
+One clear pass of five (cash conversion), one borderline (debt). Hospitals convert cash well, but returns on equity have never cleared 11%; the book carries ~₹4,000 Cr of 2018 IHH capital and legacy goodwill.
 
-## Gate 1 — Circle of competence: ★★★★☆ — Pass
+**On the other hand:** ROCE rose from 2% (FY21) to 13% (FY26), EBITDA margin from 10% to 23% — the trend is up, and mature hospitals earn well above the blended figure.
 
-Fortis earns fees for hospital treatment and diagnostic testing through Agilus. Success depends on occupied beds, treatment mix, realised tariffs, clinician retention and expansion economics.
-Ten years from now the underlying service should remain necessary. The business model is understandable; clinical quality, accreditation and local catchments require industry knowledge beyond financial screening.
-Q2 hospital revenue was ₹2,340 Cr, while diagnostics gross revenue was ₹448 Cr before intercompany elimination. Do not add gross segment revenue to consolidated revenue. [Results release][PR]
-**On the other hand:** hospital economics are easier to understand than the group's litigation, subsidiary structure and acquisition accounting.
+## Gate 3 — Moat ★★★☆☆
 
-## Gate 2 — Economic quality: ★★★☆☆ — Grey
+| Moat | Present? | Evidence | Direction |
+|---|---|---|---|
+| Brand / pricing power | Partial | Fortis brand recovered post-2018; ARPOB ₹2.10 lakh/inpatient vs Max ₹2.31 lakh (Screener peer table) | Stable |
+| Switching costs | Weak | Doctor relationships; patients follow doctors | Stable |
+| Network effects | No | — | — |
+| Scale / cluster | Yes | Dense NCR/Punjab/Mumbai/Bengaluru clusters; 4 JCI + 34 NABH accreditations | Widening (bed additions, Gleneagles) |
+| Regulatory barriers | Yes | Land, approvals, 3–5 yr build times limit new supply | Stable |
 
-| Test | Evidence | Assessment |
+**₹10,000 Cr test:** a rival could build ~3,000–4,000 beds, but not the doctors and referral base quickly. Max, Medanta, Manipal and Apollo are all doing exactly this in Fortis's NCR core.
+**On the other hand:** government price regulation (the reason guidance was withheld) is the one force that can compress the whole industry's margins at once.
+
+## Gate 4 — Management ★★★☆☆
+
+| Check | Assessment |
+|---|---|
+| Promises vs delivery | Since IHH took control (Nov 2018): margin 5% → 23%, debt down, dividends resumed (FY23). Delivered. |
+| Capital allocation | Mixed: brownfield beds sensible; Gleneagles India bought from the promoter at ~₹2,333 Cr EV (~17.5x projected FY27 EBITDA of ₹133 Cr, 11.2% margin; PwC valuation) paid in shares |
+| Shareholder alignment | IHH owns 31.17% → ~35.4% post-issue; pending preferential issue to NTK of 4.95 Cr shares at ₹839/₹850, ~7% below today's price (SEBI formula pricing) |
+| Governance | Auditor B S R & Co. LLP; FY26 standalone opinion **unmodified** with 2 EoMs (SFIO probe; SC-ordered RHT forensic audit). Consolidated report not read. |
+| Legacy | Company was the victim of ₹397–403 Cr fund diversion by former promoters (SEBI orders 2018/2022) |
+| Runs without the CEO? | Yes; institutional parent (IHH Healthcare Berhad, listed in Malaysia) |
+
+## Gate 5 — Margin of safety ★★☆☆☆
+
+| Metric | Value |
+|---|---|
+| PE, TTM (reported) | **66.1x** (₹909.55 ÷ ₹13.76); 65.0x stockanalysis @ ₹893.75 |
+| Forward PE | 48.7x (stockanalysis consensus; basis year not stated) |
+| PB | 6.55x |
+| Dividend yield | 0.11% |
+| FCF yield (FY26 FCF ₹673 Cr) | 0.98% |
+| PE band position | 65.9x on last-FY EPS = **59th percentile** of FY22–FY26 band |
+
+**PE band** (`india_data.py pe-band`, NSE prices Apr 2022–Dec 2026 ÷ Screener FY EPS; FY18–FY21 EPS were negative/near zero and excluded, so only ~4.7 years): min 30.8x · p10 36.2x · p25 40.0x · **median 59.2x** · p75 76.3x · p90 88.2x · max 107.0x. The band is short and mostly the post-recovery re-rating; treat percentiles as indicative.
+
+**Three scenarios (3 years, `financial_rigor.py three-scenario`, EPS ₹13.76, current 75.50 Cr shares):**
+
+| Scenario | EPS growth | Exit PE | Target EPS | Target price | Price CAGR | Logic |
+|---|---|---|---|---|---|---|
+| Bull | 22% | 76.3x (p75) | ₹24.99 | ₹1,906 | +28.0% | FY23–26 EPS CAGR was 20.9%; 2,000 brownfield beds ramp, Gleneagles turnaround, debt repaid |
+| **Base** | **14%** | **59.2x (median)** | **₹20.39** | **₹1,207** | **+9.9%** | Revenue ~15–17% (guided bed growth + 12–13% diagnostics), margins flat at ~22% (FY27 guidance), D&A/interest/ESOP absorb part of operating leverage |
+| Bear | 6% | 36.2x (p10) | ₹16.39 | ₹593 | −13.3% | Regulatory price caps hit margins; H1 FY27 flat EPS persists; multiple returns to FY22–23 levels (31–44x) |
+
+- **Why 14%, not 20%:** the last three full years compounded 20.9%, but H1 FY27 EPS was flat (₹7.67 vs ₹7.71) despite 17% revenue growth, and management withheld forward margin guidance. 14% assumes partial recovery as new beds mature and the ₹2,000 Cr cash cuts interest. **On the other hand:** consensus (48.7x forward PE ⇒ ~₹18.4 forward EPS, est.) is far more optimistic.
+- **Sensitivity at 59.2x:** GREY (8–12% incl. yield) holds for EPS growth of **11.9%–16.1%**/yr; above 16.1% the base clears 12%.
+- **Ceiling check (bull):** 22% EPS growth with ~17–22% revenue growth puts FY30 revenue at ₹15,872–17,995 Cr, i.e. 1.6–1.8x today — consistent with the 12,000-bed aspiration (1.9x beds) only if new beds ramp fast. Aggressive but not beyond capacity.
+- **Floor check (bear):** anchored on the band's p10 and on 6% absolute EPS growth, not on today's price.
+- **Pending deal (not in the model):** +4.95 Cr shares (+6.56%); pro-forma EPS effect roughly neutral (est., ±5%) — Gleneagles PAT and interest savings not disclosed.
+- **Entry for 12%/yr on the base case:** ₹1,207 ÷ 1.12³ = **₹859** (est.), 5.6% below ₹909.55.
+- **Would you add if it halved?** At ~₹455 it would be ~33x TTM EPS, near the FY22–23 floor — yes, if margins hold.
+
+## Gate 6 — Discipline
+
+Not scored. Stock is +5% over 1 year but +32% CAGR over 3 years, far ahead of 27% 3-yr profit CAGR — much of the return was re-rating (PE 37x → 66x). Buying now is buying the re-rating, not the business.
+
+---
+
+## India red-flag checks
+
+| Check | Result | Basis |
 |---|---|---|
-| ROE >15% | Five-year average 9%, FY26 11.2%; secondary TTM 10.38% | Fail |
-| Gross margin >40% | Secondary TTM 58.61% | Pass numerically; accounting classification limits hospital comparisons |
-| Positive FCF approximating PAT | FY26 FCF ₹655.9 secondary vs ₹673 Screener; TTM ₹952.5 vs attributable PAT ₹1,038.3 | Pass directionally; FY26 capex definition gap ~3% |
-| Low capital intensity | FY26 secondary capex ₹945.5, plus acquisitions | Fail: beds and clinical equipment need reinvestment |
-| Debt / annual PAT <3 | ₹3,164.5 / total TTM ₹1,062 = 2.98 years; attributable denominator is less favourable | Borderline; September leverage predates December events |
+| Promoter pledge/encumbrance >25% or rising | ✅ Clear: 0.0% pledged / 0.0% locked Dec-23→Sep-26; NTK FY26 Reg 31(4) declaration reported "unchanged" | Trendlyne, ScanX (secondary). NDU column of Sep-26 SHP not read (company PDF blocked) |
+| Auditor resigned / qualified annual opinion (3 yrs) | ⚪ FY26 standalone unmodified (BSR & Co.), 2 EoMs; FY24/FY25 opinions and FY26 consolidated not read | IIFL auditor's-report page |
+| Cash conversion: 5-yr OCF < 50% of PAT | ✅ Clear: 147% | Screener |
+| Receivables outgrowing revenue 3 yrs | ⚠️ 2 yrs, not 3: receivables (days × revenue, est.) +6% vs revenue +9% FY24; +27% vs +13% FY25; +33% vs +17% FY26. Debtor days 33 → 42 | Screener |
+| Related parties / group money | ⚠️ Gleneagles India purchase from NTK, ₹2,182 Cr in shares = **22% of net worth**; clear business rationale (already O&M-managed), PwC valuation, needs minority approval. Not a loan/guarantee to the group | DSIJ, Sahi |
+| **Regulatory / enforcement (SEBI, ED, SFIO, CBI)** | ❓ **CONTESTED** — see below | FY26 auditor EoM; Bar & Bench; SEBI orders |
+| GSM list | ✅ Nifty Midcap 100 / F&O stock; list not checked directly | — |
+| Dilution (>25% in 3 yrs or repeated cheap insider issues) | ⚠️ Not triggered: one pending issue, +6.56%, to promoter at ₹839/₹850 (SEBI floor) vs ₹909.55 market | DSIJ |
+| ⚠️ Promoter holding down >10 pp | ✅ Clear: flat 31.17%, rising to ~35.4% | Screener |
+| ⚠️ Contingent liabilities >50% NW | ⚪ Not read. Daiichi's claim on the ex-promoters (~₹5,300 Cr, = 54% of net worth ₹9,896 Cr) is **not** a liability of FHL today; Delhi HC (31 Aug 2026) imposed no liability on FHL | Sahi, Bar & Bench |
+| ⚠️ ASM / free float | ✅ Clear: ₹164.5 Cr/day turnover | NSE store |
 
-FY22–26 OCF: **₹865 / 822 / 1,100 / 1,424 / 1,601 Cr**, total ₹5,812 Cr.
-Corresponding total PAT: **₹790 / 633 / 645 / 809 / 1,064 Cr**, total ₹3,941 Cr: **147.48% cash conversion**, comfortably above the 50% veto threshold.
-Attributable PAT totals ₹3,558.7 Cr in the secondary source: conversion is **163.32%**, close to Yahoo's 1.65x. Both denominator choices clear the rule.
-**On the other hand:** improving cash generation is real, but low ROE and growth capex prevent an exceptional-business rating. Screener debtor days 34 → 33 → 37 → 42 (FY23–26) do not show three consecutive annual increases; FY24–26 days rose 27.27%, below revenue growth of 32.42%. No receivables veto on that evidence.
+### Enforcement veto — legacy Singh-brothers matters, decided explicitly
 
-## Gate 3 — Moat: ★★★☆☆ — Grey
+| Matter | Open today? | Whom it names | Ruling |
+|---|---|---|---|
+| SEBI fund-diversion case (₹397–403 Cr) | Closed: final order 19 Apr 2022 — ₹24 Cr penalties on 9 noticees incl. the Singh brothers and RHC Holding; 3-yr market ban; FHL directed to recover. Whether FHL itself was penalised: not verified | Former promoters | Not applicable (concluded; not current promoters) |
+| SFIO investigation | **Open** per FY26 auditor EoM: "ongoing investigation by SFIO on Fortis Healthcare Limited" into transactions that "originated prior to take over of control by reconstituted board"; Group "cooperating"; provision made FY21, further impact "not expected to be material". FHL has filed an EOW complaint against the ex-promoters | Investigation is *on* the company; no source names FHL or IHH/NTK as accused | **Contested** — literal trigger (open SFIO action re the company) met; substance is fraud *against* FHL by ex-promoters |
+| Daiichi Sankyo execution + Delhi HC forensic audit | **Open**: 31 Aug 2026 order appointing S Ramanand Aiyar & Co (6 months) to trace dissipation of ex-promoters' FHL shares, scrutinise IHH's 2018 acquisition and the role of FHL directors/KMP; SC disposed of FHL's SLP 25 Sep 2026, calling HC observations "tentative"; no liability on FHL or IHH | Judgment debtors = Singh brothers; FHL/IHH examined, not accused. Civil execution, not SEBI/ED/SFIO/CBI | Not a veto trigger by type; carried as a key risk (court discussed reverse veil-piercing) |
+| IHH 26% open offer (2018, ₹170) | SC status quo Dec 2018; SEBI nod 1 Oct 2025; **completion not verified** — promoter holding still 31.17% every quarter to Sep 2026; one Sep 2026 report says "in abeyance pending court approvals" | Current promoter IHH (as acquirer, not wrongdoer) | Not applicable (not enforcement) |
+| NTK v. Daiichi (Tokyo, ¥200 bn damages) | Open, on appeal | Current promoter as claimant | Not applicable |
 
-| Moat | Evidence | Direction / limitation |
-|---|---|---|
-| Brand and trust | Established hospital franchise, complex specialty mix | Stable; clinical incidents can impair trust |
-| Switching costs | Continuity of treatment and doctor relationships | Moderate within episodes; clinicians can change employers |
-| Network effects | Referrals and diagnostic reach | Scale benefit, not a self-reinforcing technology network |
-| Scale / procurement | Multi-city operations, common purchasing and systems | Potentially widening with expansion |
-| Technology / patents | Clinical infrastructure and expertise | No verified exclusive patent moat |
+**Net:** veto `contested` ⇒ GREY at most — which coincides with the price ceiling.
 
-Competitors include Apollo, Max, Manipal, Narayana and regional chains. A competitor with ₹10,000 Cr could build or buy capacity, although doctor teams and catchment trust take time. No verified market-share series supports a claim of an impregnable moat.
-**On the other hand:** capacity scarcity and growing specialist demand support incumbent economics; expansion by peers limits pricing freedom.
-
-## Gate 4 — Management: ★★☆☆☆ — Fail under rule
-
-MD/CEO Ashutosh Raghuvanshi runs a professional management team under IHH/NTK sponsorship; promoter ownership is approximately 31.17%, stable across Screener's eight latest quarters. A leadership succession assessment was not independently verified.
-The latest filing confirms ongoing legacy SFIO investigations and recovery actions. The FY26 annual-report mirror describes unmodified audit opinions with emphasis of matter, not a qualified opinion. B S R & Co. LLP was reappointed in August 2024 through the 2028 AGM. Earlier FY24–25 opinions and resignation history remain Grey. [Annual report mirror][AR]
-Capital allocation now includes the **7 December proposed Gleneagles purchase from the promoter**, paid through 25,674,389 shares at ₹850, alongside 23,837,902 cash-subscription shares at ₹839. Both require approvals; do not treat them as completed capital.
-Combined proposed shares equal **6.56%** of the current count. The transaction has a clear operating rationale, but related-party pricing and earnings accretion require scrutiny. It is not sufficient evidence of repeated abusive preferential issuance by itself. [Transaction][DEAL]
-**On the other hand:** the current sponsor is injecting capital and strengthening the hospital network; the enforcement veto concerns the issuer's unresolved exposure, not a proven integrity failing by this management team.
-
-## Gate 5 — Margin of safety: ★★☆☆☆ — Grey ceiling
-
-| Metric at ₹909.55 | Value | Interpretation |
-|---|---|---|
-| Reported TTM / FY26 PE | 66.10x / 65.91x | High absolute earnings multiple |
-| Forward PE | 48.67x secondary snapshot | Consensus, different price timestamp; not an audited forecast |
-| PB | 6.55x | Demands substantial future improvement in returns |
-| Dividend yield / TTM FCF yield | 0.11% / 1.39% | Little yield protection |
-
-**Own-stock PE band**, daily adjusted prices in the following FY divided by the preceding FY EPS; tool output, 1,170 sessions from April 2022 to 18 December 2026:
-
-| EPS year | EPS | Minimum / median / maximum PE |
-|---|---|---|
-| FY22 | 7.35 | 30.8 / 37.2 / 43.7x |
-| FY23 | 7.80 | 32.4 / 43.0 / 58.6x |
-| FY24 | 7.93 | 53.4 / 75.0 / 92.7x |
-| FY25 | 10.26 | 61.7 / 85.6 / 107.0x |
-| FY26, partial following-year window | 13.80 | 51.7 / 66.2 / 71.8x |
-
-Whole-period median **59.2x**, p10 36.2x, p90 88.2x. Current last-FY PE is at the 59th percentile; TTM at the 60th. This is a mechanical lagged-FY band, not daily reconstructed TTM PE. FY22 profit also has unusually high other income, so the early low multiple is not a guaranteed floor. **Base exit uses the required own-band median, 59.2x.**
-
-**Three-year scenarios, starting EPS ₹13.76, all forecasts (est.):**
-
-| Scenario | Annual per-share EPS growth | Exit PE | Year-3 EPS | Target price | Change from anchor |
-|---|---|---|---|---|---|
-| Bear | 3% | 32x | 15.04 | **481.15** | −47.1% |
-| Base | 15% | 59.2x | 20.93 | **1,238.89** | +36.2% |
-| Bull | 25% | 75x | 26.88 | **2,015.62** | +121.6% |
-
-Base growth assumes hospital expansion, improved utilisation and financing savings outweigh dilution, stock compensation and new-unit losses. It is per-share growth after those effects, not a 15% PAT assumption applied to an unchanged share count. H1 flat EPS is the key counterargument; growth is an estimate, not management guidance.
-**Dilution stress:** if aggregate earnings grow on the same path but the proposed 6.56% share increase produces no incremental earnings, base target falls to **₹1,162.64**, total return **8.64%/yr (est.)**. No transaction uplift is independently underwritten here.
-**Bull ceiling:** a 20% revenue path takes TTM ₹9,910 Cr to ₹17,124.48 Cr. CRISIL's February-2026 sector analysis cites FY25 private-hospital revenue ~₹78,500 Cr and FY27 growth of 14–15%. Conservatively treating ₹78,500 Cr itself as the market base and extending 15% growth four years gives ₹137,296.99 Cr (est.); a 20% share ceiling is ₹27,459.40 Cr. Bull revenue stays below 80% of that ceiling. These are explicit market/share assumptions, not a measured Fortis market share. [Sector reference][SECTOR]
-**Bear floor:** 32x approximates the FY22–23 observed troughs, with 3% EPS growth describing weak bed ramp-up, cost pressure and dilution. A serious legal loss could make earnings and price substantially worse; −47% is a scenario, not maximum possible loss.
-**Entry discipline:** ₹1,238.89 / 1.12³ = **₹881.82 price-only (est.)**. This earns 12% before dividends to the base target, but remains conditional on resolving the veto and other gaps. A halving to ~₹455 would require a fresh legal and earnings assessment, not automatic averaging down.
-
-## Gate 6 — Position and discipline — Pass to abstain
-
-No purchase or position size is authorised by this checklist. Do not substitute the 3-year share-price rise or analyst enthusiasm for an earnings thesis. A five-year suspension tolerance and capacity to lose the entire investment are personal inputs: Grey, not assumed. The unresolved investigation blocks a disciplined purchase even at the model entry price.
-
-## India red flags and quick vetoes
-
-| Check | Status | Evidence / limits |
-|---|---|---|
-| >25% promoter pledge, NDU or other encumbrance | Clear currently | Sep-26 primary SHP answers No to all three; FY26 promoter declaration also says no encumbrance. Eight-quarter encumbrance series not fully read: rising-trend subtest Grey. No sponsor-borrowing NDU found; such an NDU would fire, not be contested. [SHP][SHP] |
-| Qualified/adverse annual opinion / resignation | Grey three-year completeness | FY26 unmodified opinion with legacy-investigation emphasis; Q2 review also unmodified. FY24–25 and full resignation history not read. No auditor veto established |
-| Five-year cumulative OCF <50% PAT | Clear | 147.48% total PAT; 163.32% attributable PAT |
-| Receivables faster than sales over three years | Clear on available sequence | No three consecutive increases; days and sales comparison above; individual balances not independently reconstructed |
-| Material group lending / unjustified related-party dealings | Grey | Latest complete RPT schedule not read; proposed Gleneagles related-party acquisition has business rationale, valuation fairness not established |
-| Open SEBI / ED / SFIO / CBI fraud/diversion action | **FIRED** | Q2 statutory review and notes 8–9 disclose open SFIO investigation into alleged improper transactions; no closure established |
-| Current GSM | Grey | F&O eligibility supports liquidity but is not a substitute for checking the live official list |
-| Repeated abusive dilution / >25% in 3 years | No numerical trigger established; review needed | Historical capital broadly stable; proposed 6.56% dilution below threshold, ESOPs can add dilution; pricing complies with stated regulatory methodology |
-| Promoter fall >10 percentage points | Clear | ~31.17% stable across three years; proposed transactions increase ownership |
-| Contingent liabilities >50% equity / unexplained consolidation gap | Grey | Full contingent-liability and RPT schedules not read; hospital subsidiaries explain business structure but gap not fully reconciled |
-| ASM / capacity to absorb position | Grey official ASM; liquidity adequate for small research positions | 20-session NSE turnover ₹164.5 Cr/day; actual intended position unspecified |
-| Other generic vetoes | No additional verified trigger | Model understandable; positive FCF; no verified irreversible moat erosion. Personal loss tolerance remains unverified |
+---
 
 ## Key risks
 
-1. **Legacy enforcement and court proceedings:** outcomes and cash exposure are uncertain; unmodified audit opinions do not remove this risk.
-2. **Price versus low capital returns:** 66x earnings and 6.55x book against roughly 9–11% ROE leave substantial multiple risk.
-3. **Related-party expansion and dilution:** Gleneagles integration, preferential issuance and ESOP costs can delay per-share accretion.
-4. **Clinical and operational execution:** doctor retention, patient outcomes, pricing regulation and new-bed ramp-up determine returns.
-5. **Cash demands:** expansion, acquisition payments, lease commitments and contingent claims compete for cash; September debt is not a December pro-forma balance sheet.
+1. **Regulatory pricing:** management withheld FY28+ margin guidance pending "regulatory impacts"; the FY29 29% margin target is conditional.
+2. **Earnings stall:** H1 FY27 EPS flat despite 17% revenue growth; ESOP, interest and depreciation are growing faster than EBITDA.
+3. **Legacy litigation:** forensic audit (due ~Feb–Mar 2027) and SFIO probe could produce findings touching FHL; the HC's reverse veil-piercing discussion is a tail risk to FHL assets.
+4. **Related-party consolidation:** IHH is folding its India assets into Fortis via share issues; future deals at promoter-friendly prices would dilute minorities.
+5. **Valuation:** 66x TTM leaves no room; bear case −35% over 3 years.
 
-## Mirror test — Fail
+---
 
-> At ₹909.55, the business is hospital treatment and diagnostic testing; its local brands and clinician networks have value, but competitors can add capacity. Current management has a credible operating platform, yet the issuer retains an open SFIO investigation. The base model offers 10.96% annual return including the current dividend yield, below the 12% pass hurdle. The bear case loses 47%, and litigation can worsen it. The required safety and governance statements cannot be completed confidently.
+## Mirror test
 
-| Verdict | Competence | Business | Moat | Management | Safety |
-|---|---|---|---|---|---|
-| **FAIL — enforcement veto; price alone GREY** | ★★★★☆ | ★★★☆☆ | ★★★☆☆ | ★★☆☆☆ | ★★☆☆☆ |
+> "I'm buying Fortis at ₹909.55 because:
+> 1. The business is tertiary hospital beds plus diagnostics in under-bedded India; I understand it.
+> 2. Its moat is cluster scale and approval barriers, stable; brand is mid-tier.
+> 3. Management under IHH has delivered the turnaround, but is now transferring promoter assets in for shares, and the legacy probes are open.
+> 4. The current price is about **94% of** the base-case value discounted at 12% (₹859 / ₹909.55) — **no margin of safety**.
+> 5. If I'm wrong, the downside is ~35% (bear), plus unquantified legal tail."
 
-**Data gaps:** FY24–25 auditor opinions; full latest annual-report primary download (BSE blocked, company download failed; mirror reviewed); complete RPT and contingent-liability schedules; eight-quarter encumbrance series; official current ASM/GSM lists; precise December pro-forma debt, transaction completion and EPS accretion. The SHP's diluted percentage presentation differs from Screener, but the issued-share valuation count agrees with stockanalysis. TTM FCF is secondary-source only. No legal outcome is assumed.
+**Line 4 fails. Not passed.**
 
-All arithmetic uses `tools/financial_rigor.py` (valuation, scenarios, calculator); prices, PE band and market cap use `tools/india_data.py`. Estimates are scenarios, not investment advice. For learning and research only.
+---
 
-> “Price is what you pay; value is what you get.” — Warren Buffett
+## Summary
 
-## Sources — accessed 21 December 2026
+| Company | Result | Competence | Good business | Moat | Management | Margin of safety | Conclusion |
+|---|---|---|---|---|---|---|---|
+| Fortis Healthcare | ❓ Grey | ★★★★☆ | ★★☆☆☆ | ★★★☆☆ | ★★★☆☆ | ★★☆☆☆ | A recovered hospital chain priced at 66x with stalled H1 EPS and an open SFIO/forensic-audit overhang. Base ≈10%/yr. Revisit near ₹859 or when EPS growth is back above ~16%. |
 
-[Q2]: https://www.fortishealthcare.com/investor/unaudited%20financial%20results/unaudited%20financial%20results%20for%20the%20quarter%20ended%2030%20sept%202026
-[PR]: https://nsearchives.nseindia.in/corporate/FORTIS_05112026184619_finalpressrelease.pdf
-[AR]: https://financialfilings.com/filings/fortis-healthcare-ltd/annual-report/2026/57343723/
-[SHP]: https://www.fortishealthcare.com/investor/shareholding%20pattern/shareholding%20pattern%20september%2030%202026
-[CA]: https://trendlyne.com/equity/corporate-actions/FORTIS/424/fortis-healthcare-ltd/
-[DEAL]: https://www.fortishealthcare.com/investor/outcome%20of%20board%20meeting/board%20meeting%20outcome%20dec%2007%202026
-[SECTOR]: https://www.crisilratings.com/en/home/newsroom/press-releases/2026/02/healthy-occupancy-rising-realisations-to-drive-14-15-percent-growth-in-private-hospitals.html
+**Gaps to close before acting:** read the Sep-2026 SHP encumbrance/NDU columns from NSE; FY24/FY25 and FY26 consolidated audit opinions; contingent-liability note; Gleneagles PAT and pro-forma EPS; whether the open offer completed.
 
-- [Screener consolidated financials](https://www.screener.in/company/FORTIS/consolidated/) and [stockanalysis financials](https://stockanalysis.com/quote/nse/FORTIS/financials/), [statistics](https://stockanalysis.com/quote/nse/FORTIS/statistics/).
-- [Company December share-swap valuation report](https://www.fortishealthcare.com/investor/miscellaneous/valuation%20report%201%20for%20swap%20consideration): share-count reconciliation.
-- [CRISIL 14 December bulletin](https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/FortisHealthcareLimited_December%2014_%202026_RR_412484.html): independent transaction and legal-risk context.
-- [PTI / The Week Q2 results](https://www.theweek.in/wire-updates/business/2026/11/05/fortis-healthcare-q2-net-profit-dips-2-53-pc-to-rs-320-47-cr-revenue-rises-to-rs-2-735-cr.amp.html): independent revenue/PAT check.
+> "Price is what you pay; value is what you get." — Warren Buffett. At 66x, Fortis's price already includes most of the value the base case can deliver.
+
+---
+
+## Sources
+
+- Screener.in, Fortis consolidated (fetched 21 Dec 2026): https://www.screener.in/company/FORTIS/consolidated/
+- stockanalysis.com statistics (21 Dec 2026): https://stockanalysis.com/quote/nse/FORTIS/statistics/
+- NSE bhavcopy local store: `tools/india_data.py quote / history / pe-band / marketcap FORTIS`
+- Trendlyne shareholding (Sep 2026): https://trendlyne.com/equity/share-holding/424/FORTIS/latest/fortis-healthcare-ltd
+- IIFL, FY26 auditor's report (BSR, unmodified, EoMs): https://www.indiainfoline.com/company/fortis-healthcare-ltd/reports/auditors-report
+- Quartr, Q2 FY27 summary and guidance: https://quartr.com/events/fortis-healthcare-limited-fortis-q2-26-27_FgdaBREY
+- DSIJ, Gleneagles deal and preferential issue (7 Dec 2026): https://insights.dsij.in/dsijarticledetail/fortis-healthcare-rallies-nearly-2-on-rs-4182-crore-gleneagles-consolidation-and-capital-plan-can-operating-gains-offset-dilution
+- Bar & Bench, Delhi HC forensic audit order (1 Sep 2026): https://www.barandbench.com/amp/story/news/litigation/daiichi-ranbaxy-dispute-delhi-high-court-orders-forensic-audit-of-fortis-share-transactions
+- Sahi, no liability on FHL: https://www.sahi.com/news/fortis-healthcare-delhi-hc-orders-forensic-audit-no-liability-or-penalties-imposed-3390-PE1_COR
+- Free Press Journal, SC disposal / IHH 51% plan (29 Sep 2026): https://www.freepressjournal.in/business/fortis-healthcare-to-increase-stake-to-51-by-2031-eyes-10000-beds-in-india
+- Business Standard, SEBI 2022 final order (₹24 Cr penalties): https://business-standard.com/amp/article/companies/fortis-case-sebi-slaps-rs-24-cr-penalties-on-singh-brothers-7-entities-122041901300_1.html
+- Stocktwits/CNBC-TV18, SEBI nod to IHH open offer (Oct 2025): https://stocktwits.com/news-articles/markets/equity/received-sebi-approval-to-go-ahead-with-fortis-open-offer-ihh-healthcare-19702317/chCuoKMR3Qj
