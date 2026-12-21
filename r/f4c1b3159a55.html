@@ -1,0 +1,335 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>“大睡理论”对吗？读《Sleep Is All You Need》，算清等下一代模型的代价 · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script><style>article h2,article h3{scroll-margin-top:4.4rem}
+#decision-lab{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:1.1rem 1.2rem;margin:1.65rem 0;line-height:1.55;font-size:.95rem;font-variant-numeric:tabular-nums;scroll-margin-top:4rem}
+#decision-lab h3{margin:0;font-size:1.1rem}
+#decision-lab p{margin:.7rem 0 .95rem}
+#decision-lab input{accent-color:var(--accent);display:block;width:100%;height:24px;margin:3px 0 1rem;cursor:pointer}
+.sl-row{display:flex;align-items:center;justify-content:space-between;gap:.75rem}
+.sl-row output{color:var(--accent);font-weight:700}
+.sl-strip{font-size:.9rem;margin:.55rem 0}
+.sl-strip>span:first-child{width:6.5em}
+.sl-strip b{min-width:3.3em;text-align:right}
+.sl-meter{flex:1;height:.63rem;background:var(--th);border-radius:8px;overflow:hidden}
+.sl-meter span{display:block;height:100%;border-radius:8px;background:var(--muted)}
+.sl-win{color:var(--accent);font-weight:600}
+.sl-win .sl-meter span{background:var(--accent)}
+#decision-lab #sl-result{background:var(--accent-bg);padding:.7rem .85rem;border-radius:8px;font-size:.92rem}
+.sl-end{color:var(--muted)}
+#sl-reset{border:1px solid var(--line);padding:.35rem .6rem;background:var(--card);color:var(--accent);font:inherit;font-size:.86rem;border-radius:.45rem;cursor:pointer}
+@media(max-width:540px){#decision-lab{padding:.9rem}.sl-row{gap:.35rem}.sl-strip>span:first-child{width:6.2em}.sl-strip b{min-width:3em}article .table-wrap table{min-width:30rem}}
+</style></head><body data-root="../" data-page="r/f4c1b3159a55.html" data-title="“大睡理论”对吗？读《Sleep Is All You Need》，算清等下一代模型的代价"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><aside class="memorial" id="buffett-memorial" aria-label="悼念沃伦·巴菲特" hidden><strong>悼念沃伦·巴菲特</strong><p>感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。</p><span>AI Berkshire 因你的理念而受益，谨致哀思与谢意。 · 悼念周：2026年12月2日至12月8日</span></aside><script>
+(function(){var n=document.getElementById('buffett-memorial');if(!n)return;
+var now=Date.now(),start=Date.parse('2026-12-02T00:00:00+08:00'),end=Date.parse('2026-12-09T00:00:00+08:00');
+if(now>=start&&now<end)n.hidden=false;else n.remove()})();
+</script><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../topics/AI产业研究/index.html">AI产业研究</a></div><div class="layout"><div><h1>“大睡理论”对吗？读《Sleep Is All You Need》，算清等下一代模型的代价</h1><div class="meta"><a href="../topics/AI产业研究/index.html">AI产业研究</a> ｜ 2026-12-21 · 研究 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/AI%E4%BA%A7%E4%B8%9A%E7%A0%94%E7%A9%B6/%E5%A4%A7%E7%9D%A1%E7%90%86%E8%AE%BA%E4%B8%8ESleep-Is-All-You-Need-20261221.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc"><ul><li><a href="#claims">一、网上流行的三种“大睡”</a><ul><li><a href="#titles">同名稿怎么区分</a></li></ul></li><li><a href="#theorem">二、论文证明了什么</a></li><li><a href="#visits">三、最实用的两处细节</a><ul><li><a href="#mean">一个能让结论翻过来的例子</a></li></ul></li><li><a href="#floor">四、把省不掉的成本放回去</a><ul><li><a href="#try-cost">试算一下，等一期值不值？</a></li></ul></li><li><a href="#evidence">五、模型真的会让今天学的东西贬值吗</a></li><li><a href="#actions">六、算法团队今天到底做什么</a></li><li><a href="#checks">核验记录</a></li></ul></div></details><article><p>资料截至 2026 年 12 月 21 日 · AI 产业研究</p>
+<p>你花一年做完一个项目。交付第二天，新模型发布，别人一天就能做完。早知道这样，过去一年是不是都可以拿去睡觉？</p>
+<p><a href="https://github.com/seefun/sleep-is-all-you-need/blob/29ab37cf02e57e436e309c8f5af9cd84c417c5aa/paper/Sleep-Is-All-You-Need.zh-en.pdf">《Sleep Is All You Need》</a>开头这笔账很漂亮。你在第 365 天交付，等模型的人在第 367 天交付。他少干了 364 天活，只晚交两天。如果一天劳动值 a，一天延误损失 b，只要 364a 大于 2b，事后看他就赚了。可你在第 0 天做决定时，没人告诉你发布会定在哪天。</p>
+<p><strong>我的判断是，值得推迟的是为当前模型缺陷付出的、很难收回的那部分投入。值得提前的是只有动手才能得到的东西，比如弄清谁愿意付钱、系统会在哪里出错，以及什么算做对了。</strong> 这两件事往往藏在同一个项目里。</p>
+<p>论文里最容易被漏掉的一句话在第 3 页。衡量损失的方式一换，<strong>今天立刻开工也能拿到最优保证</strong>。单凭这点，就很难用这篇论文替“等到 AGI 再创业”背书。</p>
+<h2 id="claims">一、网上流行的三种“大睡”</h2>
+<p>12 月 6 日，<a href="https://www.zaobao.com.sg/news/china/story20261206-9995611">《联合早报》</a>已经把“大睡”和“大水”“薄肌”一起列入年轻人的生活玩笑。随后，<a href="https://www.jiemian.com/article/15443194.html">冯骥谈到新模型带来的冲击</a>，劝人别因为焦虑冲动买课，省下来的时间可以去休息，也可以去生产现场，接触真实的人。“AI 负责卷，人负责睡”是传播中的概括。把整个说法归到一个人名下，证据不足。</p>
+<p>后来，三种主张混在了一起。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>主张</th>
+<th>判断</th>
+<th>关键条件</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>生活上，不必每次发版都熬夜追课</td>
+<td>赞同</td>
+<td>真有需要时，拿手头的任务试，比跟着热搜补课更有针对性</td>
+</tr>
+<tr class="even">
+<td>工程上，推迟某些昂贵的功能</td>
+<td>有条件赞同</td>
+<td>需求稳定，延误损失小，下一代模型可能替你省掉大部分工作</td>
+</tr>
+<tr class="odd">
+<td>职业上，停学、停做产品，等 AGI</td>
+<td>不赞同</td>
+<td>错过的收入、客户反馈、练习和市场窗口可能比省下的开发费更贵</td>
+</tr>
+</tbody>
+</table></div>
+<p>第三种说法可以在<a href="https://weibo.com/2/detail/5377144360536042">王高飞相关微博转述</a>中看到。更接近真实工程决策的是 <a href="https://x.com/bcherny/status/2133385146942529738">Boris Cherny 12 月 17 日对 Tech Credit 的描述</a>。他观察到，有人把某些功能往后排一两个月，把今天的开发时间花在其他能尽快上线的功能上。他也给了另一种解释，工程师可能只是越来越不愿碰当前模型搞不定的难题。两种行为长得很像，要看省下来的时间最后换回了什么。</p>
+<h3 id="titles">同名稿怎么区分</h3>
+<p>本文主读 Xi Fang 与 Codex 署名的《只管睡就好——论 AI 时代的最优起床时间》，共 11 页。作者在<a href="https://github.com/seefun/sleep-is-all-you-need/blob/29ab37cf02e57e436e309c8f5af9cd84c417c5aa/README.zh-CN.md">项目说明</a>中明确写了娱乐性质和个人项目身份。它有可以核查的数学命题，没有跟踪两组人几年后的收入、能力或创业成败。</p>
+<p>如果看到的是“安宁分 99.4、知识过时后悔率 0%”，那是 <a href="https://github.com/ChensirJ/sleep-is-all-you-need/blob/b21125d25bdabe8957c2919b186985024ab9b33b/sleep_is_all_you_need.tex">Joey Chen 的同名戏仿</a>。它设定机器能力指数增长、人类知识对数增长，得到人机能力之比趋近于零。这个极限可以成立，从中推不出最优学习投入为零。假设学两小时能让你在十次交付中各少返工半小时，净省三小时。即便你与前沿模型的能力差距继续扩大，三小时也已经省下来了。另一个署名 Google Bed、拿 ZZZ 打分的 <a href="https://github.com/tungsiyiuhk/tungsiyiuhk.github.io/tree/f11d4bef858a5a83adc7cef7f7a06169a2230921/pages/sleep-is-all-you-need">Sleepformer 版本</a>也明确标注了戏仿。</p>
+<h2 id="theorem">二、论文证明了什么</h2>
+<p>原文第 2 页把“睡觉”定义为<strong>推迟第一笔不可撤回的支出</strong>。这段时间你完全可以去学意大利语。也没有一个智能体在后台替你干活，醒来时工作还在那里。</p>
+<p>设每等一期损失 1，今天一次性开工的总成本为 n，第 t 期的最低可用报价为 c(t)。报价包括开工后直到交付的延误损失。于是第 t 期开工的总账单为 <strong>t + c(t)</strong>。把每晚一个月损失 10 万元、今天开工总成本 100 万元的任务代进去，n 就是 10。这和项目需要做几个月是两回事。</p>
+<p>原文假设验收标准固定，旧方案保留，最低报价是只能持平或下降的非负整数。未来报价由外部决定，检查报价本身没有另收费用。对手是提前知道整条价格路径、会挑最划算那天开工的人，简称“先知”。</p>
+<p><strong>定理 1 的规则</strong>是从今天算起，第一次看到 c(t) ≤ t + 1 就开工。对所有允许的报价路径，这条规则的总账单最多为先知的 <strong>2 − 1/n 倍</strong>。任何只依靠已有信息的确定性规则，都无法保证更低的最坏倍数。</p>
+<p>拿 n = 10 来看，今天直接开工，明天万一免费，账单是先知的 10 倍。改用论文规则，如果报价始终不降，等到第 9 期才开工，花 19，先知花 10，正好 1.9 倍。这是为防止前一种后悔付的代价。</p>
+<p>为什么没人能把最坏倍数压得更低？看一条永不降价的路径。若你等到第 9 期或更晚，账单至少是 19。若你提前开工，就把免费那天安排在你开工的次日。你在开工前看见的历史完全一样，先知却能以极低成本交付。这两个世界已经足够构成下界。</p>
+<p>这个结果与<a href="https://www2.mathematik.tu-darmstadt.de/~disser/pdfs/scripts/OnlineOptimization.pdf#page=9">经典的滑雪板租买问题（定理 1.13 和 1.14）</a>有同样的最坏倍数。原稿第 10 页主动说明了这层关系。更有意思的是它还研究了可以降价、又不能天天回来看报价的情形。</p>
+<h2 id="visits">三、最实用的两处细节</h2>
+<p><strong>第一，少刷新闻也能守住同一个上界。</strong> 定理 3 给出一种检查办法。在第 t 期看到报价仍高于 t + 1，就把下次检查约在 2t + 1 和 c(t) − 1 中较早的一期。今天读报价免费，最后回来开工也算一次。</p>
+<p>以 n = 42 为例，下面复算了原文第 7 页表 2 的四行。最后一列只适用于报价始终不变的路径，途中降价就要重新计算。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">最多回访几次</th>
+<th style="text-align: right;">最坏账单倍数</th>
+<th>报价不变时回访的期数</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">48/7，约 6.86</td>
+<td>6</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">8/3，约 2.67</td>
+<td>2、8、24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
+<td>2、6、14、30、41</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">83/42，约 1.98</td>
+<td>1、3、7、15、31、41</td>
+</tr>
+</tbody>
+</table></div>
+<p>从 1 次到 3 次，改善很大。第 6 次只把上界再压低 1/42。如果每次新模型回归测试都要花几个人日，追求最后这点改善未必划算。原文限制的是检查次数，没有给每次检查标价。</p>
+<p><strong>第二，换一种考核方式，立刻开工也最优。</strong> 如果老板关心的是“最倒霉时多付多少钱”，原文推论 1 说，立刻开工和按闹钟开工的最坏差额都是 n − 1。前者怕明天免费，后者怕永远不降价。以 n = 10 为例，一个可能多付 10 − 1，另一个可能多付 19 − 10，都是 9。</p>
+<p>还有一种更常见的考核方式。一个团队每年做几十个项目，想知道平均要花多少。</p>
+<h3 id="mean">一个能让结论翻过来的例子</h3>
+<p>以下是本文设的两种情景，<strong>20% 是演示假设</strong>。今天报价 10，明天有 20% 的概率降到 0，有 80% 的概率从此维持 10。到明天就知道进入哪种情景。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>决策</th>
+<th style="text-align: right;">明天免费</th>
+<th style="text-align: right;">永不降价</th>
+<th style="text-align: right;">期望总成本</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>现在开工</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="even">
+<td>只等一期，届时一定开工</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;"><strong>9</strong></td>
+</tr>
+<tr class="odd">
+<td>按论文逐期检查</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">15.4</td>
+</tr>
+</tbody>
+</table></div>
+<p>若明天免费概率是 p，只等一期的期望成本是 11 − 10p。只要 p 超过 10%，它就比今天开工便宜。论文规则的期望成本是 19 − 18p，要到 p 超过 50% 才胜过今天开工。</p>
+<p>这张表没有推翻定理。论文允许任何降价路径，我们额外知道变化只可能发生在明天。这个消息本身就值钱。供应商已经约好下周开放试用，与朋友圈里听说明年会有突破，应该对应不同的决策。</p>
+<h2 id="floor">四、把省不掉的成本放回去</h2>
+<p><strong>以下是本文对原模型的扩展。</strong> 即便代码生成免费，迁移、核对权限、验收和回滚演练也可能要花钱。设所有未来方案都存在一个已知的整数成本下限 f，且 0 ≤ f ≤ n。其余假设不变。还能被技术进步省掉的部分最多是 n − f。</p>
+<p>此时可以把规则改成 <strong>c(t) − f ≤ t + 1 时就开工</strong>。在追求最小最坏倍数的目标下，这也是最优规则之一。它最迟在第 max(0, n − f − 1) 期开工，最坏倍数为 <strong>1 + max(0, n − f − 1) / n</strong>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">今天的报价</th>
+<th style="text-align: right;">确定省不掉的部分</th>
+<th style="text-align: right;">最多还可省</th>
+<th style="text-align: right;">最迟开工</th>
+<th style="text-align: right;">最坏倍数</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">第 9 期</td>
+<td style="text-align: right;">1.9</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">第 4 期</td>
+<td style="text-align: right;">1.4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">第 1 期</td>
+<td style="text-align: right;">1.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">今天</td>
+<td style="text-align: right;">1.0</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>推导。</strong> 记 d = n − f。若 d ≤ 1，等待一期的代价已经吃掉全部可能的节省。若 d ≥ 2，闹钟最迟在 t = d − 1 响。响铃时若报价已降到下限，今天就是先知也会选的最优日之一。否则，若 t &gt; 0，前一期没有响铃，整数条件和旧报价保留意味着更早的报价至少有 f + t + 1。今天和以后开工的总成本也至少是这个数。我们的账单至多为 f + 2t + 1，所以多付比例至多为 t / (f + t + 1)，在 t = d − 1 时达到上界 (d − 1) / n。</p>
+<p>反过来，设任一规则在平价路径上第 u 期开工。若 u ≥ d − 1，就保持平价，它比先知至少多付 (d − 1) / n 的比例。若 u &lt; d − 1，让报价在 u + 1 降到 f，先知付 u + 1 + f，我们多付 d − 1，比例只会更高。上下界相遇。</p>
+<p>这里最容易犯的错，是把今天某个环节的费用全算成永久下限。复核今天花八万，不等于明年也至少花八万。<strong>只有能解释为什么未来的便宜方案也绕不开它，才把它放进 f。</strong> 没把握时，列出几个下限看看决策是否翻转。</p>
+<section id="decision-lab" hidden aria-labelledby="try-cost">
+<h3 id="try-cost">试算一下，等一期值不值？</h3>
+<p>今天开工花 10，每等一期损失 1。下期报价可能降到下限，也可能仍为 10，此后保持不变。拖动滑块，比较三种做法的期望总成本。</p>
+<div class="sl-row"><label for="sl-prob">下期降到下限的概率</label><output for="sl-prob" id="sl-pv"></output></div>
+<input type="range" min="0" max="100" step="1" value="20" id="sl-prob">
+<div class="sl-row"><label for="sl-floor">省不掉的成本下限</label><output for="sl-floor" id="sl-fv"></output></div>
+<input type="range" min="0" max="10" step="1" value="0" id="sl-floor">
+<div class="sl-row sl-strip"><span>现在开工</span><span class="sl-meter"><span></span></span><b></b></div>
+<div class="sl-row sl-strip"><span>只等一期</span><span class="sl-meter"><span></span></span><b></b></div>
+<div class="sl-row sl-strip"><span>按下限设闹钟</span><span class="sl-meter"><span></span></span><b></b></div>
+<p aria-live="polite" id="sl-result"></p>
+<div class="sl-row sl-end"><small>假设情景，数值越低越好</small><button id="sl-reset" type="button">恢复示例</button></div>
+</section>
+<script>
+(function(){
+  const el=id=>document.getElementById('sl-'+id);
+  const panel=document.getElementById('decision-lab'), prob=el('prob'), floor=el('floor');
+  const rows=panel.querySelectorAll('.sl-strip');
+  function update(){
+    const f=+floor.value, p=+prob.value, d=10-f, t=Math.max(0,d-1);
+    el('pv').textContent=p+'%'; el('fv').textContent=f;
+    prob.setAttribute('aria-valuetext',p+'%');
+    const cost=[1000,1100-p*d,t===0?1000:p*(f+1)+(100-p)*(10+t)];
+    const least=Math.min(...cost), winners=[];
+    rows.forEach((row,i)=>{
+      if(cost[i]===least) winners.push(row.firstElementChild.textContent);
+      row.classList.toggle('sl-win',cost[i]===least);
+      row.querySelector('.sl-meter span').style.width=(cost[i]/19)+'%';
+      row.lastElementChild.textContent=(cost[i]/100).toFixed(2);
+    });
+    el('result').textContent=winners.join('、')+(winners.length>1?'并列最低':'的期望成本最低')+'。'+(t===0?'下限足够高，闹钟会在今天响。':'按下限设闹钟，即使从不降价，最晚也会在第 '+t+' 期开工。')+'该规则在所有允许的报价路径上，最坏为事后最优成本的 '+(1+t/10).toFixed(1)+' 倍。';
+  }
+  prob.addEventListener('input',update); floor.addEventListener('input',update);
+  el('reset').addEventListener('click',()=>{prob.value=20;floor.value=0;update()});
+  update();panel.hidden=false;
+})();
+</script>
+<h2 id="evidence">五、模型真的会让今天学的东西贬值吗</h2>
+<p>以下研究没有随机分配一群人去睡半年。它们回答了几个范围更小、但可以观察的问题。</p>
+<p><strong>有些补丁确实会过期。</strong> <a href="https://www.anthropic.com/research/harness-design-long-running-apps">Anthropic 的长任务工程复盘</a>记载，从 Opus 4.5 换到 4.6，工程师撤掉了强制分阶段开发的安排，模型仍能连贯地工作两个多小时。原本每个阶段都要进行的评估也移到末尾。遇到模型仍不擅长的部分，额外评估依然有用。这个案例支持定期尝试删掉流程里的某一步，不能证明所有工具都会失去价值。</p>
+<p><strong>提前用也可能有真收益。</strong> <a href="https://academic.oup.com/qje/article/140/2/889/7990658">《经济学季刊》的客服研究</a>利用对 5,172 名客服分批引入 AI 助手的数据，估计每小时解决的问题平均增加 15%。系统偶尔中断时，之前用过一段时间的员工仍有更快处理对话的迹象。中断次数少，案件构成也可能不同，后一项只能看作学习的线索。即便把学习收益按零算，已经多解决的客户问题也不会因下次发版而消失。</p>
+<p><strong>交付和学会是两个结果。</strong> <a href="https://arxiv.org/pdf/2601.20245#page=9">Shen 与 Tamkin 的随机实验</a>让 52 名开发者学习陌生的 Python 异步库 Trio。AI 组完成时间的优势没有达到统计显著，随后独立测验平均低 4.15 分，满分 27 分，折合约 15.4 个百分点。这个结果只涉及一次短任务后的理解程度，无法判定长期职业发展。<a href="https://www.anthropic.com/research/AI-assistance-coding-skills">早期博客</a>用 50% 对 67% 概括，本文采用 11 月版论文给出的原始分差。</p>
+<p>三个结果可以同时成立。一个团队靠今天的工具多服务了客户，某个旧流程会在下次升级后被删除，一位新人也可能因跳过排错练习而学得更少。如果只统计发了多少行代码，后两件事都看不见。</p>
+<p>还有一条容易忽略的反向作用。<strong>产品越容易换模型，等待的理由反而越弱。</strong> 今天上线也能享受下次升级，为什么把这几个月的客户都让出去？<a href="https://arxiv.org/abs/2609.15919">Gaurav Tewari 的《Pilot Early, Commit Late》</a>把直接部署、小规模试验和等待分开建模。能保留多少下一代技术的进步，以及试验能教会组织什么，都会改变选择。这是一篇理论预印本，不能用来宣称所有企业都应该试点。</p>
+<h2 id="actions">六、算法团队今天到底做什么</h2>
+<p>假设一个问答助手反复给出已经失效的优惠。有人想立刻做一轮大规模后训练，另一拨人主张等下一代模型。先看三条失败记录。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th>查到的事实</th>
+<th>现在做什么</th>
+<th>什么可以晚点做</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>数据源仍把过期优惠标为有效</td>
+<td>修订有效期字段，保留出错时的数据快照</td>
+<td>推迟针对这一批脏数据的权重微调</td>
+</tr>
+<tr class="even">
+<td>工具已返回“过期”，模型仍按有效报价</td>
+<td>固定工具返回值，拿不同基座重放，测错误率和误拒率</td>
+<td>新基座已经稳定通过时，旧模型专用补丁可以停</td>
+</tr>
+<tr class="odd">
+<td>现有基座都读得懂日期，却不知道哪些优惠能叠加</td>
+<td>让业务确认规则，把争议案例做成验收题</td>
+<td>先小样本验证规则、检索和训练各自能解决多少，再决定训练规模</td>
+</tr>
+</tbody>
+</table></div>
+<p>这三条是示例。项目里真正该先做的是把错误分开。否则，换基座和做后训练都有可能被拿来替上游数据问题买单。</p>
+<p>一个实用的复核办法是保留一批没参与调参的真实失败案例，再混入有代表性的普通请求。对旧基座、新基座分别跑“最简流程”和“带现有补丁的流程”，共四组。固定工具、知识快照和验收口径，盲评每组的错答、漏答、人工接管、时延和每个合格回答的总成本。失败集用来找弱点，普通流量样本用来估算真实收益，两组不要直接混成一个线上错误率。</p>
+<p>如果新基座裸跑就能达到预先约定的质量门槛，加补丁后在独立样本上也没有可重复的净收益，删掉它。如果补丁跨两代仍稳定减少高代价错误，而且省下的返工与损失超过维护成本，就继续做。结果不确定时先扩大样本，别把“没测出差别”写成“完全一样”。</p>
+<p>还有一种情况值得今天就做。假设旧模型的补丁只能用六周，开发、维护和最终拆除一共花两个人日，每周能省一个人日。两周回本，六周净省四个人日。只要对使用量和新版本到来时间的判断大致可靠，即使补丁最终被彻底删除，做这笔投入也划算。反过来，若每周只省两小时，以每天八小时计，六周只能省 1.5 个人日，连成本都没收回。</p>
+<p>这也适用于 AI 创业。假设下个月所有同行都能免费拿到你的模型能力，今天争取到的客户还会留下什么？如果答案只有一个功能演示，推迟重投入有价值。如果能留下客户授权、真实使用反馈、可复用的验收标准，或者已经收回的钱，那么等待也有一张账单。</p>
+<p>原文第 9 页给了一个极端例子。若有 m 个人各有一份任务，谁先做就付 n，其他人第二天能免费复用，那么 n &gt; 1、m ≥ 2 时，社会总成本最低的安排是今天一个人先做，其余人明天跟上，总成本为 n + m − 1。对一个团队，最自然的安排是指定一人试验，提前说好怎么共享结果。若成果无法复用，这个结论也就失效。</p>
+<p><strong>最后只问一句，下一代模型到了，今天做的哪一部分能让你比一个刚刚入场的人更快做对？</strong> 如果答案是“没有”，而且等这段时间也不耽误谁，安心去睡。若答案是“只有先跑过一遍，才知道哪里会出错”，今天先跑那一遍。把耗时几个月的承诺留到拿到证据之后。</p>
+<h2 id="checks">核验记录</h2>
+<ul>
+<li>主文依据 <a href="https://github.com/seefun/sleep-is-all-you-need/blob/29ab37cf02e57e436e309c8f5af9cd84c417c5aa/paper/Sleep-Is-All-You-Need.zh-en.pdf">Xi Fang 与 Codex 的中英对照稿 v1.1.4</a>。第 1 至 3 页是定义、定理 1 和推论 1，第 4 至 7 页讨论固定日期与回访次数，第 8 至 9 页讨论重置时钟、旧方案失效、可切换的工作和多人协作。若原报价从 2 跳到任意大的 M，旧方案又已撤销，等一天就可能付出 M + 1，原上界随之失效。</li>
+<li>对照了<a href="https://github.com/seefun/sleep-is-all-you-need/blob/29ab37cf02e57e436e309c8f5af9cd84c417c5aa/REFERENCE.md">主定理及证明索引</a>和<a href="https://github.com/seefun/sleep-is-all-you-need/actions/runs/50762125582">对应提交的验证记录</a>。Lean 编译、公理审计、内核复核由作者仓库的自动检查完成。本文本地重跑了<a href="https://github.com/seefun/sleep-is-all-you-need/blob/29ab37cf02e57e436e309c8f5af9cd84c417c5aa/scripts/check.py">作者的 Python 测试</a>，通过 17,576 条路径、4,488 个有理数目标及表格检查。</li>
+<li>本文另写程序，将初始报价从 1 枚举到 11。对每个 n，枚举第 1 至第 n 期取值在 0 到 n 之间的全部非升整数序列，连同第 0 期的 n，逐条取各期开工总成本的最小值。共 956,384 条路径，逐期和间隔检查的最大倍数均与定理一致。第 n 期以后，单是等待成本就已经超过今天的报价。</li>
+<li>第四节的成本下限为本文推导。对同一范围内所有整数下限，按“下限与允许路径”计共 1,830,269 组，含下限为零的原路径。同一条路径可能对应多个下限。另对 n 从 1 到 20 的 230 组初值和下限，用动态规划在每个状态比较立即开工与等待一期的最坏倍数，逐一取较小值，结果一致。数学检验不提供任何一家模型厂商的发版概率。</li>
+</ul>
+<details>
+<summary>展开复算成本下限的 Python 代码（只用标准库）</summary>
+
+<p>在第 n − 1 期，未来即使免费也至少已等了 n 期。此时继续等待无法改善以后的最坏情况，因此可以在这里终止递推。下面先枚举每一步的选择，最后才与第四节的公式比较。</p>
+<pre class="python"><code>from fractions import Fraction as F
+from functools import lru_cache
+
+def minimax(n, floor):
+    @lru_cache(None)
+    def solve(t, price, best):
+        # best 是迄今最便宜的总账单。若现在开工，最坏情况是明天降到底。
+        now = F(t + price, min(best, t + 1 + floor))
+        if price == floor or t &gt;= n - 1:
+            return now
+        # 若再等一期，下期可能出现从下限到当前报价之间的任意整数。
+        wait = max(solve(t+1, x, min(best, t+1+x))
+                   for x in range(floor, price+1))
+        return min(now, wait)
+    value = solve(0, n, n)
+    solve.cache_clear()
+    return value
+
+for n in range(1, 21):
+    for f in range(n+1):
+        assert minimax(n, f) == 1 + F(max(0, n-f-1), n)
+print(&quot;230 个算例全部通过&quot;)</code></pre>
+</details></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E2%80%9C%E5%A4%A7%E7%9D%A1%E7%90%86%E8%AE%BA%E2%80%9D%E5%AF%B9%E5%90%97%EF%BC%9F%E8%AF%BB%E3%80%8ASleep%20Is%20All%20You%20Need%E3%80%8B%EF%BC%8C%E7%AE%97%E6%B8%85%E7%AD%89%E4%B8%8B%E4%B8%80%E4%BB%A3%E6%A8%A1%E5%9E%8B%E7%9A%84%E4%BB%A3%E4%BB%B7&amp;ticker=&amp;source=reports%2FAI%E4%BA%A7%E4%B8%9A%E7%A0%94%E7%A9%B6%2F%E5%A4%A7%E7%9D%A1%E7%90%86%E8%AE%BA%E4%B8%8ESleep-Is-All-You-Need-20261221.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2Ff4c1b3159a55.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/97ee3e98fc3e.html">重读《AI 2027》｜当 AI 开始替人选实验，谁还知道它改了什么？</a><div class="meta">2026-12-21 · 研究</div></li><li><a href="../r/1e5cb55fd702.html">M4 的 27 个开源第一，和它不是第一的六个基准</a><div class="meta">2026-12-04 · 公众号</div></li><li><a href="../r/82fd5fc18c60.html">Claude Code、Codex 与 Gemini 之间，怎样把工作上下文带走？</a><div class="meta">2026-12-02 · 研究</div></li><li><a href="../r/2fb53811c927.html">中美 AI 创业并购与创业选址：高价收购买的是什么，技术创始人应该去哪里？</a><div class="meta">2026-11-17 · 研究</div></li><li><a href="../r/77e00f09b1bf.html">Qwen4 系列深度研究：Max 的能力、价格、速度与三年竞争力</a><div class="meta">2026-11-16 · 横评对比</div></li><li><a href="../r/86aa7f89b307.html">AI便宜一千倍后，最贵的是电表、入口和签字的人</a><div class="meta">2026-09-26 · 公众号</div></li><li><a href="../r/59f6a96928ab.html">押成本曲线别押替代日期，一份 AI 十年概率清单</a><div class="meta">2026-09-25 · 公众号</div></li><li><a href="../r/c9ac4d8b634b.html">不动权重的训练：文本空间优化两年演进——从 TextGrad 到技能自进化，再到运行框架与模型协同进化</a><div class="meta">2026-09-22 · 研究</div></li><li><a href="../r/7b5d0b0d6282.html">harness 自进化的几篇论文</a><div class="meta">2026-09-22 · 公众号</div></li><li><a href="../r/661bae32d996.html">一个不说话的模型，六天里被测出了什么：拆 Jev</a><div class="meta">2026-09-21 · 公众号</div></li><li><a href="../r/f219cd690dc8.html">Jev 与&quot;决策模型&quot;品类：技术报告、商业评估与未来三年影响</a><div class="meta">2026-09-21 · 研究</div></li><li><a href="../r/39ac642ec328.html">基模变强之后：业务后训练的空间与算法工程师的去向</a><div class="meta">2026-09-19 · 研究</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc"><ul><li><a href="#claims">一、网上流行的三种“大睡”</a><ul><li><a href="#titles">同名稿怎么区分</a></li></ul></li><li><a href="#theorem">二、论文证明了什么</a></li><li><a href="#visits">三、最实用的两处细节</a><ul><li><a href="#mean">一个能让结论翻过来的例子</a></li></ul></li><li><a href="#floor">四、把省不掉的成本放回去</a><ul><li><a href="#try-cost">试算一下，等一期值不值？</a></li></ul></li><li><a href="#evidence">五、模型真的会让今天学的东西贬值吗</a></li><li><a href="#actions">六、算法团队今天到底做什么</a></li><li><a href="#checks">核验记录</a></li></ul></div></div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 2026-12-21 13:40 UTC</footer></body></html>
