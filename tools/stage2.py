@@ -64,8 +64,8 @@ TRAPS = [
 ]
 GENERAL_TRAPS = [
     "Bonus / split history: check it before trusting a PE band or multi-year CAGR (caveat in skills/financial-data.md).",
-    "Promoter encumbrance: '>25% pledged OR encumbered' vetoes, including non-disposal undertakings "
-    "(user decision 20 Dec 2026: Aadhar kept Grey as a contested veto).",
+    "Promoter encumbrance: record pledges AND non-disposal undertakings in facts.encumbrance with what they secure "
+    "(promoter_borrowing | company_funding | no_loan); the verdict command applies the >25% rulings (21 Dec 2026).",
 ]
 
 
@@ -177,8 +177,9 @@ def prompt(b: dict, symbol: str, asof: str | None = None) -> str:
              today + ". Work out the latest filed results from today's date (SEBI: 45 days after a quarter, 60 after "
              "the fiscal year).",
              f"- Report: {report_file(b, c)}",
-             f"- Result: local/stage2_results/{c['symbol']}.json (a Checklist result; must pass "
-             f"`python3 tools/checklist_result.py validate local/stage2_results/{c['symbol']}.json`)",
+             f"- Result: local/stage2_results/{c['symbol']}.json (a Checklist result, schema 2: you record the facts, "
+             f"`python3 tools/checklist_result.py verdict local/stage2_results/{c['symbol']}.json --write` decides the "
+             f"verdict, then it must pass `python3 tools/checklist_result.py validate local/stage2_results/{c['symbol']}.json`)",
              f"- Screen track: {c['track']} (Yahoo industry: {c['industry']}). Stage-1 verdict: {stage1}",
              f"- Stage-1 numbers (Yahoo, re-verify): {nums}",
              "", "Known traps:"] + [f"- {t}" for t in traps_for(c)]

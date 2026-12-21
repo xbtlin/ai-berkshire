@@ -710,9 +710,11 @@ REM 可选：安装 Codex slash prompts
 | 日期 | 报告 | 归属 |
 |------|------|------|
 | 2026-12-22 | [当智能越来越廉价，普通打工人的未来在哪里？](reports/AI产业研究/公众号-当智能越来越廉价普通打工人的未来在哪里-20261222.md) | AI产业研究 |
-| 2026-12-21 | [“大睡理论”对吗？读《Sleep Is All You Need》，算清等下一代模型的代价](reports/AI产业研究/大睡理论与Sleep-Is-All-You-Need-20261221.md) | AI产业研究 |
 | 2026-12-21 | [Shipping Corporation of India — Buffett Pre-Purchase Checklist](reports/Shipping-Corporation-of-India/Shipping-Corporation-of-India-checklist-20261221.md) | Shipping-Corporation-of-India |
 | 2026-12-21 | [RailTel Corporation of India — Buffett Pre-Purchase Checklist](reports/Railtel-Corporation-Of-India/Railtel-Corporation-Of-India-checklist-20261221.md) | Railtel-Corporation-Of-India |
+| 2026-12-21 | [RITES Ltd — Buffett Pre-Purchase Checklist](reports/RITES/RITES-checklist-20261221.md) | RITES |
+| 2026-12-21 | [Jubilant Ingrevia — Buffett Pre-Purchase Checklist](reports/Jubilant-Ingrevia/Jubilant-Ingrevia-checklist-20261221.md) | Jubilant-Ingrevia |
+| 2026-12-21 | [Intellect Design Arena — Buffett Pre-Purchase Checklist](reports/Intellect-Design-Arena/Intellect-Design-Arena-checklist-20261221.md) | Intellect-Design-Arena |
 
 <!-- REPORTS-INDEX:END -->
 

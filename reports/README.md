@@ -15,9 +15,6 @@
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
 | 2026-12-22 | [当智能越来越廉价，普通打工人的未来在哪里？](AI产业研究/公众号-当智能越来越廉价普通打工人的未来在哪里-20261222.md) | AI产业研究 | 公众号 |
-| 2026-12-21 | [“大睡理论”对吗？读《Sleep Is All You Need》，算清等下一代模型的代价](AI产业研究/大睡理论与Sleep-Is-All-You-Need-20261221.md) | AI产业研究 | 研究 |
-| 2026-12-21 | [读 METR｜Anthropic 一年取得近两年进展，多少能归功于 AI？](AI产业研究/METR-Anthropic研发加速评估-20261221/METR评估Anthropic研发加速-解读与总结-20261221.md) | AI产业研究 | 研究 |
-| 2026-12-21 | [从《AI 2027》到《AI 2040》｜AI Futures Project 历次预测、修订与研究目录](AI产业研究/AI-Futures-Project-报告与预测更新-20261221.md) | AI产业研究 | 研究 |
 | 2026-12-21 | [Shipping Corporation of India — Buffett Pre-Purchase Checklist](Shipping-Corporation-of-India/Shipping-Corporation-of-India-checklist-20261221.md) | Shipping-Corporation-of-India | 研究 |
 | 2026-12-21 | [RailTel Corporation of India — Buffett Pre-Purchase Checklist](Railtel-Corporation-Of-India/Railtel-Corporation-Of-India-checklist-20261221.md) | Railtel-Corporation-Of-India | 研究 |
 | 2026-12-21 | [RITES Ltd — Buffett Pre-Purchase Checklist](RITES/RITES-checklist-20261221.md) | RITES | 研究 |
@@ -54,6 +51,9 @@
 | 2026-12-21 | [Cyient — Buffett Pre-Purchase Checklist](Cyient/Cyient-checklist-20261221.md) | Cyient | 研究 |
 | 2026-12-21 | [Caplin Point Laboratories — Buffett Pre-Purchase Checklist](Caplin-Point-Laboratories/Caplin-Point-Laboratories-checklist-20261221.md) | Caplin-Point-Laboratories | 研究 |
 | 2026-12-21 | [CIE Automotive India — Buffett Pre-Purchase Checklist](CIE-Automotive-India/CIE-Automotive-India-checklist-20261221.md) | CIE-Automotive-India | 研究 |
+| 2026-12-21 | [Atul Ltd — Buffett Pre-Purchase Checklist](Atul/Atul-checklist-20261221.md) | Atul | 研究 |
+| 2026-12-21 | [Vijaya Diagnostic Centre — Buffett Pre-Purchase Checklist](Vijaya-Diagnostic-Centre/Vijaya-Diagnostic-Centre-checklist-20261221.md) | Vijaya-Diagnostic-Centre | 研究 |
+| 2026-12-21 | [TBO Tek — Buffett Pre-Purchase Checklist](TBO-Tek/TBO-Tek-checklist-20261221.md) | TBO-Tek | 研究 |
 
 ---
 
@@ -4214,15 +4214,15 @@
 <summary><b>AI产业研究</b> · 38 份 · 最近 2026-12-22</summary>
 
 - `2026-12-22` [当智能越来越廉价，普通打工人的未来在哪里？](AI产业研究/公众号-当智能越来越廉价普通打工人的未来在哪里-20261222.md) — 公众号
-- `2026-12-21` [重读《AI 2027》｜当 AI 开始替人选实验，谁还知道它改了什么？](AI产业研究/AI-2027-中文摘译与解读-20261221.md) — 研究
+- `2026-12-21` [“大睡理论”对吗？读《Sleep Is All You Need》，算清等下一代模型的代价](AI产业研究/大睡理论与Sleep-Is-All-You-Need-20261221.md) — 研究
+- `2026-12-21` [从《AI 2027》到《AI 2040》｜AI Futures Project 历次预测、修订与研究目录](AI产业研究/AI-Futures-Project-报告与预测更新-20261221.md) — 研究
+- `2026-12-21` [《AI 2027》与《AI 2040》证据复盘｜AI 何时能独立研发，人类还能决定研发速度吗？](AI产业研究/AI-2027-预测时间线与证据复盘-20261221.md) — 研究
 
 *METR-Anthropic研发加速评估*
 
 - `2026-12-21` [读 METR｜Anthropic 一年取得近两年进展，多少能归功于 AI？](AI产业研究/METR-Anthropic研发加速评估-20261221/METR评估Anthropic研发加速-解读与总结-20261221.md) — 研究
 
-- `2026-12-21` [从《AI 2027》到《AI 2040》｜AI Futures Project 历次预测、修订与研究目录](AI产业研究/AI-Futures-Project-报告与预测更新-20261221.md) — 研究
-- `2026-12-21` [《AI 2027》与《AI 2040》证据复盘｜AI 何时能独立研发，人类还能决定研发速度吗？](AI产业研究/AI-2027-预测时间线与证据复盘-20261221.md) — 研究
-- `2026-12-21` [“大睡理论”对吗？读《Sleep Is All You Need》，算清等下一代模型的代价](AI产业研究/大睡理论与Sleep-Is-All-You-Need-20261221.md) — 研究
+- `2026-12-21` [重读《AI 2027》｜当 AI 开始替人选实验，谁还知道它改了什么？](AI产业研究/AI-2027-中文摘译与解读-20261221.md) — 研究
 - `2026-12-19` [黄仁勋说AI是五层蛋糕，我把50家公司扒了个遍](AI产业研究/公众号-总纲-AI五层蛋糕投资地图.md) — 公众号
 - `2026-12-04` [M4 的 27 个开源第一，和它不是第一的六个基准](AI产业研究/公众号-MiniMax-M4技术报告解读-20261204.md) — 公众号
 - `2026-12-02` [Claude Code、Codex 与 Gemini 之间，怎样把工作上下文带走？](AI产业研究/跨AI产品的上下文迁移研究-20261202.md) — 研究
