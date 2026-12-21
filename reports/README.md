@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2456 份报告** · **235 家公司** · **29 个专题** · 最近更新 2026-12-20
+**2465 份报告** · **244 家公司** · **29 个专题** · 最近更新 2026-12-20
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-20 | [Syngene International — Buffett Pre-Purchase Checklist](Syngene-International/Syngene-International-checklist-20261220.md) | Syngene-International | 研究 |
+| 2026-12-20 | [Sagility Ltd — Buffett Pre-Purchase Checklist](Sagility/Sagility-checklist-20261220.md) | Sagility | 研究 |
+| 2026-12-20 | [NATCO Pharma — Buffett Pre-Purchase Checklist](NATCO-Pharma/NATCO-Pharma-checklist-20261220.md) | NATCO-Pharma | 研究 |
+| 2026-12-20 | [Indraprastha Gas (IGL) — Buffett Pre-Purchase Checklist](Indraprastha-Gas/Indraprastha-Gas-checklist-20261220.md) | Indraprastha-Gas | 研究 |
+| 2026-12-20 | [CreditAccess Grameen — Buffett Pre-Purchase Checklist](CreditAccess-Grameen/CreditAccess-Grameen-checklist-20261220.md) | CreditAccess-Grameen | 研究 |
+| 2026-12-20 | [Choice International (CHOICEIN) — Buffett Pre-Purchase Checklist](Choice-International/Choice-International-checklist-20261220.md) | Choice-International | 研究 |
+| 2026-12-20 | [Chennai Petroleum Corporation — Buffett Pre-Purchase Checklist](Chennai-Petroleum-Corporation/Chennai-Petroleum-Corporation-checklist-20261220.md) | Chennai-Petroleum-Corporation | 研究 |
+| 2026-12-20 | [CESC Ltd — Buffett Pre-Purchase Checklist](CESC/CESC-checklist-20261220.md) | CESC | 研究 |
+| 2026-12-20 | [BEML Ltd — Buffett Pre-Purchase Checklist](BEML/BEML-checklist-20261220.md) | BEML | 研究 |
 | 2026-12-20 | [Tata Elxsi — Buffett Pre-Purchase Checklist](Tata-Elxsi/Tata-Elxsi-checklist-20261220.md) | Tata-Elxsi | 研究 |
 | 2026-12-20 | [Manappuram Finance — Buffett Pre-Purchase Checklist](Manappuram-Finance/Manappuram-Finance-checklist-20261220.md) | Manappuram-Finance | 研究 |
 | 2026-12-20 | [IIFL Finance — Buffett Pre-Purchase Checklist](IIFL-Finance/IIFL-Finance-checklist-20261220.md) | IIFL-Finance | 研究 |
@@ -45,15 +54,6 @@
 | 2026-12-20 | [Sona BLW Precision Forgings (Sona Comstar): Buffett Pre-Purchase Checklist](Sona-BLW-Precision-Forgings/Sona-BLW-Precision-Forgings-checklist-20261220.md) | Sona-BLW-Precision-Forgings | 研究 |
 | 2026-12-20 | [Nippon Life India Asset Management — Buffett Pre-Purchase Checklist](Nippon-Life-India-Asset-Management/Nippon-Life-India-Asset-Management-checklist-20261220.md) | Nippon-Life-India-Asset-Management | 组织管理 |
 | 2026-12-20 | [Motilal Oswal Financial Services (MOFSL) — Buffett Pre-Purchase Checklist](Motilal-Oswal-Financial-Services/Motilal-Oswal-Financial-Services-checklist-20261220.md) | Motilal-Oswal-Financial-Services | 研究 |
-| 2026-12-20 | [Max Healthcare Institute — Buffett Pre-Purchase Checklist](Max-Healthcare-Institute/Max-Healthcare-Institute-checklist-20261220.md) | Max-Healthcare-Institute | 研究 |
-| 2026-12-20 | [IDBI Bank — Buffett Pre-Purchase Checklist](IDBI-Bank/IDBI-Bank-checklist-20261220.md) | IDBI-Bank | 研究 |
-| 2026-12-20 | [HDFC Asset Management Company — Buffett Pre-Purchase Checklist](HDFC-Asset-Management/HDFC-Asset-Management-checklist-20261220.md) | HDFC-Asset-Management | 组织管理 |
-| 2026-12-20 | [Dr. Reddy's Laboratories — Buffett Pre-Purchase Checklist](Dr-Reddys-Laboratories/Dr-Reddys-Laboratories-checklist-20261220.md) | Dr-Reddys-Laboratories | 研究 |
-| 2026-12-20 | [Cipla Ltd — Buffett Pre-Purchase Checklist](Cipla/Cipla-checklist-20261220.md) | Cipla | 研究 |
-| 2026-12-20 | [Tech Mahindra — Buffett Pre-Purchase Checklist](Tech-Mahindra/Tech-Mahindra-checklist-20261220.md) | Tech-Mahindra | 研究 |
-| 2026-12-20 | [Power Grid Corporation of India — Buffett Pre-Purchase Checklist](Power-Grid-Corporation-of-India/Power-Grid-Corporation-of-India-checklist-20261220.md) | Power-Grid-Corporation-of-India | 研究 |
-| 2026-12-20 | [Oil and Natural Gas Corporation (ONGC) — Buffett Pre-Purchase Checklist](Oil-and-Natural-Gas-Corporation/Oil-and-Natural-Gas-Corporation-checklist-20261220.md) | Oil-and-Natural-Gas-Corporation | 研究 |
-| 2026-12-20 | [Hindalco Industries — Buffett Pre-Purchase Checklist](Hindalco-Industries/Hindalco-Industries-checklist-20261220.md) | Hindalco-Industries | 研究 |
 
 ---
 
@@ -1891,6 +1891,13 @@
 </details>
 
 <details>
+<summary><b>BEML</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [BEML Ltd — Buffett Pre-Purchase Checklist](BEML/BEML-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>BLS-International-Services</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [BLS International Services — Buffett Pre-Purchase Checklist](BLS-International-Services/BLS-International-Services-checklist-20261220.md) — 研究
@@ -1954,6 +1961,13 @@
 </details>
 
 <details>
+<summary><b>CESC</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [CESC Ltd — Buffett Pre-Purchase Checklist](CESC/CESC-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>CMOC</b> · 1 份 · 最近 2026-06-23</summary>
 
 - `2026-06-23` [洛阳钼业（CMOC）投资研究报告](CMOC/CMOC-research-20260623.md) — 研究
@@ -2003,6 +2017,20 @@
 </details>
 
 <details>
+<summary><b>Chennai-Petroleum-Corporation</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Chennai Petroleum Corporation — Buffett Pre-Purchase Checklist](Chennai-Petroleum-Corporation/Chennai-Petroleum-Corporation-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Choice-International</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Choice International (CHOICEIN) — Buffett Pre-Purchase Checklist](Choice-International/Choice-International-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Cholamandalam-Financial-Holdings</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Cholamandalam Financial Holdings — Buffett Pre-Purchase Checklist](Cholamandalam-Financial-Holdings/Cholamandalam-Financial-Holdings-checklist-20261220.md) — 研究
@@ -2048,6 +2076,13 @@
 <summary><b>Computer-Age-Management-Services</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Computer Age Management Services (CAMS) — Buffett Pre-Purchase Checklist](Computer-Age-Management-Services/Computer-Age-Management-Services-checklist-20261220.md) — 组织管理
+
+</details>
+
+<details>
+<summary><b>CreditAccess-Grameen</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [CreditAccess Grameen — Buffett Pre-Purchase Checklist](CreditAccess-Grameen/CreditAccess-Grameen-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2241,6 +2276,13 @@
 </details>
 
 <details>
+<summary><b>Indraprastha-Gas</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Indraprastha Gas (IGL) — Buffett Pre-Purchase Checklist](Indraprastha-Gas/Indraprastha-Gas-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Indus-Towers</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Indus Towers — Buffett Pre-Purchase Checklist](Indus-Towers/Indus-Towers-checklist-20261220.md) — 研究
@@ -2377,6 +2419,13 @@
 <summary><b>Muthoot-Finance</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Muthoot Finance — Buffett Pre-Purchase Checklist](Muthoot-Finance/Muthoot-Finance-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>NATCO-Pharma</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [NATCO Pharma — Buffett Pre-Purchase Checklist](NATCO-Pharma/NATCO-Pharma-checklist-20261220.md) — 研究
 
 </details>
 
@@ -2535,6 +2584,13 @@
 </details>
 
 <details>
+<summary><b>Sagility</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Sagility Ltd — Buffett Pre-Purchase Checklist](Sagility/Sagility-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Sai-Life-Sciences</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Sai Life Sciences — Buffett Pre-Purchase Checklist](Sai-Life-Sciences/Sai-Life-Sciences-checklist-20261220.md) — 研究
@@ -2580,6 +2636,13 @@
 <summary><b>Sun-Pharmaceutical-Industries</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Sun Pharmaceutical Industries — Buffett Pre-Purchase Checklist](Sun-Pharmaceutical-Industries/Sun-Pharmaceutical-Industries-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Syngene-International</b> · 1 份 · 最近 2026-12-20</summary>
+
+- `2026-12-20` [Syngene International — Buffett Pre-Purchase Checklist](Syngene-International/Syngene-International-checklist-20261220.md) — 研究
 
 </details>
 

@@ -1,8 +1,107 @@
 {
-  "count": 2667,
-  "published": 2456,
+  "count": 2676,
+  "published": 2465,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Syngene International — Buffett Pre-Purchase Checklist",
+      "path": "reports/Syngene-International/Syngene-International-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Syngene-International",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Sagility Ltd — Buffett Pre-Purchase Checklist",
+      "path": "reports/Sagility/Sagility-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Sagility",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "NATCO Pharma — Buffett Pre-Purchase Checklist",
+      "path": "reports/NATCO-Pharma/NATCO-Pharma-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "NATCO-Pharma",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Indraprastha Gas (IGL) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Indraprastha-Gas/Indraprastha-Gas-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Indraprastha-Gas",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "CreditAccess Grameen — Buffett Pre-Purchase Checklist",
+      "path": "reports/CreditAccess-Grameen/CreditAccess-Grameen-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "CreditAccess-Grameen",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Choice International (CHOICEIN) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Choice-International/Choice-International-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Choice-International",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Chennai Petroleum Corporation — Buffett Pre-Purchase Checklist",
+      "path": "reports/Chennai-Petroleum-Corporation/Chennai-Petroleum-Corporation-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "Chennai-Petroleum-Corporation",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "CESC Ltd — Buffett Pre-Purchase Checklist",
+      "path": "reports/CESC/CESC-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "CESC",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "BEML Ltd — Buffett Pre-Purchase Checklist",
+      "path": "reports/BEML/BEML-checklist-20261220.md",
+      "bucket": "公司",
+      "group": "BEML",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Tata Elxsi — Buffett Pre-Purchase Checklist",
       "path": "reports/Tata-Elxsi/Tata-Elxsi-checklist-20261220.md",
