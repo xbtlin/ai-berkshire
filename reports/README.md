@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2471 份报告** · **250 家公司** · **29 个专题** · 最近更新 2026-12-20
+**2480 份报告** · **259 家公司** · **29 个专题** · 最近更新 2026-12-21
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-21 | [Wipro — Buffett Pre-Purchase Checklist](Wipro/Wipro-checklist-20261221.md) | Wipro | 研究 |
+| 2026-12-21 | [Union Bank of India — Buffett Pre-Purchase Checklist](Union-Bank-of-India/Union-Bank-of-India-checklist-20261221.md) | Union-Bank-of-India | 研究 |
+| 2026-12-21 | [TVS Motor Company — Buffett Pre-Purchase Checklist](TVS-Motor/TVS-Motor-checklist-20261221.md) | TVS-Motor | 横评对比 |
+| 2026-12-21 | [Punjab National Bank — Buffett Pre-Purchase Checklist](Punjab-National-Bank/Punjab-National-Bank-checklist-20261221.md) | Punjab-National-Bank | 研究 |
+| 2026-12-21 | [Hindustan Zinc — Buffett Pre-Purchase Checklist](Hindustan-Zinc/Hindustan-Zinc-checklist-20261221.md) | Hindustan-Zinc | 研究 |
+| 2026-12-21 | [Divi's Laboratories — Buffett Pre-Purchase Checklist](Divis-Laboratories/Divis-Laboratories-checklist-20261221.md) | Divis-Laboratories | 研究 |
+| 2026-12-21 | [DLF Ltd — Buffett Pre-Purchase Checklist](DLF/DLF-checklist-20261221.md) | DLF | 研究 |
+| 2026-12-21 | [Bosch Ltd — Buffett Pre-Purchase Checklist](Bosch/Bosch-checklist-20261221.md) | Bosch | 研究 |
+| 2026-12-21 | [ABB India — Buffett Pre-Purchase Checklist](ABB-India/ABB-India-checklist-20261221.md) | ABB-India | 研究 |
 | 2026-12-20 | [Indian Energy Exchange — Buffett Pre-Purchase Checklist](Indian-Energy-Exchange/Indian-Energy-Exchange-checklist-20261220.md) | Indian-Energy-Exchange | 研究 |
 | 2026-12-20 | [Gujarat Mineral Development Corporation (GMDC) — Buffett Pre-Purchase Checklist](Gujarat-Mineral-Development-Corporation/Gujarat-Mineral-Development-Corporation-checklist-20261220.md) | Gujarat-Mineral-Development-Corporation | 研究 |
 | 2026-12-20 | [Godawari Power & Ispat (GPIL) — Buffett Pre-Purchase Checklist](Godawari-Power-and-Ispat/Godawari-Power-and-Ispat-checklist-20261220.md) | Godawari-Power-and-Ispat | 研究 |
@@ -45,15 +54,6 @@
 | 2026-12-20 | [Dr. Lal PathLabs — Buffett Pre-Purchase Checklist](Dr-Lal-Path-Labs/Dr-Lal-Path-Labs-checklist-20261220.md) | Dr-Lal-Path-Labs | 研究 |
 | 2026-12-20 | [Cholamandalam Financial Holdings — Buffett Pre-Purchase Checklist](Cholamandalam-Financial-Holdings/Cholamandalam-Financial-Holdings-checklist-20261220.md) | Cholamandalam-Financial-Holdings | 研究 |
 | 2026-12-20 | [Capri Global Capital — Buffett Pre-Purchase Checklist](Capri-Global-Capital/Capri-Global-Capital-checklist-20261220.md) | Capri-Global-Capital | 研究 |
-| 2026-12-20 | [Apollo Tyres — Buffett Pre-Purchase Checklist](Apollo-Tyres/Apollo-Tyres-checklist-20261220.md) | Apollo-Tyres | 研究 |
-| 2026-12-20 | [Aditya Birla Sun Life AMC — Buffett Pre-Purchase Checklist](Aditya-Birla-Sun-Life-AMC/Aditya-Birla-Sun-Life-AMC-checklist-20261220.md) | Aditya-Birla-Sun-Life-AMC | 研究 |
-| 2026-12-20 | [Welspun Corp — Buffett Pre-Purchase Checklist](Welspun-Corp/Welspun-Corp-checklist-20261220.md) | Welspun-Corp | 研究 |
-| 2026-12-20 | [Sai Life Sciences — Buffett Pre-Purchase Checklist](Sai-Life-Sciences/Sai-Life-Sciences-checklist-20261220.md) | Sai-Life-Sciences | 研究 |
-| 2026-12-20 | [Poonawalla Fincorp — Buffett Pre-Purchase Checklist](Poonawalla-Fincorp/Poonawalla-Fincorp-checklist-20261220.md) | Poonawalla-Fincorp | 研究 |
-| 2026-12-20 | [Gland Pharma — Buffett Pre-Purchase Checklist](Gland-Pharma/Gland-Pharma-checklist-20261220.md) | Gland-Pharma | 研究 |
-| 2026-12-20 | [Force Motors — Buffett Pre-Purchase Checklist](Force-Motors/Force-Motors-checklist-20261220.md) | Force-Motors | 研究 |
-| 2026-12-20 | [Angel One (ANGELONE) — Buffett Pre-Purchase Checklist](Angel-One/Angel-One-checklist-20261220.md) | Angel-One | 研究 |
-| 2026-12-20 | [Anand Rathi Wealth — Buffett Pre-Purchase Checklist](Anand-Rathi-Wealth/Anand-Rathi-Wealth-checklist-20261220.md) | Anand-Rathi-Wealth | 研究 |
 
 ---
 
@@ -1786,6 +1786,13 @@
 </details>
 
 <details>
+<summary><b>ABB-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [ABB India — Buffett Pre-Purchase Checklist](ABB-India/ABB-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Aadhar-Housing-Finance</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Aadhar Housing Finance — Buffett Pre-Purchase Checklist](Aadhar-Housing-Finance/Aadhar-Housing-Finance-checklist-20261220.md) — 研究
@@ -1975,6 +1982,13 @@
 </details>
 
 <details>
+<summary><b>Bosch</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Bosch Ltd — Buffett Pre-Purchase Checklist](Bosch/Bosch-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>CESC</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [CESC Ltd — Buffett Pre-Purchase Checklist](CESC/CESC-checklist-20261220.md) — 研究
@@ -2097,6 +2111,20 @@
 <summary><b>CreditAccess-Grameen</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [CreditAccess Grameen — Buffett Pre-Purchase Checklist](CreditAccess-Grameen/CreditAccess-Grameen-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>DLF</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [DLF Ltd — Buffett Pre-Purchase Checklist](DLF/DLF-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Divis-Laboratories</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Divi's Laboratories — Buffett Pre-Purchase Checklist](Divis-Laboratories/Divis-Laboratories-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2265,6 +2293,13 @@
 <summary><b>Hindustan-Unilever</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Hindustan Unilever — Buffett Pre-Purchase Checklist](Hindustan-Unilever/Hindustan-Unilever-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Hindustan-Zinc</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Hindustan Zinc — Buffett Pre-Purchase Checklist](Hindustan-Zinc/Hindustan-Zinc-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2598,6 +2633,13 @@
 </details>
 
 <details>
+<summary><b>Punjab-National-Bank</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Punjab National Bank — Buffett Pre-Purchase Checklist](Punjab-National-Bank/Punjab-National-Bank-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>REC</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [REC Ltd — Buffett Pre-Purchase Checklist](REC/REC-checklist-20261220.md) — 研究
@@ -2689,6 +2731,13 @@
 </details>
 
 <details>
+<summary><b>TVS-Motor</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [TVS Motor Company — Buffett Pre-Purchase Checklist](TVS-Motor/TVS-Motor-checklist-20261221.md) — 横评对比
+
+</details>
+
+<details>
 <summary><b>Tata-Consultancy-Services</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Tata Consultancy Services — Buffett Pre-Purchase Checklist](Tata-Consultancy-Services/Tata-Consultancy-Services-checklist-20261220.md) — 研究
@@ -2766,6 +2815,13 @@
 </details>
 
 <details>
+<summary><b>Union-Bank-of-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Union Bank of India — Buffett Pre-Purchase Checklist](Union-Bank-of-India/Union-Bank-of-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Vedanta</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Vedanta Ltd — Buffett Pre-Purchase Checklist](Vedanta/Vedanta-checklist-20261220.md) — 研究
@@ -2776,6 +2832,13 @@
 <summary><b>Welspun-Corp</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Welspun Corp — Buffett Pre-Purchase Checklist](Welspun-Corp/Welspun-Corp-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Wipro</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Wipro — Buffett Pre-Purchase Checklist](Wipro/Wipro-checklist-20261221.md) — 研究
 
 </details>
 

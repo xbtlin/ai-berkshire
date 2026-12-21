@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2471 份报告（含底稿）· 250 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-20。
+> 📊 全部 2480 份报告（含底稿）· 259 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -703,18 +703,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2471 份报告 · 250 家公司 · 29 个专题 · 更新至 2026-12-20
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2480 份报告 · 259 家公司 · 29 个专题 · 更新至 2026-12-21
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-12-20 | [Indian Energy Exchange — Buffett Pre-Purchase Checklist](reports/Indian-Energy-Exchange/Indian-Energy-Exchange-checklist-20261220.md) | Indian-Energy-Exchange |
-| 2026-12-20 | [Gujarat Mineral Development Corporation (GMDC) — Buffett Pre-Purchase Checklist](reports/Gujarat-Mineral-Development-Corporation/Gujarat-Mineral-Development-Corporation-checklist-20261220.md) | Gujarat-Mineral-Development-Corporation |
-| 2026-12-20 | [Godawari Power & Ispat (GPIL) — Buffett Pre-Purchase Checklist](reports/Godawari-Power-and-Ispat/Godawari-Power-and-Ispat-checklist-20261220.md) | Godawari-Power-and-Ispat |
-| 2026-12-20 | [Gallantt Ispat — Buffett Pre-Purchase Checklist](reports/Gallantt-Ispat/Gallantt-Ispat-checklist-20261220.md) | Gallantt-Ispat |
-| 2026-12-20 | [Avanti Feeds — Buffett Pre-Purchase Checklist](reports/Avanti-Feeds/Avanti-Feeds-checklist-20261220.md) | Avanti-Feeds |
-| 2026-12-20 | [Amara Raja Energy & Mobility — Buffett Pre-Purchase Checklist](reports/Amara-Raja-Energy-and-Mobility/Amara-Raja-Energy-and-Mobility-checklist-20261220.md) | Amara-Raja-Energy-and-Mobility |
+| 2026-12-21 | [Wipro — Buffett Pre-Purchase Checklist](reports/Wipro/Wipro-checklist-20261221.md) | Wipro |
+| 2026-12-21 | [Union Bank of India — Buffett Pre-Purchase Checklist](reports/Union-Bank-of-India/Union-Bank-of-India-checklist-20261221.md) | Union-Bank-of-India |
+| 2026-12-21 | [TVS Motor Company — Buffett Pre-Purchase Checklist](reports/TVS-Motor/TVS-Motor-checklist-20261221.md) | TVS-Motor |
+| 2026-12-21 | [Punjab National Bank — Buffett Pre-Purchase Checklist](reports/Punjab-National-Bank/Punjab-National-Bank-checklist-20261221.md) | Punjab-National-Bank |
+| 2026-12-21 | [Hindustan Zinc — Buffett Pre-Purchase Checklist](reports/Hindustan-Zinc/Hindustan-Zinc-checklist-20261221.md) | Hindustan-Zinc |
+| 2026-12-21 | [Divi's Laboratories — Buffett Pre-Purchase Checklist](reports/Divis-Laboratories/Divis-Laboratories-checklist-20261221.md) | Divis-Laboratories |
 
 <!-- REPORTS-INDEX:END -->
 

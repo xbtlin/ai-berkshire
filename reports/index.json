@@ -1,8 +1,107 @@
 {
-  "count": 2682,
-  "published": 2471,
+  "count": 2691,
+  "published": 2480,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Wipro — Buffett Pre-Purchase Checklist",
+      "path": "reports/Wipro/Wipro-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Wipro",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Union Bank of India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Union-Bank-of-India/Union-Bank-of-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Union-Bank-of-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "TVS Motor Company — Buffett Pre-Purchase Checklist",
+      "path": "reports/TVS-Motor/TVS-Motor-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "TVS-Motor",
+      "series": "",
+      "type": "横评对比",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Punjab National Bank — Buffett Pre-Purchase Checklist",
+      "path": "reports/Punjab-National-Bank/Punjab-National-Bank-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Punjab-National-Bank",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Hindustan Zinc — Buffett Pre-Purchase Checklist",
+      "path": "reports/Hindustan-Zinc/Hindustan-Zinc-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Hindustan-Zinc",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Divi's Laboratories — Buffett Pre-Purchase Checklist",
+      "path": "reports/Divis-Laboratories/Divis-Laboratories-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Divis-Laboratories",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "DLF Ltd — Buffett Pre-Purchase Checklist",
+      "path": "reports/DLF/DLF-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "DLF",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Bosch Ltd — Buffett Pre-Purchase Checklist",
+      "path": "reports/Bosch/Bosch-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Bosch",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "ABB India — Buffett Pre-Purchase Checklist",
+      "path": "reports/ABB-India/ABB-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "ABB-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Indian Energy Exchange — Buffett Pre-Purchase Checklist",
       "path": "reports/Indian-Energy-Exchange/Indian-Energy-Exchange-checklist-20261220.md",
