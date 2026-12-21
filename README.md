@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2480 份报告（含底稿）· 259 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
+> 📊 全部 2489 份报告（含底稿）· 268 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-21。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -703,18 +703,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2480 份报告 · 259 家公司 · 29 个专题 · 更新至 2026-12-21
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2489 份报告 · 268 家公司 · 29 个专题 · 更新至 2026-12-21
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-12-21 | [Wipro — Buffett Pre-Purchase Checklist](reports/Wipro/Wipro-checklist-20261221.md) | Wipro |
-| 2026-12-21 | [Union Bank of India — Buffett Pre-Purchase Checklist](reports/Union-Bank-of-India/Union-Bank-of-India-checklist-20261221.md) | Union-Bank-of-India |
-| 2026-12-21 | [TVS Motor Company — Buffett Pre-Purchase Checklist](reports/TVS-Motor/TVS-Motor-checklist-20261221.md) | TVS-Motor |
-| 2026-12-21 | [Punjab National Bank — Buffett Pre-Purchase Checklist](reports/Punjab-National-Bank/Punjab-National-Bank-checklist-20261221.md) | Punjab-National-Bank |
-| 2026-12-21 | [Hindustan Zinc — Buffett Pre-Purchase Checklist](reports/Hindustan-Zinc/Hindustan-Zinc-checklist-20261221.md) | Hindustan-Zinc |
-| 2026-12-21 | [Divi's Laboratories — Buffett Pre-Purchase Checklist](reports/Divis-Laboratories/Divis-Laboratories-checklist-20261221.md) | Divis-Laboratories |
+| 2026-12-21 | [Zydus Lifesciences — Buffett Pre-Purchase Checklist](reports/Zydus-Lifesciences/Zydus-Lifesciences-checklist-20261221.md) | Zydus-Lifesciences |
+| 2026-12-21 | [Tata Motors Ltd (commercial vehicles): Buffett Pre-Purchase Checklist](reports/Tata-Motors/Tata-Motors-checklist-20261221.md) | Tata-Motors |
+| 2026-12-21 | [Laurus Labs — Buffett Pre-Purchase Checklist](reports/Laurus-Labs/Laurus-Labs-checklist-20261221.md) | Laurus-Labs |
+| 2026-12-21 | [Indian Hotels Co. (IHCL / Taj) — Buffett Pre-Purchase Checklist](reports/Indian-Hotels/Indian-Hotels-checklist-20261221.md) | Indian-Hotels |
+| 2026-12-21 | [Hyundai Motor India — Buffett Pre-Purchase Checklist](reports/Hyundai-Motor-India/Hyundai-Motor-India-checklist-20261221.md) | Hyundai-Motor-India |
+| 2026-12-21 | [Hitachi Energy India — Buffett Pre-Purchase Checklist](reports/Hitachi-Energy-India/Hitachi-Energy-India-checklist-20261221.md) | Hitachi-Energy-India |
 
 <!-- REPORTS-INDEX:END -->
 

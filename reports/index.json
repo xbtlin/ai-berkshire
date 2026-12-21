@@ -1,8 +1,107 @@
 {
-  "count": 2691,
-  "published": 2480,
+  "count": 2700,
+  "published": 2489,
   "drafts": 211,
   "reports": [
+    {
+      "title": "Zydus Lifesciences — Buffett Pre-Purchase Checklist",
+      "path": "reports/Zydus-Lifesciences/Zydus-Lifesciences-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Zydus-Lifesciences",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Tata Motors Ltd (commercial vehicles): Buffett Pre-Purchase Checklist",
+      "path": "reports/Tata-Motors/Tata-Motors-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Tata-Motors",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Laurus Labs — Buffett Pre-Purchase Checklist",
+      "path": "reports/Laurus-Labs/Laurus-Labs-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Laurus-Labs",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Indian Hotels Co. (IHCL / Taj) — Buffett Pre-Purchase Checklist",
+      "path": "reports/Indian-Hotels/Indian-Hotels-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Indian-Hotels",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Hyundai Motor India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Hyundai-Motor-India/Hyundai-Motor-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Hyundai-Motor-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Hitachi Energy India — Buffett Pre-Purchase Checklist",
+      "path": "reports/Hitachi-Energy-India/Hitachi-Energy-India-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Hitachi-Energy-India",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Bharat Petroleum Corporation — Buffett Pre-Purchase Checklist",
+      "path": "reports/Bharat-Petroleum-Corporation/Bharat-Petroleum-Corporation-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Bharat-Petroleum-Corporation",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Bank of Baroda — Buffett Pre-Purchase Checklist",
+      "path": "reports/Bank-of-Baroda/Bank-of-Baroda-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Bank-of-Baroda",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Bajaj Holdings & Investment — Buffett Pre-Purchase Checklist",
+      "path": "reports/Bajaj-Holdings-and-Investment/Bajaj-Holdings-and-Investment-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Bajaj-Holdings-and-Investment",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "Wipro — Buffett Pre-Purchase Checklist",
       "path": "reports/Wipro/Wipro-checklist-20261221.md",

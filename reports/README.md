@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2480 份报告** · **259 家公司** · **29 个专题** · 最近更新 2026-12-21
+**2489 份报告** · **268 家公司** · **29 个专题** · 最近更新 2026-12-21
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,15 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-21 | [Zydus Lifesciences — Buffett Pre-Purchase Checklist](Zydus-Lifesciences/Zydus-Lifesciences-checklist-20261221.md) | Zydus-Lifesciences | 研究 |
+| 2026-12-21 | [Tata Motors Ltd (commercial vehicles): Buffett Pre-Purchase Checklist](Tata-Motors/Tata-Motors-checklist-20261221.md) | Tata-Motors | 研究 |
+| 2026-12-21 | [Laurus Labs — Buffett Pre-Purchase Checklist](Laurus-Labs/Laurus-Labs-checklist-20261221.md) | Laurus-Labs | 研究 |
+| 2026-12-21 | [Indian Hotels Co. (IHCL / Taj) — Buffett Pre-Purchase Checklist](Indian-Hotels/Indian-Hotels-checklist-20261221.md) | Indian-Hotels | 研究 |
+| 2026-12-21 | [Hyundai Motor India — Buffett Pre-Purchase Checklist](Hyundai-Motor-India/Hyundai-Motor-India-checklist-20261221.md) | Hyundai-Motor-India | 研究 |
+| 2026-12-21 | [Hitachi Energy India — Buffett Pre-Purchase Checklist](Hitachi-Energy-India/Hitachi-Energy-India-checklist-20261221.md) | Hitachi-Energy-India | 研究 |
+| 2026-12-21 | [Bharat Petroleum Corporation — Buffett Pre-Purchase Checklist](Bharat-Petroleum-Corporation/Bharat-Petroleum-Corporation-checklist-20261221.md) | Bharat-Petroleum-Corporation | 研究 |
+| 2026-12-21 | [Bank of Baroda — Buffett Pre-Purchase Checklist](Bank-of-Baroda/Bank-of-Baroda-checklist-20261221.md) | Bank-of-Baroda | 研究 |
+| 2026-12-21 | [Bajaj Holdings & Investment — Buffett Pre-Purchase Checklist](Bajaj-Holdings-and-Investment/Bajaj-Holdings-and-Investment-checklist-20261221.md) | Bajaj-Holdings-and-Investment | 研究 |
 | 2026-12-21 | [Wipro — Buffett Pre-Purchase Checklist](Wipro/Wipro-checklist-20261221.md) | Wipro | 研究 |
 | 2026-12-21 | [Union Bank of India — Buffett Pre-Purchase Checklist](Union-Bank-of-India/Union-Bank-of-India-checklist-20261221.md) | Union-Bank-of-India | 研究 |
 | 2026-12-21 | [TVS Motor Company — Buffett Pre-Purchase Checklist](TVS-Motor/TVS-Motor-checklist-20261221.md) | TVS-Motor | 横评对比 |
@@ -45,15 +54,6 @@
 | 2026-12-20 | [Firstsource Solutions — Buffett Pre-Purchase Checklist](Firstsource-Solutions/Firstsource-Solutions-checklist-20261220.md) | Firstsource-Solutions | 研究 |
 | 2026-12-20 | [Cohance Lifesciences — Buffett Pre-Purchase Checklist](Cohance-Lifesciences/Cohance-Lifesciences-checklist-20261220.md) | Cohance-Lifesciences | 研究 |
 | 2026-12-20 | [City Union Bank — Buffett Pre-Purchase Checklist](City-Union-Bank/City-Union-Bank-checklist-20261220.md) | City-Union-Bank | 研究 |
-| 2026-12-20 | [Bandhan Bank — Buffett Pre-Purchase Checklist](Bandhan-Bank/Bandhan-Bank-checklist-20261220.md) | Bandhan-Bank | 研究 |
-| 2026-12-20 | [Affle 3i — Buffett Pre-Purchase Checklist](Affle-3i/Affle-3i-checklist-20261220.md) | Affle-3i | 研究 |
-| 2026-12-20 | [Tata Technologies — Buffett Pre-Purchase Checklist](Tata-Technologies/Tata-Technologies-checklist-20261220.md) | Tata-Technologies | 研究 |
-| 2026-12-20 | [Nuvama Wealth Management — Buffett Pre-Purchase Checklist](Nuvama-Wealth-Management/Nuvama-Wealth-Management-checklist-20261220.md) | Nuvama-Wealth-Management | 组织管理 |
-| 2026-12-20 | [Neuland Laboratories — Buffett Pre-Purchase Checklist](Neuland-Laboratories/Neuland-Laboratories-checklist-20261220.md) | Neuland-Laboratories | 研究 |
-| 2026-12-20 | [Inventurus Knowledge Solutions (IKS Health) — Buffett Pre-Purchase Checklist](Inventurus-Knowledge-Solutions/Inventurus-Knowledge-Solutions-checklist-20261220.md) | Inventurus-Knowledge-Solutions | 研究 |
-| 2026-12-20 | [Dr. Lal PathLabs — Buffett Pre-Purchase Checklist](Dr-Lal-Path-Labs/Dr-Lal-Path-Labs-checklist-20261220.md) | Dr-Lal-Path-Labs | 研究 |
-| 2026-12-20 | [Cholamandalam Financial Holdings — Buffett Pre-Purchase Checklist](Cholamandalam-Financial-Holdings/Cholamandalam-Financial-Holdings-checklist-20261220.md) | Cholamandalam-Financial-Holdings | 研究 |
-| 2026-12-20 | [Capri Global Capital — Buffett Pre-Purchase Checklist](Capri-Global-Capital/Capri-Global-Capital-checklist-20261220.md) | Capri-Global-Capital | 研究 |
 
 ---
 
@@ -1961,6 +1961,13 @@
 </details>
 
 <details>
+<summary><b>Bajaj-Holdings-and-Investment</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Bajaj Holdings & Investment — Buffett Pre-Purchase Checklist](Bajaj-Holdings-and-Investment/Bajaj-Holdings-and-Investment-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Bandhan-Bank</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Bandhan Bank — Buffett Pre-Purchase Checklist](Bandhan-Bank/Bandhan-Bank-checklist-20261220.md) — 研究
@@ -1968,9 +1975,23 @@
 </details>
 
 <details>
+<summary><b>Bank-of-Baroda</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Bank of Baroda — Buffett Pre-Purchase Checklist](Bank-of-Baroda/Bank-of-Baroda-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Bank-of-Maharashtra</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Bank of Maharashtra — Buffett Pre-Purchase Checklist](Bank-of-Maharashtra/Bank-of-Maharashtra-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Bharat-Petroleum-Corporation</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Bharat Petroleum Corporation — Buffett Pre-Purchase Checklist](Bharat-Petroleum-Corporation/Bharat-Petroleum-Corporation-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2304,6 +2325,20 @@
 </details>
 
 <details>
+<summary><b>Hitachi-Energy-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Hitachi Energy India — Buffett Pre-Purchase Checklist](Hitachi-Energy-India/Hitachi-Energy-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Hyundai-Motor-India</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Hyundai Motor India — Buffett Pre-Purchase Checklist](Hyundai-Motor-India/Hyundai-Motor-India-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>ICICI-Bank</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [ICICI Bank — Buffett Pre-Purchase Checklist](ICICI-Bank/ICICI-Bank-checklist-20261220.md) — 研究
@@ -2349,6 +2384,13 @@
 <summary><b>Indian-Energy-Exchange</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Indian Energy Exchange — Buffett Pre-Purchase Checklist](Indian-Energy-Exchange/Indian-Energy-Exchange-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Indian-Hotels</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Indian Hotels Co. (IHCL / Taj) — Buffett Pre-Purchase Checklist](Indian-Hotels/Indian-Hotels-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2433,6 +2475,13 @@
 <summary><b>Larsen-and-Toubro</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Larsen & Toubro — Buffett Pre-Purchase Checklist](Larsen-and-Toubro/Larsen-and-Toubro-checklist-20261220.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Laurus-Labs</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Laurus Labs — Buffett Pre-Purchase Checklist](Laurus-Labs/Laurus-Labs-checklist-20261221.md) — 研究
 
 </details>
 
@@ -2759,6 +2808,13 @@
 </details>
 
 <details>
+<summary><b>Tata-Motors</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Tata Motors Ltd (commercial vehicles): Buffett Pre-Purchase Checklist](Tata-Motors/Tata-Motors-checklist-20261221.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Tata-Motors-Passenger-Vehicles</b> · 1 份 · 最近 2026-12-20</summary>
 
 - `2026-12-20` [Tata Motors Passenger Vehicles — Buffett Pre-Purchase Checklist](Tata-Motors-Passenger-Vehicles/Tata-Motors-Passenger-Vehicles-checklist-20261220.md) — 研究
@@ -2846,6 +2902,13 @@
 <summary><b>Zoetis</b> · 1 份 · 最近 2026-08-17</summary>
 
 - `2026-08-17` [硕腾 Zoetis（NYSE: ZTS）投资研究报告](Zoetis/Zoetis-investment-research-20260817.md) — 研究
+
+</details>
+
+<details>
+<summary><b>Zydus-Lifesciences</b> · 1 份 · 最近 2026-12-21</summary>
+
+- `2026-12-21` [Zydus Lifesciences — Buffett Pre-Purchase Checklist](Zydus-Lifesciences/Zydus-Lifesciences-checklist-20261221.md) — 研究
 
 </details>
 
