@@ -7,10 +7,11 @@
 
 ---
 
-## Verdict: ❌ FAIL (no veto) — good business, no margin of safety at ₹3,357
+## Verdict: ❓ GREY (no veto) — good business, no margin of safety at ₹3,357
 
 - **No red-flag veto fired.** 5-yr cumulative OCF/PAT (FY22–26) = **93%**; debt negligible; no pledge seen; promoter sell-down small (−2.8 pp).
-- **Why it fails:** the base case (13% EPS growth, 30x exit) returns **+30% over 3 years (~9.2%/yr)**, below the 12% hurdle. Mirror-test line 4 can't show a discount.
+- **Why it is not a pass:** the base case (13% EPS growth, 30x exit) returns **+30% over 3 years (~9.2%/yr)**, about 10%/yr with the ~0.9% dividend yield, below the 12% hurdle. Mirror-test line 4 can't show a discount.
+- **Verdict rule (21 Dec 2026):** with no veto, a base case of 8% to under 12%/yr including dividends is GREY, and no business, moat or management gate scores below ★3 here. First issued as FAIL on 20 Dec.
 - **Watch points:** FY26 cash conversion fell to **50%** (debtor days 93 → 124); TTM profit is flattered by other income (₹195 Cr vs ₹67 Cr in FY26).
 - **What a pass needs:** a price near **₹3,114 (est.)**, or evidence that TTM EPS of ₹101 is sustainable with cash conversion back above ~80%.
 - **Stage-1 correction:** the Yahoo PE of 39.7x is price ÷ FY26 EPS. On TTM EPS (₹101.07) the PE is **33.2x**.
@@ -176,7 +177,7 @@ Not scored. The stock is +29% over 1 year and 11.6% below its 52-week high (₹3
 > 4. The current price is about ___ of intrinsic value — **cannot be completed:** today's price is ~108% of the ₹3,114 entry level; base case ~9%/yr.
 > 5. If I'm wrong, the downside is ~27% in the bear case."
 
-**Line 4 fails. Fail — but close; a watch-list name.**
+**Line 4 fails. Grey zone — a watch-list name.**
 
 ---
 
@@ -184,7 +185,7 @@ Not scored. The stock is +29% over 1 year and 11.6% below its 52-week high (₹3
 
 | Company | Result | Competence | Good business | Moat | Management | Margin of safety | Conclusion |
 |---|---|---|---|---|---|---|---|
-| Ajanta Pharma | ❌ Fail (no veto) | ★★★★☆ | ★★★★☆ | ★★★★☆ | ★★★★☆ | ★★★☆☆ | High-ROE, debt-free EM branded-generics franchise at a fair-to-full 33x TTM. Revisit near ₹3,100 or after FY27 confirms EPS and cash conversion. |
+| Ajanta Pharma | ❓ Grey (no veto) | ★★★★☆ | ★★★★☆ | ★★★★☆ | ★★★★☆ | ★★★☆☆ | High-ROE, debt-free EM branded-generics franchise at a fair-to-full 33x TTM. Revisit near ₹3,100 or after FY27 confirms EPS and cash conversion. |
 
 **Gaps to close before acting:** read the FY26 annual report (auditor's opinion, related parties, contingent liabilities, receivables ageing by geography); source of the TTM other-income jump; H1 FY27 cash-flow statement; promoter pledge column in the Sep 2026 shareholding pattern.
 
