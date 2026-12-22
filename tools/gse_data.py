@@ -21,6 +21,7 @@
 """
 import argparse
 import json
+import re
 import sys
 import urllib.request
 from datetime import datetime, timezone
@@ -29,10 +30,26 @@ from decimal import Decimal, getcontext
 getcontext().prec = 28
 BASE = "https://dev.kwayisi.org/apis/gse"
 TIMEOUT = 20
+# GSE 代码只含大写字母与数字（如 MTNGH、GCB、AGA）；严格校验防止路径注入
+SYMBOL_RE = re.compile(r"^[A-Z0-9]{1,10}$")
+
+
+def _symbol(raw):
+    s = raw.upper()
+    if not SYMBOL_RE.match(s):
+        raise ValueError(f"非法股票代码: {raw!r}（只允许 1-10 位大写字母/数字）")
+    return s
+
+
+# 固定端点白名单：path 只能是这些前缀之一，杜绝任何动态 URL 拼接
+ALLOWED_PATHS = ("/live", "/equities", "/index")
 
 
 def _get(path):
-    req = urllib.request.Request(BASE + path, headers={"User-Agent": "ai-berkshire-research/1.0"})
+    # BASE 为硬编码 https 常量；path 仅允许白名单前缀 + 经 SYMBOL_RE 校验的代码
+    assert any(path == p or path.startswith(p + "/") for p in ALLOWED_PATHS), f"非法路径: {path!r}"
+    url = BASE + path  # nosec B310 — url 由硬编码常量 BASE 与白名单 path 拼接，symbol 已过 SYMBOL_RE
+    req = urllib.request.Request(url, headers={"User-Agent": "ai-berkshire-research/1.0"})
     with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
         return json.loads(r.read().decode("utf-8"))
 
@@ -50,13 +67,14 @@ def cmd_live(_args):
 
 
 def cmd_quote(args):
-    d = _get(f"/equities/{args.symbol.upper()}")
+    sym = _symbol(args.symbol)
+    d = _get(f"/equities/{sym}")
     price = Decimal(str(d["price"]))
     shares = Decimal(str(d.get("shares") or 0))
     cap = Decimal(str(d.get("capital") or 0))
     calc = price * shares
     diff = (calc - cap) / cap * 100 if cap else Decimal(0)
-    print(f"# GSE:{args.symbol.upper()} 行情  as_of={_now()}  source={BASE}/equities/{args.symbol.upper()}")
+    print(f"# GSE:{sym} 行情  as_of={_now()}  source={BASE}/equities/{sym}")
     print(f"公司: {d.get('company', {}).get('name', '?')}  板块: {d.get('company', {}).get('sector', '?')} / {d.get('company', {}).get('industry', '?')}")
     print(f"价格: GH₵{price}   股本: {shares:,.0f}   报告市值: GH₵{cap:,.0f}")
     print(f"市值验算: 价格×股本 = GH₵{calc:,.0f}   偏差 {diff:+.2f}%  {'✅一致' if abs(diff) < 1 else '⚠️>1%核对'}")
