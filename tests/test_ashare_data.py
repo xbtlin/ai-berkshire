@@ -29,6 +29,7 @@
 """
 
 import os
+import shutil
 import subprocess
 import sys
 import unittest
@@ -55,6 +56,8 @@ _QQ_000807 = (
 class TestCurlResolution(unittest.TestCase):
     """BUG 1：curl 必须按 PATH 解析，不得硬编码 /usr/bin/curl。"""
 
+    @unittest.skipIf(shutil.which("curl") is None,
+                     "PATH 中没有 curl，跳过真实可执行文件探测")
     def test_resolves_to_an_existing_executable(self):
         exe = A._curl_bin()
         self.assertTrue(os.path.exists(exe),
@@ -78,12 +81,17 @@ class TestCurlResolution(unittest.TestCase):
         self.assertIn('curl', str(ctx.exception))
 
     def test_curl_invoked_via_resolved_path(self):
-        """_curl() 应把 _curl_bin() 的结果作为 argv[0] 传给 subprocess。"""
+        """_curl() 应把 _curl_bin() 的结果作为 argv[0] 传给 subprocess。
+
+        mock 掉 shutil.which，PATH 中没有 curl 的环境本测试同样成立。
+        """
         fake = mock.Mock(returncode=0, stdout=b'ok')
-        with mock.patch.object(A.subprocess, 'run', return_value=fake) as run:
+        with mock.patch.object(A.shutil, 'which', return_value='/mocked/curl') as which, \
+             mock.patch.object(A.subprocess, 'run', return_value=fake) as run:
             A._curl('https://example.invalid/q=sz000807')
+        which.assert_called_once_with('curl')
         argv = run.call_args[0][0]
-        self.assertEqual(argv[0], A._curl_bin())
+        self.assertEqual(argv[0], '/mocked/curl')
         self.assertIn('--noproxy', argv)  # 绕过系统代理的行为不得丢失
 
 
@@ -170,11 +178,15 @@ class TestParseQqQuote(unittest.TestCase):
         self.assertNotEqual(self.d['limit_up'], '37.85')
 
     def test_market_cap_reconciles_with_shares(self):
-        """市值自洽：股价 × 总股本 ≈ 报告总市值（CLAUDE.md 要求的手算校验）。"""
-        shares = 3467921101          # 协议中的总股本
-        calc_yi = 26.52 * shares / 1e8
-        reported_yi = float(self.d['market_cap'])
-        self.assertLess(abs(calc_yi - reported_yi) / reported_yi, 0.01)
+        """市值自洽：股价 × 总股本 = 报告总市值，精确到行情披露的两位小数。
+
+        快照里 3,467,921,101 是半年报期初无限售条件股份数（流通口径），
+        总股本是 3,467,957,405。用总股本并按两位小数核对，误用流通股本
+        （两者差约 0.1%，对应 919.69 对 919.70）时本测试会失败。
+        来源：云铝股份 2026 年半年报第 38 页。
+        """
+        calc_yi = round(26.52 * 3_467_957_405 / 1e8, 2)
+        self.assertEqual(calc_yi, float(self.d['market_cap']))
 
     def test_garbage_input_returns_empty(self):
         self.assertEqual(A._parse_qq_quote('v_sz000807="";'), {})
