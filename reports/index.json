@@ -1,8 +1,85 @@
 {
-  "count": 2551,
-  "published": 2339,
+  "count": 2558,
+  "published": 2346,
   "drafts": 212,
   "reports": [
+    {
+      "title": "英伟达研究报告-20261222",
+      "path": "reports/英伟达/英伟达-research-20261222.md",
+      "bucket": "公司",
+      "group": "英伟达",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-22",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "微软研究报告-20261222",
+      "path": "reports/微软/微软-research-20261222.md",
+      "bucket": "公司",
+      "group": "微软",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-22",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "NVDA vs MSFT vs GOOGL 三大美股科技横评-20261222",
+      "path": "reports/三大美股科技对比-NVDA-MSFT-GOOGL-20261222.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "对比研究",
+      "date": "2026-12-22",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "RF Industries (RFIL) 研究报告-20261222",
+      "path": "reports/RF-Industries/RFIL-research-20261222.md",
+      "bucket": "公司",
+      "group": "RF-Industries",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-22",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "Methode Electronics (MEI) 研究报告-20261222",
+      "path": "reports/Methode-Electronics/MEI-research-20261222.md",
+      "bucket": "公司",
+      "group": "Methode-Electronics",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-22",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "Alphabet（GOOGL）投资论文",
+      "path": "reports/Google/谷歌-thesis.md",
+      "bucket": "公司",
+      "group": "Google",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-22",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "谷歌Alphabet研究报告-20261222",
+      "path": "reports/Google/谷歌-research-20261222.md",
+      "bucket": "公司",
+      "group": "Google",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-22",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
     {
       "title": "风险、治理与估值判断（终章）",
       "path": "reports/阿里巴巴/《看懂阿里巴巴》/05-风险治理与估值判断-终章.md",
