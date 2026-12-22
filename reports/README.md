@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2350 份报告** · **117 家公司** · **29 个专题** · 最近更新 2026-12-22
+**2351 份报告** · **117 家公司** · **29 个专题** · 最近更新 2026-12-22
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,13 +14,13 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-22 | [GSE加纳股市市场研究与7条去劣筛降级模式-20261222](GSE加纳股市-市场研究-20261222.md) | 综合与横评 | 市场研究 |
 | 2026-12-22 | [RF Industries（RFIL）投资论文（观察名单）](RF-Industries/RFIL-thesis.md) | RF-Industries | 研究 |
 | 2026-12-22 | [Methode Electronics（MEI）投资论文（观察名单）](Methode-Electronics/MEI-thesis.md) | Methode-Electronics | 研究 |
 | 2026-12-22 | [ETF多元化对比 VOO vs XLV vs XLP-20261222](ETF多元化对比-VOO-XLV-XLP-20261222.md) | 综合与横评 | 对比研究 |
 | 2026-12-22 | [小额组合建议-GOOGL+ETF-20261222](ETF多元化-portfolio-建议-20261222.md) | 综合与横评 | 组合建议 |
 | 2026-12-22 | [英伟达研究报告-20261222](英伟达/英伟达-research-20261222.md) | 英伟达 | 研究 |
 | 2026-12-22 | [微软研究报告-20261222](微软/微软-research-20261222.md) | 微软 | 研究 |
-| 2026-12-22 | [NVDA vs MSFT vs GOOGL 三大美股科技横评-20261222](三大美股科技对比-NVDA-MSFT-GOOGL-20261222.md) | 综合与横评 | 对比研究 |
 | 2026-12-22 | [RF Industries (RFIL) 研究报告-20261222](RF-Industries/RFIL-research-20261222.md) | RF-Industries | 研究 |
 | 2026-12-22 | [Methode Electronics (MEI) 研究报告-20261222](Methode-Electronics/MEI-research-20261222.md) | Methode-Electronics | 研究 |
 | 2026-12-22 | [Alphabet（GOOGL）投资论文](Google/谷歌-thesis.md) | Google | 研究 |
@@ -2126,8 +2126,9 @@
 ## 专题研究
 
 <details>
-<summary><b>综合与横评</b> · 87 份 · 最近 2026-12-22</summary>
+<summary><b>综合与横评</b> · 88 份 · 最近 2026-12-22</summary>
 
+- `2026-12-22` [GSE加纳股市市场研究与7条去劣筛降级模式-20261222](GSE加纳股市-市场研究-20261222.md) — 市场研究
 - `2026-12-22` [小额组合建议-GOOGL+ETF-20261222](ETF多元化-portfolio-建议-20261222.md) — 组合建议
 - `2026-12-22` [ETF多元化对比 VOO vs XLV vs XLP-20261222](ETF多元化对比-VOO-XLV-XLP-20261222.md) — 对比研究
 - `2026-12-22` [NVDA vs MSFT vs GOOGL 三大美股科技横评-20261222](三大美股科技对比-NVDA-MSFT-GOOGL-20261222.md) — 对比研究

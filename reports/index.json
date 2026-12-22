@@ -1,8 +1,19 @@
 {
-  "count": 2562,
-  "published": 2350,
+  "count": 2563,
+  "published": 2351,
   "drafts": 212,
   "reports": [
+    {
+      "title": "GSE加纳股市市场研究与7条去劣筛降级模式-20261222",
+      "path": "reports/GSE加纳股市-市场研究-20261222.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "市场研究",
+      "date": "2026-12-22",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
     {
       "title": "RF Industries（RFIL）投资论文（观察名单）",
       "path": "reports/RF-Industries/RFIL-thesis.md",
