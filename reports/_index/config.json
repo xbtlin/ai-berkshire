@@ -210,7 +210,8 @@
     "command-log.jsonl"
   ],
   "tickers": {
-    "京东健康": "06618.HK"
+    "京东健康": "06618.HK",
+    "GSE:MTNGH": "MTNGH"
   },
   "drafts": {
     "_comment": "中间产物（底稿/证据/审计/复算）识别规则：命中即标为『底稿』，不进 reports/README.md 与根 README，只保留在 index.json。dirs=路径中任一目录名完全匹配（忽略大小写）；dir_suffixes=目录名去掉日期后缀后的结尾；file_patterns=文件名（去 .md 与日期后缀、小写）的正则。文件名含『公众号』的不算底稿。个别例外用 front-matter 的 type 覆盖。",
