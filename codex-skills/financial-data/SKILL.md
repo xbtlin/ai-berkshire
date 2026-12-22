@@ -101,6 +101,8 @@ python3 tools/gse_data.py search MTN                    # 按代码/名称搜索
 4. **税**：加纳对股息征收 8% 预扣税（居民与非居民均适用，条约另有规定的除外）；做股息率/税后收益计算时须扣除，并在报告中注明。
 5. **流动性/集中度护栏**：GSE 成交高度集中（MTNGH 常占日成交 70-90%），小盘股常有多日零成交。研究结论须标注：仓位规模相对 trailing 成交量的滑点风险，优先限价/分批/长期持有框架；流动性或治理不过关时允许明确"回避"结论。
 6. **代码规范**：报告与索引统一用 `GSE:<SYMBOL>`（如 GSE:MTNGH），在 `reports/_index/config.json` 登记，避免与美股同名代码混淆。
+7. **流动性前置检查**：GSE 建仓前必须先跑 `python3 tools/gse_liquidity.py all`（全市场分级）和 `one <SYMBOL>`（单股建议仓位上限示意），成交额占比过高的市场（头部股常占 70-90%）和 C/D 级个股须在报告中标注滑点风险。
+8. **备选免费数据源（2026-12-22 核验）**：epigos/ghana-data-mcp（托管 MCP，每日价格历史可回溯至 2007，含 BoG/GSS/IMF 宏观数据；github.com/epigos/ghana-data-mcp）、StatsGH 免费 API（60次/分钟，CC BY 4.0）。Kwayisi 主站偶发超时，主 API 实测可用但不保证 SLA。
 
 ---
 
