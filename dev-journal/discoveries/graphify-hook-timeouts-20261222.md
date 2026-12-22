@@ -1,6 +1,7 @@
-# Graphify hook 反复超时，会话内无法修复
+# Graphify hook 失败原因与修复（2026-12-22 当天解决）
 
 - 日期：2026-12-22
-- 现象：本次会话中 Graphify PreToolUse hook 多次报 "state, lock or graph validation error" 和 "operation timed out"（对 /home/konuamah/ai-berkshire），graphify-out/ 目录虽存在但 hook 查询 consistently 失败。
-- 处理：按规则未阻塞任何工具，全程用 web_search + 本地文件直接做研究；每次失败都在回复中明示。事后可用 `GRAPHIFY_NO_AUTO_REFRESH=1 GRAPHIFY_BACKEND=none GRAPHIFY_HOOK_STRICT=0 /home/konuamah/.local/bin/graphify query ...` 手动验证，或在授权后跑 bootstrap 重建。
-- 教训：hook 失败是"披露+绕行"，不是"停工"；但连续超时说明本地 graph 状态可能损坏，值得单独花时间修。
+- 现象：本会话前期 Graphify PreToolUse hook 对 /home/konuamah/ai-berkshire 反复报 "state/lock/validation error"、"operation timed out"、"graph missing; automatic build cooldown active"。
+- 根因：项目根的 graphify-out/ 只有子目录 apps/financial-academy 的图，根级 graph.json 缺失；gate state 里该项目上次 bootstrap 失败戳记触发了 300 秒 RETRY_COOLDOWN，冷却期内反复报 "cooldown active"。
+- 修复：按钩子文档允许的命令重建根级图——`/usr/bin/python3 -I /home/konuamah/.claude/hooks/graphify-context.py --bootstrap /home/konuamah/ai-berkshire`（输出 "Structural graph complete (code-only)"），随后 `graphify explain` 查询正常、hook 本轮已返回实时图上下文。
+- 教训：(1) hook 失败永远"披露+绕行"不阻塞工具；(2) "cooldown active" 不是损坏，是 300s 冷却，等待或手动 bootstrap 即可；(3) graphify-out 里只有子目录图时，根项目查询会失败——bootstrap 根路径才能修复。
