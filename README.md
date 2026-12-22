@@ -22,7 +22,7 @@ AI Berkshire 是由 [@xbtlin](https://github.com/xbtlin) 个人发起并维护�
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2346 份报告（含底稿）· 117 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-22。
+> 📊 全部 2350 份报告（含底稿）· 117 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-22。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -705,18 +705,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2346 份报告 · 117 家公司 · 29 个专题 · 更新至 2026-12-22
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2350 份报告 · 117 家公司 · 29 个专题 · 更新至 2026-12-22
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
+| 2026-12-22 | [RF Industries（RFIL）投资论文（观察名单）](reports/RF-Industries/RFIL-thesis.md) | RF-Industries |
+| 2026-12-22 | [Methode Electronics（MEI）投资论文（观察名单）](reports/Methode-Electronics/MEI-thesis.md) | Methode-Electronics |
+| 2026-12-22 | [ETF多元化对比 VOO vs XLV vs XLP-20261222](reports/ETF多元化对比-VOO-XLV-XLP-20261222.md) | 综合与横评 |
+| 2026-12-22 | [小额组合建议-GOOGL+ETF-20261222](reports/ETF多元化-portfolio-建议-20261222.md) | 综合与横评 |
 | 2026-12-22 | [英伟达研究报告-20261222](reports/英伟达/英伟达-research-20261222.md) | 英伟达 |
 | 2026-12-22 | [微软研究报告-20261222](reports/微软/微软-research-20261222.md) | 微软 |
-| 2026-12-22 | [NVDA vs MSFT vs GOOGL 三大美股科技横评-20261222](reports/三大美股科技对比-NVDA-MSFT-GOOGL-20261222.md) | 综合与横评 |
-| 2026-12-22 | [RF Industries (RFIL) 研究报告-20261222](reports/RF-Industries/RFIL-research-20261222.md) | RF-Industries |
-| 2026-12-22 | [Methode Electronics (MEI) 研究报告-20261222](reports/Methode-Electronics/MEI-research-20261222.md) | Methode-Electronics |
-| 2026-12-22 | [Alphabet（GOOGL）投资论文](reports/Google/谷歌-thesis.md) | Google |
 
 <!-- REPORTS-INDEX:END -->
 

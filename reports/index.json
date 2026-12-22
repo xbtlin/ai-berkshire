@@ -1,8 +1,52 @@
 {
-  "count": 2558,
-  "published": 2346,
+  "count": 2562,
+  "published": 2350,
   "drafts": 212,
   "reports": [
+    {
+      "title": "RF Industries（RFIL）投资论文（观察名单）",
+      "path": "reports/RF-Industries/RFIL-thesis.md",
+      "bucket": "公司",
+      "group": "RF-Industries",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-22",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "Methode Electronics（MEI）投资论文（观察名单）",
+      "path": "reports/Methode-Electronics/MEI-thesis.md",
+      "bucket": "公司",
+      "group": "Methode-Electronics",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-22",
+      "date_source": "正文",
+      "ticker": ""
+    },
+    {
+      "title": "ETF多元化对比 VOO vs XLV vs XLP-20261222",
+      "path": "reports/ETF多元化对比-VOO-XLV-XLP-20261222.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "对比研究",
+      "date": "2026-12-22",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "小额组合建议-GOOGL+ETF-20261222",
+      "path": "reports/ETF多元化-portfolio-建议-20261222.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "组合建议",
+      "date": "2026-12-22",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
     {
       "title": "英伟达研究报告-20261222",
       "path": "reports/英伟达/英伟达-research-20261222.md",

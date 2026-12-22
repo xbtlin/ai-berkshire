@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2346 份报告** · **117 家公司** · **29 个专题** · 最近更新 2026-12-22
+**2350 份报告** · **117 家公司** · **29 个专题** · 最近更新 2026-12-22
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,10 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-22 | [RF Industries（RFIL）投资论文（观察名单）](RF-Industries/RFIL-thesis.md) | RF-Industries | 研究 |
+| 2026-12-22 | [Methode Electronics（MEI）投资论文（观察名单）](Methode-Electronics/MEI-thesis.md) | Methode-Electronics | 研究 |
+| 2026-12-22 | [ETF多元化对比 VOO vs XLV vs XLP-20261222](ETF多元化对比-VOO-XLV-XLP-20261222.md) | 综合与横评 | 对比研究 |
+| 2026-12-22 | [小额组合建议-GOOGL+ETF-20261222](ETF多元化-portfolio-建议-20261222.md) | 综合与横评 | 组合建议 |
 | 2026-12-22 | [英伟达研究报告-20261222](英伟达/英伟达-research-20261222.md) | 英伟达 | 研究 |
 | 2026-12-22 | [微软研究报告-20261222](微软/微软-research-20261222.md) | 微软 | 研究 |
 | 2026-12-22 | [NVDA vs MSFT vs GOOGL 三大美股科技横评-20261222](三大美股科技对比-NVDA-MSFT-GOOGL-20261222.md) | 综合与横评 | 对比研究 |
@@ -50,10 +54,6 @@
 | 2026-12-22 | [$8.47的腾讯音乐，是黄金坑还是价值陷阱](腾讯音乐/公众号三篇/03-黄金坑还是价值陷阱.md) | 腾讯音乐 | 公众号 |
 | 2026-12-22 | [汽水音乐与三波暴跌：市场在恐惧什么](腾讯音乐/公众号三篇/02-汽水音乐与三波暴跌.md) | 腾讯音乐 | 公众号 |
 | 2026-12-22 | [腾讯音乐：利润涨25%，股价跌68%](腾讯音乐/公众号三篇/01-利润涨25%25股价跌68%25.md) | 腾讯音乐 | 公众号 |
-| 2026-12-22 | [价格判断——$8.47买入的真问题](腾讯音乐/《看懂TME》/05-价格判断-8.47美元买入的真问题.md) | 腾讯音乐 | 深度系列 |
-| 2026-12-22 | [汽水音乐——来自抖音的致命威胁](腾讯音乐/《看懂TME》/03-汽水音乐-来自抖音的致命威胁.md) | 腾讯音乐 | 深度系列 |
-| 2026-12-22 | [在线音乐——一台正在加速的订阅机器](腾讯音乐/《看懂TME》/02-在线音乐-一台正在加速的订阅机器.md) | 腾讯音乐 | 深度系列 |
-| 2026-12-22 | [腾讯Q1财报：利润超预期，但800亿回购砍到300亿，钱去哪了？](腾讯/腾讯-earnings-2026Q1.md) | 腾讯 | 财报 |
 
 ---
 
@@ -1711,10 +1711,26 @@
 </details>
 
 <details>
+<summary><b>Methode-Electronics</b> · 2 份 · 最近 2026-12-22</summary>
+
+- `2026-12-22` [Methode Electronics（MEI）投资论文（观察名单）](Methode-Electronics/MEI-thesis.md) — 研究
+- `2026-12-22` [Methode Electronics (MEI) 研究报告-20261222](Methode-Electronics/MEI-research-20261222.md) — 研究
+
+</details>
+
+<details>
 <summary><b>Prosus</b> · 2 份 · 最近 2026-08-17</summary>
 
 - `2026-08-17` [Prosus N.V.（AMS:PRX）投资研究报告](Prosus/Prosus-investment-research-20260817.md) — 研究
 - `2026-08-17` [Prosus N.V.（AMS:PRX）—— 红队多头论证](Prosus/Prosus-多头论证-20260817.md) — 研究
+
+</details>
+
+<details>
+<summary><b>RF-Industries</b> · 2 份 · 最近 2026-12-22</summary>
+
+- `2026-12-22` [RF Industries（RFIL）投资论文（观察名单）](RF-Industries/RFIL-thesis.md) — 研究
+- `2026-12-22` [RF Industries (RFIL) 研究报告-20261222](RF-Industries/RFIL-research-20261222.md) — 研究
 
 </details>
 
@@ -1826,13 +1842,6 @@
 </details>
 
 <details>
-<summary><b>Methode-Electronics</b> · 1 份 · 最近 2026-12-22</summary>
-
-- `2026-12-22` [Methode Electronics (MEI) 研究报告-20261222](Methode-Electronics/MEI-research-20261222.md) — 研究
-
-</details>
-
-<details>
 <summary><b>NewbornTown</b> · 1 份 · 最近 2026-06-23</summary>
 
 - `2026-06-23` [赤子城科技（09911.HK）投资研究报告](NewbornTown/NewbornTown-research-20260623.md) — 研究
@@ -1850,13 +1859,6 @@
 <summary><b>Nittobo</b> · 1 份 · 最近 2026-06-04</summary>
 
 - `2026-06-04` [Nittobo (3110.T) 深度投资研究](Nittobo/Nittobo-3110-research-20260604.md) — 研究
-
-</details>
-
-<details>
-<summary><b>RF-Industries</b> · 1 份 · 最近 2026-12-22</summary>
-
-- `2026-12-22` [RF Industries (RFIL) 研究报告-20261222](RF-Industries/RFIL-research-20261222.md) — 研究
 
 </details>
 
@@ -2124,8 +2126,10 @@
 ## 专题研究
 
 <details>
-<summary><b>综合与横评</b> · 85 份 · 最近 2026-12-22</summary>
+<summary><b>综合与横评</b> · 87 份 · 最近 2026-12-22</summary>
 
+- `2026-12-22` [小额组合建议-GOOGL+ETF-20261222](ETF多元化-portfolio-建议-20261222.md) — 组合建议
+- `2026-12-22` [ETF多元化对比 VOO vs XLV vs XLP-20261222](ETF多元化对比-VOO-XLV-XLP-20261222.md) — 对比研究
 - `2026-12-22` [NVDA vs MSFT vs GOOGL 三大美股科技横评-20261222](三大美股科技对比-NVDA-MSFT-GOOGL-20261222.md) — 对比研究
 - `2026-12-22` [刘军宁：少即是多——集中投资的智慧](刘军宁-少即是多-集中投资的智慧.md) — 研究
 - `2026-12-12` [十家公司重估｜腾讯的折价，能否扛住算力开支？](重点公司十家横评-investment-team-20261212.md) — 横评对比
