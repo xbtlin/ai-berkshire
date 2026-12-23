@@ -376,7 +376,39 @@ REM 可选：安装 Codex slash prompts
 .\scripts\install-codex-prompts.bat
 ```
 
-仓库同时维护三套入口：`skills/*.md` 是 Claude Code command 源文件；`codex-skills/*/SKILL.md` 是 Codex skill 包，由 `scripts/sync-codex-skills.py` 从 `skills/*.md` 生成；`codex-prompts/*.md` 是可选的 Codex slash prompt 兼容层。
+#### 安装到仓库本地目录（不写入 `~`）
+
+如果不想污染 `~/.codex` 或 `~/.claude`，可以把 skills 安装到当前仓库：
+
+```bash
+cd ai-berkshire
+
+# Codex skills 安装到 ./.agents/skills
+./scripts/install-codex-skills-local.sh
+
+# 可选：Codex slash prompts 安装到 ./.agents/prompts
+./scripts/install-codex-prompts-local.sh
+
+# 可选：Claude Code commands 安装到 ./.claude/commands
+./scripts/install-claude-commands-local.sh
+```
+
+Windows PowerShell / Command Prompt：
+
+```bat
+cd ai-berkshire
+
+REM Codex skills 安装到 .\.agents\skills
+.\scripts\install-codex-skills-local.bat
+
+REM 可选：Codex slash prompts 安装到 .\.agents\prompts
+.\scripts\install-codex-prompts-local.bat
+
+REM 可选：Claude Code commands 安装到 .\.claude\commands
+.\scripts\install-claude-commands-local.bat
+```
+
+仓库同时维护三套入口：`skills/*.md` 是 Claude Code command 源文件；`codex-skills/*/SKILL.md` 是 Codex skill 包，由 `scripts/sync-codex-skills.py` 从 `skills/*.md` 生成；`codex-prompts/*.md` 是可选的 Codex slash prompt 兼容层。仓库本地安装目录 `.agents/` 和 `.claude/` 已被 `.gitignore` 忽略，不会提交到版本库。
 
 ### 3. 使用
 

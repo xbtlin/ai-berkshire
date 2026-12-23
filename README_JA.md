@@ -317,7 +317,39 @@ REM オプション：Codexスラッシュプロンプトをインストール
 .\scripts\install-codex-prompts.bat
 ```
 
-リポジトリは3つのエントリーポイントを維持しています：`skills/*.md` はClaude Codeコマンドのソース；`codex-skills/*/SKILL.md` は `scripts/sync-codex-skills.py` が `skills/*.md` から生成するCodex skillパッケージ；`codex-prompts/*.md` はオプションのCodexスラッシュプロンプト互換レイヤーです。
+#### リポジトリ内にインストール（`~` に書き込まない）
+
+`~/.codex` や `~/.claude` を汚したくない場合は、現在のリポジトリ内にインストールできます：
+
+```bash
+cd ai-berkshire
+
+# Codex skills -> ./.agents/skills
+./scripts/install-codex-skills-local.sh
+
+# オプション：Codexスラッシュプロンプト -> ./.agents/prompts
+./scripts/install-codex-prompts-local.sh
+
+# オプション：Claude Codeコマンド -> ./.claude/commands
+./scripts/install-claude-commands-local.sh
+```
+
+Windows PowerShell / コマンドプロンプトの場合：
+
+```bat
+cd ai-berkshire
+
+REM Codex skills -> .\.agents\skills
+.\scripts\install-codex-skills-local.bat
+
+REM オプション：Codexスラッシュプロンプト -> .\.agents\prompts
+.\scripts\install-codex-prompts-local.bat
+
+REM オプション：Claude Codeコマンド -> .\.claude\commands
+.\scripts\install-claude-commands-local.bat
+```
+
+リポジトリは3つのエントリーポイントを維持しています：`skills/*.md` はClaude Codeコマンドのソース；`codex-skills/*/SKILL.md` は `scripts/sync-codex-skills.py` が `skills/*.md` から生成するCodex skillパッケージ；`codex-prompts/*.md` はオプションのCodexスラッシュプロンプト互換レイヤーです。リポジトリ内インストール先 `.agents/` と `.claude/` は `.gitignore` で無視され、コミットされません。
 
 ### 3. 使い方
 

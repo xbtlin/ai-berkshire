@@ -347,7 +347,39 @@ REM Optional: install Codex slash prompts
 .\scripts\install-codex-prompts.bat
 ```
 
-The repository maintains three entry points: `skills/*.md` are the Claude Code command sources; `codex-skills/*/SKILL.md` are Codex skill packages generated from `skills/*.md` by `scripts/sync-codex-skills.py`; `codex-prompts/*.md` are an optional Codex slash-prompt compatibility layer.
+#### Install into the repository (without writing to `~`)
+
+If you do not want to pollute `~/.codex` or `~/.claude`, install the skills inside the current repository instead:
+
+```bash
+cd ai-berkshire
+
+# Codex skills -> ./.agents/skills
+./scripts/install-codex-skills-local.sh
+
+# Optional: Codex slash prompts -> ./.agents/prompts
+./scripts/install-codex-prompts-local.sh
+
+# Optional: Claude Code commands -> ./.claude/commands
+./scripts/install-claude-commands-local.sh
+```
+
+Windows PowerShell / Command Prompt:
+
+```bat
+cd ai-berkshire
+
+REM Codex skills -> .\.agents\skills
+.\scripts\install-codex-skills-local.bat
+
+REM Optional: Codex slash prompts -> .\.agents\prompts
+.\scripts\install-codex-prompts-local.bat
+
+REM Optional: Claude Code commands -> .\.claude\commands
+.\scripts\install-claude-commands-local.bat
+```
+
+The repository maintains three entry points: `skills/*.md` are the Claude Code command sources; `codex-skills/*/SKILL.md` are Codex skill packages generated from `skills/*.md` by `scripts/sync-codex-skills.py`; `codex-prompts/*.md` are an optional Codex slash-prompt compatibility layer. The repo-local install directories `.agents/` and `.claude/` are ignored by `.gitignore` and are not committed.
 
 ### 3. Use
 

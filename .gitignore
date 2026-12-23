@@ -3,6 +3,9 @@
 __pycache__/
 *.pyc
 .codex/
+# 仓库内本地安装产物（install-*-local 脚本生成）
+/.agents/
+/.claude/
 /tmp/
 logs/command-log.jsonl
 reports/美团/command-log.jsonl
