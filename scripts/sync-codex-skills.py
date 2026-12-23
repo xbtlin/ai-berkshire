@@ -67,7 +67,8 @@ def codex_body(name: str, source_name: str, source_text: str) -> str:
         "## Codex adapter note\n\n"
         f"This skill is generated from `skills/{source_name}` so Claude Code "
         "and Codex users share one canonical workflow.\n\n"
-        "- Treat `$ARGUMENTS` as the user's request in the current Codex thread.\n"
+        "- Codex does not expand argument placeholders; treat the user's "
+        "current request in this thread as the arguments.\n"
         "- When the source mentions Claude-only surfaces such as Task, Agent, "
         "WebSearch, Bash, Read, or Write, use the closest Codex capability "
         "available in this session: subagents when available, web search when "
@@ -93,6 +94,7 @@ def codex_body(name: str, source_name: str, source_text: str) -> str:
         "financial data, use exact arithmetic tools for valuation/math, and "
         "clearly label uncertainty and source gaps.\n\n"
     )
+    body = body.replace("$ARGUMENTS", "the user's current request")
     return note + body.rstrip() + "\n"
 
 

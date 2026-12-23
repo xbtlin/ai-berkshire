@@ -7,7 +7,7 @@ description: "AI Berkshire skill: 投资论文漂移检测：分清事实变化�
 
 This skill is generated from `skills/thesis-drift.md` so Claude Code and Codex users share one canonical workflow.
 
-- Treat `$ARGUMENTS` as the user's request in the current Codex thread.
+- Codex does not expand argument placeholders; treat the user's current request in this thread as the arguments.
 - When the source mentions Claude-only surfaces such as Task, Agent, WebSearch, Bash, Read, or Write, use the closest Codex capability available in this session: subagents when available, web search when needed, shell commands for local tools, and normal file edits for workspace files.
 - If the source uses Claude Code team orchestration (TeamCreate, TaskCreate, TaskUpdate, SendMessage, TeamDelete) and this client has no equivalent, run each role as an independent parallel subagent (or sequentially if subagents are unavailable), collect each role's full report directly, and skip team creation, messaging, shutdown and cleanup steps. Keep every role's research requirements unchanged.
 - Use shared project tools from `tools/` in this repository. Prefer running commands from the repository root with paths like `python3 tools/financial_rigor.py ...`; if the current thread starts outside the repo, locate the actual checkout path first instead of assuming a fixed home-directory path.
@@ -16,7 +16,7 @@ This skill is generated from `skills/thesis-drift.md` so Claude Code and Codex u
 
 # 投资论文漂移检测：分清事实变化与措辞变化
 
-对 $ARGUMENTS 执行投资论文漂移检测。
+对 the user's current request 执行投资论文漂移检测。
 
 **支持输入格式**：
 - `公司名 旧报告路径 新报告路径` — 指定两份研究报告或论文快照进行对比
@@ -42,7 +42,7 @@ This skill is generated from `skills/thesis-drift.md` so Claude Code and Codex u
 
 ### 第一步：判断操作模式
 
-解析 `$ARGUMENTS`：
+解析 `the user's current request`：
 - 如果提供两份报告路径 → 进入**指定报告对比**模式
 - 如果只提供公司名 → 查找 `reports/{公司名}-thesis.md` 及历史快照，进入**自动快照对比**模式
 - 如果只找到一份报告或没有历史基线 → 进入**缺失基线处理**模式

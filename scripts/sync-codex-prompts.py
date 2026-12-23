@@ -46,13 +46,13 @@ def prompt_for(source: Path) -> str:
     return (
         "---\n"
         f"description: {yaml_quote(description)}\n"
-        "argument-hint: $ARGUMENTS\n"
         "---\n\n"
         f"Use the installed AI Berkshire Codex skill `{name}` for this request.\n\n"
+        "The user's request is the text they typed after this prompt name "
+        "(for example a company, ticker, industry, or reporting period). "
+        "If it is missing or ambiguous, ask a brief clarifying question before starting.\n\n"
         f"If the skill is not already loaded, read and follow "
-        f"`~/ai-berkshire/codex-skills/{name}/SKILL.md`.\n\n"
-        "User arguments:\n"
-        "$ARGUMENTS\n"
+        f"`~/ai-berkshire/codex-skills/{name}/SKILL.md`.\n"
     )
 
 

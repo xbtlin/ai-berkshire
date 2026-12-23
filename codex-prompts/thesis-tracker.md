@@ -1,11 +1,9 @@
 ---
 description: "AI Berkshire slash entry for 投资论文追踪：买入后的纪律系统."
-argument-hint: $ARGUMENTS
 ---
 
 Use the installed AI Berkshire Codex skill `thesis-tracker` for this request.
 
-If the skill is not already loaded, read and follow `~/ai-berkshire/codex-skills/thesis-tracker/SKILL.md`.
+The user's request is the text they typed after this prompt name (for example a company, ticker, industry, or reporting period). If it is missing or ambiguous, ask a brief clarifying question before starting.
 
-User arguments:
-$ARGUMENTS
+If the skill is not already loaded, read and follow `~/ai-berkshire/codex-skills/thesis-tracker/SKILL.md`.
