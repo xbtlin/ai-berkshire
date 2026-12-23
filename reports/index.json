@@ -1,8 +1,19 @@
 {
-  "count": 2564,
-  "published": 2352,
+  "count": 2565,
+  "published": 2353,
   "drafts": 212,
   "reports": [
+    {
+      "title": "GSE观察名单-20261222",
+      "path": "reports/GSE-Market/GSE-watchlist-20261222.md",
+      "bucket": "专题",
+      "group": "GSE-Market",
+      "series": "",
+      "type": "观察名单",
+      "date": "2026-12-22",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
     {
       "title": "GSE全市场7条去劣筛扫描-20261222",
       "path": "reports/GSE全市场扫描-20261222.md",
