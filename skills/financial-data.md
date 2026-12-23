@@ -56,6 +56,38 @@ python3 tools/twstock_data.py search 台積        # 搜索股票代码（注意
 4. FinMind 未注册可直接用（有小时级限额）。注册后的 API token **只存本机、严禁提交到 git**，工具按优先级自动读取：①环境变量 `FINMIND_TOKEN`；②本地文件 `local/finmind_token.txt`（`local/` 已被 `.gitignore` 永久排除，把 token 单独一行写入该文件即可）。token 不得出现在报告、skill、commit 中
 5. 交叉验证：FinMind 数值与 Goodinfo（或 macrotrends 上的 ADR，如 TSM）对照，误差规则同下；台积电等有 ADR 的公司注意 ADR 与台股原股的汇率/存托比率差异（1 TSM ADR = 5 股 2330）
 
+### 加纳股市 GSE（MTNGH、GCB、EGH、AGA 等，约39只上市股票）
+
+| 优先级 | 来源 | URL | 获取方式 |
+|--------|------|-----|---------|
+| 1（主） | **GSE-API（kwayisi 免费公开 API）** | dev.kwayisi.org/apis/gse | `tools/gse_data.py`（零依赖脚本，见下；2026-12-22 实测可用） |
+| 2（副） | African Financials / GhanaStocks / Mansa Markets | africanfinancials.com、ghanastocks.net、mansamarkets.com | 直接访问，交叉验证价格与市值 |
+| 原始一手 | GSE 官网公告 + 公司年报 PDF | gse.com.gh | 年报/季报原文（多年财务数据唯一可靠来源） |
+| 付费兜底 | EODHD GSE / GSE 官方数据服务 | eodhd.com/exchange/GSE、gse.com.gh/data-services | 需注册/付费，用于回测级历史数据 |
+
+**GSE 取数工具**（分析加纳股时优先调用，输出自带市值验算与 as_of 时间戳）：
+
+```bash
+python3 tools/gse_data.py live                        # 全市场实时快照（价格/涨跌/成交量）
+python3 tools/gse_data.py quote MTNGH                  # 单股行情 + 市值验算（价格×股本 vs 报告市值）
+python3 tools/gse_data.py quote MTNGH --fx 12.0275     # 附 USD 折算（汇率必须显式给出并标注日期）
+python3 tools/gse_data.py index                         # GSE-CI 大盘指数
+python3 tools/gse_data.py search MTN                    # 按代码/名称搜索
+```
+
+加纳股市特别注意：
+
+1. **货币单位是加纳塞地 GHS**——与美元/港币混排时必须显式标注；GSE 头寸并入多币种组合或与美股对比时，一律 GHS 原生币种 + 表头/脚注写明汇率基准日、采用汇率（如 BoG 中间价）、来源；不得混用塞地 CAGR 叙事与美元总回报。
+2. **数据完整度降级模式（关键）**：免费 API 只有实时行情+当期 fundamentals（price/capital/shares/eps/dps），**没有历史K线、没有多年财务报表、没有分红历史**。因此 quality-screen 的 7 条中"10年平均ROE"、"5年累计FCF"对 GSE 标的默认"数据不足"，不得凭空判通过/不通过。处理方式二选一：
+   - (a) 对有信心的标的，人工从 GSE 年报 PDF/官网公告录入近5-10年财务数据到本地缓存（`local/gse_fundamentals/<SYMBOL>.json`，`local/` 已 gitignore），工具读取并标注"人工录入+来源"；
+   - (b) 降级质量模式：用可得年份 + 资产负债表偿债能力 + 股息持续性评估，并在报告中强制标注「多年历史未核验」降级。
+3. **披露节奏**：GSE 无台股式月营收披露；最新完整财期以年报（审计后）和半年报/季报快报为准，另查 GSE 公告栏的初步业绩公告；禁止用训练记忆假设"最新期数"。
+4. **税**：加纳对股息征收 8% 预扣税（居民与非居民均适用，条约另有规定的除外）；做股息率/税后收益计算时须扣除，并在报告中注明。
+5. **流动性/集中度护栏**：GSE 成交高度集中（MTNGH 常占日成交 70-90%），小盘股常有多日零成交。研究结论须标注：仓位规模相对 trailing 成交量的滑点风险，优先限价/分批/长期持有框架；流动性或治理不过关时允许明确"回避"结论。
+6. **代码规范**：报告与索引统一用 `GSE:<SYMBOL>`（如 GSE:MTNGH），在 `reports/_index/config.json` 登记，避免与美股同名代码混淆。
+7. **流动性前置检查**：GSE 建仓前必须先跑 `python3 tools/gse_liquidity.py all`（全市场分级）和 `one <SYMBOL>`（单股建议仓位上限示意），成交额占比过高的市场（头部股常占 70-90%）和 C/D 级个股须在报告中标注滑点风险。
+8. **备选免费数据源（2026-12-22 核验）**：epigos/ghana-data-mcp（托管 MCP，每日价格历史可回溯至 2007，含 BoG/GSS/IMF 宏观数据；github.com/epigos/ghana-data-mcp）、StatsGH 免费 API（60次/分钟，CC BY 4.0）。Kwayisi 主站偶发超时，主 API 实测可用但不保证 SLA。
+
 ---
 
 ## 执行规范
