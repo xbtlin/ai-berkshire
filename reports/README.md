@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2353 份报告** · **117 家公司** · **30 个专题** · 最近更新 2026-12-22
+**2355 份报告** · **118 家公司** · **30 个专题** · 最近更新 2026-12-23
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,8 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2026-12-23 | [Methode Electronics (MEI) 更新检查-20261223](Methode-Electronics/MEI-update-20261223.md) | Methode-Electronics | 研究更新 |
+| 2026-12-23 | [MasTec (MTEC) 研究报告-20261223](MasTec/MTEC-research-20261223.md) | MasTec | 研究 |
 | 2026-12-22 | [GSE观察名单-20261222](GSE-Market/GSE-watchlist-20261222.md) | GSE-Market | 观察名单 |
 | 2026-12-22 | [GSE全市场7条去劣筛扫描-20261222](GSE全市场扫描-20261222.md) | 综合与横评 | 筛选报告 |
 | 2026-12-22 | [GSE加纳股市市场研究与7条去劣筛降级模式-20261222](GSE加纳股市-市场研究-20261222.md) | 综合与横评 | 市场研究 |
@@ -52,8 +54,6 @@
 | 2026-12-22 | [风险、估值与决策](英伟达/《看懂英伟达》/05-风险估值与决策-终章.md) | 英伟达 | 深度系列 |
 | 2026-12-22 | [四面楚歌](英伟达/《看懂英伟达》/04-竞争与威胁-四面楚歌.md) | 英伟达 | 深度系列 |
 | 2026-12-22 | [两个不同的战场](英伟达/《看懂英伟达》/03-训练与推理-两个不同的战场.md) | 英伟达 | 深度系列 |
-| 2026-12-22 | [$8.47的腾讯音乐，是黄金坑还是价值陷阱](腾讯音乐/公众号三篇/03-黄金坑还是价值陷阱.md) | 腾讯音乐 | 公众号 |
-| 2026-12-22 | [汽水音乐与三波暴跌：市场在恐惧什么](腾讯音乐/公众号三篇/02-汽水音乐与三波暴跌.md) | 腾讯音乐 | 公众号 |
 
 ---
 
@@ -1689,6 +1689,15 @@
 </details>
 
 <details>
+<summary><b>Methode-Electronics</b> · 3 份 · 最近 2026-12-23</summary>
+
+- `2026-12-23` [Methode Electronics (MEI) 更新检查-20261223](Methode-Electronics/MEI-update-20261223.md) — 研究更新
+- `2026-12-22` [Methode Electronics（MEI）投资论文（观察名单）](Methode-Electronics/MEI-thesis.md) — 研究
+- `2026-12-22` [Methode Electronics (MEI) 研究报告-20261222](Methode-Electronics/MEI-research-20261222.md) — 研究
+
+</details>
+
+<details>
 <summary><b>PayPal</b> · 3 份 · 最近 2026-12-22</summary>
 
 
@@ -1707,14 +1716,6 @@
 - `2026-08-19` [洋河股份（002304.SZ）投资研究报告](洋河股份/洋河股份-research-20260819.md) — 研究
 - `2026-08-17` [洋河股份（SZ:002304）红队报告：对既有看空论文的对抗性检验](洋河股份/洋河股份-多头论证-20260817.md) — 研究
 - `2026-08-17` [洋河股份（SZ:002304）投资研究报告](洋河股份/洋河股份-investment-research-20260817.md) — 研究
-
-</details>
-
-<details>
-<summary><b>Methode-Electronics</b> · 2 份 · 最近 2026-12-22</summary>
-
-- `2026-12-22` [Methode Electronics（MEI）投资论文（观察名单）](Methode-Electronics/MEI-thesis.md) — 研究
-- `2026-12-22` [Methode Electronics (MEI) 研究报告-20261222](Methode-Electronics/MEI-research-20261222.md) — 研究
 
 </details>
 
@@ -1838,6 +1839,13 @@
 <summary><b>Intel</b> · 1 份 · 最近 2026-06-23</summary>
 
 - `2026-06-23` [英特尔（NASDAQ: INTC）投资研究报告](Intel/Intel-investment-research-20260623.md) — 研究
+
+</details>
+
+<details>
+<summary><b>MasTec</b> · 1 份 · 最近 2026-12-23</summary>
+
+- `2026-12-23` [MasTec (MTEC) 研究报告-20261223](MasTec/MTEC-research-20261223.md) — 研究
 
 </details>
 

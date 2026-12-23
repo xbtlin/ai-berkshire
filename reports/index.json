@@ -1,8 +1,30 @@
 {
-  "count": 2565,
-  "published": 2353,
+  "count": 2567,
+  "published": 2355,
   "drafts": 212,
   "reports": [
+    {
+      "title": "Methode Electronics (MEI) 更新检查-20261223",
+      "path": "reports/Methode-Electronics/MEI-update-20261223.md",
+      "bucket": "公司",
+      "group": "Methode-Electronics",
+      "series": "",
+      "type": "研究更新",
+      "date": "2026-12-23",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "MasTec (MTEC) 研究报告-20261223",
+      "path": "reports/MasTec/MTEC-research-20261223.md",
+      "bucket": "公司",
+      "group": "MasTec",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-23",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
     {
       "title": "GSE观察名单-20261222",
       "path": "reports/GSE-Market/GSE-watchlist-20261222.md",
