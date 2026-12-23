@@ -1,8 +1,19 @@
 {
-  "count": 2551,
-  "published": 2339,
+  "count": 2552,
+  "published": 2340,
   "drafts": 212,
   "reports": [
+    {
+      "title": "读 Anthropic｜AI 批量造出强化学习环境，谁来挑那 2%？",
+      "path": "reports/AI产业研究/Anthropic-AI如何改变AI研究-20261224.md",
+      "bucket": "专题",
+      "group": "AI产业研究",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-24",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "五粮液值不值 75 元？从每吨酒赚多少钱，算到每年能不能分 200 亿",
       "path": "reports/五粮液/五粮液-research-20261222.md",

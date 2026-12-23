@@ -22,7 +22,7 @@ AI Berkshire 是由 [@xbtlin](https://github.com/xbtlin) 个人发起并维护�
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2339 份报告（含底稿）· 115 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-22。
+> 📊 全部 2340 份报告（含底稿）· 115 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-24。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -705,16 +705,15 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2339 份报告 · 115 家公司 · 29 个专题 · 更新至 2026-12-22
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2340 份报告 · 115 家公司 · 29 个专题 · 更新至 2026-12-24
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
+| 2026-12-24 | [读 Anthropic｜AI 批量造出强化学习环境，谁来挑那 2%？](reports/AI产业研究/Anthropic-AI如何改变AI研究-20261224.md) | AI产业研究 |
 | 2026-12-22 | [五粮液值不值 75 元？从每吨酒赚多少钱，算到每年能不能分 200 亿](reports/五粮液/五粮液-research-20261222.md) | 五粮液 |
 | 2026-12-22 | [当智能越来越廉价，普通打工人的未来在哪里？](reports/AI产业研究/公众号-当智能越来越廉价普通打工人的未来在哪里-20261222.md) | AI产业研究 |
-| 2026-12-21 | [“大睡理论”对吗？读《Sleep Is All You Need》，算清等下一代模型的代价](reports/AI产业研究/大睡理论与Sleep-Is-All-You-Need-20261221.md) | AI产业研究 |
-| 2026-12-19 | [大空头：京东市销率不足0.20倍，百度总现金比市值高约25%](reports/恒生科技/恒生科技-公众号-纯文字版-20261219.md) | 恒生科技 |
 
 <!-- REPORTS-INDEX:END -->
 
