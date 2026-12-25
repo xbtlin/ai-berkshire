@@ -4,8 +4,6 @@ English | [中文](README.md) | [日本語](README_JA.md) | [Italiano](README_IT
 
 # AI Berkshire — Value Investing Research Framework for the AI Era
 
-AI Berkshire is a personal open-source project created and maintained by [@xbtlin](https://github.com/xbtlin).
-
 > "Price is what you pay, value is what you get." — Warren Buffett
 >
 > Redefining the depth and efficiency of investment research with AI.
@@ -14,7 +12,9 @@ AI Berkshire is a personal open-source project created and maintained by [@xbtli
 
 **AI Berkshire** is a collection of investment research skills you can use with Claude Code, Codex, and WorkBuddy. It systematizes the methodologies of four value investing masters — Buffett, Munger, Duan Yongping, and Li Lu — and delivers professional-grade research through AI Agents.
 
-One person + an AI agent = an entire investment research team.
+**One person + an AI agent = an entire investment research team.**
+
+*A personal open-source project created and maintained by [@xbtlin](https://github.com/xbtlin).*
 
 > 🎓 **Interactive financial-statement course: [Financial Academy — Understand a Company](apps/financial-academy/)**. A Chinese-language course with 12 chapters, 72 concepts, 48 chapter exercises and a 24-question final, plus interactive labs, mistake review and graduation gates. Source code, question bank and local setup instructions are included.
 
