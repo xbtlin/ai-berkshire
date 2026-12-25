@@ -7,7 +7,7 @@ description: "AI Berkshire skill: 投资研究（精简版）：巴菲特-芒格
 
 This skill is generated from `skills/investment-research-lite.md` so Claude Code and Codex users share one canonical workflow.
 
-- Treat `$ARGUMENTS` as the user's request in the current Codex thread.
+- Codex does not expand argument placeholders; treat the user's current request in this thread as the arguments.
 - When the source mentions Claude-only surfaces such as Task, Agent, WebSearch, Bash, Read, or Write, use the closest Codex capability available in this session: subagents when available, web search when needed, shell commands for local tools, and normal file edits for workspace files.
 - If the source uses Claude Code team orchestration (TeamCreate, TaskCreate, TaskUpdate, SendMessage, TeamDelete) and this client has no equivalent, run each role as an independent parallel subagent (or sequentially if subagents are unavailable), collect each role's full report directly, and skip team creation, messaging, shutdown and cleanup steps. Keep every role's research requirements unchanged.
 - Use shared project tools from `tools/` in this repository. Prefer running commands from the repository root with paths like `python3 tools/financial_rigor.py ...`; if the current thread starts outside the repo, locate the actual checkout path first instead of assuming a fixed home-directory path.
@@ -16,7 +16,7 @@ This skill is generated from `skills/investment-research-lite.md` so Claude Code
 
 # 投资研究（精简版）：巴菲特-芒格-段永平-李录 四大师综合分析框架
 
-对 $ARGUMENTS 做系统化投资研究，按第零步到第八步顺序执行。
+对 the user's current request 做系统化投资研究，按第零步到第八步顺序执行。
 
 文中 `tools/`、`skills/`、`reports/` 都是相对仓库根目录的路径，命令要在仓库根目录下执行。
 

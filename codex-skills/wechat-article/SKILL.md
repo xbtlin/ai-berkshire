@@ -7,7 +7,7 @@ description: "AI Berkshire skill: 微信公众号文章：作者-编辑-读者�
 
 This skill is generated from `skills/wechat-article.md` so Claude Code and Codex users share one canonical workflow.
 
-- Treat `$ARGUMENTS` as the user's request in the current Codex thread.
+- Codex does not expand argument placeholders; treat the user's current request in this thread as the arguments.
 - When the source mentions Claude-only surfaces such as Task, Agent, WebSearch, Bash, Read, or Write, use the closest Codex capability available in this session: subagents when available, web search when needed, shell commands for local tools, and normal file edits for workspace files.
 - If the source uses Claude Code team orchestration (TeamCreate, TaskCreate, TaskUpdate, SendMessage, TeamDelete) and this client has no equivalent, run each role as an independent parallel subagent (or sequentially if subagents are unavailable), collect each role's full report directly, and skip team creation, messaging, shutdown and cleanup steps. Keep every role's research requirements unchanged.
 - Use shared project tools from `tools/` in this repository. Prefer running commands from the repository root with paths like `python3 tools/financial_rigor.py ...`; if the current thread starts outside the repo, locate the actual checkout path first instead of assuming a fixed home-directory path.
@@ -16,7 +16,7 @@ This skill is generated from `skills/wechat-article.md` so Claude Code and Codex
 
 # 微信公众号文章：作者-编辑-读者三Agent协作
 
-对 $ARGUMENTS 进行深度研究，产出一篇可直接发布的微信公众号文章。三个Agent各司其职：作者写深度初稿，编辑精修结构和表达，读者从目标受众视角审读。
+对 the user's current request 进行深度研究，产出一篇可直接发布的微信公众号文章。三个Agent各司其职：作者写深度初稿，编辑精修结构和表达，读者从目标受众视角审读。
 
 **支持输入格式**：主题描述，例如：`大模型OPD技术解读`、`Qwen3技术报告解读`、`为什么巴菲特不买科技股`
 

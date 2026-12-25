@@ -7,7 +7,7 @@ description: "AI Berkshire skill: 时代α捕手：高增长核心资产的识�
 
 This skill is generated from `skills/era-alpha.md` so Claude Code and Codex users share one canonical workflow.
 
-- Treat `$ARGUMENTS` as the user's request in the current Codex thread.
+- Codex does not expand argument placeholders; treat the user's current request in this thread as the arguments.
 - When the source mentions Claude-only surfaces such as Task, Agent, WebSearch, Bash, Read, or Write, use the closest Codex capability available in this session: subagents when available, web search when needed, shell commands for local tools, and normal file edits for workspace files.
 - If the source uses Claude Code team orchestration (TeamCreate, TaskCreate, TaskUpdate, SendMessage, TeamDelete) and this client has no equivalent, run each role as an independent parallel subagent (or sequentially if subagents are unavailable), collect each role's full report directly, and skip team creation, messaging, shutdown and cleanup steps. Keep every role's research requirements unchanged.
 - Use shared project tools from `tools/` in this repository. Prefer running commands from the repository root with paths like `python3 tools/financial_rigor.py ...`; if the current thread starts outside the repo, locate the actual checkout path first instead of assuming a fixed home-directory path.
@@ -16,7 +16,7 @@ This skill is generated from `skills/era-alpha.md` so Claude Code and Codex user
 
 # 时代α捕手：高增长核心资产的识别-验证-持有框架
 
-对 $ARGUMENTS 行业/方向执行"时代α四步法"：建立行业认知地图 → 自问核心问题 → 全方位验证 → 持有到拐点。目标是找出当下最核心高增长行业中真正有定价权、有壁垒、能持续跑赢同行的 α 企业，并给出介入与退出纪律。
+对 the user's current request 行业/方向执行"时代α四步法"：建立行业认知地图 → 自问核心问题 → 全方位验证 → 持有到拐点。目标是找出当下最核心高增长行业中真正有定价权、有壁垒、能持续跑赢同行的 α 企业，并给出介入与退出纪律。
 
 ## 方法论来源与本质
 

@@ -7,7 +7,7 @@ description: "AI Berkshire skill: 投研自动化评测与模型基准：/eval-b
 
 This skill is generated from `skills/eval-bench.md` so Claude Code and Codex users share one canonical workflow.
 
-- Treat `$ARGUMENTS` as the user's request in the current Codex thread.
+- Codex does not expand argument placeholders; treat the user's current request in this thread as the arguments.
 - When the source mentions Claude-only surfaces such as Task, Agent, WebSearch, Bash, Read, or Write, use the closest Codex capability available in this session: subagents when available, web search when needed, shell commands for local tools, and normal file edits for workspace files.
 - If the source uses Claude Code team orchestration (TeamCreate, TaskCreate, TaskUpdate, SendMessage, TeamDelete) and this client has no equivalent, run each role as an independent parallel subagent (or sequentially if subagents are unavailable), collect each role's full report directly, and skip team creation, messaging, shutdown and cleanup steps. Keep every role's research requirements unchanged.
 - Use shared project tools from `tools/` in this repository. Prefer running commands from the repository root with paths like `python3 tools/financial_rigor.py ...`; if the current thread starts outside the repo, locate the actual checkout path first instead of assuming a fixed home-directory path.
@@ -18,7 +18,7 @@ This skill is generated from `skills/eval-bench.md` so Claude Code and Codex use
 
 用于对 AI Berkshire 产出的研究报告执行**去劣质检**，以及在更换 **模型 + Harness（如不同模型、精简版 Skill、Claude Code / Codex / Antigravity）** 后跑完 Benchmark 出 0–100 综合分与横向盲测对比。
 
-参数：`$ARGUMENTS`
+参数：`the user's current request`
 
 ---
 
