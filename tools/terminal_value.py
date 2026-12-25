@@ -160,7 +160,8 @@ def exit_pe(roic, g, r):
     返回 (pe, 留存率, 分子, 分母)。分母 <= 0，或派息率 <= 0（g >= ROIC，留存率 >= 100%）
     时返回 pe=None（模型失效）。
     """
-    spread = r - g
+    # 舍入掉二进制浮点误差：0.09 - 0.04 = 0.04999…，否则恰好 5pct 会被 MIN_SPREAD 误判为不足
+    spread = round(r - g, 12)
     retention = g / roic if roic > 0 else float("inf")
     numerator = 1.0 - retention
     if spread <= 0 or numerator <= 0:
