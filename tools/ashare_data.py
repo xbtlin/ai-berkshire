@@ -16,10 +16,11 @@
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
-from decimal import Decimal, ROUND_HALF_EVEN
+from decimal import Decimal
 
 _TIMEOUT = 15
 
@@ -101,6 +102,10 @@ def _parse_qq_quote(raw: str) -> dict:
     fields = raw[start + 1:end].split("~")
     if len(fields) < 50:
         return {}
+    # 已核对的沪深 A 股扩展行情中，72 是流通股数，73 是总股数。
+    # 旧版短报文、其他证券或未确认的市场不猜测股本。
+    has_shares = (len(fields) > 73 and fields[61].startswith("GP-A")
+                  and raw.lstrip().startswith(("v_sh", "v_sz")))
     return {
         "name": fields[1],
         "code": fields[2],
@@ -123,7 +128,7 @@ def _parse_qq_quote(raw: str) -> dict:
         # 注意：腾讯 ~ 分隔协议第 47/48 位是当日涨停价/跌停价，不是 52 周极值（issue #70）
         "limit_up": fields[47] if len(fields) > 47 else "-",
         "limit_down": fields[48] if len(fields) > 48 else "-",
-        "total_shares": fields[38] if len(fields) > 38 else "-",  # will recalculate
+        "total_shares": fields[73] if has_shares else "-",
     }
 
 
@@ -212,6 +217,23 @@ def cmd_quote(code: str):
     print(f"  52周最低:   {low_52w}")
 
 
+def _market_cap_check(quote: dict) -> str:
+    """只检查腾讯行情内的数值是否自洽，跨来源核验仍须另做。"""
+    price, shares, cap = (str(quote.get(k, "")).strip()
+                          for k in ("price", "total_shares", "market_cap"))
+    if not re.fullmatch(r"[0-9]+", shares) or Decimal(shares) <= 0:
+        return "无法核验（无有效总股本，请核对公司披露）"
+    if not all(re.fullmatch(r"[0-9]+(?:\.[0-9]+)?", v) and Decimal(v) > 0
+               for v in (price, cap)):
+        return "无法核验（价格或报告市值缺失或无效）"
+
+    calculated = Decimal(price) * Decimal(shares) / Decimal("1e8")
+    # 腾讯总市值以亿元计，保留两位小数，允许半个最小显示单位的舍入差。
+    ok = abs(calculated - Decimal(cap)) <= Decimal("0.005")
+    status = "✅ 一致" if ok else "⚠️ 不一致，请核对股本和计价口径"
+    return f"{status}（同源验算，A 股现价 × 总股本 {shares} 股 = {calculated:.6f} 亿元）"
+
+
 def cmd_valuation(code: str):
     """估值指标汇总。"""
     qq_code = _qq_code(code)
@@ -236,18 +258,7 @@ def cmd_valuation(code: str):
     print(f"  52周最高:   {high_52w}")
     print(f"  52周最低:   {low_52w}")
 
-    # 市值验算
-    try:
-        p = Decimal(price)
-        cap = Decimal(market_cap_yi) * Decimal("1e8")
-        shares = cap / p
-        print(f"\n  推算总股本: {_fmt_yi(float(shares))}股")
-        calc_cap = p * shares
-        reported_cap = Decimal(market_cap_yi) * Decimal("1e8")
-        diff = abs(calc_cap - reported_cap) / reported_cap * 100
-        print(f"  市值验算:   ✅ 一致（推算法，偏差 {float(diff):.1f}%）")
-    except Exception:
-        pass
+    print(f"\n  市值验算:   {_market_cap_check(d)}")
 
 
 def cmd_financials(code: str):

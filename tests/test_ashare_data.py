@@ -28,6 +28,7 @@
 运行：  python tests/test_ashare_data.py
 """
 
+import io
 import os
 import shutil
 import subprocess
@@ -182,15 +183,76 @@ class TestParseQqQuote(unittest.TestCase):
 
         快照里 3,467,921,101 是半年报期初无限售条件股份数（流通口径），
         总股本是 3,467,957,405。用总股本并按两位小数核对，误用流通股本
-        （两者差约 0.1%，对应 919.69 对 919.70）时本测试会失败。
+        （对应 919.69 对 919.70）时本测试会失败。
         来源：云铝股份 2026 年半年报第 38 页。
         """
-        calc_yi = round(26.52 * 3_467_957_405 / 1e8, 2)
+        self.assertEqual(self.d['turnover_rate'], '0.30')
+        self.assertEqual(self.d['total_shares'], '3467957405')
+        calc_yi = round(26.52 * int(self.d['total_shares']) / 1e8, 2)
         self.assertEqual(calc_yi, float(self.d['market_cap']))
 
     def test_garbage_input_returns_empty(self):
         self.assertEqual(A._parse_qq_quote('v_sz000807="";'), {})
         self.assertEqual(A._parse_qq_quote('no quotes here'), {})
+
+
+class TestMarketCapCheck(unittest.TestCase):
+    def valuation(self, raw):
+        with mock.patch.object(A, '_curl', return_value=raw), \
+             mock.patch.object(A, '_fetch_52w', return_value=('-', '-')), \
+             mock.patch('sys.stdout', new_callable=io.StringIO) as out:
+            A.cmd_valuation('000807')
+        return out.getvalue()
+
+    def test_actual_shares_not_backsolved_from_cap(self):
+        output = self.valuation(_QQ_000807)
+        self.assertIn('✅ 一致', output)
+        self.assertIn('同源验算', output)
+        self.assertIn('3467957405 股', output)
+        for wrong in ('91.97', '9197.00', '919.69'):
+            with self.subTest(cap=wrong):
+                output = self.valuation(_QQ_000807.replace('~919.70~', f'~{wrong}~'))
+                self.assertIn('不一致', output)
+                self.assertIn('3467957405 股', output)
+                self.assertNotIn('✅', output)
+
+    def test_invalid_inputs_do_not_pass(self):
+        for idx, values in ((73, ('', '0', '-1', '0.30', 'NaN')),
+                            (45, ('', '0', '-', 'NaN', 'Infinity')),
+                            (3, ('', '-1', '0', 'N/A'))):
+            for value in values:
+                with self.subTest(field=idx, value=value):
+                    fields = _QQ_000807.split('~')
+                    fields[idx] = value
+                    output = self.valuation('~'.join(fields))
+                    self.assertIn('无法核验', output)
+                    self.assertNotIn('✅', output)
+
+    def test_short_or_unverified_quote_keeps_price(self):
+        for raw in ('~'.join(_QQ_000807.split('~')[:73]) + '";',
+                    _QQ_000807.replace('~GP-A~', '~ETF~'),
+                    _QQ_000807.replace('v_sz', 'v_bj')):
+            data = A._parse_qq_quote(raw)
+            self.assertEqual(data['price'], '26.52')
+            self.assertEqual(data['total_shares'], '-')
+            self.assertIn('无法核验', A._market_cap_check(data))
+
+    def test_rounding_at_half_of_last_display_unit(self):
+        data = dict(price='1', total_shares='100500000', market_cap='1.00')
+        self.assertIn('✅ 一致', A._market_cap_check(data))
+        data['total_shares'] = '100500001'
+        self.assertIn('不一致', A._market_cap_check(data))
+
+    def test_shanghai_and_chinext_field_positions(self):
+        # 2026-12-25 腾讯行情，仅保留校验所需字段。
+        for market, kind, code, price, shares, cap in (
+            ('sh', 'GP-A', '601318', '54.93', '18107641995', '9946.53'),
+            ('sz', 'GP-A-CYB', '300750', '206.40', '4627249686', '9550.64'),
+        ):
+            fields = [''] * 74
+            fields[2], fields[3], fields[45], fields[61], fields[73] = code, price, cap, kind, shares
+            raw = f'v_{market}{code}="{"~".join(fields)}";'
+            self.assertIn('✅ 一致', A._market_cap_check(A._parse_qq_quote(raw)))
 
 
 if __name__ == '__main__':
