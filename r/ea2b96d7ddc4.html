@@ -1,0 +1,331 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>巴菲特式选股｜从美股、港股和 A 股筛出 140 家公司 · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/ea2b96d7ddc4.html" data-title="巴菲特式选股｜从美股、港股和 A 股筛出 140 家公司"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><aside class="memorial" id="buffett-memorial" aria-label="悼念沃伦·巴菲特" hidden><strong>悼念沃伦·巴菲特</strong><p>感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。</p><span>AI Berkshire 因你的理念而受益，谨致哀思与谢意。 · 悼念周：2026年12月2日至12月8日</span></aside><script>
+(function(){var n=document.getElementById('buffett-memorial');if(!n)return;
+var now=Date.now(),start=Date.parse('2026-12-02T00:00:00+08:00'),end=Date.parse('2026-12-09T00:00:00+08:00');
+if(now>=start&&now<end)n.hidden=false;else n.remove()})();
+</script><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../topics/综合与横评/index.html">综合与横评</a></div><div class="layout"><div><h1>巴菲特式选股｜从美股、港股和 A 股筛出 140 家公司</h1><div class="meta"><a href="../topics/综合与横评/index.html">综合与横评</a> ｜ 2026-12-30 · 筛选 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%BC%8F%E9%80%89%E8%82%A1-%E7%BE%8E%E8%82%A1%E6%B8%AF%E8%82%A1A%E8%82%A1%E5%85%A8%E5%B8%82%E5%9C%BA%E7%AD%9B%E9%80%89-20261230.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">巴菲特选股时先问什么</a></li>
+<li><a href="#_2">三地市场如何筛选</a></li>
+<li><a href="#_3">优先读哪几份财报</a></li>
+<li><a href="#_4">哪些低倍数容易误判</a></li>
+<li><a href="#_5">现金复筛完整名单</a><ul>
+<li><a href="#58">美股（58 个代码）</a></li>
+<li><a href="#50">港股（50 个代码）</a></li>
+<li><a href="#a-36">A 股（36 个代码）</a></li>
+</ul>
+</li>
+<li><a href="#_6">数据来源和适用范围</a></li>
+</ul>
+</div>
+</details><article><p><strong>数据截至各市场 2026 年 12 月 29 日收盘。</strong> 12 月 30 日核对名录和当时可得的财报。所有筛选阈值均由本次研究设定。本文仅供研究，不构成投资建议。</p>
+<p>13,457 个证券代码中，443 个通过三年初筛，203 个经得起五年回报与利润压力测试，144 个在扣除资本开支后仍有足够现金。合并同一公司的不同股类和上市地，分别是 <strong>425 家、193 家、140 家</strong>。</p>
+<p>最后一关筛掉了 59 个代码。它们的历史回报和市盈率都过关。但把三年的经营现金流加总，扣掉资本开支，每 1 元归母净利润对应的剩余现金不足 0.8 元。对这些公司，最值得查的是扩产的钱将来能赚多少，以及停止扩产后还要花多少钱才能维持现有利润。</p>
+<p><strong><a href="../files/assets/buffett-screen-20261230/screen.html">在线交互查询全部 13,457 个代码</a></strong> · <a href="https://github.com/xbtlin/ai-berkshire/raw/refs/heads/main/assets/buffett-screen-20261230/screen.html">下载离线版</a> · <a href="../files/assets/buffett-screen-20261230/shortlist.csv">查看 443 个入围代码及复核项</a></p>
+<h2 id="_1">巴菲特选股时先问什么</h2>
+<p>巴菲特在 <a href="https://www.berkshirehathaway.com/letters/1977.html">1977 年股东信</a> 中把买股票和收购整个企业放在一起考虑。下表将这些原则转成读年报时可以追问的问题。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>原则</th>
+<th>要找的证据</th>
+<th>可能推翻判断的迹象</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>看得懂生意</td>
+<td>谁在付钱，为什么重复购买，企业靠什么留下利润</td>
+<td>盈利依赖无法解释的交易或会计处理</td>
+</tr>
+<tr>
+<td>长期前景好</td>
+<td><a href="https://www.berkshirehathaway.com/letters/2007ltr.pdf">竞争优势</a>能够保护定价和资本回报</td>
+<td>获客、补贴或设备更新的成本持续快于毛利增长</td>
+</tr>
+<tr>
+<td>管理层诚实能干</td>
+<td>对照历年承诺与结果，查看分红、回购、并购和股权激励</td>
+<td>承诺反复落空，只强调调整后利润，每股现金却持续减少</td>
+</tr>
+<tr>
+<td>价格有吸引力</td>
+<td>以保守的未来股东可得现金估值，给判断失误留余地</td>
+<td>只有维持景气顶峰的利润或依赖一次性收益才显得便宜</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://www.berkshirehathaway.com/letters/1982.html">1982 年股东信</a>强调企业能以很少的债务取得良好的净资产回报。<a href="https://www.berkshirehathaway.com/letters/1986.html">1986 年股东信</a>进一步讨论维持竞争地位和业务量所需的资本投入。<strong>选股表只能帮忙缩小范围。</strong> 企业的竞争优势、管理层的可信度和内在价值仍要分别核实。</p>
+<h2 id="_2">三地市场如何筛选</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>市场</th>
+<th style="text-align: right;">股票代码</th>
+<th style="text-align: right;">金融等单列</th>
+<th style="text-align: right;">资料不足</th>
+<th style="text-align: right;">可完整初筛</th>
+<th style="text-align: right;">三年初筛</th>
+<th style="text-align: right;">五年压力测试</th>
+<th style="text-align: right;">现金复筛</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>美股</td>
+<td style="text-align: right;">5,126</td>
+<td style="text-align: right;">1,066</td>
+<td style="text-align: right;">523</td>
+<td style="text-align: right;">3,537</td>
+<td style="text-align: right;">156</td>
+<td style="text-align: right;">73</td>
+<td style="text-align: right;">58</td>
+</tr>
+<tr>
+<td>港股</td>
+<td style="text-align: right;">2,747</td>
+<td style="text-align: right;">196</td>
+<td style="text-align: right;">190</td>
+<td style="text-align: right;">2,361</td>
+<td style="text-align: right;">109</td>
+<td style="text-align: right;">68</td>
+<td style="text-align: right;">50</td>
+</tr>
+<tr>
+<td>A 股</td>
+<td style="text-align: right;">5,584</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">5,406</td>
+<td style="text-align: right;">178</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">36</td>
+</tr>
+<tr>
+<td>合计</td>
+<td style="text-align: right;">13,457</td>
+<td style="text-align: right;">1,382</td>
+<td style="text-align: right;">771</td>
+<td style="text-align: right;">11,304</td>
+<td style="text-align: right;">443</td>
+<td style="text-align: right;">203</td>
+<td style="text-align: right;">144</td>
+</tr>
+</tbody>
+</table></div>
+<p>最后三列条件逐步收紧，后一列包含在前一列中。统计公司数时，只要有一个代码通过该层，就计入一次。最后一层有四家各有两个入围代码，分别是海尔智家、洛阳钼业、网易和 Fox。</p>
+<ol>
+<li><strong>三年初筛。</strong> 2023—2025 财年，归母净利润和经营现金流净额每年为正。净资产收益率（ROE）每年不低于 10%，三年算术平均不低于 15%。三年经营现金流合计至少是同期归母净利润合计的 80%。最近可得的 2026 年报表中，总负债占总资产不超过 60%。滚动市盈率大于零且不超过 20 倍。A 股另剔除识别出的风险警示及退市标记。</li>
+<li><strong>五年压力测试。</strong> 2021—2025 财年 ROE 的均值和单年底线沿用上一步。保持股价不变，若滚动利润下降 20%，市盈率仍须不超过 20 倍，等价于原市盈率不超过 16 倍。443 个代码中，50 个缺少可比的五年记录，99 个有记录但 ROE 未达标，另有 91 个满足五年 ROE 要求却未通过估值压力测试。</li>
+<li><strong>现金复筛。</strong> 用 2023—2025 年经营现金流合计减去同期购建长期资产的现金支出，再除以同期归母净利润合计，要求至少达到 80%。这里扣了扩张性投资，可能低估正在高回报扩产的企业。这个比率只能近似衡量现金转化，与巴菲特的股东盈余口径有差异。</li>
+</ol>
+<p><strong>阈值有多敏感？</strong> 只将总负债率上限从 60% 放宽到 65%，另有 52 个代码可以通过初筛。保持其他条件不变，单看市盈率高于 20 倍的合格经营样本，还有 288 个代码。一个临界值足以改变名单，无法据此断定企业优劣。</p>
+<h2 id="_3">优先读哪几份财报</h2>
+<p>以下九家公司都至少有一个代码通过现金复筛。前五家可以先读，各自对应一种值得验证的竞争优势。顺序按研究问题安排，和预期回报无关。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>公司与披露</th>
+<th>值得研究的理由</th>
+<th>下一步核实什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm">拼多多 PDD</a></td>
+<td>订单密度有机会压低单位履约成本，让低价供给吸引更多用户</td>
+<td>分开看境内补贴与海外投入，跟踪每笔订单的利润、现金用途及股东实际所得。每份 ADS 对应 4 股 A 类普通股，须按相同比例核算每股收益</td>
+</tr>
+<tr>
+<td><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800449_c.pdf">腾讯控股 00700.HK</a></td>
+<td>社交网络、游戏和广告可为新业务提供资金</td>
+<td>2026 年第三季自由现金流为负 691 亿元人民币。按公司说明，剔除算力采购预付款后为正 169 亿元。预付款确实占用了现金，要看算力使用率和后续回款</td>
+</tr>
+<tr>
+<td><a href="https://ir.netease.com/news-releases/news-release-details/netease-announces-third-quarter-2026-unaudited-financial-results">网易 09999.HK / NTES</a></td>
+<td>长寿游戏的复购可以支持持续分红与开发投入</td>
+<td>2026 年第三季游戏及相关增值服务收入从上年同期的 233 亿元人民币降至 229 亿元。核查老产品留存和新作接续</td>
+</tr>
+<tr>
+<td><a href="https://www.sec.gov/Archives/edgar/data/910521/000091052126000028/deckex991pressrelease-9302.htm">Deckers DECK</a></td>
+<td>HOKA 和 UGG 的品牌有机会维持定价权</td>
+<td>截至 2026 年 9 月的季度，直营可比销售下降 6.4%，关税净退款增厚稀释每股收益约 0.28 美元。需将批发补库与终端复购拆开</td>
+</tr>
+<tr>
+<td><a href="https://static.cninfo.com.cn/finalpage/2026-10-30/1225640897.PDF">东鹏饮料 09980.HK / 605499.SH</a></td>
+<td>成熟分销网络有机会降低新品上市成本</td>
+<td>H 股通过三层，A 股只通过初筛。先核对两地买价，再跟踪新品复购、单店动销和渠道库存</td>
+</tr>
+<tr>
+<td><a href="https://static.cninfo.com.cn/finalpage/2026-10-24/1225619287.PDF">华润三九 000999.SZ</a></td>
+<td>常用非处方药有品牌认知和渠道积累</td>
+<td>比较回款与利润，核对并购形成的商誉和新增资本回报</td>
+</tr>
+<tr>
+<td><a href="https://smart-home.haier.com/media/jlifm5ik/600690_20261030_u42k.pdf">海尔智家 600690.SH / 06690.HK</a></td>
+<td>品牌与售后网络有机会维持用户黏性</td>
+<td>核对库存、促销后的毛利和经营现金流，区分终端需求与渠道备货</td>
+</tr>
+<tr>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">英伟达 NVDA</a></td>
+<td>软件生态与硬件协同会提高客户切换成本</td>
+<td>分离权益证券收益，检查客户自研芯片、更新周期及毛利率变化</td>
+</tr>
+<tr>
+<td><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1021/2026102100340.pdf">安踏体育 02020.HK</a></td>
+<td>多个品牌可以共享部分供应链和渠道能力</td>
+<td>分品牌看零售流水、折扣与库存，再与合并收入和联营投资收益对照</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_4">哪些低倍数容易误判</h2>
+<p><strong>高通通过了三层，但当期净利润含一项大额税务调整。</strong> <a href="https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm">2026 财年年报</a>列示净利润 136.28 亿美元，联邦递延所得税资产估值备抵转回带来 57.81 亿美元收益。只减这一项，利润约为 78.47 亿美元。股价与股数不变，按此计算的市盈率会变为原来的约 1.74 倍。这个例子说明，即使历史现金流过关，最近四季利润也可能高估持续盈利。</p>
+<p><strong>Alphabet 要分清主业和投资。</strong> 公司披露的权益证券损益对稀释每股收益的影响，依次为 <a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000012/googexhibit991q42025.htm">2025 年第四季</a>增加 0.15 美元、<a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000043/googexhibit991q12026.htm">2026 年第一季</a>增加 2.35 美元、<a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000066/googexhibit991q22026.htm">第二季</a>增加 6.26 美元、<a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm">第三季</a>减少 0.55 美元，四季净增 8.21 美元。只调利润时，得到的是对盈利质量的压力测试。估算主业价值还要单独处理投资资产。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>其他例子</th>
+<th>筛选结果</th>
+<th>还需要做的判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm">奈飞 NFLX</a></td>
+<td>三年初筛</td>
+<td>将交易终止费和相关费用按税后净额移出利润，再看内容摊销和现金投入</td>
+</tr>
+<tr>
+<td><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1027/2026102700268.pdf">泡泡玛特 09992.HK</a></td>
+<td>三年初筛</td>
+<td>五年中有一年 ROE 低于底线。结合成熟 IP 销量和库存判断盈利是否处于高位</td>
+</tr>
+<tr>
+<td><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1119/2026111900311_c.pdf">快手 01024.HK</a></td>
+<td>负债率临界</td>
+<td>2026 年三季报总负债 1,239.59 亿元人民币，资产 2,048.64 亿元，负债率约 60.51%。把应付账款、合同负债和计息借款分开后再看偿债压力</td>
+</tr>
+<tr>
+<td>贵州茅台 600519.SH</td>
+<td>估值超限</td>
+<td>经营条件通过，市盈率超过初筛线。维持当前价格需要多高的每股现金增长，应另作估值</td>
+</tr>
+<tr>
+<td><a href="https://static.cninfo.com.cn/finalpage/2026-10-21/1225612062.PDF">福耀玻璃 03606.HK</a></td>
+<td>五年压力测试</td>
+<td>现金复筛未过。应区分维持性支出和新工厂建设，复核扩产后的产能利用率</td>
+</tr>
+<tr>
+<td><a href="https://static.cninfo.com.cn/finalpage/2026-10-30/1225639118.PDF">公牛集团 603195.SH</a></td>
+<td>三年初筛</td>
+<td>用扣非利润复算后市盈率超过初筛上限，再看渠道回款和原材料成本</td>
+</tr>
+</tbody>
+</table></div>
+<p>这些复核影响研究顺序，没有事后改写机械筛选结果。</p>
+<h2 id="_5">现金复筛完整名单</h2>
+<p>按市场和代码排列。不同上市地的同一家公司可能重复出现。前两层全部结果及各代码需复核的事项见文首 CSV。</p>
+<h3 id="58">美股（58 个代码）</h3>
+<ul>
+<li>ABEV Ambev SA ADR、AMPH Amphastar Pharmaceuticals Inc、ASR Grupo Aeroportuario del Sureste SAB de CV ADR、BKE 巴克尔</li>
+<li>CBT 卡博特、CF CF实业、CMRE Costamare Inc、CNQ 加拿大自然资源</li>
+<li>COP 康菲石油、CTSH 高知特、DECK 德克斯户外、DOX Amdocs Ltd</li>
+<li>ESEA Euroseas Ltd、ETD 伊森艾伦室内装饰、FORTY 配方系统、FOX 福克斯-B</li>
+<li>FOXA 福克斯-A、G 简柏特、GCT 大健云仓、GIB CGI Inc</li>
+<li>GNTX 真泰克、GRVY Gravity Co Ltd ADR、HAL 哈里伯顿、HBB Hamilton Beach Brands Holding Co-A</li>
+<li>HON 霍尼韦尔、HRMY Harmony Biosciences Holdings Inc、IMO 帝国石油、INFY 印孚瑟斯</li>
+<li>INMD InMode Ltd、INTU 财捷、ITRN Ituran Location and Control Ltd、JBSS John B. Sanfilippo &amp; Son Inc</li>
+<li>KRT Karat Packaging Inc、LOPE 大峡谷教育、LULU lululemon athletica inc、MGY Magnolia Oil &amp; Gas Corp-A</li>
+<li>MLI 木勒工业、MMS 马克西姆斯、MTDR Matador Resources Co、NEU NewMarket Corp</li>
+<li>NTES 网易、NVDA 英伟达、NVR NVR Inc、OKE 欧尼克</li>
+<li>OVV Ovintiv Inc、PDD 拼多多、PRDO Perdoceo Education Corp、QCOM 高通</li>
+<li>RAVE Rave Restaurant Group Inc、REYN Reynolds Consumer Products Inc、STRL Sterling Infrastructure Inc、SU 森科能源</li>
+<li>TLK 印尼电信、UG United-Guardian Inc、VIPS 唯品会、VMI 维蒙特工业</li>
+<li>WIT 维布络、YALA 雅乐科技</li>
+</ul>
+<h3 id="50">港股（50 个代码）</h3>
+<ul>
+<li>00151.HK 中国旺旺、00303.HK VTECH HOLDINGS、00700.HK 腾讯控股、00837.HK 谭木匠</li>
+<li>00999.HK 小菜园、01050.HK 嘉利国际、01258.HK 中国有色矿业、01308.HK 海丰国际</li>
+<li>01346.HK 利华控股集团、01378.HK 中国宏桥、01425.HK 捷隆控股、01497.HK 燕之屋</li>
+<li>01530.HK 三生制药、01556.HK 建业建荣、01681.HK 康臣药业、01692.HK 登辉控股</li>
+<li>01830.HK 完美医疗、01969.HK 中国春来、01999.HK 敏华控股、02001.HK 新高教集团</li>
+<li>02020.HK 安踏体育、02097.HK 蜜雪集团、02156.HK 建发物业、02165.HK 领悦服务集团</li>
+<li>02367.HK 巨子生物、02458.HK 望尘科技控股、02488.HK 元征科技、02529.HK 泓盈城市服务</li>
+<li>02555.HK 茶百道、02589.HK 沪上阿姨、02636.HK 传音控股、02660.HK 禅游科技</li>
+<li>02669.HK 中海物业、03306.HK 江南布衣、03658.HK 新希望服务、03880.HK 泰德医药</li>
+<li>03993.HK 洛阳钼业、03998.HK 波司登、06038.HK 信越控股、06049.HK 保利物业</li>
+<li>06083.HK 环宇物流(亚洲)、06110.HK 滔搏、06690.HK 海尔智家、06896.HK 金嗓子</li>
+<li>08070.HK 侨洋国际控股、08140.HK 人和科技、08512.HK 凯富善集团控股、09876.HK 大洋环球控股</li>
+<li>09980.HK 东鹏饮料、09999.HK 网易</li>
+</ul>
+<h3 id="a-36">A 股（36 个代码）</h3>
+<ul>
+<li>000807.SZ 云铝股份、000848.SZ 承德露露、000933.SZ 神火股份、000999.SZ 华润三九</li>
+<li>001395.SZ 亚联机械、002001.SZ 新和成、002517.SZ 恺英网络、002555.SZ 三七互娱</li>
+<li>002648.SZ 卫星化学、002884.SZ 凌霄泵业、002911.SZ 佛燃能源、300360.SZ 炬华科技</li>
+<li>301173.SZ 毓恬冠佳、600096.SH 云天化、600566.SH 济川药业、600690.SH 海尔智家</li>
+<li>600729.SH 重百集团、601156.SH 东航物流、601168.SH 西部矿业、601225.SH 陕西煤业</li>
+<li>603227.SH 雪峰科技、603271.SH 永杰新材、603444.SH 吉比特、603605.SH 珀莱雅</li>
+<li>603811.SH 诚意药业、603993.SH 洛阳钼业、605599.SH 菜百股份、920003.BJ 中诚咨询</li>
+<li>920020.BJ 泰凯英、920029.BJ 开发科技、920121.BJ 江天科技、920183.BJ 海菲曼</li>
+<li>920201.BJ 百瑞吉、920309.BJ 菊乐股份、920599.BJ 同力股份、920892.BJ 广咨国际</li>
+</ul>
+<h2 id="_6">数据来源和适用范围</h2>
+<ul>
+<li><strong>名录。</strong> <a href="https://www.sse.com.cn/assortment/stock/list/share/">上交所</a>、<a href="https://www.szse.cn/market/product/stock/list/index.html">深交所</a>、<a href="https://www.bse.cn/nq/listedcompany.html">北交所</a>的普通 A 股，<a href="https://www.hkex.com.hk/services/trading/securities/securities-lists?sc_lang=zh-hk">港交所</a>主板及创业板普通权益，以及<a href="https://www.nasdaqtrader.com/trader.aspx?id=symboldirdefs">美国全国性交易所</a>的普通股和存托凭证。剔除场外证券、ETF、基金、优先股、债券、权证、测试代码、重复柜台及可识别的特殊目的收购公司和 BDC。用 SEC CIK、<a href="https://www.cninfo.com.cn/">巨潮资讯</a>和发行人披露合并多股类及跨市场代码。约 13,168 个发行人，匹配可能有遗漏。</li>
+<li><strong>取数。</strong> <a href="https://www.gildata.com/">聚源</a>用于 A 股报表及估值、港股估值及部分报表复核、美股收盘价核对。港美股先按交易所名单逐批匹配，舍弃市场不符的返回。结合<a href="https://www.sec.gov/search-filings/edgar-application-programming-interfaces">美国 SEC</a>、<a href="https://data.eastmoney.com/">东方财富</a>、<a href="https://gu.qq.com/">腾讯行情</a>和公司公告补齐。443 个入围代码中，442 个取得聚源估值或收盘价，另一个为<a href="https://www.txse.com/press/texas-stock-exchange-celebrates-dillard-s-primary-listing-transfer">转板的 DDS</a>。美股滚动市盈率采用价格与可比稀释每股收益复算值或行情口径。公开附件保留研究分类和复核项，不含供应商的逐股财务原表。</li>
+<li><strong>可比性。</strong> 年度按实际财年结束年份对齐，部分公司采用招股书中的上市前历史。A 股使用加权 ROE，港美股一般采用期初期末平均权益。部分港股以同主体 A 股补早年 ROE，海尔智家两地沿用同一扣投资现金比。证券价格可以不同。现金流需核对最终净额，资本开支范围也有差异。可参照 <a href="https://www.sec.gov/Archives/edgar/data/1720420/000172042025000031/ibexlimitedannualreport2025.pdf#page=66">IBEX</a>、<a href="https://www.sec.gov/Archives/edgar/data/1434588/000110465926047736/lope-20251231xars.pdf#page=66">LOPE</a>、<a href="https://www.sec.gov/Archives/edgar/data/1111335/000111133526000006/vc-20251231.htm">VC</a> 的财务报表及<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0423/2025042300919.pdf#page=72">灵宝黄金的比较数</a>。</li>
+<li><strong>金融等单列。</strong> 银行、保险、部分支付企业、交易平台和 REIT 等另行分析。仅按连续盈利、ROE 和市盈率三项初看，有 95 个代码满足要求，未计入主表。银行还要看资本充足率和信贷损失，保险还要看准备金、承保质量和偿付能力。</li>
+<li><strong>限制。</strong> 缺数据单列。周期股要用完整周期利润复算，新上市公司要核对历史报表的合并范围。本次筛选没有逐家审计，也没有按历史可得信息重建时间序列。无法从这张名单推断历史收益或直接得出买入价格。</li>
+</ul></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%BC%8F%E9%80%89%E8%82%A1%EF%BD%9C%E4%BB%8E%E7%BE%8E%E8%82%A1%E3%80%81%E6%B8%AF%E8%82%A1%E5%92%8C%20A%20%E8%82%A1%E7%AD%9B%E5%87%BA%20140%20%E5%AE%B6%E5%85%AC%E5%8F%B8&amp;ticker=&amp;source=reports%2F%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%BC%8F%E9%80%89%E8%82%A1-%E7%BE%8E%E8%82%A1%E6%B8%AF%E8%82%A1A%E8%82%A1%E5%85%A8%E5%B8%82%E5%9C%BA%E7%AD%9B%E9%80%89-20261230.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2Fea2b96d7ddc4.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/f20947c00e67.html">十家公司重估｜腾讯的折价，能否扛住算力开支？</a><div class="meta">2026-12-12 · 横评对比</div></li><li><a href="../r/f4502968a604.html">国常会资本市场表态与居民财富中的股票占比：国际对比与中国未来</a><div class="meta">2026-11-27 · 研究</div></li><li><a href="../r/05d9b0332f04.html">快手与 MiniMax：护城河与五年盈利推演</a><div class="meta">2026-09-22 · 研究</div></li><li><a href="../r/9afae466678c.html">六家公司研究与持仓判断</a><div class="meta">2026-09-06 · 研究</div></li><li><a href="../r/692147003320.html">技术分析冲力系统实证检验：三万次事件的证伪记录</a><div class="meta">2026-09-04 · 研究</div></li><li><a href="../r/3fffde9e8894.html">九公司凯利赔率横评：上行、下行与仓位框架</a><div class="meta">2026-09-03 · 横评对比</div></li><li><a href="../r/13793d9c42cd.html">12 家公司 10 年后利润结局推演（2036 年视角）</a><div class="meta">2026-08-27 · 研究</div></li><li><a href="../r/6a076e0af7bb.html">破净与净现金股全球筛选：美股、港股、A股</a><div class="meta">2026-08-27 · 筛选</div></li><li><a href="../r/be601dae083d.html">七公司十年横评：谁值得重仓，谁应该规避</a><div class="meta">2026-08-14 · 横评对比</div></li><li><a href="../r/8395b6213382.html">BNP Paribas — Income Investment</a><div class="meta">2026-07-15 · 研究</div></li><li><a href="../r/33abba7475bb.html">九方智投控股（9636.HK）研究报告</a><div class="meta">2026-06-30 · 研究</div></li><li><a href="../r/07a07e9c09fd.html">全球AI赛道10家核心标的筛选-20260628</a><div class="meta">2026-06-28 · 筛选</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">巴菲特选股时先问什么</a></li>
+<li><a href="#_2">三地市场如何筛选</a></li>
+<li><a href="#_3">优先读哪几份财报</a></li>
+<li><a href="#_4">哪些低倍数容易误判</a></li>
+<li><a href="#_5">现金复筛完整名单</a><ul>
+<li><a href="#58">美股（58 个代码）</a></li>
+<li><a href="#50">港股（50 个代码）</a></li>
+<li><a href="#a-36">A 股（36 个代码）</a></li>
+</ul>
+</li>
+<li><a href="#_6">数据来源和适用范围</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-30 09:00 UTC</footer></body></html>
