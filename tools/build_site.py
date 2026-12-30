@@ -573,8 +573,11 @@ def li(it, depth, show_group=True):
         bits.append(it["type"])
     if it.get("status"):
         bits.append(it["status"])
+    meta = " · ".join(html.escape(b) for b in bits)
+    if depth == 0 and it.get("interactive"):
+        meta += ' · <a href="%s">交互查询</a>' % it["interactive"]
     return '<li><a href="%s%s">%s</a><div class="meta">%s</div></li>' % (
-        rel, it["url"], html.escape(it["title"]), " · ".join(html.escape(b) for b in bits))
+        rel, it["url"], html.escape(it["title"]), meta)
 
 
 def ul(items, depth, show_group=True, limit=None):
@@ -699,6 +702,12 @@ def convert(it, by_path, out_dir):
 
     def fix(m):
         attr, url = m.group(1), m.group(2)
+        # GitHub 原文使用阅读站完整网址。建站时只复制已入库的站内交互页。
+        if attr == "href" and url.startswith(SITE_URL + "files/assets/") and url.endswith(".html"):
+            asset = url[len(SITE_URL + "files/"):]
+            if asset in tracked("assets/"):
+                it["interactive"] = "files/" + quote(asset)
+                url = os.path.relpath(asset, base).replace("\\", "/")
         if re.match(r"^(https?:|mailto:|#|data:)", url):
             return m.group(0)
         clean = url.split("#")[0].split("?")[0]
@@ -953,7 +962,12 @@ def build(out_dir):
     write(out_dir, "wechat/index.html", shell("公众号", body, 1, section="公众号"))
 
     # 搜索
-    sdata = [{"t": i["title"], "g": i["group"], "k": i["type"], "d": i["date"], "u": i["url"]} for i in items]
+    sdata = []
+    for i in items:
+        sdata.append({"t": i["title"], "g": i["group"], "k": i["type"], "d": i["date"], "u": i["url"]})
+        if i.get("interactive"):
+            sdata.append({"t": i["title"] + " · 交互查询", "g": i["group"], "k": i["type"],
+                          "d": i["date"], "u": i["interactive"]})
     write(out_dir, "search.json", json.dumps(sdata, ensure_ascii=False, separators=(",", ":")))
     body = ("<h1>搜索</h1><p>输入公司名、关键词或日期（如 2026-09），按标题、公司、类型匹配。</p>"
             '<input class="q" id="q" type="search" placeholder="例如：拼多多 财报" autofocus>'
