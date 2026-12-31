@@ -347,6 +347,34 @@ REM Optional: install Codex slash prompts
 .\scripts\install-codex-prompts.bat
 ```
 
+#### Install for the current project only (`--local`)
+
+By default the installer writes to your home directory. Add `--local` to keep everything inside the current project and leave `~/.codex` and `~/.claude` untouched:
+
+```bash
+# Codex skills -> ./.agents/skills
+./scripts/install-codex-skills.sh --local
+
+# Claude Code commands -> ./.claude/commands
+./scripts/install-claude-commands.sh --local
+```
+
+Windows PowerShell / Command Prompt:
+
+```bat
+.\scripts\install-codex-skills.bat --local
+.\scripts\install-claude-commands.bat --local
+```
+
+If a skill or command with the same name already exists, the installer preserves it and prints a warning instead of overwriting or deleting it. Add `--force` only when you want to overwrite (a same-named skill directory is removed as a whole):
+
+```bash
+./scripts/install-codex-skills.sh --local --force
+./scripts/install-claude-commands.sh --local --force
+```
+
+Verified on 2026-12-31 with Codex CLI `0.180.0-alpha.5.1` (ChatGPT desktop `26.1218.102019`): `codex debug prompt-input` lists the skills from `./.agents/skills/*/SKILL.md` in the session context, including `investment-research`. Claude Code was not installed on this machine, so its loading result was not verified.
+
 The repository maintains three entry points: `skills/*.md` are the Claude Code command sources; `codex-skills/*/SKILL.md` are Codex skill packages generated from `skills/*.md` by `scripts/sync-codex-skills.py`; `codex-prompts/*.md` are an optional Codex slash-prompt compatibility layer.
 
 ### 3. Use

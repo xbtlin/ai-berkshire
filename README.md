@@ -376,6 +376,34 @@ REM 可选：安装 Codex slash prompts
 .\scripts\install-codex-prompts.bat
 ```
 
+#### 只安装到当前项目（`--local`）
+
+默认安装写入用户主目录。若只想让当前项目使用，可加 `--local`，不会创建或修改 `~/.codex`、`~/.claude`：
+
+```bash
+# Codex Skills -> ./.agents/skills
+./scripts/install-codex-skills.sh --local
+
+# Claude Code commands -> ./.claude/commands
+./scripts/install-claude-commands.sh --local
+```
+
+Windows PowerShell / Command Prompt：
+
+```bat
+.\scripts\install-codex-skills.bat --local
+.\scripts\install-claude-commands.bat --local
+```
+
+如果目标位置已有同名 Skill 或命令，脚本默认保留现有文件并提示，不会覆盖或删除；确认覆盖时加 `--force`（同名 Skill 目录会先整体删除）：
+
+```bash
+./scripts/install-codex-skills.sh --local --force
+./scripts/install-claude-commands.sh --local --force
+```
+
+客户端验证（2026-12-31）：Codex CLI `0.180.0-alpha.5.1`（ChatGPT 桌面版 `26.1218.102019`）执行 `codex debug prompt-input` 后，会话上下文已列出 `./.agents/skills/*/SKILL.md` 中的技能（含 `investment-research`）。Claude Code 本机未安装，未做加载验证。
+
 仓库同时维护三套入口：`skills/*.md` 是 Claude Code command 源文件；`codex-skills/*/SKILL.md` 是 Codex skill 包，由 `scripts/sync-codex-skills.py` 从 `skills/*.md` 生成；`codex-prompts/*.md` 是可选的 Codex slash prompt 兼容层。
 
 ### 3. 使用

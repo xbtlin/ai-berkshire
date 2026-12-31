@@ -317,6 +317,34 @@ REM オプション：Codexスラッシュプロンプトをインストール
 .\scripts\install-codex-prompts.bat
 ```
 
+#### 現在のプロジェクトだけにインストール（`--local`）
+
+デフォルトではホームディレクトリにインストールされます。`--local` を付けると現在のプロジェクト内だけに収まり、`~/.codex` と `~/.claude` には触れません：
+
+```bash
+# Codex skills -> ./.agents/skills
+./scripts/install-codex-skills.sh --local
+
+# Claude Codeコマンド -> ./.claude/commands
+./scripts/install-claude-commands.sh --local
+```
+
+Windows PowerShell / コマンドプロンプトの場合：
+
+```bat
+.\scripts\install-codex-skills.bat --local
+.\scripts\install-claude-commands.bat --local
+```
+
+同名のSkillやコマンドが既にある場合、インストーラーは既存ファイルを保持して警告を表示し、上書きも削除もしません。上書きする場合だけ `--force` を付けてください（同名Skillディレクトリは丸ごと削除されます）：
+
+```bash
+./scripts/install-codex-skills.sh --local --force
+./scripts/install-claude-commands.sh --local --force
+```
+
+2026-12-31 に Codex CLI `0.180.0-alpha.5.1`（ChatGPTデスクトップ `26.1218.102019`）で確認済み：`codex debug prompt-input` のセッションコンテキストに `./.agents/skills/*/SKILL.md` のSkill（`investment-research` を含む）が列挙されました。Claude Code はこのマシンに未インストールのため、読み込み確認は未実施です。
+
 リポジトリは3つのエントリーポイントを維持しています：`skills/*.md` はClaude Codeコマンドのソース；`codex-skills/*/SKILL.md` は `scripts/sync-codex-skills.py` が `skills/*.md` から生成するCodex skillパッケージ；`codex-prompts/*.md` はオプションのCodexスラッシュプロンプト互換レイヤーです。
 
 ### 3. 使い方

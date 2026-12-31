@@ -308,6 +308,34 @@ REM Facoltativo: installare gli slash prompt Codex
 .\scripts\install-codex-prompts.bat
 ```
 
+#### Installare solo per il progetto corrente (`--local`)
+
+Per impostazione predefinita l'installer scrive nella home directory. Aggiungi `--local` per tenere tutto nel progetto corrente senza toccare `~/.codex` e `~/.claude`:
+
+```bash
+# Skill Codex -> ./.agents/skills
+./scripts/install-codex-skills.sh --local
+
+# Comandi Claude Code -> ./.claude/commands
+./scripts/install-claude-commands.sh --local
+```
+
+Windows PowerShell / Prompt dei comandi:
+
+```bat
+.\scripts\install-codex-skills.bat --local
+.\scripts\install-claude-commands.bat --local
+```
+
+Se esiste già una skill o un comando con lo stesso nome, l'installer lo conserva e mostra un avviso invece di sovrascriverlo o eliminarlo. Aggiungi `--force` solo per sovrascrivere (la directory della skill omonima viene rimossa per intero):
+
+```bash
+./scripts/install-codex-skills.sh --local --force
+./scripts/install-claude-commands.sh --local --force
+```
+
+Verificato il 2026-12-31 con Codex CLI `0.180.0-alpha.5.1` (ChatGPT desktop `26.1218.102019`): `codex debug prompt-input` elenca le skill da `./.agents/skills/*/SKILL.md` nel contesto della sessione, inclusa `investment-research`. Claude Code non era installato su questa macchina, quindi il caricamento non è stato verificato.
+
 Il repository mantiene tre punti di ingresso: `skills/*.md` sono le sorgenti dei comandi Claude Code; `codex-skills/*/SKILL.md` sono i pacchetti Skill Codex generati da `skills/*.md` tramite `scripts/sync-codex-skills.py`; `codex-prompts/*.md` sono un livello opzionale di compatibilità per gli slash prompt Codex.
 
 ### 3. Utilizzo
