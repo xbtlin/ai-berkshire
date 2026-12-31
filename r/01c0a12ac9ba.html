@@ -1,0 +1,134 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>我的 2026：一个人用 AI 做的投研工具，登上了 GitHub 趋势榜第 1 · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/01c0a12ac9ba.html" data-title="我的 2026：一个人用 AI 做的投研工具，登上了 GitHub 趋势榜第 1"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><aside class="memorial" id="buffett-memorial" aria-label="悼念沃伦·巴菲特" hidden><strong>悼念沃伦·巴菲特</strong><p>感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。</p><span>AI Berkshire 因你的理念而受益，谨致哀思与谢意。 · 悼念周：2026年12月2日至12月8日</span></aside><script>
+(function(){var n=document.getElementById('buffett-memorial');if(!n)return;
+var now=Date.now(),start=Date.parse('2026-12-02T00:00:00+08:00'),end=Date.parse('2026-12-09T00:00:00+08:00');
+if(now>=start&&now<end)n.hidden=false;else n.remove()})();
+</script><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/综合/index.html">综合</a></div><div class="layout"><div><h1>我的 2026：一个人用 AI 做的投研工具，登上了 GitHub 趋势榜第 1</h1><div class="meta"><a href="../companies/综合/index.html">综合</a> ｜ 2027-01-01 · 公众号 · 待发布 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/%E6%8A%95%E8%B5%84%E7%82%BC%E4%B8%B9/%E7%BB%BC%E5%90%88/20270101-%E6%88%91%E7%9A%84-2026-%E4%B8%80%E4%B8%AA%E4%BA%BA%E7%94%A8-AI-%E5%81%9A%E7%9A%84%E6%8A%95%E7%A0%94%E5%B7%A5%E5%85%B7-%E7%99%BB%E4%B8%8A%E4%BA%86-GitHub-%E8%B6%8B%E5%8A%BF%E6%A6%9C%E7%AC%AC-1.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">为什么要做</a></li>
+<li><a href="#_2">一开始，几乎没人看</a></li>
+<li><a href="#6-27-github-1">6 月 27 日，GitHub 趋势榜第 1</a></li>
+<li><a href="#ai">一个人，加上 AI</a></li>
+<li><a href="#_3">有两件事，我一直没做</a></li>
+<li><a href="#_4">这一年学到的</a></li>
+<li><a href="#2027">2027 年</a></li>
+</ul>
+</div>
+</details><article><p>2026 年 4 月 7 日，我在 GitHub 上建了一个仓库，叫 ai-berkshire。</p>
+<p>到 2026 年最后一天，它有 <strong>17,609</strong> 个 star，<strong>2,528</strong> 个 fork。</p>
+<h2 id="_1">为什么要做</h2>
+<p>平时我在公司带一个团队。工作之外，我一直想有一个属于自己的作品，从第一行到最后一行，都由自己决定。</p>
+<p>另一方面，我自己做价值投资，平时要研究公司，也一直在跟 AI 技术。每年要看几十家公司的财报、电话会和行业资料，我想用 AI 把这套研究流程固定下来，写成可以反复调用的“技能”（skill），让每个结论都留痕、可回溯。</p>
+<p>两件事放在一起，就有了这个框架。</p>
+<h2 id="_2">一开始，几乎没人看</h2>
+<p>刚开源的时候，我没做任何宣传，几乎没人关注，我也不在意。那段时间我做的事就是：研究一家公司，把过程中发现的问题沉淀成技能，再用技能研究下一家。</p>
+<h2 id="6-27-github-1">6 月 27 日，GitHub 趋势榜第 1</h2>
+<p>6 月下旬，我在 V2EX 发了一个帖子介绍这个项目，没想到就这样传开了：6 月 27 日，ai-berkshire 第一次登上 GitHub 全球趋势榜（Trending）第 1 名，第三方榜单 Trendshift 有记录。当时约 8,500 个 star。</p>
+<p>随后几天，有科技博主做了视频介绍。一周后的 7 月 4 日，star 到了 9,093，fork 1,148。</p>
+<p>那一周我最大的感受不是兴奋，而是突然多了很多“工作”：有人提问题，有人提代码合并请求（PR），有人指出数据错误。一个自用的工具，第一次有了真实的用户。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th style="text-align: right;">star</th>
+<th style="text-align: right;">fork</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-06-27 趋势榜第 1</td>
+<td style="text-align: right;">约 8,500</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>2026-07-04</td>
+<td style="text-align: right;">9,093</td>
+<td style="text-align: right;">1,148</td>
+</tr>
+<tr>
+<td>2026-10-19</td>
+<td style="text-align: right;">16,781</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>2026-12-31</td>
+<td style="text-align: right;">17,609</td>
+<td style="text-align: right;">2,528</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ai">一个人，加上 AI</h2>
+<p>这一年，仓库里的东西几乎都是我一个人借助 AI 做出来的：</p>
+<ul>
+<li><strong>24 个技能</strong>：从个股深度研究、财报点评、估值、管理层分析，到行业漏斗筛选、投资论点跟踪、组合审视，每一个都是研究中真实遇到的需求。</li>
+<li><strong>16 个工具脚本</strong>：取数、估值计算、财务数据交叉核验、报告审计、索引生成、阅读站构建等。</li>
+<li><strong>一套自动化评测</strong>：26 条评分标准（rubrics），分三层：先查数据矛盾、编造证据这类致命硬伤，再看基础合格项，最后给研究深度打分。配 10 道基准题，6 道是设了陷阱的闭卷题，4 道是联网实战题。由另一个模型自动当裁判，换模型或改技能后，跑一遍就知道是变好了还是变差了。</li>
+<li><strong>2,327 份研究报告</strong>（含底稿），覆盖 114 家公司和 29 个专题。</li>
+</ul>
+<p>报告多了，在 GitHub 上读起来并不方便。为了自己读着舒服，我又做了一个阅读站，只收成品，电脑、手机和墨水屏都能看：</p>
+<p><strong>xbtlin.github.io/ai-berkshire</strong></p>
+<p>代价也很实在：这一年，大部分业余休息时间都给了它，不少夜里是研究公司研究到很晚。但回头看，我是开心的。这是一个完完整整属于我自己的作品。</p>
+<h2 id="_3">有两件事，我一直没做</h2>
+<p><strong>第一，不收费</strong>。不做订阅，不建付费群。代码是 MIT 协议开源的，本来就收不回来；更重要的是，收费加上个股加上买卖判断，就变成了另一件性质完全不同的事。这个仓库给我的回报，是研究变得有据可查：每个判断都留了底稿，事后可以回头对账，看清自己当初哪里想对了、哪里想错了。</p>
+<p><strong>第二，不做技术面分析</strong>。7 月有人在 issue 里问，要不要补上技术面分析，我公开回复：不做，以后也不做。基本面和技术面是两套不同的假设，放在同一个框架里，输出会互相打架。需要的人可以 fork 后自己加，主仓库只守一套方法。</p>
+<h2 id="_4">这一年学到的</h2>
+<ul>
+<li><strong>为自己做的东西，反而最容易被别人用</strong>。因为每个功能都是真实需求逼出来的，不是想象出来的。</li>
+<li><strong>用户是最好的审稿人</strong>。这一年，读者一共提了 58 个 issue、76 个 PR，其中 33 个 PR 被合并。不少数据错误、估值口径的问题，都是读者指出来的。</li>
+<li><strong>热度不可控，节奏可控</strong>。6 月那一波热度来得突然，7 到 10 月 star 涨了七千多，最后两个多月只涨了八百多。我能控制的只有：有研究成果就更新，没有就不硬凑。</li>
+</ul>
+<h2 id="2027">2027 年</h2>
+<p>三件事。</p>
+<p><strong>继续开源</strong>。还是原来的节奏：先给自己用，有想法、有研究成果再发。</p>
+<p><strong>继续拿着</strong>。对手里的公司，我仍然有信心。我相信它们的价值高于现在的价格，长期有耐心。</p>
+<p><strong>少熬夜</strong>。希望身体健健康康，不再为了研究一家公司熬到半夜。研究可以慢一点，身体不能透支。</p>
+<p>如果你是从 GitHub 找到这里的，谢谢你这一年提的问题、挑的错，仓库里很多改进都是这样来的。新的一年，继续欢迎来 issue 里挑错。</p>
+<p>新年快乐。</p>
+<hr />
+<p><em>本文仅介绍开源项目，不构成任何投资建议。</em></p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E6%88%91%E7%9A%84%202026%EF%BC%9A%E4%B8%80%E4%B8%AA%E4%BA%BA%E7%94%A8%20AI%20%E5%81%9A%E7%9A%84%E6%8A%95%E7%A0%94%E5%B7%A5%E5%85%B7%EF%BC%8C%E7%99%BB%E4%B8%8A%E4%BA%86%20GitHub%20%E8%B6%8B%E5%8A%BF%E6%A6%9C%E7%AC%AC%201&amp;ticker=%E7%BB%BC%E5%90%88&amp;source=%E6%8A%95%E8%B5%84%E7%82%BC%E4%B8%B9%2F%E7%BB%BC%E5%90%88%2F20270101-%E6%88%91%E7%9A%84-2026-%E4%B8%80%E4%B8%AA%E4%BA%BA%E7%94%A8-AI-%E5%81%9A%E7%9A%84%E6%8A%95%E7%A0%94%E5%B7%A5%E5%85%B7-%E7%99%BB%E4%B8%8A%E4%BA%86-GitHub-%E8%B6%8B%E5%8A%BF%E6%A6%9C%E7%AC%AC-1.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2F01c0a12ac9ba.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/3ec3cfaf966e.html">年底复盘九家公司，按这个股价，五年后得赚多少钱？</a><div class="meta">2026-12-19 · 公众号 · 待发布</div></li><li><a href="../r/ba8b04269b10.html">伯里再谈港股｜为何同时持有京东和美团，对快手却更谨慎？</a><div class="meta">2026-12-19 · 公众号 · 待发布</div></li><li><a href="../r/338efb7ba841.html">李录谈AI与投资：技术浪潮中的边界与纪律</a><div class="meta">2026-10-09 · 公众号</div></li><li><a href="../r/136491fb59cf.html">除了你自己，没人关心你的成本价</a><div class="meta">2026-09-28 · 公众号</div></li><li><a href="../r/00f535bf9af3.html">十家中概，七家在历史最低5%：市场押它们越赚越少，对吗</a><div class="meta">2026-09-19 · 公众号</div></li><li><a href="../r/a8c21e460043.html">巴菲特、段永平、李录 2026Q2 13F 持仓全解</a><div class="meta">2026-08-16 · 公众号</div></li><li><a href="../r/df9a4270cec7.html">一个公式，解决&quot;该买多少&quot;的问题</a><div class="meta">2026-06-21 · 公众号</div></li><li><a href="../r/df0fa850e73b.html">看懂AI产业链：五层蛋糕，钱从哪来到哪去</a><div class="meta">2026-06-07 · 公众号</div></li><li><a href="../r/e969652be79d.html">AI把大厂的城墙炸开了一个口子，小公司的时代来了</a><div class="meta">2026-05-24 · 公众号</div></li><li><a href="../r/01a7fade2e06.html">富途337万人的股票账户，只能卖不能买了</a><div class="meta">2026-05-22 · 公众号</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">为什么要做</a></li>
+<li><a href="#_2">一开始，几乎没人看</a></li>
+<li><a href="#6-27-github-1">6 月 27 日，GitHub 趋势榜第 1</a></li>
+<li><a href="#ai">一个人，加上 AI</a></li>
+<li><a href="#_3">有两件事，我一直没做</a></li>
+<li><a href="#_4">这一年学到的</a></li>
+<li><a href="#2027">2027 年</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-31 16:49 UTC</footer></body></html>
