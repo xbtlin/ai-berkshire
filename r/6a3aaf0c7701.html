@@ -1,0 +1,99 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>大空头伯里：当港股血流成河时买入 · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/6a3aaf0c7701.html" data-title="大空头伯里：当港股血流成河时买入"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><aside class="memorial" id="buffett-memorial" aria-label="悼念沃伦·巴菲特" hidden><strong>悼念沃伦·巴菲特</strong><p>感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。</p><span>AI Berkshire 因你的理念而受益，谨致哀思与谢意。 · 悼念周：2026年12月2日至12月8日</span></aside><script>
+(function(){var n=document.getElementById('buffett-memorial');if(!n)return;
+var now=Date.now(),start=Date.parse('2026-12-02T00:00:00+08:00'),end=Date.parse('2026-12-09T00:00:00+08:00');
+if(now>=start&&now<end)n.hidden=false;else n.remove()})();
+</script><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/综合/index.html">综合</a></div><div class="layout"><div><h1>大空头伯里：当港股血流成河时买入</h1><div class="meta"><a href="../companies/综合/index.html">综合</a> ｜ 2026-12-19 · 公众号 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/%E6%8A%95%E8%B5%84%E7%82%BC%E4%B8%B9/%E7%BB%BC%E5%90%88/20261219-%E5%A4%A7%E7%A9%BA%E5%A4%B4%E4%BC%AF%E9%87%8C-%E5%BD%93%E6%B8%AF%E8%82%A1%E8%A1%80%E6%B5%81%E6%88%90%E6%B2%B3%E6%97%B6%E4%B9%B0%E5%85%A5.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">京东、京东物流与美团</a></li>
+<li><a href="#_2">阿里、腾讯与比亚迪</a></li>
+<li><a href="#_3">普拉达和新秀丽，生意遍布全球</a></li>
+<li><a href="#_4">快手与百度，经营也遇到了困难</a></li>
+<li><a href="#_5">海底捞与小米</a></li>
+<li><a href="#_6">便宜之外的问题</a></li>
+</ul>
+</div>
+</details><article><blockquote>
+<p>公众号发表：2026-12-19｜发表标题：大空头伯里：当港股血流成河时买入
+公众号原文：https://mp.weixin.qq.com/s?__biz=MzIzNjQ4Nzc2OQ==&amp;mid=2247484202&amp;idx=1&amp;sn=d0d856c854150ed3adc02eb37df45d5a&amp;chksm=e8d6561cdfa1df0aef173bc9aea88920aabb1ffcdd24baf016c17bf3d61de1fb3022320c27ae
+原稿：<a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E6%81%92%E7%94%9F%E7%A7%91%E6%8A%80/%E6%81%92%E7%94%9F%E7%A7%91%E6%8A%80-%E5%85%AC%E4%BC%97%E5%8F%B7-%E7%BA%AF%E6%96%87%E5%AD%97%E7%89%88-20261219.md">reports/恒生科技/恒生科技-公众号-纯文字版-20261219.md</a>
+以下正文抓取自公众号发表版本。</p>
+</blockquote>
+<p>京东每 100 元年收入，对应的市值还不到 20 元。百度的现金和短期投资合计，比市值还高出约四分之一。</p>
+<p>迈克尔·伯里因做空美国次贷成名，是电影《大空头》的原型之一。2026 年 12 月 14 日，他在第三篇港股研究中指出，多家中国科技龙头的股价或市销率已接近历史低位。</p>
+<p>伯里披露，<strong>京东是他最大的港股持仓</strong>。 据 Benzinga 和 Oninvest 报道，他还持有京东在外卖市场的主要对手美团。</p>
+<p><em>本文据公开原文改写，另引媒体报道。行情沿用伯里引用的数据，报价时点可能不同。</em></p>
+<h2 id="_1">京东、京东物流与美团</h2>
+<p>京东（9618 HK）股价徘徊在十多年来的低位，美股报 27.25 美元，市销率仅 0.1880 倍。市场似乎担心，京东再也回不到正常的盈利水平。</p>
+<p>伯里认为，这种担忧过头了。尽管投资者和消费者信心都很低迷，京东的业务仍在按计划推进。</p>
+<p>京东持有京东物流（2618 HK）约 63% 的股份。这家物流公司的增长比母公司快，股价走势却更弱。让伯里感兴趣的是，股价已经远低于他的 IV15。</p>
+<p><strong>IV15 是伯里按未来 15 年年化复合回报 15% 倒推的买入参考价</strong>。</p>
+<p>美团（3690 HK）正向海外扩张，京东却突然在国内抢走一部分订单。美团股价跌得仿佛它再也翻不了身。伯里认为，美团能缓过来。</p>
+<h2 id="_2">阿里、腾讯与比亚迪</h2>
+<p>阿里巴巴（9988 HK）大举投资人工智能数据中心，股价承压。阿里美股当时报 87.22 美元，市销率为 1.2700 倍。</p>
+<p>伯里自嘲，事后看，卖掉阿里似乎做对了。可当初卖出的原因是他更看好京东，换过去也没讨到好处。</p>
+<p>腾讯（0700 HK）同样在大举投入，自由现金流已经受到影响。伯里还注意到，腾讯股价和市销率的走势明显分化。当时股价为 347.20 港元，市销率为 3.3322 倍。</p>
+<p>伯里认为，凭借技术和制造实力，比亚迪（1211 HK）是全球最有竞争力的车企。这家伯克希尔曾持有的公司，股价跌至 56.15 港元，市销率仅 0.5430 倍，已接近多年低位。</p>
+<h2 id="_3">普拉达和新秀丽，生意遍布全球</h2>
+<p>意大利时装公司普拉达（1913 HK）当时报 35.60 港元，市销率为 1.7831 倍。同样在香港上市的新秀丽（1910 HK）创立于 1910 年，旗下有新秀丽、途明和美旅等箱包品牌。</p>
+<p>按 2025 年净销售额计算，新秀丽最大的市场是美国，占约 32%，中国内地只占约 8%。新秀丽当时股价为 15.15 港元，市销率为 0.7585 倍，市盈率约 10 倍。伯里认为，在香港上市让它也承受了港股的估值折价。</p>
+<p>疫情期间，新秀丽销售额一度下滑近六成，此后一直难回巅峰。</p>
+<h2 id="_4">快手与百度，经营也遇到了困难</h2>
+<p>快手（1024 HK）在短视频市场位居第二，经营指标已经转弱。当时股价为 21.34 港元，市销率为 0.5294 倍。</p>
+<p>据伯里估算，快手市盈率约 8 倍，股息率约 3%。过去五年，快手每股有形账面价值增长约 80%，而股价只相当于每股有形账面价值的 1 倍。</p>
+<p>百度（BIDU）于 2005 年在纳斯达克上市。伯里写作时，股价回到 2010 年左右的水平，每份存托股报 65.84 美元，市销率 1.1785 倍。</p>
+<p>伯里说，百度总现金比市值高约 25%。他也承认，股价低迷很大程度上源于市销率下滑。市场愿意为每元收入付的钱越来越少，许多港股都如此。</p>
+<p><em>编者核算　百度三季度末的现金及现金等价物为 46.26 亿美元，短期投资净额为 231.68 亿美元。两项合计 277.94 亿美元，比 12 月 11 日约 224.3 亿美元的市值高约 24%。这一算法与伯里的说法接近，尚未扣除债务。</em></p>
+<h2 id="_5">海底捞与小米</h2>
+<p>消费低迷，外卖价格战的影响也还在。海底捞（6862 HK）股价为 9.99 港元，市销率为 1.1647 倍。在伯里看来，股价对这些困难的反应已经过度。</p>
+<p>伯里把小米（1810 HK）形容为“中国版苹果与特斯拉的结合体”。小米当时报 24.98 港元，市销率为 1.2259 倍。七年里，股价两次大涨后又回到起点。伯里特别提到，公司在两轮行情的高位都曾配股融资。</p>
+<h2 id="_6">便宜之外的问题</h2>
+<p>伯里说，港股给投资者带来的挫败感，他在美国从未见过。即便是上世纪 70 年代的美股低迷期，按名义股价算，也没持续这么久。在他看来，美国的主导行业也从未便宜到这种程度。</p>
+<p>从 50 周、100 周和 200 周均线看，伯里仍未看到市场情绪即将反转的明确信号。</p>
+<p>在不少投资者眼里，中国市场依然不在可投资的范围内。</p>
+<p><strong>当全世界都已经把投资美国的理由讲得如此充分，一个合理的投资组合里，还该不该给美国以外的公司留些位置？其中能不能有中国公司</strong>？</p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E5%A4%A7%E7%A9%BA%E5%A4%B4%E4%BC%AF%E9%87%8C%EF%BC%9A%E5%BD%93%E6%B8%AF%E8%82%A1%E8%A1%80%E6%B5%81%E6%88%90%E6%B2%B3%E6%97%B6%E4%B9%B0%E5%85%A5&amp;ticker=%E7%BB%BC%E5%90%88&amp;source=%E6%8A%95%E8%B5%84%E7%82%BC%E4%B8%B9%2F%E7%BB%BC%E5%90%88%2F20261219-%E5%A4%A7%E7%A9%BA%E5%A4%B4%E4%BC%AF%E9%87%8C-%E5%BD%93%E6%B8%AF%E8%82%A1%E8%A1%80%E6%B5%81%E6%88%90%E6%B2%B3%E6%97%B6%E4%B9%B0%E5%85%A5.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2F6a3aaf0c7701.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/01c0a12ac9ba.html">我的 2026：一个人用 AI 做的投研工具，登上了 GitHub 趋势榜第 1</a><div class="meta">2027-01-01 · 公众号 · 待发布</div></li><li><a href="../r/3ec3cfaf966e.html">年底复盘九家公司，按这个股价，五年后得赚多少钱？</a><div class="meta">2026-12-19 · 公众号 · 待发布</div></li><li><a href="../r/ba8b04269b10.html">伯里再谈港股｜为何同时持有京东和美团，对快手却更谨慎？</a><div class="meta">2026-12-19 · 公众号 · 待发布</div></li><li><a href="../r/338efb7ba841.html">李录谈AI与投资：技术浪潮中的边界与纪律</a><div class="meta">2026-10-09 · 公众号</div></li><li><a href="../r/136491fb59cf.html">除了你自己，没人关心你的成本价</a><div class="meta">2026-09-28 · 公众号</div></li><li><a href="../r/00f535bf9af3.html">十家中概，七家在历史最低5%：市场押它们越赚越少，对吗</a><div class="meta">2026-09-19 · 公众号</div></li><li><a href="../r/a8c21e460043.html">巴菲特、段永平、李录 2026Q2 13F 持仓全解</a><div class="meta">2026-08-16 · 公众号</div></li><li><a href="../r/df9a4270cec7.html">一个公式，解决&quot;该买多少&quot;的问题</a><div class="meta">2026-06-21 · 公众号</div></li><li><a href="../r/df0fa850e73b.html">看懂AI产业链：五层蛋糕，钱从哪来到哪去</a><div class="meta">2026-06-07 · 公众号</div></li><li><a href="../r/e969652be79d.html">AI把大厂的城墙炸开了一个口子，小公司的时代来了</a><div class="meta">2026-05-24 · 公众号</div></li><li><a href="../r/01a7fade2e06.html">富途337万人的股票账户，只能卖不能买了</a><div class="meta">2026-05-22 · 公众号</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">京东、京东物流与美团</a></li>
+<li><a href="#_2">阿里、腾讯与比亚迪</a></li>
+<li><a href="#_3">普拉达和新秀丽，生意遍布全球</a></li>
+<li><a href="#_4">快手与百度，经营也遇到了困难</a></li>
+<li><a href="#_5">海底捞与小米</a></li>
+<li><a href="#_6">便宜之外的问题</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-31 18:45 UTC</footer></body></html>
