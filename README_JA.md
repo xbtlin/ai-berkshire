@@ -281,6 +281,10 @@ git clone https://github.com/xbtlin/ai-berkshire.git
 # skillをClaude Codeグローバルコマンドディレクトリにコピー
 cd ai-berkshire
 ./scripts/install-claude-commands.sh
+
+# skillを現在のプロジェクト ./.claude にコピー
+cd ai-berkshire
+./scripts/install-claude-commands.sh --local
 ```
 
 Claude CodeユーザーでWindows PowerShell / コマンドプロンプトの場合：
@@ -289,6 +293,10 @@ Claude CodeユーザーでWindows PowerShell / コマンドプロンプトの場
 git clone https://github.com/xbtlin/ai-berkshire.git
 cd ai-berkshire
 .\scripts\install-claude-commands.bat
+
+REM skillを現在のプロジェクト .\.claude にコピー
+cd ai-berkshire
+.\scripts\install-claude-commands.bat --local
 ```
 
 CodexユーザーでmacOS / Linuxの場合：
@@ -300,6 +308,10 @@ git clone https://github.com/xbtlin/ai-berkshire.git
 # Codex skillsを生成して ~/.codex/skills にインストール
 cd ai-berkshire
 ./scripts/install-codex-skills.sh
+
+# Codex skillsを現在のプロジェクト ./.agents/skills に生成してインストール
+cd ai-berkshire
+./scripts/install-codex-skills.sh --local
 
 # オプション：Codexスラッシュプロンプトを ~/.codex/prompts にインストール
 # Claude Codeのような /investment-research エントリーポイントを使いたい場合
@@ -313,9 +325,17 @@ git clone https://github.com/xbtlin/ai-berkshire.git
 cd ai-berkshire
 .\scripts\install-codex-skills.bat
 
+REM Codex skillsを現在のプロジェクト .\.agents\skills に生成してインストール
+cd ai-berkshire
+.\scripts\install-codex-skills.bat --local
+
 REM オプション：Codexスラッシュプロンプトをインストール
 .\scripts\install-codex-prompts.bat
 ```
+
+同名のSkillやコマンドが既にある場合、インストーラーは既存ファイルを保持して警告を表示し、上書きも削除もしません。上書きする場合だけ `--force` を付けてください（同名Skillディレクトリは丸ごと削除されます）。
+
+2026-12-31 に Codex CLI `0.180.0-alpha.5.1`（ChatGPTデスクトップ `26.1218.102019`）で確認済み：`codex debug prompt-input` のセッションコンテキストに `./.agents/skills/*/SKILL.md` のSkill（`investment-research` を含む）が列挙されました。Claude Code はこのマシンに未インストールのため、読み込み確認は未実施です。
 
 リポジトリは3つのエントリーポイントを維持しています：`skills/*.md` はClaude Codeコマンドのソース；`codex-skills/*/SKILL.md` は `scripts/sync-codex-skills.py` が `skills/*.md` から生成するCodex skillパッケージ；`codex-prompts/*.md` はオプションのCodexスラッシュプロンプト互換レイヤーです。
 

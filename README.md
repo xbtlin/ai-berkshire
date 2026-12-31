@@ -340,6 +340,10 @@ git clone https://github.com/xbtlin/ai-berkshire.git
 # 复制 skills 到 Claude Code 全局 commands 目录
 cd ai-berkshire
 ./scripts/install-claude-commands.sh
+
+# 复制 skills 到当前项目 ./.claude 中
+cd ai-berkshire
+./scripts/install-claude-commands.sh --local
 ```
 
 Claude Code 用户安装（Windows PowerShell / Command Prompt）：
@@ -348,6 +352,10 @@ Claude Code 用户安装（Windows PowerShell / Command Prompt）：
 git clone https://github.com/xbtlin/ai-berkshire.git
 cd ai-berkshire
 .\scripts\install-claude-commands.bat
+
+REM 复制 skills 到当前项目 .\.claude 中
+cd ai-berkshire
+.\scripts\install-claude-commands.bat --local
 ```
 
 Codex 用户安装（macOS / Linux）：
@@ -359,6 +367,10 @@ git clone https://github.com/xbtlin/ai-berkshire.git
 # 生成并安装 Codex skills 到 ~/.codex/skills
 cd ai-berkshire
 ./scripts/install-codex-skills.sh
+
+# 生成并安装 Codex skills 到当前项目 ./.agents/skills
+cd ai-berkshire
+./scripts/install-codex-skills.sh --local
 
 # 可选：安装 Codex slash prompts 到 ~/.codex/prompts
 # 用于获得接近 Claude Code 的 /investment-research 体验
@@ -372,9 +384,17 @@ git clone https://github.com/xbtlin/ai-berkshire.git
 cd ai-berkshire
 .\scripts\install-codex-skills.bat
 
+REM 生成并安装 Codex skills 到当前项目 .\.agents\skills
+cd ai-berkshire
+.\scripts\install-codex-skills.bat --local
+
 REM 可选：安装 Codex slash prompts
 .\scripts\install-codex-prompts.bat
 ```
+
+同名 Skill 或命令已存在时，安装脚本默认保留并提示，只有加 `--force` 才覆盖（同名 Skill 目录会整体删除）。
+
+客户端验证（2026-12-31）：Codex CLI `0.180.0-alpha.5.1`（ChatGPT 桌面版 `26.1218.102019`）执行 `codex debug prompt-input` 后，会话上下文已列出 `./.agents/skills/*/SKILL.md` 中的技能（含 `investment-research`）。Claude Code 本机未安装，未做加载验证。
 
 仓库同时维护三套入口：`skills/*.md` 是 Claude Code command 源文件；`codex-skills/*/SKILL.md` 是 Codex skill 包，由 `scripts/sync-codex-skills.py` 从 `skills/*.md` 生成；`codex-prompts/*.md` 是可选的 Codex slash prompt 兼容层。
 

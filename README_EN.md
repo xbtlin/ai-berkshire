@@ -311,6 +311,10 @@ git clone https://github.com/xbtlin/ai-berkshire.git
 # Copy skills to Claude Code global commands directory
 cd ai-berkshire
 ./scripts/install-claude-commands.sh
+
+# Copy skills to the current project ./.claude
+cd ai-berkshire
+./scripts/install-claude-commands.sh --local
 ```
 
 For Claude Code users on Windows PowerShell / Command Prompt:
@@ -319,6 +323,10 @@ For Claude Code users on Windows PowerShell / Command Prompt:
 git clone https://github.com/xbtlin/ai-berkshire.git
 cd ai-berkshire
 .\scripts\install-claude-commands.bat
+
+REM Copy skills to the current project .\.claude
+cd ai-berkshire
+.\scripts\install-claude-commands.bat --local
 ```
 
 For Codex users on macOS / Linux:
@@ -330,6 +338,10 @@ git clone https://github.com/xbtlin/ai-berkshire.git
 # Generate and install Codex skills to ~/.codex/skills
 cd ai-berkshire
 ./scripts/install-codex-skills.sh
+
+# Generate and install Codex skills to the current project ./.agents/skills
+cd ai-berkshire
+./scripts/install-codex-skills.sh --local
 
 # Optional: install Codex slash prompts to ~/.codex/prompts
 # for a Claude Code-like /investment-research entry point
@@ -343,9 +355,17 @@ git clone https://github.com/xbtlin/ai-berkshire.git
 cd ai-berkshire
 .\scripts\install-codex-skills.bat
 
+REM Generate and install Codex skills to the current project .\.agents\skills
+cd ai-berkshire
+.\scripts\install-codex-skills.bat --local
+
 REM Optional: install Codex slash prompts
 .\scripts\install-codex-prompts.bat
 ```
+
+If a skill or command with the same name already exists, the installer preserves it and prints a warning instead of overwriting or deleting it. Add `--force` only when you want to overwrite (a same-named skill directory is removed as a whole).
+
+Verified on 2026-12-31 with Codex CLI `0.180.0-alpha.5.1` (ChatGPT desktop `26.1218.102019`): `codex debug prompt-input` lists the skills from `./.agents/skills/*/SKILL.md` in the session context, including `investment-research`. Claude Code was not installed on this machine, so its loading result was not verified.
 
 The repository maintains three entry points: `skills/*.md` are the Claude Code command sources; `codex-skills/*/SKILL.md` are Codex skill packages generated from `skills/*.md` by `scripts/sync-codex-skills.py`; `codex-prompts/*.md` are an optional Codex slash-prompt compatibility layer.
 

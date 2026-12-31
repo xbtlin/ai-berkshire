@@ -3,6 +3,10 @@
 __pycache__/
 *.pyc
 .codex/
+
+# ===== 仓库本地安装产物（install-*.sh --local 生成） =====
+/.agents/skills/
+/.claude/commands/
 /tmp/
 logs/command-log.jsonl
 reports/美团/command-log.jsonl
