@@ -1,0 +1,657 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>从《AI 2027》到《AI 2040》｜AI Futures Project 历次预测、修订与研究目录 · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/61db4932e49c.html" data-title="从《AI 2027》到《AI 2040》｜AI Futures Project 历次预测、修订与研究目录"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><aside class="memorial" id="buffett-memorial" aria-label="悼念沃伦·巴菲特" hidden><strong>悼念沃伦·巴菲特</strong><p>感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。</p><span>AI Berkshire 因你的理念而受益，谨致哀思与谢意。 · 悼念周：2026年12月2日至12月8日</span></aside><script>
+(function(){var n=document.getElementById('buffett-memorial');if(!n)return;
+var now=Date.now(),start=Date.parse('2026-12-02T00:00:00+08:00'),end=Date.parse('2026-12-09T00:00:00+08:00');
+if(now>=start&&now<end)n.hidden=false;else n.remove()})();
+</script><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../topics/AI产业研究/index.html">AI产业研究</a></div><div class="layout"><div><h1>从《AI 2027》到《AI 2040》｜AI Futures Project 历次预测、修订与研究目录</h1><div class="meta"><a href="../topics/AI产业研究/index.html">AI产业研究</a> ｜ 2026-12-21 · 研究 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/AI%E4%BA%A7%E4%B8%9A%E7%A0%94%E7%A9%B6/AI-Futures-Project-%E6%8A%A5%E5%91%8A%E4%B8%8E%E9%A2%84%E6%B5%8B%E6%9B%B4%E6%96%B0-20261221.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">历次数字</a></li>
+<li><a href="#_2">关键修订</a><ul>
+<li><a href="#_3">先把问题分开</a></li>
+<li><a href="#11">为什么 11 月后还有一系列报告</a></li>
+</ul>
+</li>
+<li><a href="#_4">主站文章</a><ul>
+<li><a href="#2025">2025 年</a></li>
+<li><a href="#2026">2026 年</a></li>
+</ul>
+</li>
+<li><a href="#_5">研究笔记</a></li>
+<li><a href="#_6">原作与附录</a><ul>
+<li><a href="#ai-2027">《AI 2027》</a></li>
+<li><a href="#ai-2040">《AI 2040》</a></li>
+</ul>
+</li>
+<li><a href="#_7">算力与等待期</a></li>
+</ul>
+</div>
+</details><article><p>AI 产业研究 · 资料截至 2026 年 12 月 21 日 · <a href="../r/97ee3e98fc3e.html">原作中文摘译</a> · <a href="../r/56a27e12c59e.html">预测时间线与证据复盘</a> · <a href="../r/47083273aa33.html">METR 驻场评估解读</a></p>
+<p><strong>如果只读一次更新，读 <a href="https://blog.aifutures.org/p/q35-timelines-update-looks-like-the">11 月 10 日的 Q3.5</a>。如果想判断这次改判有多大，先看 <a href="https://blog.aifutures.org/p/q25-2026-timelines-update-uplift">8 月 16 日的 Q2.5</a>。</strong> 两次相隔不到三个月。对“到 2027 年底，AI 能否在几乎所有认知任务上达到或超过顶尖人类专家”这个问题，Daniel Kokotajlo 给出的概率从 23% 升到 65%，Eli Lifland 从 9% 升到 35%。两人都显著上调，只有一人认为这件事届时更可能发生。</p>
+<p>此前几次变化要曲折得多。原作发表后，作者一度调低近期出现通用人工智能的概率。2026 年春季以来，他们又逐步把中位年份往前移。<strong>最值得追踪的是，哪条新证据改变了他们对 AI 自己做研究的判断。</strong></p>
+<p><a href="#历次数字">历次数字</a> · <a href="#关键修订">关键修订</a> · <a href="#主站文章">主站文章</a> · <a href="#研究笔记">研究笔记</a> · <a href="#原作与附录">原作与附录</a> · <a href="#算力与等待期">算力与等待期</a></p>
+<h2 id="_1">历次数字</h2>
+<p>下表逐行核对作者发布的对照表。沿用他们回顾旧版时的口径，以 TED-AI 表示几乎所有认知任务均达到或超过顶尖人类专家的水平。早期表格称这个门槛为 AGI。这里只比较有连续记录的两位作者。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>预测版本与原始表格</th>
+<th>Daniel 中位时间</th>
+<th style="text-align: right;">Daniel 在 2027 年底前的概率</th>
+<th>Eli 中位时间</th>
+<th style="text-align: right;">Eli 在 2027 年底前的概率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://datawrapper.dwcdn.net/vAWlE/2/">2025 年 4 月 · 原作，事后整理</a></td>
+<td>2028 年</td>
+<td style="text-align: right;">40%</td>
+<td>2031 年</td>
+<td style="text-align: right;">未单列</td>
+</tr>
+<tr>
+<td><a href="https://datawrapper.dwcdn.net/vAWlE/2/">2026 年 1 月 · 口径澄清</a></td>
+<td>2030 年</td>
+<td style="text-align: right;">15%</td>
+<td>2035 年</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td><a href="https://datawrapper.dwcdn.net/Aikny/2/">2026 年 4 月 · Q1</a></td>
+<td>2029 年</td>
+<td style="text-align: right;">25%</td>
+<td>2033 年</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td><a href="https://datawrapper.dwcdn.net/4aHow/2/">2026 年 8 月 · Q2.5</a></td>
+<td>2028 年</td>
+<td style="text-align: right;">23%</td>
+<td>2032 年</td>
+<td style="text-align: right;">9%</td>
+</tr>
+<tr>
+<td><a href="https://datawrapper.dwcdn.net/e6bKu/9/">2026 年 11 月 · Q3.5</a></td>
+<td>2027 年 9 月</td>
+<td style="text-align: right;">65%</td>
+<td>2028 年 9 月</td>
+<td style="text-align: right;">35%</td>
+</tr>
+</tbody>
+</table></div>
+<p>原作一行是作者后来整理的历史判断。原表只给了“其他作者约 20%”，没有单列 Eli 的数字。月份仅在末行列出，避免把早期的年份估计擅自精确到月。<a href="https://docs.google.com/spreadsheets/d/1Us2N32YOgxt9lPICFHrG-8CTqVS1jlutBXKTzAFhpCk/edit?gid=0">作者的历史数据表</a>还记录了部分调整理由。</p>
+<p><strong>中位时间提前，近期概率可以下降。</strong> 4 月到 8 月，两人的中位年份各提前一年，但到 2027 年底前实现的概率分别下降 2 和 3 个百分点。举个例子，如果把一部分原本落在 2030 年以后的概率移到 2028 年，同时把少量 2027 年的概率也移到 2028 年，就可能出现这样的结果。仅凭这两列，无法还原他们具体怎样移动了概率。</p>
+<p><strong>11 月同时改变了两项判断。</strong> 从 8 月到 11 月，两人的近期概率分别提高 42 和 26 个百分点。还要保留一个限制，8 月按技术上能推进的最快速度估算，11 月假定今后的主动限速不比近期更强。这里比较的是各版公布值，无法把全部差额都归因于某一份新研究。</p>
+<p><a href="https://datawrapper.dwcdn.net/e6bKu/9/">11 月原表</a>还列出另外四位作者。六人都把超人类 AI 研究员（SAR）的中位时间放在 2027 年 5 月至 11 月之间。SAR 要能承担前沿 AI 项目的编程，并拥有顶尖的研究判断力。TED-AI 的要求延伸到几乎所有认知领域。六人的完整月份、概率、计算和反证见<a href="../r/56a27e12c59e.html">证据复盘第二至五节</a>。</p>
+<h2 id="_2">关键修订</h2>
+<h3 id="_3">先把问题分开</h3>
+<p>原作的超人类程序员（SC）要能完成最强工程师的编程工作，速度和成本还要有很大优势。后来模型里的自动化程序员（AC）采用公司的取舍来定义。如果必须二选一，领先实验室宁愿放弃人类软件工程师，也要保留 AI 编程能力。AC 与 SC 的判据有差别。再往后，SAR 要独立判断什么实验值得做，TED-AI 还要跨过领域限制。<a href="https://ai-2027.com/research/timelines-forecast">原始定义</a> · <a href="https://blog.aifutures.org/p/q1-2026-timelines-update">AC 的定义</a> · <a href="https://blog.aifutures.org/p/q35-timelines-update-looks-like-the">SAR 与 TED-AI 的定义</a></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>版本</th>
+<th>作者具体改了什么</th>
+<th>能据此判断什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://ai-2027.com/research/timelines-forecast">2025 年 5 月 7 日，时间线附录</a></td>
+<td>Eli 的 SC 中位年份，按任务时长外推从 2027 年改到 2029 年，按基准与现实差距从 2028 年改到 2030 年</td>
+<td>两个模型各推迟两年。他在 4 月综合其他因素后的个人判断已经是 2030 年，不能再机械加两年</td>
+</tr>
+<tr>
+<td><a href="https://ai-2027.com/about">5 月 28 日，起飞速度附录修订</a></td>
+<td>对研究员调查换用对数平均，第 3 种方法估算的 SAR 进展倍率中位数由 35 倍改为 24 倍</td>
+<td>这一倍率是对未来已达到 SAR 时的估计，不能用来衡量今天实验室的提速</td>
+</tr>
+<tr>
+<td><a href="https://ai-2027.com/about">11 月 22 日及 12 月 4、12 日，原作修订</a></td>
+<td>澄清 2027 年是概率最高的单一年份，后续按批评意见修改时间线附录和任务时长图。另见<a href="https://aifuturesnotes.substack.com/p/response-to-titotals-critique-of">技术答辩</a></td>
+<td>读早期版本时，应把后来加上的解释和当时公开的预测分开</td>
+</tr>
+<tr>
+<td><a href="https://blog.aifutures.org/p/ai-futures-model-dec-2025-update">12 月 31 日，统一模型</a></td>
+<td>降低全面编程自动化之前 AI 对研发提速的贡献，模型给出的编程自动化中位时间较旧模型推后约 3 至 5 年</td>
+<td>新旧模型之间的变化幅度大于作者个人预测的变化，且与 TED-AI 门槛不同</td>
+</tr>
+<tr>
+<td><a href="https://blog.aifutures.org/p/clarifying-how-our-ai-timelines-forecasts">2026 年 1 月 27 日，历史口径澄清</a></td>
+<td><a href="https://ai-2027.com/about">《AI 2027》勘误</a>将发表时的 AGI 个人中位年份范围从 2028 至 2035 年改为 2028 至 2032 年</td>
+<td>修正的是对过去判断的记录。Eli 在 2026 年 1 月的新中位年份仍为 2035 年</td>
+</tr>
+<tr>
+<td><a href="https://blog.aifutures.org/p/grading-ai-2027s-2025-predictions">2 月 12 日与 7 月补记，原作回测</a></td>
+<td>按若干量化指标估计，现实进度从原情景速度约 65% 修订至约 75%。8 月重估为 70% 至 90%</td>
+<td>这是相对进度。换一组指标和权重会变，不能解读成命中率，也不能把整个故事按比例延期</td>
+</tr>
+<tr>
+<td><a href="https://blog.aifutures.org/p/q1-2026-timelines-update">4 月 2 日，Q1</a></td>
+<td>Daniel 和 Eli 将任务时长翻倍时间的估计从 5.5 个月分别调至 4 和 4.5 个月。Daniel 还把达到 AC 所需的八成成功率任务时长从 3 年降至 1 年</td>
+<td>AC 中位时间，Daniel 从 2029 年末提前到 2028 年中，Eli 从 2032 年初提前到 2030 年中。观测增长更快和下调达标要求同时起作用</td>
+</tr>
+<tr>
+<td><a href="https://blog.aifutures.org/p/q25-2026-timelines-update-uplift">8 月 16 日，Q2.5</a></td>
+<td>在任务时长以外，增加实验室编程提效和公司收入两种估法。三种方法给出的 AC 日期接近</td>
+<td>它们会共同受到同一批模型发布的影响。收入还会受价格和采用速度影响，不能视为三次独立确认</td>
+</tr>
+<tr>
+<td><a href="https://blog.aifutures.org/p/q35-timelines-update-looks-like-the">11 月 10 日，Q3.5</a></td>
+<td>以 <a href="https://metr.org/zh-hans/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/">METR 的 Anthropic 驻场评估</a>为主要新证据，改用多种外推并筛选与观测相符的模拟路径</td>
+<td>触发改判的是整家实验室的能力进展速度。把它换算成自主研究能力仍需假设，尤其是模型能否选对方向</td>
+</tr>
+</tbody>
+</table></div>
+<p>另有几次修订会影响跨报告比较。按<a href="https://ai-2027.com/about">《AI 2027》修订记录</a>，2026 年 3 月 5 日，团队把剧本中虚构公司 OpenBrain 的 2026 年收入图从 450 亿美元改为 350 亿美元。<a href="https://blog.aifutures.org/p/grading-ai-2027s-2025-predictions">回测文章</a>给领先公司年化收入设的参照值另为 550 亿美元。7 月 7 日还改正了算力脚注中的一个数量级错误。按<a href="https://ai-2040.com/about">《AI 2040》修订记录</a>，9 月 14 日，团队改以协议瓦解时合作期间的算力很可能被销毁为主要情景，另行讨论算力保留的分支。协议失败后还能多快恢复研发，取决于这个假设。</p>
+<h3 id="11">为什么 11 月后还有一系列报告</h3>
+<p><a href="https://blog.aifutures.org/p/ai-2040-plan-a">7 月的 Plan A</a>设想各国在 2029 年达成协议。按 <a href="https://blog.aifutures.org/p/q35-timelines-update-looks-like-the">11 月的新预测</a>，届时超人类 AI 研究员可能已经出现。作者原本留给国际谈判的时间，在这两套假设下相差很大。8 月他们已开始讨论国内先行，11 月和 12 月进一步讨论算力和等待期。</p>
+<p>为什么限制模型的公开发布和限制内部使用，可能产生完全不同的结果？假设今天训练出一个能改善下一代研发的模型，把对外发布推迟三个月，研发团队仍可以马上用它。如果把内部研发使用推迟三个月，下一轮实验才可能受到影响。要估计能争取多少时间，还得知道旧模型能否替代，以及训练和评估能否并行。<a href="https://aifuturesnotes.substack.com/p/beware-delaying-public-deployment">7 月的研究笔记</a>和<a href="https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal">12 月 11 日的部署延迟分析</a>从两个方向讨论了这个问题。</p>
+<p><strong>本文判断</strong>　11 月以后的政策文章让读者更容易检验各家实验室有没有主动减速。它们没有再提供一张更新后的六人预测表。今后若某个预测日期落空，应同时核对模型本身的表现和实验室获准使用它的时间。</p>
+<h2 id="_4">主站文章</h2>
+<p>按<a href="https://blog.aifutures.org/sitemap/2025">团队主站 2025 年目录</a>、<a href="https://blog.aifutures.org/sitemap/2026">2026 年目录</a>和<a href="https://blog.aifutures.org/archive">最近归档</a>逐篇核对，自原作发布至资料截止日共收录 36 篇，其中 2025 年 17 篇、2026 年 19 篇。标题采用中文意译，点击可查原文。政策、客座文章和个人证词均按署名人观点理解。</p>
+<h3 id="2025">2025 年</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>日期</th>
+<th>类型</th>
+<th>中文导读与原文链接</th>
+<th>主要观点与阅读提示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-04-03</td>
+<td>情景发布</td>
+<td><a href="https://blog.aifutures.org/p/our-first-project-ai-2027">团队的第一个项目《AI 2027》</a></td>
+<td>从智能体普及写到编程自动化，再推演竞速和放缓两个结局。先把故事中的年月记下，之后才能逐项核对。</td>
+</tr>
+<tr>
+<td>2025-04-11</td>
+<td>预测方法</td>
+<td><a href="https://blog.aifutures.org/p/beyond-the-last-horizon">如何用任务时长预测能力进展</a></td>
+<td>用人类完成同一任务所需的时间刻画难度。要外推到编程自动化，既要估计曲线斜率，也得解释多长的任务才算过关。</td>
+</tr>
+<tr>
+<td>2025-04-17</td>
+<td>治理观点</td>
+<td><a href="https://blog.aifutures.org/p/training-agi-in-secret-would-be-unsafe">秘密训练通用人工智能的双重风险</a></td>
+<td>单独掌握最强模型的组织，即使解决了模型服从问题，也可能让少数人长期掌权。两种风险需要不同的监督机制。</td>
+</tr>
+<tr>
+<td>2025-04-23</td>
+<td>回应</td>
+<td><a href="https://blog.aifutures.org/p/ai-2027-media-reactions-criticism">媒体报道、读者反应和批评</a></td>
+<td>整理原作受到的主要质疑和不同解读，适合回查当时哪些假设已经引起争议。</td>
+</tr>
+<tr>
+<td>2025-04-24</td>
+<td>竞争假设</td>
+<td><a href="https://blog.aifutures.org/p/why-america-wins">为什么剧本里美国领先</a></td>
+<td>解释算力供给和集中使用如何影响中美差距。原作给中国设定的数月差距取决于这些条件，不能当成实测值。</td>
+</tr>
+<tr>
+<td>2025-05-01</td>
+<td>技术分析</td>
+<td><a href="https://blog.aifutures.org/p/making-sense-of-openais-models">怎样理解 OpenAI 的模型谱系</a></td>
+<td>按基础模型、后训练等关系推测产品之间的联系。多个产品更新可能共用一项底层突破，具体谱系未经公司确认。</td>
+</tr>
+<tr>
+<td>2025-05-17</td>
+<td>透明度</td>
+<td><a href="https://blog.aifutures.org/p/make-the-prompt-public">公开系统提示词的倡议</a></td>
+<td>以 Grok 的异常回答为例，讨论让外界区分公司指令和模型自身行为的办法。</td>
+</tr>
+<tr>
+<td>2025-05-19</td>
+<td>客座推演</td>
+<td><a href="https://blog.aifutures.org/p/slow-corporations-as-an-intuition">假如一家公司的员工都变慢了</a></td>
+<td>Ryan Greenblatt 主笔。把研究者思考速度、人数和实验算力分开，讨论更快的研究者何时能显著缩短研发周期。</td>
+</tr>
+<tr>
+<td>2025-06-28</td>
+<td>行动建议</td>
+<td><a href="https://blog.aifutures.org/p/what-you-can-do-about-ai-2027">读完《AI 2027》之后可以做什么</a></td>
+<td>按不同能力和资源提出研究、政策参与和职业建议。行动优先级反映作者如何权衡小概率的严重后果。</td>
+</tr>
+<tr>
+<td>2025-07-18</td>
+<td>回应</td>
+<td><a href="https://blog.aifutures.org/p/against-misalignment-as-self-fulfilling">谈论失控会促成失控吗</a></td>
+<td>回应模型可能模仿训练语料中失控情节的担忧，比较公开讨论风险的利弊。</td>
+</tr>
+<tr>
+<td>2025-07-24</td>
+<td>观点交锋</td>
+<td><a href="https://blog.aifutures.org/p/ai-as-profoundly-abnormal-technology">AI 为什么可能不同于以往技术</a></td>
+<td>与《AI 作为常规技术》的作者争论。分歧集中在 AI 能否显著加快自身研发，以及这种能力能多快改变现实。</td>
+</tr>
+<tr>
+<td>2025-09-22</td>
+<td>政策分析</td>
+<td><a href="https://blog.aifutures.org/p/what-the-eus-code-of-practice-means">欧盟通用 AI 行为准则能做什么</a></td>
+<td>对照企业先前的自愿承诺，讨论风险评估和外部监督在竞争最激烈时还能发挥多少作用。</td>
+</tr>
+<tr>
+<td>2025-10-21</td>
+<td>替代情景</td>
+<td><a href="https://blog.aifutures.org/p/how-an-ai-company-ceo-could-quietly">如果公司负责人控制了超级智能</a></td>
+<td>把原作两种结局以外的一种可能写具体。模型可以服从指令，同时令组织内部的权力失衡。</td>
+</tr>
+<tr>
+<td>2025-10-28</td>
+<td>政策方法</td>
+<td><a href="https://blog.aifutures.org/p/scenario-scrutiny-for-ai-policy">用具体情景检验政策</a></td>
+<td>把提议放进一连串真实决策，逐步追问各方会如何反应、何时来不及执行。这是后来 Plan A 的写作思路。</td>
+</tr>
+<tr>
+<td>2025-11-12</td>
+<td>联合讨论</td>
+<td><a href="https://blog.aifutures.org/p/common-ground-between-ai-2027-and">与《AI 作为常规技术》作者有哪些共识</a></td>
+<td>双方都承认测试成绩与真实用途之间有距离，也都承认强通用智能可能剧烈改变经济。分歧在出现时间和可靠性。</td>
+</tr>
+<tr>
+<td>2025-12-09</td>
+<td>客座建议</td>
+<td><a href="https://blog.aifutures.org/p/early-us-policy-priorities-for-agi">美国近期应优先筹备什么</a></td>
+<td>Nick Marsh 建议提高政府判断前沿进展的能力，并为与竞争对手协调做好准备。文中明确保留团队成员的不同意见。</td>
+</tr>
+<tr>
+<td>2025-12-31</td>
+<td>模型更新</td>
+<td><a href="https://blog.aifutures.org/p/ai-futures-model-dec-2025-update">AI Futures Model 首次统一建模</a></td>
+<td>把编程自动化之前和之后的进展接在一起，降低对早期研发反馈的预期。模型推算的编程自动化时间显著推后。</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2026">2026 年</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>日期</th>
+<th>类型</th>
+<th>中文导读与原文链接</th>
+<th>主要观点与阅读提示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-01-11</td>
+<td>替代情景</td>
+<td><a href="https://blog.aifutures.org/p/what-happens-when-superhuman-ais">多个超人类 AI 争夺控制权会怎样</a></td>
+<td>把原作里单一企业领跑的设定改成三家公司实力相近，推演竞争如何改变监督、合作和控制权归属。</td>
+</tr>
+<tr>
+<td>2026-01-17</td>
+<td>预测征集</td>
+<td><a href="https://blog.aifutures.org/p/forecast-how-ai-will-progress-in">预先登记 2026 年的可检验问题</a></td>
+<td>与 AI Digest 征集基准分、收入、效率增益和公众态度等预测。可用来查哪些指标是事前定下来的。</td>
+</tr>
+<tr>
+<td>2026-01-27</td>
+<td>口径澄清</td>
+<td><a href="https://blog.aifutures.org/p/clarifying-how-our-ai-timelines-forecasts">《AI 2027》发表后，时间预测究竟怎么变了</a></td>
+<td>并列单年概率最高的年份、中位数和模型输出。团队承认预测有所推后，也解释为什么部分报道夸大了幅度。</td>
+</tr>
+<tr>
+<td>2026-02-12</td>
+<td>回测</td>
+<td><a href="https://blog.aifutures.org/p/grading-ai-2027s-2025-predictions">给《AI 2027》的首年预测打分</a></td>
+<td>量化指标按类别汇总后，现实进度初估约为剧本的 65%，7 月补记上修至约 75%。改用单项等权会得到不同结果。</td>
+</tr>
+<tr>
+<td>2026-04-02</td>
+<td>预测更新</td>
+<td><a href="https://blog.aifutures.org/p/q1-2026-timelines-update">一季度更新，编程智能体进展快于预期</a></td>
+<td>纳入新版 METR 测试和新模型。Daniel 还调低了达到编程自动化所需的任务时长，两项变化都把日期往前推。</td>
+</tr>
+<tr>
+<td>2026-06-19</td>
+<td>硬件预测</td>
+<td><a href="https://blog.aifutures.org/p/a-forecast-of-chinese-duv-and-euv">中国浸没式 DUV 与 EUV 光刻机前景</a></td>
+<td>以 ASML 历程为参照，提出国产商业规模 DUV、EUV 的估计起点分别在 2030 年代中期、后期。产业支持和供应链差异可能改变类比。</td>
+</tr>
+<tr>
+<td>2026-07-09</td>
+<td>政策情景</td>
+<td><a href="https://blog.aifutures.org/p/ai-2040-plan-a">《AI 2040》与 Plan A</a></td>
+<td>设想通过国际合作将情景中原可在 2030 年到来的超级智能推迟到 2040 年。读者可以分别检验无协议路径和合作条件。</td>
+</tr>
+<tr>
+<td>2026-07-10</td>
+<td>研究议程</td>
+<td><a href="https://blog.aifutures.org/p/plan-a-suggestions-for-further-work">Plan A 还有哪些问题没解决</a></td>
+<td>列出替代方案、秘密项目、美国国内治理、核验和经济影响等问题，让读者检查情景中最难实现的假设。</td>
+</tr>
+<tr>
+<td>2026-08-05</td>
+<td>政策方案</td>
+<td><a href="https://blog.aifutures.org/p/how-to-pace-the-us-frontier">美国国内如何让前沿研发放慢</a></td>
+<td>探讨国际协议签订之前就能采取的措施，包括短期暂停、调配算力和监管内部模型。实施顺序与 Plan A 的故事不同。</td>
+</tr>
+<tr>
+<td>2026-08-16</td>
+<td>预测更新</td>
+<td><a href="https://blog.aifutures.org/p/q25-2026-timelines-update-uplift">二季度后续更新，编程增益与收入</a></td>
+<td>增加两条估算编程自动化的方法，三个方法的日期大致接近。作者把现实进度估在原剧情的 70% 至 90%。</td>
+</tr>
+<tr>
+<td>2026-10-02</td>
+<td>公开证词</td>
+<td><a href="https://blog.aifutures.org/p/senate-testimony-sept-2026">Daniel 在美国参议院的证词</a></td>
+<td>9 月 30 日作证，10 月 2 日刊发。建议提高前沿研发透明度，并把一部分算力从加速研发转向其他用途。</td>
+</tr>
+<tr>
+<td>2026-11-10</td>
+<td>政策方案</td>
+<td><a href="https://blog.aifutures.org/p/verified-compute-allocation-disclosures">经核验的算力用途披露</a></td>
+<td>Eli 提议定期区分模型研发、安全研究和对外推理资源，由第三方复核。执行任何比例上限，都要先知道分母和分类。</td>
+</tr>
+<tr>
+<td>2026-11-10</td>
+<td>预测更新</td>
+<td><a href="https://blog.aifutures.org/p/q35-timelines-update-looks-like-the">三季度后续更新，重新评估 2027 年智能爆炸</a></td>
+<td>综合 METR 评估、研究判断力外推和模型筛选，六人都把 SAR 中位时间放到 2027 年。只有 Daniel 给当年实现 TED-AI 过半概率。</td>
+</tr>
+<tr>
+<td>2026-11-18</td>
+<td>政策测算</td>
+<td><a href="https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation">调配算力能争取多少时间</a></td>
+<td>假设从 2027 年 1 月开始，将能力研发算力占比限制在 15%，作者粗估智能爆炸可能推迟约一年。估计取决于覆盖范围和执行效果。</td>
+</tr>
+<tr>
+<td>2026-11-30</td>
+<td>政策争论</td>
+<td><a href="https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the">为何作者反对现阶段只靠安全论证来限速</a></td>
+<td>如果到部署时才判断是否安全，内部研发风险可能已经发生。作者也质疑当前能否给出足以让独立审查者信服的证明。</td>
+</tr>
+<tr>
+<td>2026-12-01</td>
+<td>回应</td>
+<td><a href="https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the">回应 Dario Amodei 的第二篇限速倡议</a></td>
+<td>认可研发等待期的思路，质疑单个国家的短期行动能否把风险降得足够低，并主张更早开展国际协调。</td>
+</tr>
+<tr>
+<td>2026-12-02</td>
+<td>技术评议</td>
+<td><a href="https://blog.aifutures.org/p/analysis-of-limiting-pre-training">能否靠限制预训练困惑度控制进展</a></td>
+<td>困惑度衡量模型预测文本的表现。跨实验室比较困难，也会漏掉后训练等方法的收益。作者把它列为可搭配使用的工具。</td>
+</tr>
+<tr>
+<td>2026-12-09</td>
+<td>提案分析</td>
+<td><a href="https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control">加州 SB 27 的两种限速手段</a></td>
+<td>评估研发算力占比上限和新模型用于下一轮研发前的等待期。作者披露曾向共同发起方提供建议，文中讨论的是提案。</td>
+</tr>
+<tr>
+<td>2026-12-11</td>
+<td>提案分析</td>
+<td><a href="https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal">回应 Dwarkesh 的内部部署延迟方案</a></td>
+<td>支持从公开发布日开始计时，再等一段时间才允许用新模型研发下一代。作者估计等 90 天可能只把 SAR 推迟约三个月。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_5">研究笔记</h2>
+<p><a href="https://aifuturesnotes.substack.com/about">团队副站</a>也刊发初稿和个人看法。按<a href="https://aifuturesnotes.substack.com/archive">副站归档</a>收录六篇笔记及一篇创刊说明，略去只有开站预告的占位页。读这组文章时，尤其值得对照 4 月 Mythos 评测、7 月部署讨论和 11 月的主站更新。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>日期</th>
+<th>类型</th>
+<th>中文导读与原文链接</th>
+<th>主要观点与阅读提示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-12-13</td>
+<td>编辑说明</td>
+<td><a href="https://aifuturesnotes.substack.com/p/introducing-the-ai-futures-project">为何另开研究笔记站</a></td>
+<td>Eli 和 Daniel 说明这里也刊登专业性强、未经充分打磨或只有个别成员审过的内容，引用时应保留署名。</td>
+</tr>
+<tr>
+<td>2025-12-16</td>
+<td>模型答辩</td>
+<td><a href="https://aifuturesnotes.substack.com/p/response-to-titotals-critique-of">回应 titotal 对时间线模型的批评</a></td>
+<td>逐项解释对曲线外推和输入假设的争议，承认部分错误。可对照原作 12 月的图表修订。</td>
+</tr>
+<tr>
+<td>2025-12-16</td>
+<td>个人回顾</td>
+<td><a href="https://aifuturesnotes.substack.com/p/daniels-details-drafted-during-updategate">Daniel 解释自己为何推迟日期</a></td>
+<td>追述从原作发布时个人中位年份约 2028 年，到当时约 2030 年的思路。属于作者自述，能帮助理解后来公开的对照表。</td>
+</tr>
+<tr>
+<td>2026-03-23</td>
+<td>观点</td>
+<td><a href="https://aifuturesnotes.substack.com/p/plea-addressed-to-the-hypebusters">Daniel 写给质疑 AI 炒作的人</a></td>
+<td>用企业对不同听众的激励作思想实验，提醒读者同时审视融资宣传和弱化监管风险的动机。</td>
+</tr>
+<tr>
+<td>2026-04-08</td>
+<td>评测评论</td>
+<td><a href="https://aifuturesnotes.substack.com/p/on-mythoss-ai-r-and-d-abilities">Mythos 的研发能力有多强</a></td>
+<td>Eli 分开追问新模型有多强、旧模型在开发它时贡献了多少。一次能力跃升无法单独回答后一个问题。</td>
+</tr>
+<tr>
+<td>2026-07-01</td>
+<td>治理观点</td>
+<td><a href="https://aifuturesnotes.substack.com/p/beware-delaying-public-deployment">只推迟对外发布可能适得其反</a></td>
+<td>Eli 担心内部迭代继续、外界却更晚发现风险。这解释了 12 月文章为什么关心内部研发何时获准使用模型。</td>
+</tr>
+<tr>
+<td>2026-11-25</td>
+<td>方案草稿</td>
+<td><a href="https://aifuturesnotes.substack.com/p/operationalizing-a-pre-training-r">预训练研发暂停如何执行</a></td>
+<td>Alek Westover 提出为期四个月的预训练研发暂停设想。与 12 月 2 日主站对困惑度指标的讨论对读，可区分限制活动与限制结果。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_6">原作与附录</h2>
+<h3 id="ai-2027">《AI 2027》</h3>
+<p><a href="https://ai-2027.com/zh/">官方中文正文</a> · <a href="https://ai-2027.com/zh/race">竞速结局</a> · <a href="https://ai-2027.com/zh/slowdown">放缓结局</a> · <a href="https://ai-2027.com/research">五份研究附录</a> · <a href="https://ai-2027.com/about">修订记录</a></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>原文链接</th>
+<th>主要问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://ai-2027.com/research/compute-forecast">算力预测</a></td>
+<td>芯片供应、实验室之间的分配和每次训练实际可用的资源有什么区别？</td>
+</tr>
+<tr>
+<td><a href="https://ai-2027.com/research/timelines-forecast">时间线预测</a></td>
+<td>用任务时长或基准与真实工作的差距，分别估计何时出现超人类程序员。含 5 月修订表。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2027.com/research/takeoff-forecast">起飞速度预测</a></td>
+<td>先固定超人类程序员出现的时间，再估计到超人类研究员和超级智能要多久。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2027.com/research/ai-goals-forecast">AI 目标预测</a></td>
+<td>列出模型可能形成的不同目标，解释为什么故事只挑了其中一种走向。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2027.com/research/security-forecast">安全预测</a></td>
+<td>分别分析模型权重与算法研究成果能受到多大程度的保护。</td>
+</tr>
+</tbody>
+</table></div>
+<p>需要复算时，先确认所用版本。<a href="https://github.com/uvafan/timelines-takeoff-ai-2027">原作时间线与起飞模型代码</a>对应早期工作。<a href="https://www.aifuturesmodel.com/">新版交互模型</a>与<a href="https://www.aifuturesmodel.com/forecast">作者预测页面</a>可以比较参数与个人判断。<a href="https://www.aifutures.org/">项目主页</a>对编程自动化图明确标注了 2026 年 3 月的时间点。查询最新主观判断应先读有日期的更新。</p>
+<h3 id="ai-2040">《AI 2040》</h3>
+<p><strong><a href="../r/56a27e12c59e.html">《AI 2040》深度研究已并入主报告第六节</a></strong>。从<a href="https://docs.google.com/spreadsheets/d/1FDyYPky6VeIs81ujssgQKyv-yIZc8iOZQrZv6KlJCNk/edit?gid=1821022003">作者原始概率表</a>核对五人对方案可行性的分歧，复算<a href="../r/56a27e12c59e.html">协议失效风险</a>、<a href="../r/56a27e12c59e.html">公民分红预算</a>和<a href="../r/56a27e12c59e.html">交接条件</a>，再与 11 月的时间线修订对读。</p>
+<p><a href="https://ai-2040.com/">Plan A 正文</a> · <a href="https://ai-2040.com/summary">作者摘要</a> · <a href="https://ai-2040.com/supplements">附录目录</a> · <a href="https://ai-2040.com/about">修订记录</a></p>
+<p>这组材料共 17 项，含一个交互工具。若只读两项，建议先读“Plan A 假设清单”和“四种路径下的起飞预测”，看清哪些日期依赖协议生效，再读经济与治理推演。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>原文链接</th>
+<th>主要问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://ai-2040.com/supplements/faq">常见问题</a></td>
+<td>从权力集中等质疑入手，找出作者承认的代价。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2040.com/supplements/how-plan-a-solves-our-5-biggest-problems">五项核心难题</a></td>
+<td>把各项干预与它要降低的风险逐个对应。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2040.com/supplements/covert-ai-projects">秘密 AI 项目</a></td>
+<td>评估未加入或暗中违反协议的项目是否会破坏合作。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2040.com/supplements/verification-plan">国际核验方案</a></td>
+<td>讨论互不信任的参与方需要看到哪些证据才会继续履约。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2040.com/supplements/transparency-plan">研究透明度方案</a></td>
+<td>区分谁能看研究结果、谁能看实验记录，以及信息延迟多久。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2040.com/supplements/capability-scaling-strategy">分阶段提升能力</a></td>
+<td>解释情景为何在 2035 年达到 TED-AI 后接近暂停，把时间留给安全研究。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2040.com/supplements/security-in-plan-a">安全保障</a></td>
+<td>梳理合作期间必须保护的资产、机构和信任边界。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2040.com/supplements/plan-a-assumptions">Plan A 假设清单</a></td>
+<td>查找哪些是作者较有信心的判断，哪些只是为了写完整个情景而选定的数值。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2040.com/supplements/comparing-possible-plans">替代方案比较</a></td>
+<td>比较不同程度的协调、监管和竞速，注意作者的评分以各方确实尝试执行为条件。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2040.com/supplements/deal-decline">协议失效</a></td>
+<td>检查合作瓦解后算力能否继续使用，以及由此引起的时间差。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2040.com/supplements/takeoff-forecast">四种路径下的起飞预测</a></td>
+<td>分别模拟无协议、按协议推进、秘密项目和协议瓦解。可与原作起飞模型对照。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2040.com/supplements/economics-of-plan-a">经济推演</a></td>
+<td>分析认知和体力劳动都能自动化时，产出扩张还受到哪些限制。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2040.com/supplements/compute-supplement">算力推演</a></td>
+<td>区分协议签订前的全球趋势与情景中 2029 年之后的条件预测。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2040.com/supplements/econ-explorer">经济增长交互工具</a></td>
+<td>试验不同假设下的增长路径，页面展示的是模拟结果。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2040.com/supplements/space-governance-plan">太空治理</a></td>
+<td>推演极高生产力下的资源分配和代表权问题。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2040.com/supplements/ai-for-epistemics">AI 与公共判断</a></td>
+<td>分析 AI 如何帮助或妨碍人们核实信息、形成判断。</td>
+</tr>
+<tr>
+<td><a href="https://ai-2040.com/supplements/alignment-roadmap">对齐研究路线图</a></td>
+<td>主要讨论 Plan C 中只有几个月领先时间的研发团队。作者注明是草稿，读 Plan A 的交接逻辑还应看<a href="https://ai-2040.com/print/scenario?altplans=1&amp;plan=A&amp;supplements=0">正文附录 AA、AB</a>。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_7">算力与等待期</h2>
+<p><a href="https://pacing-ai.com/">《通过算力再分配放慢前沿研发》专题站</a>署期 2026 年 11 月 17 日，<a href="https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation">主站刊发版</a>为 11 月 18 日，属于同一项研究。正文之外还有四份专题附录和一份补充说明，均可直接阅读。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>原文链接</th>
+<th>主要问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://pacing-ai.com/supplement-a.md">附录 A · 规则漏洞</a></td>
+<td>检验制度是否有约束力。</td>
+</tr>
+<tr>
+<td><a href="https://pacing-ai.com/supplement-b.md">附录 B · 可靠审计</a></td>
+<td>分析独立审计需要哪些证据。</td>
+</tr>
+<tr>
+<td><a href="https://pacing-ai.com/supplement-c.md">附录 C · 研发分类</a></td>
+<td>界定哪些活动算作提升模型能力的工作。</td>
+</tr>
+<tr>
+<td><a href="https://pacing-ai.com/supplement-d.md">附录 D · 研发等待期</a></td>
+<td>分析限制新模型参与下一代研发的效果。</td>
+</tr>
+<tr>
+<td><a href="https://pacing-ai.com/appendices.md">计算与补充说明</a></td>
+<td>说明不同芯片的使用量如何换算后合计。</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<p><strong>收录范围</strong>　以上记录覆盖团队两个博客、两部情景作品及其研究目录、统一模型和算力专题。按刊发日编排，站内会改变预测解读的修订另列。博客、专题站、模型和附录之间有交叉，不能把链接总数当作独立研究数量。团队成员个人账号上的全部发言、媒体转载和纯网页样式改动不在此列。</p>
+<p><strong>外部核验</strong>　<a href="https://metr.org/zh-hans/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/">METR 驻场报告</a>、<a href="https://forecastingresearch.org/research/recursive-self-improvement">FRI 研究</a>及<a href="https://rsi.forecastingresearch.org/">滚动看板</a>提供外部证据或比较基准。<a href="https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/">12 月 17 日《大西洋月刊》访谈</a>记录 Daniel 的个人意见。这些材料与团队预测的交叉核对见<a href="../r/56a27e12c59e.html">时间线与证据复盘</a>。</p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E4%BB%8E%E3%80%8AAI%202027%E3%80%8B%E5%88%B0%E3%80%8AAI%202040%E3%80%8B%EF%BD%9CAI%20Futures%20Project%20%E5%8E%86%E6%AC%A1%E9%A2%84%E6%B5%8B%E3%80%81%E4%BF%AE%E8%AE%A2%E4%B8%8E%E7%A0%94%E7%A9%B6%E7%9B%AE%E5%BD%95&amp;ticker=&amp;source=reports%2FAI%E4%BA%A7%E4%B8%9A%E7%A0%94%E7%A9%B6%2FAI-Futures-Project-%E6%8A%A5%E5%91%8A%E4%B8%8E%E9%A2%84%E6%B5%8B%E6%9B%B4%E6%96%B0-20261221.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2F61db4932e49c.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>底稿与核验（GitHub）</h2><div class="meta">这些文件不在阅读站上展示，点开为 GitHub 原文。</div><ul class="list work"><li><a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/AI%E4%BA%A7%E4%B8%9A%E7%A0%94%E7%A9%B6/METR-Anthropic%E7%A0%94%E5%8F%91%E5%8A%A0%E9%80%9F%E8%AF%84%E4%BC%B0-20261221/sources/METR%E4%B8%AD%E6%96%87%E5%8E%9F%E7%89%88%E7%B4%A2%E5%BC%95-20261221.md">METR 评估 Anthropic 研发加速｜中文原版与图表索引</a><div class="meta">证据/审计/调研目录 · METR-Anthropic研发加速评估-20261221/sources/METR中文原版索引-20261221.md</div></li></ul><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/59e97d1ccfa4.html">读 Anthropic｜AI 批量造出强化学习环境，谁来挑那 2%？</a><div class="meta">2026-12-24 · 研究</div></li><li><a href="../r/8e1f4c6c11ee.html">当智能越来越廉价，普通打工人的未来在哪里？</a><div class="meta">2026-12-22 · 公众号</div></li><li><a href="../r/f4c1b3159a55.html">“大睡理论”对吗？读《Sleep Is All You Need》，算清等下一代模型的代价</a><div class="meta">2026-12-21 · 研究</div></li><li><a href="../r/56a27e12c59e.html">《AI 2027》与《AI 2040》证据复盘｜AI 何时能独立研发，人类还能决定研发速度吗？</a><div class="meta">2026-12-21 · 研究</div></li><li><a href="../r/47083273aa33.html">读 METR｜Anthropic 一年取得近两年进展，多少能归功于 AI？</a><div class="meta">2026-12-21 · 研究</div></li><li><a href="../r/97ee3e98fc3e.html">重读《AI 2027》｜当 AI 开始替人选实验，谁还知道它改了什么？</a><div class="meta">2026-12-21 · 研究</div></li><li><a href="../r/1e5cb55fd702.html">M4 的 27 个开源第一，和它不是第一的六个基准</a><div class="meta">2026-12-04 · 公众号</div></li><li><a href="../r/82fd5fc18c60.html">Claude Code、Codex 与 Gemini 之间，怎样把工作上下文带走？</a><div class="meta">2026-12-02 · 研究</div></li><li><a href="../r/2fb53811c927.html">中美 AI 创业并购与创业选址：高价收购买的是什么，技术创始人应该去哪里？</a><div class="meta">2026-11-17 · 研究</div></li><li><a href="../r/77e00f09b1bf.html">Qwen4 系列深度研究：Max 的能力、价格、速度与三年竞争力</a><div class="meta">2026-11-16 · 横评对比</div></li><li><a href="../r/86aa7f89b307.html">AI便宜一千倍后，最贵的是电表、入口和签字的人</a><div class="meta">2026-09-26 · 公众号</div></li><li><a href="../r/59f6a96928ab.html">押成本曲线别押替代日期，一份 AI 十年概率清单</a><div class="meta">2026-09-25 · 公众号</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">历次数字</a></li>
+<li><a href="#_2">关键修订</a><ul>
+<li><a href="#_3">先把问题分开</a></li>
+<li><a href="#11">为什么 11 月后还有一系列报告</a></li>
+</ul>
+</li>
+<li><a href="#_4">主站文章</a><ul>
+<li><a href="#2025">2025 年</a></li>
+<li><a href="#2026">2026 年</a></li>
+</ul>
+</li>
+<li><a href="#_5">研究笔记</a></li>
+<li><a href="#_6">原作与附录</a><ul>
+<li><a href="#ai-2027">《AI 2027》</a></li>
+<li><a href="#ai-2040">《AI 2040》</a></li>
+</ul>
+</li>
+<li><a href="#_7">算力与等待期</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-31 16:49 UTC</footer></body></html>
