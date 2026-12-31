@@ -340,6 +340,10 @@ git clone https://github.com/xbtlin/ai-berkshire.git
 # 复制 skills 到 Claude Code 全局 commands 目录
 cd ai-berkshire
 ./scripts/install-claude-commands.sh
+
+# 复制 skills 到当前项目 ./.claude 中
+cd ai-berkshire
+./scripts/install-claude-commands.sh --local
 ```
 
 Claude Code 用户安装（Windows PowerShell / Command Prompt）：
@@ -348,6 +352,10 @@ Claude Code 用户安装（Windows PowerShell / Command Prompt）：
 git clone https://github.com/xbtlin/ai-berkshire.git
 cd ai-berkshire
 .\scripts\install-claude-commands.bat
+
+REM 复制 skills 到当前项目 .\.claude 中
+cd ai-berkshire
+.\scripts\install-claude-commands.bat --local
 ```
 
 Codex 用户安装（macOS / Linux）：
@@ -359,6 +367,10 @@ git clone https://github.com/xbtlin/ai-berkshire.git
 # 生成并安装 Codex skills 到 ~/.codex/skills
 cd ai-berkshire
 ./scripts/install-codex-skills.sh
+
+# 生成并安装 Codex skills 到当前项目 ./.agents/skills
+cd ai-berkshire
+./scripts/install-codex-skills.sh --local
 
 # 可选：安装 Codex slash prompts 到 ~/.codex/prompts
 # 用于获得接近 Claude Code 的 /investment-research 体验
@@ -372,35 +384,15 @@ git clone https://github.com/xbtlin/ai-berkshire.git
 cd ai-berkshire
 .\scripts\install-codex-skills.bat
 
+REM 生成并安装 Codex skills 到当前项目 .\.agents\skills
+cd ai-berkshire
+.\scripts\install-codex-skills.bat --local
+
 REM 可选：安装 Codex slash prompts
 .\scripts\install-codex-prompts.bat
 ```
 
-#### 只安装到当前项目（`--local`）
-
-默认安装写入用户主目录。若只想让当前项目使用，可加 `--local`，不会创建或修改 `~/.codex`、`~/.claude`：
-
-```bash
-# Codex Skills -> ./.agents/skills
-./scripts/install-codex-skills.sh --local
-
-# Claude Code commands -> ./.claude/commands
-./scripts/install-claude-commands.sh --local
-```
-
-Windows PowerShell / Command Prompt：
-
-```bat
-.\scripts\install-codex-skills.bat --local
-.\scripts\install-claude-commands.bat --local
-```
-
-如果目标位置已有同名 Skill 或命令，脚本默认保留现有文件并提示，不会覆盖或删除；确认覆盖时加 `--force`（同名 Skill 目录会先整体删除）：
-
-```bash
-./scripts/install-codex-skills.sh --local --force
-./scripts/install-claude-commands.sh --local --force
-```
+同名 Skill 或命令已存在时，安装脚本默认保留并提示，只有加 `--force` 才覆盖（同名 Skill 目录会整体删除）。
 
 客户端验证（2026-12-31）：Codex CLI `0.180.0-alpha.5.1`（ChatGPT 桌面版 `26.1218.102019`）执行 `codex debug prompt-input` 后，会话上下文已列出 `./.agents/skills/*/SKILL.md` 中的技能（含 `investment-research`）。Claude Code 本机未安装，未做加载验证。
 

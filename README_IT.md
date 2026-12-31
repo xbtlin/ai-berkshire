@@ -272,6 +272,10 @@ git clone https://github.com/xbtlin/ai-berkshire.git
 # Copiare le Skill nella directory globale dei comandi di Claude Code
 cd ai-berkshire
 ./scripts/install-claude-commands.sh
+
+# Copia le skill nel progetto corrente ./.claude
+cd ai-berkshire
+./scripts/install-claude-commands.sh --local
 ```
 
 Per gli utenti Claude Code su Windows PowerShell / Prompt dei comandi:
@@ -280,6 +284,10 @@ Per gli utenti Claude Code su Windows PowerShell / Prompt dei comandi:
 git clone https://github.com/xbtlin/ai-berkshire.git
 cd ai-berkshire
 .\scripts\install-claude-commands.bat
+
+REM Copia le skill nel progetto corrente .\.claude
+cd ai-berkshire
+.\scripts\install-claude-commands.bat --local
 ```
 
 Per gli utenti Codex su macOS / Linux:
@@ -291,6 +299,10 @@ git clone https://github.com/xbtlin/ai-berkshire.git
 # Generare e installare le Skill Codex in ~/.codex/skills
 cd ai-berkshire
 ./scripts/install-codex-skills.sh
+
+# Genera e installa le Skill Codex nel progetto corrente ./.agents/skills
+cd ai-berkshire
+./scripts/install-codex-skills.sh --local
 
 # Facoltativo: installare gli slash prompt Codex in ~/.codex/prompts
 # per avere un punto di ingresso /investment-research simile a Claude Code
@@ -304,35 +316,15 @@ git clone https://github.com/xbtlin/ai-berkshire.git
 cd ai-berkshire
 .\scripts\install-codex-skills.bat
 
+REM Genera e installa le Skill Codex nel progetto corrente .\.agents\skills
+cd ai-berkshire
+.\scripts\install-codex-skills.bat --local
+
 REM Facoltativo: installare gli slash prompt Codex
 .\scripts\install-codex-prompts.bat
 ```
 
-#### Installare solo per il progetto corrente (`--local`)
-
-Per impostazione predefinita l'installer scrive nella home directory. Aggiungi `--local` per tenere tutto nel progetto corrente senza toccare `~/.codex` e `~/.claude`:
-
-```bash
-# Skill Codex -> ./.agents/skills
-./scripts/install-codex-skills.sh --local
-
-# Comandi Claude Code -> ./.claude/commands
-./scripts/install-claude-commands.sh --local
-```
-
-Windows PowerShell / Prompt dei comandi:
-
-```bat
-.\scripts\install-codex-skills.bat --local
-.\scripts\install-claude-commands.bat --local
-```
-
-Se esiste già una skill o un comando con lo stesso nome, l'installer lo conserva e mostra un avviso invece di sovrascriverlo o eliminarlo. Aggiungi `--force` solo per sovrascrivere (la directory della skill omonima viene rimossa per intero):
-
-```bash
-./scripts/install-codex-skills.sh --local --force
-./scripts/install-claude-commands.sh --local --force
-```
+Se esiste già una skill o un comando con lo stesso nome, l'installer lo conserva e mostra un avviso invece di sovrascriverlo o eliminarlo. Aggiungi `--force` solo per sovrascrivere (la directory della skill omonima viene rimossa per intero).
 
 Verificato il 2026-12-31 con Codex CLI `0.180.0-alpha.5.1` (ChatGPT desktop `26.1218.102019`): `codex debug prompt-input` elenca le skill da `./.agents/skills/*/SKILL.md` nel contesto della sessione, inclusa `investment-research`. Claude Code non era installato su questa macchina, quindi il caricamento non è stato verificato.
 
